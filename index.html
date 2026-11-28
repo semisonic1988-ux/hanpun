@@ -1,0 +1,1475 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>259건 진행 중 · 한푼줍줍</title>
+<meta name="description" content="매일 새로 올라오는 경품·설문·퀴즈 이벤트를 한 페이지에 모았습니다. 마감 임박순으로 확인하고 바로 참여하세요.">
+<meta name="robots" content="noindex">
+<!-- 시안 파일: 광고 스크립트는 실제 게시 전에 삽입합니다. -->
+<style>
+:root{
+  --bg:#f4f5f8; --surface:#ffffff; --surface-2:#fafbfd;
+  --ink:#15171c; --ink-2:#3f4451; --muted:#767c8c;
+  --line:#e6e8ef; --line-strong:#d6d9e3;
+  --brand:#4f46e5; --brand-2:#7c3aed; --brand-soft:#eef0ff;
+  --urgent:#e11d48; --urgent-soft:#ffe9ee;
+  --soon:#d97706; --soon-soft:#fff4e2;
+  --ok:#0f766e; --ok-soft:#e6f7f4;
+  --radius:16px; --radius-sm:10px;
+  --shadow:0 1px 2px rgba(18,20,29,.04), 0 8px 24px -12px rgba(18,20,29,.16);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic","Noto Sans KR",sans-serif;
+  font-size:15px; line-height:1.55; letter-spacing:-0.01em;
+}
+a{color:inherit; text-decoration:none}
+img{max-width:100%}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- 헤더 ---------- */
+.site-header{position:sticky; top:0; z-index:50; background:rgba(255,255,255,.86); backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
+.header-inner{max-width:1200px; margin:0 auto; padding:12px 20px; display:flex; align-items:center; gap:16px}
+.brand{display:flex; align-items:center; gap:10px; flex-shrink:0}
+.brand-mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:17px;font-weight:800;box-shadow:0 6px 14px -6px rgba(79,70,229,.7)}
+.brand-name{font-size:17px;font-weight:800;letter-spacing:-0.03em}
+.brand-sub{display:block;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:-0.01em}
+.header-count{flex-shrink:0; font-size:12px; font-weight:600; color:var(--ink-2); background:#f1f2f7; border-radius:999px; padding:6px 11px; white-space:nowrap}
+.header-count b{color:var(--brand); font-weight:800}
+.header-search{margin-left:auto; position:relative; width:min(320px,38vw)}
+.header-search input{-webkit-appearance:none; appearance:none; width:100%; padding:10px 14px 10px 38px; border:1px solid var(--line-strong); border-radius:999px; background:var(--surface); font:inherit; font-size:14px; color:var(--ink); outline:none; transition:border-color .15s, box-shadow .15s}
+.header-search input::placeholder{color:#9aa0ad}
+.header-search input:focus{border-color:var(--brand); box-shadow:0 0 0 4px rgba(79,70,229,.12)}
+.header-search .icon{position:absolute; left:13px; top:50%; transform:translateY(-50%); color:#9aa0ad; display:flex}
+.header-cta{flex-shrink:0; display:inline-flex; align-items:center; gap:6px; padding:9px 15px; border-radius:999px; background:#229ED9; color:#fff; font-size:13px; font-weight:700; white-space:nowrap}
+.header-cta:hover{filter:brightness(1.05)}
+
+/* ---------- 히어로 ---------- */
+.hero{max-width:1200px; margin:22px auto 0; padding:0 20px}
+.hero-box{position:relative; overflow:hidden; border-radius:22px; padding:26px 28px; background:linear-gradient(120deg,#232a63 0%,#3b3fa8 46%,#6d4bd8 100%); color:#fff}
+.hero-box::after{content:""; position:absolute; right:-70px; top:-90px; width:280px; height:280px; border-radius:50%; background:radial-gradient(circle,rgba(255,255,255,.22),transparent 62%)}
+.hero-kicker{display:inline-flex; align-items:center; gap:7px; padding:5px 11px; border-radius:999px; background:rgba(255,255,255,.16); font-size:12px; font-weight:600}
+.hero h1{margin:12px 0 6px; font-size:clamp(22px,3.4vw,30px); line-height:1.28; letter-spacing:-0.035em}
+.hero p{margin:0; font-size:14px; color:rgba(255,255,255,.82); max-width:56ch}
+.hero-stats{display:flex; flex-wrap:wrap; gap:10px; margin-top:18px}
+.stat{background:rgba(255,255,255,.13); border:1px solid rgba(255,255,255,.18); border-radius:14px; padding:9px 14px; min-width:104px}
+.stat b{display:block; font-size:19px; line-height:1.2; letter-spacing:-0.02em}
+.stat span{font-size:11.5px; color:rgba(255,255,255,.76)}
+
+/* ---------- 광고 슬롯 ---------- */
+.adslot{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; text-align:center; border:1.5px dashed #c9cddb; border-radius:14px; background:repeating-linear-gradient(135deg,#fbfbfd 0 12px,#f6f7fb 12px 24px); color:var(--muted); position:relative}
+.adslot .ad-badge{position:absolute; top:8px; left:10px; font-size:10px; font-weight:800; letter-spacing:.08em; color:#9aa0ad; border:1px solid #d6d9e3; border-radius:5px; padding:1px 5px; background:#fff}
+.adslot .ad-title{margin:0; font-size:13px; font-weight:700; color:#6b7280}
+.adslot .ad-desc{margin:0; font-size:11.5px; color:#9aa0ad}
+.adslot.leaderboard{max-width:1200px; margin:18px auto 0; width:calc(100% - 40px); min-height:96px}
+
+/* ---------- 레이아웃 ---------- */
+.layout{max-width:1200px; margin:22px auto 0; padding:0 20px 40px; display:grid; grid-template-columns:minmax(0,1fr) 300px; gap:24px; align-items:start}
+.main-col{min-width:0}
+.aside-col{display:flex; flex-direction:column; gap:16px; position:sticky; top:76px}
+
+/* ---------- 툴바 ---------- */
+.toolbar{display:flex; align-items:center; gap:10px; margin-bottom:14px; flex-wrap:wrap}
+.tabs{display:flex; flex:1 1 auto; min-width:0; gap:6px; overflow-x:auto; scrollbar-width:none; padding-bottom:2px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{appearance:none; border:1px solid var(--line-strong); background:var(--surface); color:var(--ink-2); font:inherit; font-size:13.5px; font-weight:600; padding:8px 14px; border-radius:999px; cursor:pointer; white-space:nowrap; transition:all .15s}
+.tab:hover{border-color:#b9bed0; color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--ink); border-color:var(--ink); color:#fff; box-shadow:0 6px 14px -8px rgba(21,23,28,.8)}
+.tab .n{font-size:11.5px; opacity:.65; margin-left:4px; font-weight:600}
+.sort-wrap{margin-left:auto; display:flex; align-items:center; gap:8px}
+.sort-wrap label{font-size:12.5px; color:var(--muted)}
+.sort-wrap select{appearance:none; border:1px solid var(--line-strong); background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23767c8c' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 10px center; border-radius:9px; padding:7px 28px 7px 11px; font:inherit; font-size:12.5px; color:var(--ink-2); cursor:pointer}
+.result-line{display:flex; align-items:center; justify-content:space-between; gap:12px; margin:0 2px 12px; font-size:12.5px; color:var(--muted)}
+.result-line b{color:var(--ink); font-weight:700}
+
+/* ---------- 카드 ---------- */
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(264px,1fr)); gap:14px}
+.card{position:relative; display:flex; flex-direction:column; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:16px 16px 14px; box-shadow:var(--shadow); transition:transform .16s ease, box-shadow .16s ease, border-color .16s ease}
+.card:hover{transform:translateY(-2px); border-color:#cfd3e2; box-shadow:0 2px 4px rgba(18,20,29,.05), 0 16px 30px -18px rgba(18,20,29,.3)}
+.card.is-hidden,.adslot.is-hidden{display:none}
+.card-top{display:flex; align-items:center; gap:8px; margin-bottom:9px}
+.host{font-size:11.5px; font-weight:700; color:var(--brand); background:var(--brand-soft); padding:3px 9px; border-radius:7px; max-width:70%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.dday{margin-left:auto; font-size:11.5px; font-weight:800; padding:3px 8px; border-radius:7px; letter-spacing:-0.01em}
+.dday.urgent{color:var(--urgent); background:var(--urgent-soft)}
+.dday.soon{color:var(--soon); background:var(--soon-soft)}
+.dday.normal{color:#5b6274; background:#f1f2f7}
+.dday.always{color:var(--ok); background:var(--ok-soft)}
+.dday.over{color:#8a8f9c; background:#f1f2f7}
+.card-title{margin:0 0 6px; font-size:15.5px; line-height:1.42; font-weight:700; letter-spacing:-0.025em; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden}
+.card-summary:empty{display:none}
+.card-summary{margin:0 0 10px; font-size:12.5px; color:var(--muted); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; min-height:2.6em}
+.card-meta{margin:0 0 12px; display:grid; gap:4px; font-size:12.5px}
+.card-meta>div{display:flex; gap:8px; min-width:0}
+.card-meta dt{flex:0 0 42px; color:#9aa0ad; font-weight:600}
+.card-meta dd{margin:0; color:var(--ink-2); overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.card-meta dd.prize{font-weight:700; color:#111}
+.card-foot{margin-top:auto; display:flex; align-items:center; gap:8px; padding-top:11px; border-top:1px solid var(--line)}
+.kind{font-size:11.5px; font-weight:700; padding:3px 8px; border-radius:7px; color:#4b5060; background:#f1f2f7}
+.kind.quiz{color:#7c3aed; background:#f2ecff}
+.kind.survey{color:#1d4ed8; background:#e8efff}
+.kind.vote{color:#0f766e; background:#e3f6f2}
+.kind.sns{color:#be185d; background:#ffe9f2}
+.kind.comment{color:#b45309; background:#fff3e0}
+.kind.contest{color:#9a3412; background:#ffedd5}
+.kind.experience{color:#0e7490; background:#e0f5fa}
+.deadline{margin-left:auto; font-size:12px; color:var(--muted)}
+.join{flex-shrink:0; padding:7px 13px; border-radius:9px; background:var(--ink); color:#fff; font-size:12.5px; font-weight:700; transition:background .15s}
+.join:hover{background:var(--brand)}
+.join:focus-visible,.tab:focus-visible,.header-cta:focus-visible,.tg-btn:focus-visible,.kakao-btn:focus-visible,.header-search input:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:2px}
+
+.adslot.infeed{min-height:120px; margin:0; grid-column:1/-1}
+
+/* ---------- 사이드바 ---------- */
+.aside-card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:16px; box-shadow:var(--shadow)}
+.aside-card h2{margin:0 0 4px; font-size:13.5px; letter-spacing:-0.02em}
+.aside-card p{margin:0; font-size:12px; color:var(--muted)}
+.aside-card .tg-btn{display:flex; align-items:center; justify-content:center; gap:6px; margin-top:12px; padding:9px; border-radius:10px; background:#229ED9; color:#fff; font-size:12.5px; font-weight:700}
+.aside-card .kakao-btn{display:flex; align-items:center; justify-content:center; gap:6px; margin-top:8px; padding:9px; border-radius:10px; background:#FEE500; color:#191919; font-size:12.5px; font-weight:700}
+.aside-ad{min-height:250px}
+.aside-ad-tall{min-height:420px}
+.source-list{margin:10px 0 0; padding:0; list-style:none; display:grid; gap:6px; font-size:12px; color:var(--ink-2)}
+.source-list li{display:flex; justify-content:space-between; gap:8px}
+.source-list b{font-weight:700}
+.notice{font-size:11.5px; color:var(--muted); line-height:1.6}
+
+/* ---------- 하단 ---------- */
+.partner-ad{max-width:1200px; margin:0 auto 28px; width:calc(100% - 40px); min-height:110px}
+.empty{display:none; padding:48px 20px; text-align:center; color:var(--muted); font-size:13.5px; background:var(--surface); border:1px dashed var(--line-strong); border-radius:var(--radius)}
+.empty.show{display:block}
+footer{border-top:1px solid var(--line); background:#fff}
+.foot-inner{max-width:1200px; margin:0 auto; padding:22px 20px 40px; display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between; font-size:11.5px; color:var(--muted); line-height:1.7}
+.foot-inner strong{color:var(--ink-2)}
+.foot-links{display:flex; gap:14px; flex-wrap:wrap}
+
+/* ---------- 반응형 ---------- */
+@media (max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  .aside-col{position:static; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .aside-ad-tall{display:none}
+}
+@media (max-width:860px){
+  .header-count{display:none}
+}
+@media (max-width:720px){
+  body{font-size:14.5px}
+  .header-inner{padding:10px 14px; gap:10px; flex-wrap:wrap}
+  .header-search{order:3; width:100%; margin-left:0}
+  .header-cta{margin-left:auto; padding:8px 12px; font-size:12px}
+  .hero{margin-top:14px; padding:0 14px}
+  .hero-box{padding:20px 18px; border-radius:18px}
+  .hero p{font-size:13px}
+  .stat{flex:1 1 92px; min-width:0; padding:8px 11px}
+  .stat b{font-size:17px}
+  .adslot.leaderboard{min-height:100px; width:calc(100% - 28px); margin-top:12px}
+  .layout{padding:0 14px 32px; gap:18px; margin-top:16px}
+  .toolbar{gap:8px}
+  .tabs{flex:1 1 100%; width:100%}
+  .sort-wrap{margin-left:0; width:100%}
+  .result-line span:last-child{display:none}
+  .sort-wrap select{flex:1}
+  .cards{grid-template-columns:minmax(0,1fr); gap:11px}
+  .card{padding:14px}
+  .card-title{font-size:15px}
+  .aside-col{grid-template-columns:minmax(0,1fr)}
+  .partner-ad{width:calc(100% - 28px); min-height:100px}
+  .foot-inner{padding:18px 14px 32px}
+}
+@media (max-width:400px){
+  .brand-sub{display:none}
+  .card-foot{flex-wrap:wrap}
+  .deadline{margin-left:0}
+  .join{margin-left:auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important; animation:none !important}
+  .card:hover{transform:none}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="한푼줍줍 홈">
+      <span class="brand-mark" aria-hidden="true">₩</span>
+      <span>
+        <span class="brand-name">한푼줍줍</span>
+      </span>
+    </a>
+    <span class="header-count">진행 중 <b>259</b></span>
+    <div class="header-search">
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg></span>
+      <label class="sr-only" for="q">이벤트 검색</label>
+      <input id="q" type="search" placeholder="기관·경품·키워드로 검색 (예: 커피, 설문, 인스타)" autocomplete="off">
+    </div>
+    <a class="header-cta" href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램 채널</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-box">
+      <span class="hero-kicker">● 실시간 업데이트 · 2026-11-29 08:40 기준</span>
+      <h1 id="hero-title">오늘 참여할 수 있는<br>경품·설문 이벤트를 한 번에</h1>
+      <p>기관·기업 이벤트를 자동으로 모아 마감이 가까운 순서로 정리합니다. 참여 링크는 원문으로 바로 연결됩니다.</p>
+      <div class="hero-stats">
+        <div class="stat"><b>259건</b><span>진행 중 이벤트</span></div>
+        <div class="stat"><b>0건</b><span>오늘 새로 올라온 이벤트</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="adslot leaderboard" role="complementary" aria-label="상단 리더보드 광고 영역">
+    <span class="ad-badge">AD</span>
+    <p class="ad-title">상단 리더보드 광고 영역</p>
+    <p class="ad-desc">데스크톱 728×90 · 모바일 320×100 (반응형)</p>
+  </div>
+
+  <div class="layout">
+    <div class="main-col">
+      <div class="toolbar" role="tablist" aria-label="이벤트 필터">
+        <button class="tab" role="tab" id="tab-all" aria-selected="true" aria-controls="cards" data-filter="all">전체<span class="n">30</span></button>
+        <button class="tab" role="tab" id="tab-urgent" aria-selected="false" aria-controls="cards" data-filter="urgent">마감 임박<span class="n">15</span></button>
+        <button class="tab" role="tab" id="tab-survey" aria-selected="false" aria-controls="cards" data-filter="survey">설문·퀴즈<span class="n">11</span></button>
+        <button class="tab" role="tab" id="tab-sns" aria-selected="false" aria-controls="cards" data-filter="sns">SNS·댓글<span class="n">8</span></button>
+        <button class="tab" role="tab" id="tab-prize" aria-selected="false" aria-controls="cards" data-filter="prize">경품 확인됨<span class="n">21</span></button>
+        <div class="sort-wrap">
+          <label for="sort">정렬</label>
+          <select id="sort">
+            <option value="due">마감 임박순</option>
+            <option value="new">최신 등록순</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="result-line"><span><b id="result-count">30</b>건 표시 중 · 전체 259건 중 최신 30건</span><span>마감일은 주최 측 공지 기준</span></div>
+
+      <div class="cards" id="cards" role="tabpanel" aria-labelledby="tab-all">
+      <article class="card" data-kind="quiz" data-days="1" data-published="2026-11-28T16:33:17" data-text="[이천시시설관리공단] 적극행정 퀴즈로 1만원 기프티콘 받자 이벤트!! 이천시시설관리공단 1만원 기프티콘 퀴즈 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="이천시시설관리공단">이천시시설관리공단</span>
+          <span class="dday urgent">D-1</span>
+        </div>
+        <h3 class="card-title">[이천시시설관리공단] 적극행정 퀴즈로 1만원 기프티콘 받자</h3>
+        <p class="card-summary">적극행정 퀴즈</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">1만원 기프티콘</dd></div>
+          <div><dt>참여</dt><dd>인스타그램 퀴즈 정답</dd></div>
+          <div><dt>난이도</dt><dd>2~3분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind quiz">🧠 퀴즈</span>
+          <span class="deadline">~ 11/30</span>
+          <a class="join" href="https://www.instagram.com/p/DgMOwQahXwj" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="sns" data-days="1" data-published="2026-11-28T16:33:15" data-text="[공공누리] 공공누리 sns 팔로우하고 네이버페이 노리자 이벤트!! 공공누리 네이버페이 sns 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="공공누리">공공누리</span>
+          <span class="dday urgent">D-1</span>
+        </div>
+        <h3 class="card-title">[공공누리] 공공누리 SNS 팔로우하고 네이버페이 노리자</h3>
+        <p class="card-summary">공공누리 SNS 팔로우</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">네이버페이</dd></div>
+          <div><dt>참여</dt><dd>인스타그램 팔로우</dd></div>
+          <div><dt>난이도</dt><dd>1~2분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind sns">📣 SNS</span>
+          <span class="deadline">~ 11/30</span>
+          <a class="join" href="https://www.instagram.com/p/DgE6ruavsk7" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="survey" data-days="0" data-published="2026-11-28T16:33:13" data-text="[누구동네트립] 전북 여행 sns 만족도 조사하고 커피 받자 이벤트!! 누구동네트립 커피 설문 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="누구동네트립">누구동네트립</span>
+          <span class="dday urgent">D-DAY</span>
+        </div>
+        <h3 class="card-title">[누구동네트립] 전북 여행 SNS 만족도 조사하고 커피 받자</h3>
+        <p class="card-summary">전북 여행 SNS 만족도 조사</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">커피</dd></div>
+          <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
+          <div><dt>난이도</dt><dd>3~5분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind survey">📝 설문</span>
+          <span class="deadline">~ 11/29</span>
+          <a class="join" href="https://www.instagram.com/p/DgHdvV4vwJa" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="quiz" data-days="5" data-published="2026-11-28T15:33:38" data-text="[경북신용보증재단] 영상퀴즈 풀고 네이버페이 1만원 받자 이벤트!! 경북신용보증재단 네이버페이 1만원 퀴즈 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="경북신용보증재단">경북신용보증재단</span>
+          <span class="dday soon">D-5</span>
+        </div>
+        <h3 class="card-title">[경북신용보증재단] 영상퀴즈 풀고 네이버페이 1만원 받자</h3>
+        <p class="card-summary">영상퀴즈</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">네이버페이 1만원</dd></div>
+          <div><dt>참여</dt><dd>유튜브 퀴즈 정답</dd></div>
+          <div><dt>난이도</dt><dd>2~3분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind quiz">🧠 퀴즈</span>
+          <span class="deadline">~ 12/4</span>
+          <a class="join" href="https://www.youtube.com/post/UgkxQt3u5tjX1YGMdUO-3OtQLGRCtwF_ksig" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="quiz" data-days="1" data-published="2026-11-28T15:33:36" data-text="[한국인터넷진흥원] 개인정보 보호 유형 테스트하고 커피 받자 이벤트!! 한국인터넷진흥원 커피 퀴즈 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="한국인터넷진흥원">한국인터넷진흥원</span>
+          <span class="dday urgent">D-1</span>
+        </div>
+        <h3 class="card-title">[한국인터넷진흥원] 개인정보 보호 유형 테스트하고 커피 받자</h3>
+        <p class="card-summary">개인정보 보호 유형 테스트</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">커피</dd></div>
+          <div><dt>참여</dt><dd>인스타그램 퀴즈 정답</dd></div>
+          <div><dt>난이도</dt><dd>2~3분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind quiz">🧠 퀴즈</span>
+          <span class="deadline">~ 11/30</span>
+          <a class="join" href="https://www.instagram.com/p/DgO7GcOkQC9" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="quiz" data-days="1" data-published="2026-11-28T15:33:34" data-text="[용인관광] 와우정사 퍼즐 맞히고 편의점 상품권 받자 이벤트!! 용인관광 편의점 상품권 퀴즈 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="용인관광">용인관광</span>
+          <span class="dday urgent">D-1</span>
+        </div>
+        <h3 class="card-title">[용인관광] 와우정사 퍼즐 맞히고 편의점 상품권 받자</h3>
+        <p class="card-summary">와우정사 퍼즐</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">편의점 상품권</dd></div>
+          <div><dt>참여</dt><dd>인스타그램 퀴즈 정답</dd></div>
+          <div><dt>난이도</dt><dd>2~3분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind quiz">🧠 퀴즈</span>
+          <span class="deadline">~ 11/30</span>
+          <a class="join" href="https://www.instagram.com/p/Df59TSxCZrF" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <div class="adslot infeed" role="complementary" aria-label="인피드 광고 영역">
+        <span class="ad-badge">AD</span>
+        <p class="ad-title">목록 인피드 광고 영역</p>
+        <p class="ad-desc">애드센스 인피드 광고 (반응형) · 카드와 같은 톤으로 스타일링</p>
+      </div>
+      <article class="card" data-kind="quiz" data-days="1" data-published="2026-11-28T15:33:32" data-text="[미래에셋 스마트머니] 국경 없는 투자회담 퀴즈 풀고 피자 받자 이벤트!! 미래에셋 스마트머니 피자 퀴즈 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="미래에셋 스마트머니">미래에셋 스마트머니</span>
+          <span class="dday urgent">D-1</span>
+        </div>
+        <h3 class="card-title">[미래에셋 스마트머니] 국경 없는 투자회담 퀴즈 풀고 피자 받자</h3>
+        <p class="card-summary">국경 없는 투자회담 퀴즈</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">피자</dd></div>
+          <div><dt>참여</dt><dd>유튜브 퀴즈 정답</dd></div>
+          <div><dt>난이도</dt><dd>2~3분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind quiz">🧠 퀴즈</span>
+          <span class="deadline">~ 11/30</span>
+          <a class="join" href="https://www.youtube.com/watch?v=GEDnj2sn9K0" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="experience" data-days="1" data-published="2026-11-28T15:33:30" data-text="[농심] 농심 불오징어집 신제품 시식 체험단 모집 이벤트!! 농심  체험단 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="농심">농심</span>
+          <span class="dday urgent">D-1</span>
+        </div>
+        <h3 class="card-title">[농심] 농심 불오징어집 신제품 시식 체험단 모집</h3>
+        <p class="card-summary">농심 불오징어집 신제품 시식 체험단 모집</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>참여</dt><dd>인스타그램 신청</dd></div>
+          <div><dt>난이도</dt><dd>1~3분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind experience">🎟 체험단</span>
+          <span class="deadline">~ 11/30</span>
+          <a class="join" href="https://www.instagram.com/p/DgMMl4nkugx" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="comment" data-days="11" data-published="2026-11-28T15:06:08" data-text="[국토교통과학기술진흥원] 참여하고픈 연구 댓글로 케이크 받자 이벤트!! 국토교통과학기술진흥원 케이크 댓글 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="국토교통과학기술진흥원">국토교통과학기술진흥원</span>
+          <span class="dday normal">D-11</span>
+        </div>
+        <h3 class="card-title">[국토교통과학기술진흥원] 참여하고픈 연구 댓글로 케이크 받자</h3>
+        <p class="card-summary">참여하고픈 연구</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">케이크</dd></div>
+          <div><dt>참여</dt><dd>네이버 블로그 댓글</dd></div>
+          <div><dt>난이도</dt><dd>1분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind comment">💬 댓글</span>
+          <span class="deadline">~ 12/10</span>
+          <a class="join" href="https://blog.naver.com/kaia_pr/224488430018" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="comment" data-days="1" data-published="2026-11-28T15:04:13" data-text="[행정안전부] 디지털정부 경험 댓글로 상품권 받자 이벤트!! 행정안전부 상품권 댓글 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="행정안전부">행정안전부</span>
+          <span class="dday urgent">D-1</span>
+        </div>
+        <h3 class="card-title">[행정안전부] 디지털정부 경험 댓글로 상품권 받자</h3>
+        <p class="card-summary">디지털정부 경험</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">상품권</dd></div>
+          <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
+          <div><dt>난이도</dt><dd>1분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind comment">💬 댓글</span>
+          <span class="deadline">~ 11/30</span>
+          <a class="join" href="https://www.instagram.com/p/DgG50-nHIZC" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="survey" data-days="1" data-published="2026-11-28T15:04:11" data-text="[한국여성인권진흥원] 성범죄 예방안내서 설문하고 커피 받자 이벤트!! 한국여성인권진흥원 커피 설문 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="한국여성인권진흥원">한국여성인권진흥원</span>
+          <span class="dday urgent">D-1</span>
+        </div>
+        <h3 class="card-title">[한국여성인권진흥원] 성범죄 예방안내서 설문하고 커피 받자</h3>
+        <p class="card-summary">성범죄 예방안내서 설문</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">커피</dd></div>
+          <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
+          <div><dt>난이도</dt><dd>3~5분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind survey">📝 설문</span>
+          <span class="deadline">~ 11/30</span>
+          <a class="join" href="https://www.instagram.com/p/Df8Vjm7k051" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="quiz" data-days="1" data-published="2026-11-28T15:04:09" data-text="[캐논코리아] 영상퀴즈 풀고 네이버페이 5천원 받자 이벤트!! 캐논코리아 네이버페이 5천원 퀴즈 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="캐논코리아">캐논코리아</span>
+          <span class="dday urgent">D-1</span>
+        </div>
+        <h3 class="card-title">[캐논코리아] 영상퀴즈 풀고 네이버페이 5천원 받자</h3>
+        <p class="card-summary">영상퀴즈</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">네이버페이 5천원</dd></div>
+          <div><dt>참여</dt><dd>네이버 블로그 퀴즈 정답</dd></div>
+          <div><dt>난이도</dt><dd>2~3분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind quiz">🧠 퀴즈</span>
+          <span class="deadline">~ 11/30</span>
+          <a class="join" href="https://blog.naver.com/canonkoreabs/224483576959" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="sns" data-days="1" data-published="2026-11-28T15:04:07" data-text="[ktv국민방송] 기억에 남는 영상 좋아요로 피자 받자 이벤트!! ktv국민방송 피자 sns 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="KTV국민방송">KTV국민방송</span>
+          <span class="dday urgent">D-1</span>
+        </div>
+        <h3 class="card-title">[KTV국민방송] 기억에 남는 영상 좋아요로 피자 받자</h3>
+        <p class="card-summary">기억에 남는 영상</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">피자</dd></div>
+          <div><dt>참여</dt><dd>유튜브 좋아요</dd></div>
+          <div><dt>난이도</dt><dd>1~2분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind sns">📣 SNS</span>
+          <span class="deadline">~ 11/30</span>
+          <a class="join" href="https://www.youtube.com/post/UgkxTTzh7z5BtKgu5NfHlCIMX0dkOtOb2oPj" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="sns" data-days="9" data-published="2026-11-28T09:34:31" data-text="[남원시립김병종미술관] 미술관 전시 공유하고 상품권 노리자 이벤트!! 남원시립김병종미술관 상품권 sns 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="남원시립김병종미술관">남원시립김병종미술관</span>
+          <span class="dday normal">D-9</span>
+        </div>
+        <h3 class="card-title">[남원시립김병종미술관] 미술관 전시 공유하고 상품권 노리자</h3>
+        <p class="card-summary">미술관 전시 공유</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">상품권</dd></div>
+          <div><dt>참여</dt><dd>인스타그램 공유</dd></div>
+          <div><dt>난이도</dt><dd>1~2분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind sns">📣 SNS</span>
+          <span class="deadline">~ 12/8</span>
+          <a class="join" href="https://www.instagram.com/p/DgOzI2BkyOT" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="etc" data-days="5" data-published="2026-11-28T00:02:27" data-text="2026년 정책 성과 보고 소통24  기타 소통24">
+        <div class="card-top">
+          <span class="host" title="소통24">소통24</span>
+          <span class="dday soon">D-5</span>
+        </div>
+        <h3 class="card-title">2026년 정책 성과 보고</h3>
+        <p class="card-summary"></p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>참여</dt><dd>링크에서 참여</dd></div>
+          <div><dt>난이도</dt><dd>1~3분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind etc">🎯 기타</span>
+          <span class="deadline">~ 12/4</span>
+          <a class="join" href="https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&amp;qustnr_id=a6491681cbac4585994069f2f7423dbf" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="vote" data-days="3" data-published="2026-11-28T00:02:25" data-text="2026년 강서구 행정혁신 우수사례 선정 국민투표 소통24  투표 소통24">
+        <div class="card-top">
+          <span class="host" title="소통24">소통24</span>
+          <span class="dday urgent">D-3</span>
+        </div>
+        <h3 class="card-title">2026년 강서구 행정혁신 우수사례 선정 국민투표</h3>
+        <p class="card-summary"></p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>참여</dt><dd>투표</dd></div>
+          <div><dt>난이도</dt><dd>1~2분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind vote">🗳 투표</span>
+          <span class="deadline">~ 12/2</span>
+          <a class="join" href="https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&amp;qustnr_id=edd3582e4afa42bfbdd5ca103b7fb537" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="survey" data-days="14" data-published="2026-11-27T22:02:48" data-text="[대한체육회] 대한체육회 sns 설문하고 로얄밀크티 받자 이벤트!! 대한체육회 로얄밀크티 설문 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="대한체육회">대한체육회</span>
+          <span class="dday normal">D-14</span>
+        </div>
+        <h3 class="card-title">[대한체육회] 대한체육회 SNS 설문하고 로얄밀크티 받자</h3>
+        <p class="card-summary">대한체육회 SNS 설문</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">로얄밀크티</dd></div>
+          <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
+          <div><dt>난이도</dt><dd>3~5분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind survey">📝 설문</span>
+          <span class="deadline">~ 12/13</span>
+          <a class="join" href="https://www.instagram.com/p/DgPTulEn1BE" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="etc" data-days="32" data-published="2026-11-27T19:02:50" data-text="[쉐보레] 쉐보레 전시장 시승하고 자동차 당첨 노리자 이벤트!! 쉐보레 자동차 기타 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="쉐보레">쉐보레</span>
+          <span class="dday normal">D-32</span>
+        </div>
+        <h3 class="card-title">[쉐보레] 쉐보레 전시장 시승하고 자동차 당첨 노리자</h3>
+        <p class="card-summary">쉐보레 전시장 시승</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">자동차</dd></div>
+          <div><dt>참여</dt><dd>링크에서 참여</dd></div>
+          <div><dt>난이도</dt><dd>1~3분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind etc">🎯 기타</span>
+          <span class="deadline">~ 12/31</span>
+          <a class="join" href="https://www.chevrolet.co.kr/campaign/2026-TRAX-Festival-ratd.gm" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="survey" data-days="16" data-published="2026-11-27T19:02:49" data-text="[time 액티브 etf] 연금 고민 설문하고 투썸커피 받자 이벤트!! time 액티브 etf 투썸커피 설문 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="TIME 액티브 ETF">TIME 액티브 ETF</span>
+          <span class="dday normal">D-16</span>
+        </div>
+        <h3 class="card-title">[TIME 액티브 ETF] 연금 고민 설문하고 투썸커피 받자</h3>
+        <p class="card-summary">연금 고민 설문</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">투썸커피</dd></div>
+          <div><dt>참여</dt><dd>설문 응답</dd></div>
+          <div><dt>난이도</dt><dd>3~5분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind survey">📝 설문</span>
+          <span class="deadline">~ 12/15</span>
+          <a class="join" href="https://timeetf.co.kr/board/board.php?bbsid=event&amp;idx=5" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="sns" data-days="11" data-published="2026-11-27T18:32:10" data-text="[고령군] 눈 내리는 빛의 숲 소문내고 배민상품권 받자 이벤트!! 고령군 배민상품권 sns 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="고령군">고령군</span>
+          <span class="dday normal">D-11</span>
+        </div>
+        <h3 class="card-title">[고령군] 눈 내리는 빛의 숲 소문내고 배민상품권 받자</h3>
+        <p class="card-summary">눈 내리는 빛의 숲</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">배민상품권</dd></div>
+          <div><dt>참여</dt><dd>인스타그램 공유</dd></div>
+          <div><dt>난이도</dt><dd>1~2분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind sns">📣 SNS</span>
+          <span class="deadline">~ 12/10</span>
+          <a class="join" href="https://www.instagram.com/p/DgPCgzWILX7" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="etc" data-days="9" data-published="2026-11-27T18:32:08" data-text="[국립산림품종관리센터] 2026년 산림용 종자 정선 부산물 나눔 신청 접수 국립산림품종관리센터  기타 소통24">
+        <div class="card-top">
+          <span class="host" title="국립산림품종관리센터">국립산림품종관리센터</span>
+          <span class="dday normal">D-9</span>
+        </div>
+        <h3 class="card-title">[국립산림품종관리센터] 2026년 산림용 종자 정선 부산물 나눔 신청 접수</h3>
+        <p class="card-summary">2026년 산림용 종자 정선 부산물 나눔 신청 접수</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>참여</dt><dd>링크에서 참여</dd></div>
+          <div><dt>난이도</dt><dd>1~3분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind etc">🎯 기타</span>
+          <span class="deadline">~ 12/8</span>
+          <a class="join" href="https://modu.go.kr/front/publicHearing/publicHearingBbsViewPage.do?menu_id=475&amp;bbs_id=8fc96b641c9c4e19977f2464216468ad" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="etc" data-days="7" data-published="2026-11-27T18:32:06" data-text="사랑의열매 x 최고심 나눔온도 올리기🍒 이벤트코리아  기타 이벤트코리아">
+        <div class="card-top">
+          <span class="host" title="이벤트코리아">이벤트코리아</span>
+          <span class="dday soon">D-7</span>
+        </div>
+        <h3 class="card-title">사랑의열매 X 최고심 나눔온도 올리기🍒</h3>
+        <p class="card-summary"></p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>참여</dt><dd>링크에서 참여</dd></div>
+          <div><dt>난이도</dt><dd>1~3분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind etc">🎯 기타</span>
+          <span class="deadline">~ 12/6</span>
+          <a class="join" href="https://events.kr/event.php?id=308" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="survey" data-days="3" data-published="2026-11-27T18:32:04" data-text="사유림을 국가가 매수한다는 사실, 알고 계셨나요? 소통24  설문 소통24">
+        <div class="card-top">
+          <span class="host" title="소통24">소통24</span>
+          <span class="dday urgent">D-3</span>
+        </div>
+        <h3 class="card-title">사유림을 국가가 매수한다는 사실, 알고 계셨나요?</h3>
+        <p class="card-summary"></p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>참여</dt><dd>설문 응답</dd></div>
+          <div><dt>난이도</dt><dd>3~5분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind survey">📝 설문</span>
+          <span class="deadline">~ 12/2</span>
+          <a class="join" href="https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&amp;qustnr_id=ec82d6b882a84a3f930396efbb3266a7" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="survey" data-days="1" data-published="2026-11-27T18:32:02" data-text="미래에도 풍성한 우리 식탁, 어떤 수산 연구가 필요할까요? 소통24  설문 소통24">
+        <div class="card-top">
+          <span class="host" title="소통24">소통24</span>
+          <span class="dday urgent">D-1</span>
+        </div>
+        <h3 class="card-title">미래에도 풍성한 우리 식탁, 어떤 수산 연구가 필요할까요?</h3>
+        <p class="card-summary"></p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>참여</dt><dd>설문 응답</dd></div>
+          <div><dt>난이도</dt><dd>3~5분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind survey">📝 설문</span>
+          <span class="deadline">~ 11/30</span>
+          <a class="join" href="https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&amp;qustnr_id=3e8db6718abb4104b3b3c66ad1442cb1" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="survey" data-days="4" data-published="2026-11-27T18:08:21" data-text="재선충병 피해가 반복되는 소나무림을 다른 수종으로 전환하는 정책에 대해 어떻게 생각하시나요? 소통24  설문 소통24">
+        <div class="card-top">
+          <span class="host" title="소통24">소통24</span>
+          <span class="dday soon">D-4</span>
+        </div>
+        <h3 class="card-title">재선충병 피해가 반복되는 소나무림을 다른 수종으로 전환하는 정책에 대해 어떻게 생각하시나요?</h3>
+        <p class="card-summary"></p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>참여</dt><dd>설문 응답</dd></div>
+          <div><dt>난이도</dt><dd>3~5분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind survey">📝 설문</span>
+          <span class="deadline">~ 12/3</span>
+          <a class="join" href="https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&amp;qustnr_id=fb7c16bf7cf3465ba12d0c06b95c4d8e" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="survey" data-days="4" data-published="2026-11-27T18:08:18" data-text="소나무재선충병 방제에서 가장 중요하게 고려해야 할 사항은 무엇이라고 생각하나요? 소통24  설문 소통24">
+        <div class="card-top">
+          <span class="host" title="소통24">소통24</span>
+          <span class="dday soon">D-4</span>
+        </div>
+        <h3 class="card-title">소나무재선충병 방제에서 가장 중요하게 고려해야 할 사항은 무엇이라고 생각하나요?</h3>
+        <p class="card-summary"></p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>참여</dt><dd>설문 응답</dd></div>
+          <div><dt>난이도</dt><dd>3~5분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind survey">📝 설문</span>
+          <span class="deadline">~ 12/3</span>
+          <a class="join" href="https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&amp;qustnr_id=7fb03bff74bb417ba3b7412a2d1c0ae1" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="sns" data-days="3" data-published="2026-11-27T18:08:14" data-text="[서울역사편찬원] 인스타 팔로우하고 2027 서울 역사 달력 받자 이벤트!! 서울역사편찬원 2027 서울 역사 달력 sns 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="서울역사편찬원">서울역사편찬원</span>
+          <span class="dday urgent">D-3</span>
+        </div>
+        <h3 class="card-title">[서울역사편찬원] 인스타 팔로우하고 2027 서울 역사 달력 받자</h3>
+        <p class="card-summary">인스타 팔로우</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">2027 서울 역사 달력</dd></div>
+          <div><dt>참여</dt><dd>인스타그램 팔로우</dd></div>
+          <div><dt>난이도</dt><dd>1~2분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind sns">📣 SNS</span>
+          <span class="deadline">~ 12/2</span>
+          <a class="join" href="https://www.instagram.com/p/DgJTNPRh4re" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="survey" data-days="9" data-published="2026-11-27T17:33:51" data-text="[과정평가형 국가기술자격] 과정평가형 자격 sns 설문하고 cu상품권 받자 이벤트!! 과정평가형 국가기술자격 cu상품권 설문 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="과정평가형 국가기술자격">과정평가형 국가기술자격</span>
+          <span class="dday normal">D-9</span>
+        </div>
+        <h3 class="card-title">[과정평가형 국가기술자격] 과정평가형 자격 SNS 설문하고 CU상품권 받자</h3>
+        <p class="card-summary">과정평가형 자격 SNS 설문</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">CU상품권</dd></div>
+          <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
+          <div><dt>난이도</dt><dd>3~5분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind survey">📝 설문</span>
+          <span class="deadline">~ 12/8</span>
+          <a class="join" href="https://www.instagram.com/p/DgMt6NIy_Bp" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="survey" data-days="7" data-published="2026-11-27T17:33:49" data-text="[한국문화정보원] 문화정보원 sns 만족도 조사하고 커피 받자 이벤트!! 한국문화정보원 커피 설문 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="한국문화정보원">한국문화정보원</span>
+          <span class="dday soon">D-7</span>
+        </div>
+        <h3 class="card-title">[한국문화정보원] 문화정보원 SNS 만족도 조사하고 커피 받자</h3>
+        <p class="card-summary">문화정보원 SNS 만족도 조사</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">커피</dd></div>
+          <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
+          <div><dt>난이도</dt><dd>3~5분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind survey">📝 설문</span>
+          <span class="deadline">~ 12/6</span>
+          <a class="join" href="https://www.instagram.com/p/DgPOHxUPNgi" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="sns" data-days="7" data-published="2026-11-27T17:33:47" data-text="[동대문디자인프라자] ddp 겨울 상상하고 치킨과 케이크 노리자 이벤트!! 동대문디자인프라자 치킨과 케이크 sns 이벤트하우스">
+        <div class="card-top">
+          <span class="host" title="동대문디자인프라자">동대문디자인프라자</span>
+          <span class="dday soon">D-7</span>
+        </div>
+        <h3 class="card-title">[동대문디자인프라자] DDP 겨울 상상하고 치킨과 케이크 노리자</h3>
+        <p class="card-summary">DDP 겨울 상상</p>
+        <dl class="card-meta">
+          <div><dt>경품</dt><dd class="prize">치킨과 케이크</dd></div>
+          <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
+          <div><dt>난이도</dt><dd>1~2분</dd></div>
+        </dl>
+        <div class="card-foot">
+          <span class="kind sns">📣 SNS</span>
+          <span class="deadline">~ 12/6</span>
+          <a class="join" href="https://www.instagram.com/p/DgOdDEzv4VU" target="_blank" rel="noopener noreferrer">참여하기</a>
+        </div>
+      </article>
+      </div>
+
+      <div class="empty" id="empty">조건에 맞는 이벤트가 없습니다. 다른 키워드나 탭을 선택해 보세요.</div>
+    </div>
+
+    <aside class="aside-col" aria-label="사이드 영역">
+      <div class="adslot aside-ad" role="complementary" aria-label="사이드 광고 영역">
+        <span class="ad-badge">AD</span>
+        <p class="ad-title">사이드 광고 영역</p>
+        <p class="ad-desc">300×250 (데스크톱)</p>
+      </div>
+      <div class="aside-card">
+        <h2>📮 알림으로 먼저 받기</h2>
+        <p>새 이벤트가 올라오면 바로 알림으로 보내드려요.</p>
+        <a class="tg-btn" href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램 @eventhanpun</a>
+        <a class="kakao-btn" href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a>
+      </div>
+      <div class="adslot aside-ad-tall" role="complementary" aria-label="사이드 제휴 배너 영역">
+        <span class="ad-badge">AD</span>
+        <p class="ad-title">제휴 배너 영역</p>
+        <p class="ad-desc">160×600 또는 300×600<br>쿠팡파트너스·제휴 링크</p>
+      </div>
+      <p class="notice">※ 본 페이지의 이벤트 정보는 각 주최 기관의 공개 페이지에서 수집한 요약이며, 참여 조건·경품·마감은 주최 측 공지가 우선합니다. 일부 링크는 제휴 링크일 수 있습니다.</p>
+    </aside>
+  </div>
+
+  <div class="adslot partner-ad" role="complementary" aria-label="하단 제휴 배너 영역">
+    <span class="ad-badge">AD</span>
+    <p class="ad-title">하단 제휴 배너 영역</p>
+    <p class="ad-desc">반응형 970×250 / 모바일 320×100 · 제휴·협찬 배너</p>
+  </div>
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <div>
+      <strong>한푼줍줍</strong> · 텔레그램 <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">@eventhanpun</a> · <a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a><br>
+      이벤트 정보는 공개된 주최 측 페이지에서 자동 수집하며, 정확한 조건은 원문을 확인해 주세요.<br>
+      광고·제휴 문의: <a href="mailto:quicko888@gmail.com">quicko888@gmail.com</a> · 최종 업데이트 2026-11-29 08:40
+    </div>
+    <div class="foot-links"><a href="#top">맨 위로</a><a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램</a><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">오픈채팅방</a><span>© 2026</span></div>
+  </div>
+</footer>
+
+<script type="application/json" id="event-data">[
+ {
+  "id": "eventhouse:321379",
+  "title": "[이천시시설관리공단] 적극행정 퀴즈로 1만원 기프티콘 받자 이벤트!!",
+  "displayTitle": "[이천시시설관리공단] 적극행정 퀴즈로 1만원 기프티콘 받자",
+  "host": "이천시시설관리공단",
+  "summary": "적극행정 퀴즈",
+  "prize": "1만원 기프티콘",
+  "kind": "퀴즈",
+  "method": "인스타그램 퀴즈 정답",
+  "difficulty": "2~3분",
+  "endDate": "2026-11-30",
+  "daysLeft": 1,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.instagram.com/p/DgMOwQahXwj",
+  "publishedAt": "2026-11-28T16:33:17"
+ },
+ {
+  "id": "eventhouse:321378",
+  "title": "[공공누리] 공공누리 SNS 팔로우하고 네이버페이 노리자 이벤트!!",
+  "displayTitle": "[공공누리] 공공누리 SNS 팔로우하고 네이버페이 노리자",
+  "host": "공공누리",
+  "summary": "공공누리 SNS 팔로우",
+  "prize": "네이버페이",
+  "kind": "SNS",
+  "method": "인스타그램 팔로우",
+  "difficulty": "1~2분",
+  "endDate": "2026-11-30",
+  "daysLeft": 1,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.instagram.com/p/DgE6ruavsk7",
+  "publishedAt": "2026-11-28T16:33:15"
+ },
+ {
+  "id": "eventhouse:321377",
+  "title": "[누구동네트립] 전북 여행 SNS 만족도 조사하고 커피 받자 이벤트!!",
+  "displayTitle": "[누구동네트립] 전북 여행 SNS 만족도 조사하고 커피 받자",
+  "host": "누구동네트립",
+  "summary": "전북 여행 SNS 만족도 조사",
+  "prize": "커피",
+  "kind": "설문",
+  "method": "인스타그램 설문 응답",
+  "difficulty": "3~5분",
+  "endDate": "2026-11-29",
+  "daysLeft": 0,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.instagram.com/p/DgHdvV4vwJa",
+  "publishedAt": "2026-11-28T16:33:13"
+ },
+ {
+  "id": "eventhouse:321384",
+  "title": "[경북신용보증재단] 영상퀴즈 풀고 네이버페이 1만원 받자 이벤트!!",
+  "displayTitle": "[경북신용보증재단] 영상퀴즈 풀고 네이버페이 1만원 받자",
+  "host": "경북신용보증재단",
+  "summary": "영상퀴즈",
+  "prize": "네이버페이 1만원",
+  "kind": "퀴즈",
+  "method": "유튜브 퀴즈 정답",
+  "difficulty": "2~3분",
+  "endDate": "2026-12-04",
+  "daysLeft": 5,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.youtube.com/post/UgkxQt3u5tjX1YGMdUO-3OtQLGRCtwF_ksig",
+  "publishedAt": "2026-11-28T15:33:38"
+ },
+ {
+  "id": "eventhouse:321380",
+  "title": "[한국인터넷진흥원] 개인정보 보호 유형 테스트하고 커피 받자 이벤트!!",
+  "displayTitle": "[한국인터넷진흥원] 개인정보 보호 유형 테스트하고 커피 받자",
+  "host": "한국인터넷진흥원",
+  "summary": "개인정보 보호 유형 테스트",
+  "prize": "커피",
+  "kind": "퀴즈",
+  "method": "인스타그램 퀴즈 정답",
+  "difficulty": "2~3분",
+  "endDate": "2026-11-30",
+  "daysLeft": 1,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.instagram.com/p/DgO7GcOkQC9",
+  "publishedAt": "2026-11-28T15:33:36"
+ },
+ {
+  "id": "eventhouse:321382",
+  "title": "[용인관광] 와우정사 퍼즐 맞히고 편의점 상품권 받자 이벤트!!",
+  "displayTitle": "[용인관광] 와우정사 퍼즐 맞히고 편의점 상품권 받자",
+  "host": "용인관광",
+  "summary": "와우정사 퍼즐",
+  "prize": "편의점 상품권",
+  "kind": "퀴즈",
+  "method": "인스타그램 퀴즈 정답",
+  "difficulty": "2~3분",
+  "endDate": "2026-11-30",
+  "daysLeft": 1,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.instagram.com/p/Df59TSxCZrF",
+  "publishedAt": "2026-11-28T15:33:34"
+ },
+ {
+  "id": "eventhouse:321381",
+  "title": "[미래에셋 스마트머니] 국경 없는 투자회담 퀴즈 풀고 피자 받자 이벤트!!",
+  "displayTitle": "[미래에셋 스마트머니] 국경 없는 투자회담 퀴즈 풀고 피자 받자",
+  "host": "미래에셋 스마트머니",
+  "summary": "국경 없는 투자회담 퀴즈",
+  "prize": "피자",
+  "kind": "퀴즈",
+  "method": "유튜브 퀴즈 정답",
+  "difficulty": "2~3분",
+  "endDate": "2026-11-30",
+  "daysLeft": 1,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.youtube.com/watch?v=GEDnj2sn9K0",
+  "publishedAt": "2026-11-28T15:33:32"
+ },
+ {
+  "id": "eventhouse:321383",
+  "title": "[농심] 농심 불오징어집 신제품 시식 체험단 모집 이벤트!!",
+  "displayTitle": "[농심] 농심 불오징어집 신제품 시식 체험단 모집",
+  "host": "농심",
+  "summary": "농심 불오징어집 신제품 시식 체험단 모집",
+  "prize": "",
+  "kind": "체험단",
+  "method": "인스타그램 신청",
+  "difficulty": "1~3분",
+  "endDate": "2026-11-30",
+  "daysLeft": 1,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.instagram.com/p/DgMMl4nkugx",
+  "publishedAt": "2026-11-28T15:33:30"
+ },
+ {
+  "id": "eventhouse:321389",
+  "title": "[국토교통과학기술진흥원] 참여하고픈 연구 댓글로 케이크 받자 이벤트!!",
+  "displayTitle": "[국토교통과학기술진흥원] 참여하고픈 연구 댓글로 케이크 받자",
+  "host": "국토교통과학기술진흥원",
+  "summary": "참여하고픈 연구",
+  "prize": "케이크",
+  "kind": "댓글",
+  "method": "네이버 블로그 댓글",
+  "difficulty": "1분",
+  "endDate": "2026-12-10",
+  "daysLeft": 11,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://blog.naver.com/kaia_pr/224488430018",
+  "publishedAt": "2026-11-28T15:06:08"
+ },
+ {
+  "id": "eventhouse:321386",
+  "title": "[행정안전부] 디지털정부 경험 댓글로 상품권 받자 이벤트!!",
+  "displayTitle": "[행정안전부] 디지털정부 경험 댓글로 상품권 받자",
+  "host": "행정안전부",
+  "summary": "디지털정부 경험",
+  "prize": "상품권",
+  "kind": "댓글",
+  "method": "인스타그램 댓글",
+  "difficulty": "1분",
+  "endDate": "2026-11-30",
+  "daysLeft": 1,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.instagram.com/p/DgG50-nHIZC",
+  "publishedAt": "2026-11-28T15:04:13"
+ },
+ {
+  "id": "eventhouse:321388",
+  "title": "[한국여성인권진흥원] 성범죄 예방안내서 설문하고 커피 받자 이벤트!!",
+  "displayTitle": "[한국여성인권진흥원] 성범죄 예방안내서 설문하고 커피 받자",
+  "host": "한국여성인권진흥원",
+  "summary": "성범죄 예방안내서 설문",
+  "prize": "커피",
+  "kind": "설문",
+  "method": "인스타그램 설문 응답",
+  "difficulty": "3~5분",
+  "endDate": "2026-11-30",
+  "daysLeft": 1,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.instagram.com/p/Df8Vjm7k051",
+  "publishedAt": "2026-11-28T15:04:11"
+ },
+ {
+  "id": "eventhouse:321387",
+  "title": "[캐논코리아] 영상퀴즈 풀고 네이버페이 5천원 받자 이벤트!!",
+  "displayTitle": "[캐논코리아] 영상퀴즈 풀고 네이버페이 5천원 받자",
+  "host": "캐논코리아",
+  "summary": "영상퀴즈",
+  "prize": "네이버페이 5천원",
+  "kind": "퀴즈",
+  "method": "네이버 블로그 퀴즈 정답",
+  "difficulty": "2~3분",
+  "endDate": "2026-11-30",
+  "daysLeft": 1,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://blog.naver.com/canonkoreabs/224483576959",
+  "publishedAt": "2026-11-28T15:04:09"
+ },
+ {
+  "id": "eventhouse:321385",
+  "title": "[KTV국민방송] 기억에 남는 영상 좋아요로 피자 받자 이벤트!!",
+  "displayTitle": "[KTV국민방송] 기억에 남는 영상 좋아요로 피자 받자",
+  "host": "KTV국민방송",
+  "summary": "기억에 남는 영상",
+  "prize": "피자",
+  "kind": "SNS",
+  "method": "유튜브 좋아요",
+  "difficulty": "1~2분",
+  "endDate": "2026-11-30",
+  "daysLeft": 1,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.youtube.com/post/UgkxTTzh7z5BtKgu5NfHlCIMX0dkOtOb2oPj",
+  "publishedAt": "2026-11-28T15:04:07"
+ },
+ {
+  "id": "eventhouse:321376",
+  "title": "[남원시립김병종미술관] 미술관 전시 공유하고 상품권 노리자 이벤트!!",
+  "displayTitle": "[남원시립김병종미술관] 미술관 전시 공유하고 상품권 노리자",
+  "host": "남원시립김병종미술관",
+  "summary": "미술관 전시 공유",
+  "prize": "상품권",
+  "kind": "SNS",
+  "method": "인스타그램 공유",
+  "difficulty": "1~2분",
+  "endDate": "2026-12-08",
+  "daysLeft": 9,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.instagram.com/p/DgOzI2BkyOT",
+  "publishedAt": "2026-11-28T09:34:31"
+ },
+ {
+  "id": "sotong:a6491681cbac4585994069f2f7423dbf",
+  "title": "2026년 정책 성과 보고",
+  "displayTitle": "2026년 정책 성과 보고",
+  "host": "",
+  "summary": "",
+  "prize": "",
+  "kind": "기타",
+  "method": "링크에서 참여",
+  "difficulty": "1~3분",
+  "endDate": "2026-12-04",
+  "daysLeft": 5,
+  "source": "sotong",
+  "sourceLabel": "소통24",
+  "url": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=a6491681cbac4585994069f2f7423dbf",
+  "publishedAt": "2026-11-28T00:02:27"
+ },
+ {
+  "id": "sotong:edd3582e4afa42bfbdd5ca103b7fb537",
+  "title": "2026년 강서구 행정혁신 우수사례 선정 국민투표",
+  "displayTitle": "2026년 강서구 행정혁신 우수사례 선정 국민투표",
+  "host": "",
+  "summary": "",
+  "prize": "",
+  "kind": "투표",
+  "method": "투표",
+  "difficulty": "1~2분",
+  "endDate": "2026-12-02",
+  "daysLeft": 3,
+  "source": "sotong",
+  "sourceLabel": "소통24",
+  "url": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=edd3582e4afa42bfbdd5ca103b7fb537",
+  "publishedAt": "2026-11-28T00:02:25"
+ },
+ {
+  "id": "eventhouse:321375",
+  "title": "[대한체육회] 대한체육회 SNS 설문하고 로얄밀크티 받자 이벤트!!",
+  "displayTitle": "[대한체육회] 대한체육회 SNS 설문하고 로얄밀크티 받자",
+  "host": "대한체육회",
+  "summary": "대한체육회 SNS 설문",
+  "prize": "로얄밀크티",
+  "kind": "설문",
+  "method": "인스타그램 설문 응답",
+  "difficulty": "3~5분",
+  "endDate": "2026-12-13",
+  "daysLeft": 14,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.instagram.com/p/DgPTulEn1BE",
+  "publishedAt": "2026-11-27T22:02:48"
+ },
+ {
+  "id": "eventhouse:321367",
+  "title": "[쉐보레] 쉐보레 전시장 시승하고 자동차 당첨 노리자 이벤트!!",
+  "displayTitle": "[쉐보레] 쉐보레 전시장 시승하고 자동차 당첨 노리자",
+  "host": "쉐보레",
+  "summary": "쉐보레 전시장 시승",
+  "prize": "자동차",
+  "kind": "기타",
+  "method": "링크에서 참여",
+  "difficulty": "1~3분",
+  "endDate": "2026-12-31",
+  "daysLeft": 32,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.chevrolet.co.kr/campaign/2026-TRAX-Festival-ratd.gm",
+  "publishedAt": "2026-11-27T19:02:50"
+ },
+ {
+  "id": "eventhouse:321374",
+  "title": "[TIME 액티브 ETF] 연금 고민 설문하고 투썸커피 받자 이벤트!!",
+  "displayTitle": "[TIME 액티브 ETF] 연금 고민 설문하고 투썸커피 받자",
+  "host": "TIME 액티브 ETF",
+  "summary": "연금 고민 설문",
+  "prize": "투썸커피",
+  "kind": "설문",
+  "method": "설문 응답",
+  "difficulty": "3~5분",
+  "endDate": "2026-12-15",
+  "daysLeft": 16,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://timeetf.co.kr/board/board.php?bbsid=event&idx=5",
+  "publishedAt": "2026-11-27T19:02:49"
+ },
+ {
+  "id": "eventhouse:321368",
+  "title": "[고령군] 눈 내리는 빛의 숲 소문내고 배민상품권 받자 이벤트!!",
+  "displayTitle": "[고령군] 눈 내리는 빛의 숲 소문내고 배민상품권 받자",
+  "host": "고령군",
+  "summary": "눈 내리는 빛의 숲",
+  "prize": "배민상품권",
+  "kind": "SNS",
+  "method": "인스타그램 공유",
+  "difficulty": "1~2분",
+  "endDate": "2026-12-10",
+  "daysLeft": 11,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.instagram.com/p/DgPCgzWILX7",
+  "publishedAt": "2026-11-27T18:32:10"
+ },
+ {
+  "id": "sotong:8fc96b641c9c4e19977f2464216468ad",
+  "title": "[국립산림품종관리센터] 2026년 산림용 종자 정선 부산물 나눔 신청 접수",
+  "displayTitle": "[국립산림품종관리센터] 2026년 산림용 종자 정선 부산물 나눔 신청 접수",
+  "host": "국립산림품종관리센터",
+  "summary": "2026년 산림용 종자 정선 부산물 나눔 신청 접수",
+  "prize": "",
+  "kind": "기타",
+  "method": "링크에서 참여",
+  "difficulty": "1~3분",
+  "endDate": "2026-12-08",
+  "daysLeft": 9,
+  "source": "sotong",
+  "sourceLabel": "소통24",
+  "url": "https://modu.go.kr/front/publicHearing/publicHearingBbsViewPage.do?menu_id=475&bbs_id=8fc96b641c9c4e19977f2464216468ad",
+  "publishedAt": "2026-11-27T18:32:08"
+ },
+ {
+  "id": "eventskr:308",
+  "title": "사랑의열매 X 최고심 나눔온도 올리기🍒",
+  "displayTitle": "사랑의열매 X 최고심 나눔온도 올리기🍒",
+  "host": "",
+  "summary": "",
+  "prize": "",
+  "kind": "기타",
+  "method": "링크에서 참여",
+  "difficulty": "1~3분",
+  "endDate": "2026-12-06",
+  "daysLeft": 7,
+  "source": "eventskr",
+  "sourceLabel": "이벤트코리아",
+  "url": "https://events.kr/event.php?id=308",
+  "publishedAt": "2026-11-27T18:32:06"
+ },
+ {
+  "id": "sotong:ec82d6b882a84a3f930396efbb3266a7",
+  "title": "사유림을 국가가 매수한다는 사실, 알고 계셨나요?",
+  "displayTitle": "사유림을 국가가 매수한다는 사실, 알고 계셨나요?",
+  "host": "",
+  "summary": "",
+  "prize": "",
+  "kind": "설문",
+  "method": "설문 응답",
+  "difficulty": "3~5분",
+  "endDate": "2026-12-02",
+  "daysLeft": 3,
+  "source": "sotong",
+  "sourceLabel": "소통24",
+  "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=ec82d6b882a84a3f930396efbb3266a7",
+  "publishedAt": "2026-11-27T18:32:04"
+ },
+ {
+  "id": "sotong:3e8db6718abb4104b3b3c66ad1442cb1",
+  "title": "미래에도 풍성한 우리 식탁, 어떤 수산 연구가 필요할까요?",
+  "displayTitle": "미래에도 풍성한 우리 식탁, 어떤 수산 연구가 필요할까요?",
+  "host": "",
+  "summary": "",
+  "prize": "",
+  "kind": "설문",
+  "method": "설문 응답",
+  "difficulty": "3~5분",
+  "endDate": "2026-11-30",
+  "daysLeft": 1,
+  "source": "sotong",
+  "sourceLabel": "소통24",
+  "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=3e8db6718abb4104b3b3c66ad1442cb1",
+  "publishedAt": "2026-11-27T18:32:02"
+ },
+ {
+  "id": "sotong:fb7c16bf7cf3465ba12d0c06b95c4d8e",
+  "title": "재선충병 피해가 반복되는 소나무림을 다른 수종으로 전환하는 정책에 대해 어떻게 생각하시나요?",
+  "displayTitle": "재선충병 피해가 반복되는 소나무림을 다른 수종으로 전환하는 정책에 대해 어떻게 생각하시나요?",
+  "host": "",
+  "summary": "",
+  "prize": "",
+  "kind": "설문",
+  "method": "설문 응답",
+  "difficulty": "3~5분",
+  "endDate": "2026-12-03",
+  "daysLeft": 4,
+  "source": "sotong",
+  "sourceLabel": "소통24",
+  "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=fb7c16bf7cf3465ba12d0c06b95c4d8e",
+  "publishedAt": "2026-11-27T18:08:21"
+ },
+ {
+  "id": "sotong:7fb03bff74bb417ba3b7412a2d1c0ae1",
+  "title": "소나무재선충병 방제에서 가장 중요하게 고려해야 할 사항은 무엇이라고 생각하나요?",
+  "displayTitle": "소나무재선충병 방제에서 가장 중요하게 고려해야 할 사항은 무엇이라고 생각하나요?",
+  "host": "",
+  "summary": "",
+  "prize": "",
+  "kind": "설문",
+  "method": "설문 응답",
+  "difficulty": "3~5분",
+  "endDate": "2026-12-03",
+  "daysLeft": 4,
+  "source": "sotong",
+  "sourceLabel": "소통24",
+  "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=7fb03bff74bb417ba3b7412a2d1c0ae1",
+  "publishedAt": "2026-11-27T18:08:18"
+ },
+ {
+  "id": "eventhouse:321207",
+  "title": "[서울역사편찬원] 인스타 팔로우하고 2027 서울 역사 달력 받자 이벤트!!",
+  "displayTitle": "[서울역사편찬원] 인스타 팔로우하고 2027 서울 역사 달력 받자",
+  "host": "서울역사편찬원",
+  "summary": "인스타 팔로우",
+  "prize": "2027 서울 역사 달력",
+  "kind": "SNS",
+  "method": "인스타그램 팔로우",
+  "difficulty": "1~2분",
+  "endDate": "2026-12-02",
+  "daysLeft": 3,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.instagram.com/p/DgJTNPRh4re",
+  "publishedAt": "2026-11-27T18:08:14"
+ },
+ {
+  "id": "eventhouse:321370",
+  "title": "[과정평가형 국가기술자격] 과정평가형 자격 SNS 설문하고 CU상품권 받자 이벤트!!",
+  "displayTitle": "[과정평가형 국가기술자격] 과정평가형 자격 SNS 설문하고 CU상품권 받자",
+  "host": "과정평가형 국가기술자격",
+  "summary": "과정평가형 자격 SNS 설문",
+  "prize": "CU상품권",
+  "kind": "설문",
+  "method": "인스타그램 설문 응답",
+  "difficulty": "3~5분",
+  "endDate": "2026-12-08",
+  "daysLeft": 9,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.instagram.com/p/DgMt6NIy_Bp",
+  "publishedAt": "2026-11-27T17:33:51"
+ },
+ {
+  "id": "eventhouse:321373",
+  "title": "[한국문화정보원] 문화정보원 SNS 만족도 조사하고 커피 받자 이벤트!!",
+  "displayTitle": "[한국문화정보원] 문화정보원 SNS 만족도 조사하고 커피 받자",
+  "host": "한국문화정보원",
+  "summary": "문화정보원 SNS 만족도 조사",
+  "prize": "커피",
+  "kind": "설문",
+  "method": "인스타그램 설문 응답",
+  "difficulty": "3~5분",
+  "endDate": "2026-12-06",
+  "daysLeft": 7,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.instagram.com/p/DgPOHxUPNgi",
+  "publishedAt": "2026-11-27T17:33:49"
+ },
+ {
+  "id": "eventhouse:321371",
+  "title": "[동대문디자인프라자] DDP 겨울 상상하고 치킨과 케이크 노리자 이벤트!!",
+  "displayTitle": "[동대문디자인프라자] DDP 겨울 상상하고 치킨과 케이크 노리자",
+  "host": "동대문디자인프라자",
+  "summary": "DDP 겨울 상상",
+  "prize": "치킨과 케이크",
+  "kind": "SNS",
+  "method": "인스타그램에서 참여",
+  "difficulty": "1~2분",
+  "endDate": "2026-12-06",
+  "daysLeft": 7,
+  "source": "eventhouse",
+  "sourceLabel": "이벤트하우스",
+  "url": "https://www.instagram.com/p/DgOdDEzv4VU",
+  "publishedAt": "2026-11-27T17:33:47"
+ }
+]</script>
+<script>
+(function () {
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var input = document.getElementById('q');
+  var sort = document.getElementById('sort');
+  var resultCount = document.getElementById('result-count');
+  var empty = document.getElementById('empty');
+  var grid = document.getElementById('cards');
+  var activeFilter = 'all';
+
+  function daysOf(card) {
+    var v = card.getAttribute('data-days');
+    return v === '' ? 9999 : parseInt(v, 10);
+  }
+
+  function matches(card, filter, term) {
+    var text = card.getAttribute('data-text') || '';
+    if (term && text.indexOf(term) === -1) return false;
+    if (filter === 'all') return true;
+    if (filter === 'urgent') return daysOf(card) <= 3;
+    if (filter === 'survey') {
+      var k = card.getAttribute('data-kind');
+      return k === 'survey' || k === 'quiz' || k === 'vote';
+    }
+    if (filter === 'sns') {
+      var k2 = card.getAttribute('data-kind');
+      return k2 === 'sns' || k2 === 'comment';
+    }
+    if (filter === 'prize') {
+      var prize = card.querySelector('.prize');
+      return !!prize && prize.textContent.trim() !== '링크에서 확인';
+    }
+    return true;
+  }
+
+  function apply() {
+    var term = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var ok = matches(card, activeFilter, term);
+      card.classList.toggle('is-hidden', !ok);
+      if (ok) shown += 1;
+    });
+    if (resultCount) resultCount.textContent = String(shown);
+    empty.classList.toggle('show', shown === 0);
+    var ad = grid.querySelector('.adslot.infeed');
+    if (ad) ad.classList.toggle('is-hidden', shown === 0);
+    placeInfeed();
+  }
+
+  function sortCards() {
+    var mode = sort.value;
+    var sorted = cards.slice().sort(function (a, b) {
+      if (mode === 'new') {
+        return (b.getAttribute('data-published') || '').localeCompare(a.getAttribute('data-published') || '');
+      }
+      var d = daysOf(a) - daysOf(b);
+      if (d !== 0) return d;
+      return (b.getAttribute('data-published') || '').localeCompare(a.getAttribute('data-published') || '');
+    });
+    sorted.forEach(function (card) { grid.appendChild(card); });
+  }
+
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      activeFilter = tab.getAttribute('data-filter') || 'all';
+      tabs.forEach(function (t) { t.setAttribute('aria-selected', String(t === tab)); });
+      apply();
+    });
+  });
+
+  input.addEventListener('input', apply);
+  sort.addEventListener('change', function () { sortCards(); apply(); });
+
+  // 인피드 광고: 데스크톱은 6번째 카드 뒤, 모바일은 4번째 카드 뒤
+  function placeInfeed() {
+    var ad = grid.querySelector('.adslot.infeed');
+    if (!ad) return;
+    var visible = Array.prototype.filter.call(grid.children, function (c) {
+      return c.classList.contains('card') && !c.classList.contains('is-hidden');
+    });
+    var followIndex = window.innerWidth <= 720 ? 3 : 5;
+    var anchor = visible[followIndex];
+    if (!anchor) { grid.appendChild(ad); return; }
+    if (anchor.nextSibling === ad) return;
+    grid.insertBefore(ad, anchor.nextSibling);
+  }
+  window.addEventListener('resize', placeInfeed);
+
+  sortCards();
+  apply();
+})();
+</script>
+</body>
+</html>
