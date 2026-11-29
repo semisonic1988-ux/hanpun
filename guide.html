@@ -112,7 +112,8 @@ footer{border-top:1px solid var(--line); background:#fff; margin-top:8px}
 @media (max-width:720px){
   body{font-size:14.5px}
   .header-inner{padding:10px 14px; gap:8px; flex-wrap:wrap}
-  .header-nav{margin-left:0; order:3; width:100%; overflow-x:auto}
+  .header-nav{margin-left:0; order:3; width:100%; overflow-x:auto; flex-wrap:nowrap; scrollbar-width:none}
+  .header-nav::-webkit-scrollbar{display:none}
   .header-nav a{white-space:nowrap; font-size:12.5px; padding:6px 9px}
   .header-cta{margin-left:auto; padding:7px 11px; font-size:12px}
   .doc-wrap{padding:0 14px; margin-top:16px}
