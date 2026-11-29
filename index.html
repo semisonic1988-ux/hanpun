@@ -18,8 +18,9 @@
 <meta name="twitter:description" content="오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 한 번에!">
 <meta name="twitter:image" content="https://hanpun.xyz/og-image.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%234f46e5'/%3E%3Cstop offset='1' stop-color='%237c3aed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='34' font-weight='800' fill='white' font-family='sans-serif'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
-<meta name="robots" content="noindex">
-<!-- 시안 파일: 광고 스크립트는 실제 게시 전에 삽입합니다. -->
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://hanpun.xyz/">
+<link rel="alternate" type="application/xml" title="사이트맵" href="https://hanpun.xyz/sitemap.xml">
 <style>
 :root{
   --bg:#f4f5f8; --surface:#ffffff; --surface-2:#fafbfd;
@@ -59,6 +60,9 @@ img{max-width:100%}
 .header-search .icon{position:absolute; left:13px; top:50%; transform:translateY(-50%); color:#9aa0ad; display:flex}
 .header-cta{flex-shrink:0; display:inline-flex; align-items:center; gap:6px; padding:9px 15px; border-radius:999px; background:#229ED9; color:#fff; font-size:13px; font-weight:700; white-space:nowrap}
 .header-cta:hover{filter:brightness(1.05)}
+.header-nav{display:flex; align-items:center; gap:2px}
+.header-nav a{font-size:12.5px; font-weight:600; color:var(--ink-2); padding:6px 9px; border-radius:999px; white-space:nowrap}
+.header-nav a:hover{background:#eef0f7; color:var(--ink)}
 
 /* ---------- 히어로 ---------- */
 .hero{max-width:1200px; margin:22px auto 0; padding:0 20px}
@@ -156,6 +160,27 @@ footer{border-top:1px solid var(--line); background:#fff}
 .foot-inner{max-width:1200px; margin:0 auto; padding:22px 20px 40px; display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between; font-size:11.5px; color:var(--muted); line-height:1.7}
 .foot-inner strong{color:var(--ink-2)}
 .foot-links{display:flex; gap:14px; flex-wrap:wrap}
+.foot-docs{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:8px; font-size:12px}
+.foot-docs a{color:var(--ink-2); font-weight:600}
+.foot-docs a:hover{color:var(--brand)}
+
+/* ---------- 이용 팁 · FAQ ---------- */
+.info-block{max-width:1200px; margin:24px auto 0; padding:0 20px}
+.info-card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:22px 24px; box-shadow:var(--shadow)}
+.info-card h2{margin:0 0 4px; font-size:16px; letter-spacing:-0.025em}
+.info-card .info-lead{margin:0 0 14px; font-size:13px; color:var(--muted)}
+.info-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:10px; margin:0 0 22px}
+.info-grid article{background:var(--surface-2); border:1px solid var(--line); border-radius:12px; padding:12px 14px}
+.info-grid h3{margin:0 0 5px; font-size:13px; letter-spacing:-0.02em}
+.info-grid p{margin:0; font-size:12.5px; color:var(--muted); line-height:1.7}
+.faq-list{margin:0; display:grid}
+.faq-list>div{padding:10px 0; border-bottom:1px solid var(--line)}
+.faq-list>div:first-child{padding-top:0}
+.faq-list>div:last-child{border-bottom:0; padding-bottom:4px}
+.faq-list dt{font-weight:700; font-size:13.5px; letter-spacing:-0.02em}
+.faq-list dd{margin:3px 0 0; font-size:12.8px; color:var(--muted); line-height:1.72}
+.info-more{margin:16px 0 0; font-size:12.5px; color:var(--muted)}
+.info-more a{color:var(--brand); font-weight:600}
 
 /* ---------- 반응형 ---------- */
 @media (max-width:1024px){
@@ -171,6 +196,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   .header-inner{padding:10px 14px; gap:10px; flex-wrap:wrap}
   .header-search{order:3; width:100%; margin-left:0}
   .header-cta{margin-left:auto; padding:8px 12px; font-size:12px}
+  .header-nav{order:4; width:100%; margin:4px 0 0; padding-top:8px; border-top:1px solid var(--line); overflow-x:auto; scrollbar-width:none}
+  .header-nav::-webkit-scrollbar{display:none}
+  .header-nav a{font-size:12px; padding:5px 8px}
   .hero{margin-top:14px; padding:0 14px}
   .hero-box{padding:20px 18px; border-radius:18px}
   .hero p{font-size:13px}
@@ -188,6 +216,8 @@ footer{border-top:1px solid var(--line); background:#fff}
   .card-title{font-size:15px}
   .aside-col{grid-template-columns:minmax(0,1fr)}
   .partner-ad{width:calc(100% - 28px); min-height:100px}
+  .info-block{padding:0 14px; margin-top:18px}
+  .info-card{padding:18px 16px}
   .foot-inner{padding:18px 14px 32px}
 }
 @media (max-width:400px){
@@ -211,6 +241,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         <span class="brand-name">한푼줍줍</span>
       </span>
     </a>
+    <nav class="header-nav" aria-label="사이트 안내">
+      <a href="about.html">소개</a>
+      <a href="guide.html">이용안내</a>
+      <a href="privacy.html">개인정보</a>
+    </nav>
     <span class="header-count">진행 중 <b>260</b></span>
     <div class="header-search">
       <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg></span>
@@ -224,7 +259,7 @@ footer{border-top:1px solid var(--line); background:#fff}
 <main id="top">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-box">
-      <span class="hero-kicker">● 실시간 업데이트 · 2026-11-29 17:38 기준</span>
+      <span class="hero-kicker">● 실시간 업데이트 · 2026-11-29 17:48 기준</span>
       <h1 id="hero-title">오늘 참여할 수 있는<br>경품·설문 이벤트를 한 번에</h1>
       <p>기관·기업 이벤트를 자동으로 모아 마감이 가까운 순서로 정리합니다. 참여 링크는 원문으로 바로 연결됩니다.</p>
       <div class="hero-stats">
@@ -865,14 +900,55 @@ footer{border-top:1px solid var(--line); background:#fff}
     <p class="ad-title">하단 제휴 배너 영역</p>
     <p class="ad-desc">반응형 970×250 / 모바일 320×100 · 제휴·협찬 배너</p>
   </div>
+
+  <section class="info-block" aria-labelledby="tips-title">
+    <div class="info-card">
+      <h2 id="tips-title">이용 팁</h2>
+      <p class="info-lead">목록을 조금 더 편하게 쓰는 방법과, 참여할 때 챙기면 좋은 것들입니다.</p>
+      <div class="info-grid">
+        <article>
+          <h3>마감이 가까운 것부터</h3>
+          <p>기본 정렬이 마감 임박순입니다. '마감 임박' 탭을 누르면 남은 기간이 3일 이내인 이벤트만 보여 드려요.</p>
+        </article>
+        <article>
+          <h3>조건은 원문에서 확인</h3>
+          <p>지역·연령·회원 여부 같은 응모 자격은 카드에 다 담기지 않습니다. 참여하기를 눌러 주최 측 안내문을 한 번 더 확인하세요.</p>
+        </article>
+        <article>
+          <h3>응모는 본인 명의로 한 번</h3>
+          <p>1인 1회가 원칙인 이벤트가 많습니다. 계정을 여러 개 만들어 응모하면 전체 응모가 무효가 될 수 있어요.</p>
+        </article>
+        <article>
+          <h3>사칭 연락에 주의</h3>
+          <p>경품 발송을 이유로 인증번호·비밀번호·수수료를 요구하는 연락은 사기인 경우가 많습니다. 주최 측은 이런 정보를 묻지 않습니다.</p>
+        </article>
+      </div>
+
+      <h2 id="faq-title">자주 묻는 질문</h2>
+      <dl class="faq-list">
+        <div><dt>Q. 이용에 비용이 드나요?</dt><dd>사이트 이용과 목록에 있는 이벤트 참여는 대부분 무료입니다. 일부 체험단·공모전만 재료비나 구매 조건이 붙을 수 있어 카드 안내를 확인해 주세요.</dd></div>
+        <div><dt>Q. 회원가입을 해야 하나요?</dt><dd>한푼줍줍은 회원가입이 없습니다. 응모할 때만 주최 측 사이트에서 가입이나 로그인이 필요할 수 있습니다.</dd></div>
+        <div><dt>Q. 당첨은 어떻게 알 수 있나요?</dt><dd>당첨 안내는 주최 기관이 응모할 때 받은 연락처나 응모한 계정의 메시지로 보냅니다. 발표일을 따로 적어 두면 놓치지 않습니다.</dd></div>
+        <div><dt>Q. 경품은 누가 보내 주나요?</dt><dd>경품 발송과 배송 문의는 주최 기관이 담당합니다. 한푼줍줍은 이벤트를 소개할 뿐 경품을 받거나 보내지 않습니다.</dd></div>
+        <div><dt>Q. 마감된 이벤트가 보여요.</dt><dd>주최 측이 마감을 연장하거나 조기 종료하는 경우가 있습니다. 주최 측 공지가 우선이며, 알려 주시면 목록에서 정리하겠습니다.</dd></div>
+        <div><dt>Q. 광고는 왜 보이나요?</dt><dd>도메인과 운영 비용을 충당하기 위해 일부 영역에 광고를 게재합니다. 'AD' 표시로 이벤트 목록과 구분하며, 쿠키 사용과 거부 방법은 개인정보처리방침에 안내하고 있습니다.</dd></div>
+      </dl>
+      <p class="info-more">자세한 사용법은 <a href="guide.html">이용안내</a>, 사이트 소개는 <a href="about.html">소개</a>, 쿠키·광고 안내는 <a href="privacy.html">개인정보처리방침</a>에서 확인하실 수 있습니다.</p>
+    </div>
+  </section>
 </main>
 
 <footer>
   <div class="foot-inner">
     <div>
+      <div class="foot-docs">
+        <a href="about.html">사이트 소개</a>
+        <a href="guide.html">이용안내</a>
+        <a href="privacy.html">개인정보처리방침</a>
+      </div>
       <strong>한푼줍줍</strong> · 텔레그램 <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">@eventhanpun</a> · <a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a><br>
       정확한 참여 조건은 주최 측 원문을 확인해 주세요.<br>
-      광고·제휴 문의: <a href="mailto:quicko888@gmail.com">quicko888@gmail.com</a> · 최종 업데이트 2026-11-29 17:38
+      광고·제휴 문의: <a href="mailto:quicko888@gmail.com">quicko888@gmail.com</a> · 최종 업데이트 2026-11-29 17:48
     </div>
     <div class="foot-links"><a href="#top">맨 위로</a><a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램</a><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">오픈채팅방</a><span>© 2026</span></div>
   </div>
