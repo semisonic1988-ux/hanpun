@@ -96,6 +96,19 @@ footer{border-top:1px solid var(--line); background:#fff; margin-top:8px}
 .foot-docs{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:4px}
 .foot-docs a{color:var(--ink-2); font-weight:600}
 .foot-links{display:flex; gap:14px; flex-wrap:wrap}
+@media (max-width:600px){
+  .doc-body table.vendor{border:0}
+  .doc-body table.vendor thead{display:none}
+  .doc-body table.vendor tbody,
+  .doc-body table.vendor tr,
+  .doc-body table.vendor th,
+  .doc-body table.vendor td{display:block; width:auto}
+  .doc-body table.vendor tr{border:1px solid var(--line); border-radius:12px; padding:10px 12px; margin-bottom:8px; background:var(--surface-2)}
+  .doc-body table.vendor tbody th{background:transparent; border:0; padding:0 0 4px; font-size:13px}
+  .doc-body table.vendor td{border:0; padding:5px 0 0; font-size:12.5px; line-height:1.7}
+  .doc-body table.vendor td:nth-child(2)::before{content:"목적 · "; font-weight:700; color:var(--muted)}
+  .doc-body table.vendor td:nth-child(3)::before{content:"거부 · "; font-weight:700; color:var(--muted)}
+}
 @media (max-width:720px){
   body{font-size:14.5px}
   .header-inner{padding:10px 14px; gap:8px; flex-wrap:wrap}
@@ -164,12 +177,11 @@ footer{border-top:1px solid var(--line); background:#fff; margin-top:8px}
       <h2 id="s2">2. 수집하는 개인정보 항목</h2>
       <p><b>사이트는 회원가입 절차가 없으며, 이벤트 목록을 보는 과정에서 이름·전화번호·주민등록번호·주소·계좌번호 등 개인정보를 수집하지 않습니다.</b> 설문 응답이나 응모 내용도 사이트에 저장되지 않습니다. 응모는 주최 기관의 페이지에서 이루어지며, 그때 입력한 정보는 해당 기관의 개인정보처리방침을 따릅니다.</p>
       <p>다만 문의 메일을 보내시는 경우 아래 정보가 남을 수 있습니다.</p>
-      <table>
-        <thead><tr><th scope="col">항목</th><th scope="col">수집 목적</th><th scope="col">보유 기간</th></tr></thead>
-        <tbody>
-          <tr><td>보내는 사람의 메일 주소, 메일 본문</td><td>문의에 대한 확인·답변, 정보 정정 및 게재 중단 처리</td><td>처리 완료 후 3개월 이내 파기</td></tr>
-        </tbody>
-      </table>
+      <ul>
+        <li><b>수집 항목</b> — 보내는 사람의 메일 주소, 메일 본문</li>
+        <li><b>수집 목적</b> — 문의에 대한 확인·답변, 정보 정정 및 게재 중단 처리</li>
+        <li><b>보유 기간</b> — 처리 완료 후 3개월 이내 파기</li>
+      </ul>
       <p>문의 메일은 메일 서비스(Gmail)를 통해 주고받으며, 그 과정에서 메일 서비스 제공자의 정책이 적용됩니다. 메일로 민감한 정보(주민등록번호, 계좌 비밀번호, 카드 정보 등)를 보내지 마세요.</p>
     </section>
 
@@ -183,12 +195,12 @@ footer{border-top:1px solid var(--line); background:#fff; margin-top:8px}
       <p><b>쿠키란</b> 웹사이트를 방문할 때 브라우저에 저장되는 작은 정보 파일입니다. 사이트는 이용자를 로그인 상태로 유지하거나 개인을 식별하기 위한 쿠키를 직접 설치하지 않습니다. 다만 페이지에 게재되는 광고와 관련해 광고 사업자가 쿠키를 사용합니다.</p>
       <h3>광고 사업자의 쿠키 사용</h3>
       <p>사이트는 Google AdSense와 카카오 애드핏을 통해 광고를 게재합니다. 이들 사업자는 이용자의 관심사에 맞는 광고(맞춤형 광고)를 표시하기 위해 쿠키나 모바일 광고 식별자를 사용할 수 있습니다.</p>
-      <table>
+      <table class="vendor">
         <thead><tr><th scope="col">사업자</th><th scope="col">사용 목적</th><th scope="col">거부·설정 방법</th></tr></thead>
         <tbody>
           <tr>
             <th scope="row">Google (AdSense)</th>
-            <td>이전 방문 기록을 바탕으로 한 맞춤형 광고 게재, 광고 성과 측정</td>
+      <td>이전 방문 기록을 바탕으로 한 맞춤형 광고 게재, 광고 성과 측정</td>
             <td>Google 광고 설정(<a href="https://adssettings.google.com/" target="_blank" rel="noopener nofollow">adssettings.google.com</a>)에서 맞춤형 광고를 끄거나, <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener nofollow">aboutads.info/choices</a>에서 제3자 광고 쿠키를 거부할 수 있습니다.</td>
           </tr>
           <tr>
