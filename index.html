@@ -132,6 +132,7 @@ img{max-width:100%}
 .card-meta dt{flex:0 0 42px; color:#9aa0ad; font-weight:600}
 .card-meta dd{margin:0; color:var(--ink-2); overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
 .card-meta dd.prize{font-weight:700; color:#111}
+.card-meta dd.competition{font-weight:700; color:#b45309}
 .card-foot{margin-top:auto; display:flex; align-items:center; gap:8px; padding-top:11px; border-top:1px solid var(--line)}
 .kind{font-size:11.5px; font-weight:700; padding:3px 8px; border-radius:7px; color:#4b5060; background:#f1f2f7}
 .kind.quiz{color:#7c3aed; background:#f2ecff}
@@ -269,7 +270,7 @@ footer{border-top:1px solid var(--line); background:#fff}
 <main id="top">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-box">
-      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-04 00:12 기준</span>
+      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-04 00:28 기준</span>
       <h1 id="hero-title">오늘 참여할 수 있는<br>경품·설문 이벤트를 한 번에</h1>
       <p>기관·기업 이벤트를 자동으로 모아 마감이 가까운 순서로 정리합니다. 참여 링크는 원문으로 바로 연결됩니다.</p>
       <div class="hero-stats">
@@ -292,7 +293,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         <button class="tab" role="tab" id="tab-urgent" aria-selected="false" aria-controls="cards" data-filter="urgent">마감 임박<span class="n">6</span></button>
         <button class="tab" role="tab" id="tab-survey" aria-selected="false" aria-controls="cards" data-filter="survey">설문·퀴즈<span class="n">6</span></button>
         <button class="tab" role="tab" id="tab-sns" aria-selected="false" aria-controls="cards" data-filter="sns">SNS·댓글<span class="n">13</span></button>
-        <button class="tab" role="tab" id="tab-prize" aria-selected="false" aria-controls="cards" data-filter="prize">경품 확인됨<span class="n">16</span></button>
+        <button class="tab" role="tab" id="tab-prize" aria-selected="false" aria-controls="cards" data-filter="prize">경품 확인됨<span class="n">25</span></button>
         <div class="sort-wrap">
           <label for="sort">정렬</label>
           <select id="sort">
@@ -305,7 +306,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       <div class="result-line"><span><b id="result-count">30</b>건 표시 중 · 전체 378건 중 최신 30건</span><span>마감일은 주최 측 공지 기준</span></div>
 
       <div class="cards" id="cards" role="tabpanel" aria-labelledby="tab-all">
-      <article class="card" data-kind="etc" data-days="3" data-published="2026-12-03T22:56:03" data-text="중소기업에 힘이 된 중소벤처기업부의 정책과 공무원을 추천해 주세요 소통24  기타 소통24">
+      <article class="card" data-kind="etc" data-days="3" data-published="2026-12-03T22:56:03" data-text="중소기업에 힘이 된 중소벤처기업부의 정책과 공무원을 추천해 주세요 소통24   기타 소통24">
         <div class="card-top">
           <span class="host" title="소통24">소통24</span>
           <span class="dday urgent">D-3</span>
@@ -324,7 +325,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="etc" data-days="" data-published="2026-12-03T20:56:54" data-text="선착순 무물닷컴 카페 가입 이벤트 무물닷컴 네이버 페이 5,000원 (선착순 600명) 기타 ">
+      <article class="card" data-kind="etc" data-days="" data-published="2026-12-03T20:56:54" data-text="선착순 무물닷컴 카페 가입 이벤트 무물닷컴 네이버 페이 5,000원 (선착순 600명)  기타 ">
         <div class="card-top">
           <span class="host" title="무물닷컴">무물닷컴</span>
           <span class="dday always">상시</span>
@@ -343,15 +344,15 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="sns" data-days="16" data-published="2026-12-03T20:56:52" data-text="[공영쇼핑] 공영쇼핑 구매내역 인증하고 다이슨 에어랩 받자 이벤트!! 공영쇼핑 다이슨 에어랩 sns 이벤트하우스">
+      <article class="card" data-kind="sns" data-days="16" data-published="2026-12-03T20:56:52" data-text="[공영쇼핑] 공영쇼핑 구매내역 인증하고 다이슨 에어랩 받자 이벤트!! 공영쇼핑 다이슨 에어랩 id 멀티 스타일러 앤 드라이어 외 3종 (123명)  sns 이벤트하우스">
         <div class="card-top">
           <span class="host" title="공영쇼핑">공영쇼핑</span>
           <span class="dday normal">D-16</span>
         </div>
         <h3 class="card-title">[공영쇼핑] 공영쇼핑 구매내역 인증하고 다이슨 에어랩 받자</h3>
-        <p class="card-summary">공영쇼핑 구매내역 인증</p>
+        <p class="card-summary">공영쇼핑 구매내역 인증하고 다이슨 에어랩</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">다이슨 에어랩</dd></div>
+          <div><dt>경품</dt><dd class="prize">다이슨 에어랩 id 멀티 스타일러 앤 드라이어 외 3종 (123명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~2분</dd></div>
         </dl>
@@ -362,15 +363,15 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="comment" data-days="9" data-published="2026-12-03T20:56:50" data-text="[한국장애인고용공단] 올해 최애 유튜브 영상 댓글로 컴포즈커피 받자 이벤트!! 한국장애인고용공단 커피 댓글 이벤트하우스">
+      <article class="card" data-kind="comment" data-days="9" data-published="2026-12-03T20:56:50" data-text="[한국장애인고용공단] 올해 최애 유튜브 영상 댓글로 컴포즈커피 받자 이벤트!! 한국장애인고용공단 컴포즈커피 hot 아메리카노 (15명)  댓글 이벤트하우스">
         <div class="card-top">
           <span class="host" title="한국장애인고용공단">한국장애인고용공단</span>
           <span class="dday normal">D-9</span>
         </div>
         <h3 class="card-title">[한국장애인고용공단] 올해 최애 유튜브 영상 댓글로 컴포즈커피 받자</h3>
-        <p class="card-summary">올해 최애 유튜브 영상 댓글로 컴포즈</p>
+        <p class="card-summary">올해 최애 유튜브 영상 댓글로 컴포즈커피</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">커피</dd></div>
+          <div><dt>경품</dt><dd class="prize">컴포즈커피 HOT 아메리카노 (15명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
           <div><dt>난이도</dt><dd>1분</dd></div>
         </dl>
@@ -381,15 +382,15 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="vote" data-days="9" data-published="2026-12-03T20:56:48" data-text="[건강보험심사평가원] 히어로 유형테스트 하고 네이버페이 받자 이벤트!! 건강보험심사평가원 네이버페이 투표 이벤트하우스">
+      <article class="card" data-kind="vote" data-days="9" data-published="2026-12-03T20:56:48" data-text="[건강보험심사평가원] 히어로 유형테스트 하고 네이버페이 받자 이벤트!! 건강보험심사평가원 네이버페이 5천원권 (100명)  투표 이벤트하우스">
         <div class="card-top">
           <span class="host" title="건강보험심사평가원">건강보험심사평가원</span>
           <span class="dday normal">D-9</span>
         </div>
         <h3 class="card-title">[건강보험심사평가원] 히어로 유형테스트 하고 네이버페이 받자</h3>
-        <p class="card-summary">히어로 유형테스트</p>
+        <p class="card-summary">히어로 유형테스트 하고 네이버페이</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">네이버페이</dd></div>
+          <div><dt>경품</dt><dd class="prize">네이버페이 5천원권 (100명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 퀴즈 정답·투표</dd></div>
           <div><dt>난이도</dt><dd>1~2분</dd></div>
         </dl>
@@ -400,15 +401,15 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="comment" data-days="0" data-published="2026-12-03T20:56:46" data-text="[이노베이션아카데미] 숏박스 코디세이 영상 소감 댓글로 배민 받자 이벤트!! 이노베이션아카데미 배민 댓글 이벤트하우스">
+      <article class="card" data-kind="comment" data-days="0" data-published="2026-12-03T20:56:46" data-text="[이노베이션아카데미] 숏박스 코디세이 영상 소감 댓글로 배민 받자 이벤트!! 이노베이션아카데미 배달의민족 상품권 5천원권 (40명)  댓글 이벤트하우스">
         <div class="card-top">
           <span class="host" title="이노베이션아카데미">이노베이션아카데미</span>
           <span class="dday urgent">D-DAY</span>
         </div>
         <h3 class="card-title">[이노베이션아카데미] 숏박스 코디세이 영상 소감 댓글로 배민 받자</h3>
-        <p class="card-summary">숏박스 코디세이 영상 소감</p>
+        <p class="card-summary">숏박스 코디세이 영상 소감 댓글로 배민</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">배민</dd></div>
+          <div><dt>경품</dt><dd class="prize">배달의민족 상품권 5천원권 (40명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
           <div><dt>난이도</dt><dd>1분</dd></div>
         </dl>
@@ -424,7 +425,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         <p class="ad-title">목록 인피드 광고 영역</p>
         <p class="ad-desc">애드센스 인피드 광고 (반응형) · 카드와 같은 톤으로 스타일링</p>
       </div>
-      <article class="card" data-kind="etc" data-days="13" data-published="2026-12-03T18:55:45" data-text="2027년 asf 대응 서식밀도 외부조사원 모집 소통24  기타 소통24">
+      <article class="card" data-kind="etc" data-days="13" data-published="2026-12-03T18:55:45" data-text="2027년 asf 대응 서식밀도 외부조사원 모집 소통24   기타 소통24">
         <div class="card-top">
           <span class="host" title="소통24">소통24</span>
           <span class="dday normal">D-13</span>
@@ -443,7 +444,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="etc" data-days="6" data-published="2026-12-03T18:55:43" data-text="산림청 국제산림협력(oda) 사업에 대한 국민 인식 및 개선방안 조사 소통24  기타 소통24">
+      <article class="card" data-kind="etc" data-days="6" data-published="2026-12-03T18:55:43" data-text="산림청 국제산림협력(oda) 사업에 대한 국민 인식 및 개선방안 조사 소통24   기타 소통24">
         <div class="card-top">
           <span class="host" title="소통24">소통24</span>
           <span class="dday soon">D-6</span>
@@ -462,15 +463,15 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="comment" data-days="10" data-published="2026-12-03T18:24:37" data-text="[근로복지공단병원] 울산병원 개원영상 댓글로 배민상품권 받자 이벤트!! 근로복지공단병원 배민상품권 댓글 이벤트하우스">
+      <article class="card" data-kind="comment" data-days="10" data-published="2026-12-03T18:24:37" data-text="[근로복지공단병원] 울산병원 개원영상 댓글로 배민상품권 받자 이벤트!! 근로복지공단병원 배달의민족 상품권 5천원권 (50명)  댓글 이벤트하우스">
         <div class="card-top">
           <span class="host" title="근로복지공단병원">근로복지공단병원</span>
           <span class="dday normal">D-10</span>
         </div>
         <h3 class="card-title">[근로복지공단병원] 울산병원 개원영상 댓글로 배민상품권 받자</h3>
-        <p class="card-summary">울산병원 개원영상</p>
+        <p class="card-summary">울산병원 개원영상 댓글로 배민상품권</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">배민상품권</dd></div>
+          <div><dt>경품</dt><dd class="prize">배달의민족 상품권 5천원권 (50명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
           <div><dt>난이도</dt><dd>1분</dd></div>
         </dl>
@@ -481,7 +482,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="sns" data-days="5" data-published="2026-12-03T18:24:35" data-text="[바이유어] 파우더 필요성을 이모지로 표현하고 경품 받자 이벤트!! 바이유어  sns 이벤트하우스">
+      <article class="card" data-kind="sns" data-days="5" data-published="2026-12-03T18:24:35" data-text="[바이유어] 파우더 필요성을 이모지로 표현하고 경품 받자 이벤트!! 바이유어 루스파우더 또는 글로우스틱 샤인 랜덤 1종 (3명)  sns 이벤트하우스">
         <div class="card-top">
           <span class="host" title="바이유어">바이유어</span>
           <span class="dday soon">D-5</span>
@@ -489,7 +490,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         <h3 class="card-title">[바이유어] 파우더 필요성을 이모지로 표현하고 경품 받자</h3>
         <p class="card-summary">파우더 필요성을 이모지로 표현하고 경품</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>경품</dt><dd class="prize">루스파우더 또는 글로우스틱 샤인 랜덤 1종 (3명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~2분</dd></div>
         </dl>
@@ -500,15 +501,15 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="survey" data-days="16" data-published="2026-12-03T17:56:48" data-text="[성평등가족부] 누리집 만족도 설문하고 만원 상품권 받자 이벤트!! 성평등가족부 만원 상품권 설문 이벤트하우스">
+      <article class="card" data-kind="survey" data-days="16" data-published="2026-12-03T17:56:48" data-text="[성평등가족부] 누리집 만족도 설문하고 만원 상품권 받자 이벤트!! 성평등가족부 커피 및 제과 1만원 상당 상품권 (300명)  설문 이벤트하우스">
         <div class="card-top">
           <span class="host" title="성평등가족부">성평등가족부</span>
           <span class="dday normal">D-16</span>
         </div>
         <h3 class="card-title">[성평등가족부] 누리집 만족도 설문하고 만원 상품권 받자</h3>
-        <p class="card-summary">누리집 만족도 설문</p>
+        <p class="card-summary">누리집 만족도 설문하고 만원 상품권</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">만원 상품권</dd></div>
+          <div><dt>경품</dt><dd class="prize">커피 및 제과 1만원 상당 상품권 (300명)</dd></div>
           <div><dt>참여</dt><dd>설문 응답</dd></div>
           <div><dt>난이도</dt><dd>3~5분</dd></div>
         </dl>
@@ -519,15 +520,15 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="quiz" data-days="5" data-published="2026-12-03T17:56:46" data-text="[삼양그룹] 스민남 영상퀴즈 풀고 신세계상품권 받자 이벤트!! 삼양그룹 신세계상품권 퀴즈 이벤트하우스">
+      <article class="card" data-kind="quiz" data-days="5" data-published="2026-12-03T17:56:46" data-text="[삼양그룹] 스민남 영상퀴즈 풀고 신세계상품권 받자 이벤트!! 삼양그룹 신세계상품권 1만원권 (10명)  퀴즈 이벤트하우스">
         <div class="card-top">
           <span class="host" title="삼양그룹">삼양그룹</span>
           <span class="dday soon">D-5</span>
         </div>
         <h3 class="card-title">[삼양그룹] 스민남 영상퀴즈 풀고 신세계상품권 받자</h3>
-        <p class="card-summary">스민남 영상퀴즈</p>
+        <p class="card-summary">스민남 영상퀴즈 풀고 신세계상품권</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">신세계상품권</dd></div>
+          <div><dt>경품</dt><dd class="prize">신세계상품권 1만원권 (10명)</dd></div>
           <div><dt>참여</dt><dd>유튜브 퀴즈 정답</dd></div>
           <div><dt>난이도</dt><dd>2~3분</dd></div>
         </dl>
@@ -538,7 +539,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="comment" data-days="5" data-published="2026-12-03T17:56:44" data-text="[동아제약] 연말 건강관리 고민 댓글로 건강식품 받자 이벤트!! 동아제약  댓글 이벤트하우스">
+      <article class="card" data-kind="comment" data-days="5" data-published="2026-12-03T17:56:44" data-text="[동아제약] 연말 건강관리 고민 댓글로 건강식품 받자 이벤트!! 동아제약 모닝케어 간솔루션 락토바이브 패밀리 아일로 듀얼 슬림컷 중 선택 (10명)  댓글 이벤트하우스">
         <div class="card-top">
           <span class="host" title="동아제약">동아제약</span>
           <span class="dday soon">D-5</span>
@@ -546,7 +547,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         <h3 class="card-title">[동아제약] 연말 건강관리 고민 댓글로 건강식품 받자</h3>
         <p class="card-summary">연말 건강관리 고민 댓글로 건강식품</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>경품</dt><dd class="prize">모닝케어 간솔루션 락토바이브 패밀리 아일로 듀얼 슬림컷 중 선택 (10명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
           <div><dt>난이도</dt><dd>1분</dd></div>
         </dl>
@@ -557,15 +558,15 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="sns" data-days="9" data-published="2026-12-03T17:27:43" data-text="[울산광역시 울주군] 서생면 맛집 추천하고 커피쿠폰 받자 이벤트!! 울산광역시 울주군 커피쿠폰 sns 이벤트하우스">
+      <article class="card" data-kind="sns" data-days="9" data-published="2026-12-03T17:27:43" data-text="[울산광역시 울주군] 서생면 맛집 추천하고 커피쿠폰 받자 이벤트!! 울산광역시 울주군 모바일 커피쿠폰 1만원 상당 (20명)  sns 이벤트하우스">
         <div class="card-top">
           <span class="host" title="울산광역시 울주군">울산광역시 울주군</span>
           <span class="dday normal">D-9</span>
         </div>
         <h3 class="card-title">[울산광역시 울주군] 서생면 맛집 추천하고 커피쿠폰 받자</h3>
-        <p class="card-summary">서생면 맛집 추천</p>
+        <p class="card-summary">서생면 맛집 추천하고 커피쿠폰</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">커피쿠폰</dd></div>
+          <div><dt>경품</dt><dd class="prize">모바일 커피쿠폰 1만원 상당 (20명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~2분</dd></div>
         </dl>
@@ -576,15 +577,15 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="sns" data-days="1" data-published="2026-12-03T17:27:41" data-text="[올영라이브] 올영라이브 팔로우 인증하고 상품권 받자 이벤트!! 올영라이브 상품권 sns 이벤트하우스">
+      <article class="card" data-kind="sns" data-days="1" data-published="2026-12-03T17:27:41" data-text="[올영라이브] 올영라이브 팔로우 인증하고 상품권 받자 이벤트!! 올영라이브 올리브영 모바일 상품권  sns 이벤트하우스">
         <div class="card-top">
           <span class="host" title="올영라이브">올영라이브</span>
           <span class="dday urgent">D-1</span>
         </div>
         <h3 class="card-title">[올영라이브] 올영라이브 팔로우 인증하고 상품권 받자</h3>
-        <p class="card-summary">올영라이브 팔로우 인증</p>
+        <p class="card-summary">올영라이브 팔로우 인증하고 상품권</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">상품권</dd></div>
+          <div><dt>경품</dt><dd class="prize">올리브영 모바일 상품권</dd></div>
           <div><dt>참여</dt><dd>인스타그램 팔로우</dd></div>
           <div><dt>난이도</dt><dd>1~2분</dd></div>
         </dl>
@@ -595,15 +596,15 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="sns" data-days="3" data-published="2026-12-03T16:58:37" data-text="[대구문화예술진흥원] 아츠랜드 유튜브 구독하고 배민상품권 받자 이벤트!! 대구문화예술진흥원 배민상품권 sns 이벤트하우스">
+      <article class="card" data-kind="sns" data-days="3" data-published="2026-12-03T16:58:37" data-text="[대구문화예술진흥원] 아츠랜드 유튜브 구독하고 배민상품권 받자 이벤트!! 대구문화예술진흥원 배달의민족 모바일상품권 5천원권 (20명)  sns 이벤트하우스">
         <div class="card-top">
           <span class="host" title="대구문화예술진흥원">대구문화예술진흥원</span>
           <span class="dday urgent">D-3</span>
         </div>
         <h3 class="card-title">[대구문화예술진흥원] 아츠랜드 유튜브 구독하고 배민상품권 받자</h3>
-        <p class="card-summary">아츠랜드 유튜브 구독</p>
+        <p class="card-summary">아츠랜드 유튜브 구독하고 배민상품권</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">배민상품권</dd></div>
+          <div><dt>경품</dt><dd class="prize">배달의민족 모바일상품권 5천원권 (20명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 구독</dd></div>
           <div><dt>난이도</dt><dd>1~2분</dd></div>
         </dl>
@@ -614,7 +615,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="etc" data-days="5" data-published="2026-12-03T16:56:22" data-text="준법윤리 개선과제 우수사례 선정 소통24  기타 소통24">
+      <article class="card" data-kind="etc" data-days="5" data-published="2026-12-03T16:56:22" data-text="준법윤리 개선과제 우수사례 선정 소통24 음료 기프티콘 10,000원 (20명) 약 14.8:1 · 현재 297명 기타 소통24">
         <div class="card-top">
           <span class="host" title="소통24">소통24</span>
           <span class="dday soon">D-5</span>
@@ -622,7 +623,8 @@ footer{border-top:1px solid var(--line); background:#fff}
         <h3 class="card-title">준법윤리 개선과제 우수사례 선정</h3>
         <p class="card-summary"></p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>경품</dt><dd class="prize">음료 기프티콘 10,000원 (20명)</dd></div>
+          <div><dt>경쟁률</dt><dd class="competition">약 14.8:1 · 현재 297명</dd></div>
           <div><dt>참여</dt><dd>링크에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~3분</dd></div>
         </dl>
@@ -633,7 +635,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="vote" data-days="3" data-published="2026-12-03T15:55:36" data-text="산림공공데이터 활용 우수사례 국민심사 소통24  투표 소통24">
+      <article class="card" data-kind="vote" data-days="3" data-published="2026-12-03T15:55:36" data-text="산림공공데이터 활용 우수사례 국민심사 소통24   투표 소통24">
         <div class="card-top">
           <span class="host" title="소통24">소통24</span>
           <span class="dday urgent">D-3</span>
@@ -652,7 +654,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="contest" data-days="3" data-published="2026-12-03T14:56:05" data-text="[★이벤트, 1만원 커피쿠폰 추첨] 월급방위대, 직장인 생계비 경감 아이디어 공모 ★이벤트, 1만원 커피쿠폰 추첨  공모전 소통24">
+      <article class="card" data-kind="contest" data-days="3" data-published="2026-12-03T14:56:05" data-text="[★이벤트, 1만원 커피쿠폰 추첨] 월급방위대, 직장인 생계비 경감 아이디어 공모 ★이벤트, 1만원 커피쿠폰 추첨 커피쿠폰 10,000원 (30명)  공모전 소통24">
         <div class="card-top">
           <span class="host" title="★이벤트, 1만원 커피쿠폰 추첨">★이벤트, 1만원 커피쿠폰 추첨</span>
           <span class="dday urgent">D-3</span>
@@ -660,7 +662,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         <h3 class="card-title">[★이벤트, 1만원 커피쿠폰 추첨] 월급방위대, 직장인 생계비 경감 아이디어 공모</h3>
         <p class="card-summary">월급방위대, 직장인 생계비 경감 아이디어 공모</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>경품</dt><dd class="prize">커피쿠폰 10,000원 (30명)</dd></div>
           <div><dt>참여</dt><dd>작품 응모</dd></div>
           <div><dt>난이도</dt><dd>자료 준비 필요</dd></div>
         </dl>
@@ -671,15 +673,15 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="attend" data-days="27" data-published="2026-12-03T13:56:43" data-text="[flashh] 오늘 한 줄 올리면 메가커피 아아 추첨 · 매일 10명 (12/2~12/31) flashh  출석 마이이벤트">
+      <article class="card" data-kind="attend" data-days="27" data-published="2026-12-03T13:56:43" data-text="[flashh] 오늘 한 줄 올리면 메가커피 아아 추첨 · 매일 10명 (12/2~12/31) flashh 커피  출석 마이이벤트">
         <div class="card-top">
           <span class="host" title="Flashh">Flashh</span>
           <span class="dday normal">D-27</span>
         </div>
         <h3 class="card-title">[Flashh] 오늘 한 줄 올리면 메가커피 아아 추첨 · 매일 10명 (12/2~12/31)</h3>
-        <p class="card-summary">오늘 한 줄 올리면 메가커피 아아 추첨 · 매일 10명 (12/2~12/31)</p>
+        <p class="card-summary">오늘 한 줄 올리면 메가 아아 추첨 · 매일 10명 (12/2~12/31)</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>경품</dt><dd class="prize">커피</dd></div>
           <div><dt>참여</dt><dd>링크에서 참여</dd></div>
           <div><dt>난이도</dt><dd>10초</dd></div>
         </dl>
@@ -690,15 +692,15 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="etc" data-days="16" data-published="2026-12-03T13:56:41" data-text="[경기도 온라인 여론조사] 연말 신규 패널 가입하고 gs 3천원권 받자 이벤트!! 경기도 온라인 여론조사 gs 3천원권 기타 이벤트하우스">
+      <article class="card" data-kind="etc" data-days="16" data-published="2026-12-03T13:56:41" data-text="[경기도 온라인 여론조사] 연말 신규 패널 가입하고 gs 3천원권 받자 이벤트!! 경기도 온라인 여론조사 gs25 3천원권 (1,000명)  기타 이벤트하우스">
         <div class="card-top">
           <span class="host" title="경기도 온라인 여론조사">경기도 온라인 여론조사</span>
           <span class="dday normal">D-16</span>
         </div>
         <h3 class="card-title">[경기도 온라인 여론조사] 연말 신규 패널 가입하고 GS 3천원권 받자</h3>
-        <p class="card-summary">연말 신규 패널 가입</p>
+        <p class="card-summary">연말 신규 패널 가입하고 GS 3천원권</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">GS 3천원권</dd></div>
+          <div><dt>경품</dt><dd class="prize">GS25 3천원권 (1,000명)</dd></div>
           <div><dt>참여</dt><dd>링크에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~3분</dd></div>
         </dl>
@@ -709,7 +711,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="comment" data-days="12" data-published="2026-12-03T13:56:38" data-text="[부평구] 2026년 &#x27;부평것들&#x27; 구독 꾹~! 응원댓글 쭉~! 부평구  댓글 마이이벤트">
+      <article class="card" data-kind="comment" data-days="12" data-published="2026-12-03T13:56:38" data-text="[부평구] 2026년 &#x27;부평것들&#x27; 구독 꾹~! 응원댓글 쭉~! 부평구   댓글 마이이벤트">
         <div class="card-top">
           <span class="host" title="부평구">부평구</span>
           <span class="dday normal">D-12</span>
@@ -728,7 +730,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="survey" data-days="4" data-published="2026-12-03T13:56:36" data-text="[순천관광] 관광 sns 설문하고 네이버페이 챙기자 이벤트!! 순천관광  설문 이벤트하우스">
+      <article class="card" data-kind="survey" data-days="4" data-published="2026-12-03T13:56:36" data-text="[순천관광] 관광 sns 설문하고 네이버페이 챙기자 이벤트!! 순천관광 네이버페이 포인트 1만원권 외 1종 (230명)  설문 이벤트하우스">
         <div class="card-top">
           <span class="host" title="순천관광">순천관광</span>
           <span class="dday soon">D-4</span>
@@ -736,7 +738,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         <h3 class="card-title">[순천관광] 관광 SNS 설문하고 네이버페이 챙기자</h3>
         <p class="card-summary">관광 SNS 설문하고 네이버페이 챙기자</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>경품</dt><dd class="prize">네이버페이 포인트 1만원권 외 1종 (230명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
           <div><dt>난이도</dt><dd>3~5분</dd></div>
         </dl>
@@ -747,15 +749,15 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="comment" data-days="9" data-published="2026-12-03T13:27:53" data-text="[한화자산운용] 영상 시청 댓글 남기고 상품권 받자 이벤트!! 한화자산운용 상품권 댓글 이벤트하우스">
+      <article class="card" data-kind="comment" data-days="9" data-published="2026-12-03T13:27:53" data-text="[한화자산운용] 영상 시청 댓글 남기고 상품권 받자 이벤트!! 한화자산운용 투썸프레이스 2만원권 외 2종 (25명)  댓글 이벤트하우스">
         <div class="card-top">
           <span class="host" title="한화자산운용">한화자산운용</span>
           <span class="dday normal">D-9</span>
         </div>
         <h3 class="card-title">[한화자산운용] 영상 시청 댓글 남기고 상품권 받자</h3>
-        <p class="card-summary">영상 시청 댓글</p>
+        <p class="card-summary">영상 시청 댓글 남기고 상품권</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">상품권</dd></div>
+          <div><dt>경품</dt><dd class="prize">투썸프레이스 2만원권 외 2종 (25명)</dd></div>
           <div><dt>참여</dt><dd>유튜브 댓글</dd></div>
           <div><dt>난이도</dt><dd>1분</dd></div>
         </dl>
@@ -766,7 +768,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="survey" data-days="9" data-published="2026-12-03T13:27:51" data-text="[채움포용] sns 만족도 설문하고 네이버페이 챙기자 이벤트!! 채움포용  설문 이벤트하우스">
+      <article class="card" data-kind="survey" data-days="9" data-published="2026-12-03T13:27:51" data-text="[채움포용] sns 만족도 설문하고 네이버페이 챙기자 이벤트!! 채움포용 네이버페이 상품권 5천원권 (90명)  설문 이벤트하우스">
         <div class="card-top">
           <span class="host" title="채움포용">채움포용</span>
           <span class="dday normal">D-9</span>
@@ -774,7 +776,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         <h3 class="card-title">[채움포용] SNS 만족도 설문하고 네이버페이 챙기자</h3>
         <p class="card-summary">SNS 만족도 설문하고 네이버페이 챙기자</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>경품</dt><dd class="prize">네이버페이 상품권 5천원권 (90명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
           <div><dt>난이도</dt><dd>3~5분</dd></div>
         </dl>
@@ -785,15 +787,15 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="survey" data-days="7" data-published="2026-12-03T13:27:49" data-text="[인천광역시 계양구] sns 만족도 설문하고 티라미수 케이크 받자 이벤트!! 인천광역시 계양구 티라미수 케이크 설문 이벤트하우스">
+      <article class="card" data-kind="survey" data-days="7" data-published="2026-12-03T13:27:49" data-text="[인천광역시 계양구] sns 만족도 설문하고 티라미수 케이크 받자 이벤트!! 인천광역시 계양구 파리바게뜨 티라미수 케이크 (30명)  설문 이벤트하우스">
         <div class="card-top">
           <span class="host" title="인천광역시 계양구">인천광역시 계양구</span>
           <span class="dday soon">D-7</span>
         </div>
         <h3 class="card-title">[인천광역시 계양구] SNS 만족도 설문하고 티라미수 케이크 받자</h3>
-        <p class="card-summary">SNS 만족도 설문</p>
+        <p class="card-summary">SNS 만족도 설문하고 티라미수 케이크</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">티라미수 케이크</dd></div>
+          <div><dt>경품</dt><dd class="prize">파리바게뜨 티라미수 케이크 (30명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
           <div><dt>난이도</dt><dd>3~5분</dd></div>
         </dl>
@@ -804,7 +806,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="etc" data-days="6" data-published="2026-12-03T13:27:47" data-text="[대한민국 구석구석] 내맘대로 눈밭 그림대회 참여하고 이벤트!! 대한민국 구석구석  기타 이벤트하우스">
+      <article class="card" data-kind="etc" data-days="6" data-published="2026-12-03T13:27:47" data-text="[대한민국 구석구석] 내맘대로 눈밭 그림대회 참여하고 이벤트!! 대한민국 구석구석 신세계 20만원권 외 1종 (255명)  기타 이벤트하우스">
         <div class="card-top">
           <span class="host" title="대한민국 구석구석">대한민국 구석구석</span>
           <span class="dday soon">D-6</span>
@@ -812,7 +814,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         <h3 class="card-title">[대한민국 구석구석] 내맘대로 눈밭 그림대회 참여하고</h3>
         <p class="card-summary">내맘대로 눈밭 그림대회 참여</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>경품</dt><dd class="prize">신세계 20만원권 외 1종 (255명)</dd></div>
           <div><dt>참여</dt><dd>링크에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~3분</dd></div>
         </dl>
@@ -823,7 +825,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="comment" data-days="4" data-published="2026-12-03T13:27:45" data-text="[미래에셋자산운용] 1화 댓글 작성하고 버거킹 먹자 이벤트!! 미래에셋자산운용  댓글 이벤트하우스">
+      <article class="card" data-kind="comment" data-days="4" data-published="2026-12-03T13:27:45" data-text="[미래에셋자산운용] 1화 댓글 작성하고 버거킹 먹자 이벤트!! 미래에셋자산운용 버거킹 몬스터와퍼세트 (80명)  댓글 이벤트하우스">
         <div class="card-top">
           <span class="host" title="미래에셋자산운용">미래에셋자산운용</span>
           <span class="dday soon">D-4</span>
@@ -831,7 +833,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         <h3 class="card-title">[미래에셋자산운용] 1화 댓글 작성하고 버거킹 먹자</h3>
         <p class="card-summary">1화 댓글 작성하고 버거킹 먹자</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
+          <div><dt>경품</dt><dd class="prize">버거킹 몬스터와퍼세트 (80명)</dd></div>
           <div><dt>참여</dt><dd>유튜브 댓글</dd></div>
           <div><dt>난이도</dt><dd>1분</dd></div>
         </dl>
@@ -842,15 +844,15 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="etc" data-days="27" data-published="2026-12-03T12:57:55" data-text="[리스너즈] 하루 한 줄 올리고 커피 받자 경품이벤트!! 리스너즈 커피 기타 이벤트하우스">
+      <article class="card" data-kind="etc" data-days="27" data-published="2026-12-03T12:57:55" data-text="[리스너즈] 하루 한 줄 올리고 커피 받자 경품이벤트!! 리스너즈 메가커피 아메리카노 (10명)  기타 이벤트하우스">
         <div class="card-top">
           <span class="host" title="리스너즈">리스너즈</span>
           <span class="dday normal">D-27</span>
         </div>
         <h3 class="card-title">[리스너즈] 하루 한 줄 올리고 커피 받자 경품</h3>
-        <p class="card-summary">하루 한 줄 올리고 받자 경품</p>
+        <p class="card-summary">하루 한 줄 올리고 커피 받자 경품</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">커피</dd></div>
+          <div><dt>경품</dt><dd class="prize">메가커피 아메리카노 (10명)</dd></div>
           <div><dt>참여</dt><dd>링크에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~3분</dd></div>
         </dl>
@@ -861,15 +863,15 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="sns" data-days="14" data-published="2026-12-03T12:57:53" data-text="[서울특별시 용산구] 겨울철 아찔했던 순간 남기고 상품권 받자 이벤트!! 서울특별시 용산구 상품권 sns 이벤트하우스">
+      <article class="card" data-kind="sns" data-days="14" data-published="2026-12-03T12:57:53" data-text="[서울특별시 용산구] 겨울철 아찔했던 순간 남기고 상품권 받자 이벤트!! 서울특별시 용산구 cj 4만원권 외 2종 (58명)  sns 이벤트하우스">
         <div class="card-top">
           <span class="host" title="서울특별시 용산구">서울특별시 용산구</span>
           <span class="dday normal">D-14</span>
         </div>
         <h3 class="card-title">[서울특별시 용산구] 겨울철 아찔했던 순간 남기고 상품권 받자</h3>
-        <p class="card-summary">겨울철 아찔했던 순간</p>
+        <p class="card-summary">겨울철 아찔했던 순간 남기고 상품권</p>
         <dl class="card-meta">
-          <div><dt>경품</dt><dd class="prize">상품권</dd></div>
+          <div><dt>경품</dt><dd class="prize">CJ 4만원권 외 2종 (58명)</dd></div>
           <div><dt>참여</dt><dd>유튜브에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~2분</dd></div>
         </dl>
@@ -959,7 +961,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       </div>
       <strong>한푼줍줍</strong> · 텔레그램 <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">@eventhanpun</a> · <a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a><br>
       정확한 참여 조건은 주최 측 원문을 확인해 주세요.<br>
-      광고·제휴 문의: <a href="mailto:quicko888@gmail.com">quicko888@gmail.com</a> · 최종 업데이트 2026-12-04 00:12
+      광고·제휴 문의: <a href="mailto:quicko888@gmail.com">quicko888@gmail.com</a> · 최종 업데이트 2026-12-04 00:28
     </div>
     <div class="foot-links"><a href="#top">맨 위로</a><a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램</a><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">오픈채팅방</a><span>© 2026</span></div>
   </div>
@@ -974,6 +976,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "소통24",
   "summary": "",
   "prize": "",
+  "winners": null,
+  "participants": 0,
+  "competition": "",
   "kind": "기타",
   "method": "댓글",
   "difficulty": "1~3분",
@@ -992,6 +997,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "무물닷컴",
   "summary": "선착순 무물닷컴 카페 가입",
   "prize": "네이버 페이 5,000원 (선착순 600명)",
+  "winners": 600,
+  "participants": null,
+  "competition": "",
   "kind": "기타",
   "method": "링크에서 참여",
   "difficulty": "1~3분",
@@ -1008,8 +1016,11 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayTitle": "[공영쇼핑] 공영쇼핑 구매내역 인증하고 다이슨 에어랩 받자",
   "host": "공영쇼핑",
   "displayHost": "공영쇼핑",
-  "summary": "공영쇼핑 구매내역 인증",
-  "prize": "다이슨 에어랩",
+  "summary": "공영쇼핑 구매내역 인증하고 다이슨 에어랩",
+  "prize": "다이슨 에어랩 id 멀티 스타일러 앤 드라이어 외 3종 (123명)",
+  "winners": 123,
+  "participants": null,
+  "competition": "",
   "kind": "SNS",
   "method": "인스타그램에서 참여",
   "difficulty": "1~2분",
@@ -1026,8 +1037,11 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayTitle": "[한국장애인고용공단] 올해 최애 유튜브 영상 댓글로 컴포즈커피 받자",
   "host": "한국장애인고용공단",
   "displayHost": "한국장애인고용공단",
-  "summary": "올해 최애 유튜브 영상 댓글로 컴포즈",
-  "prize": "커피",
+  "summary": "올해 최애 유튜브 영상 댓글로 컴포즈커피",
+  "prize": "컴포즈커피 HOT 아메리카노 (15명)",
+  "winners": 15,
+  "participants": null,
+  "competition": "",
   "kind": "댓글",
   "method": "인스타그램 댓글",
   "difficulty": "1분",
@@ -1044,8 +1058,11 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayTitle": "[건강보험심사평가원] 히어로 유형테스트 하고 네이버페이 받자",
   "host": "건강보험심사평가원",
   "displayHost": "건강보험심사평가원",
-  "summary": "히어로 유형테스트",
-  "prize": "네이버페이",
+  "summary": "히어로 유형테스트 하고 네이버페이",
+  "prize": "네이버페이 5천원권 (100명)",
+  "winners": 100,
+  "participants": null,
+  "competition": "",
   "kind": "투표",
   "method": "인스타그램 퀴즈 정답·투표",
   "difficulty": "1~2분",
@@ -1062,8 +1079,11 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayTitle": "[이노베이션아카데미] 숏박스 코디세이 영상 소감 댓글로 배민 받자",
   "host": "이노베이션아카데미",
   "displayHost": "이노베이션아카데미",
-  "summary": "숏박스 코디세이 영상 소감",
-  "prize": "배민",
+  "summary": "숏박스 코디세이 영상 소감 댓글로 배민",
+  "prize": "배달의민족 상품권 5천원권 (40명)",
+  "winners": 40,
+  "participants": null,
+  "competition": "",
   "kind": "댓글",
   "method": "인스타그램 댓글",
   "difficulty": "1분",
@@ -1082,6 +1102,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "소통24",
   "summary": "",
   "prize": "",
+  "winners": null,
+  "participants": null,
+  "competition": "",
   "kind": "기타",
   "method": "링크에서 참여",
   "difficulty": "1~3분",
@@ -1100,6 +1123,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "소통24",
   "summary": "",
   "prize": "",
+  "winners": null,
+  "participants": 42,
+  "competition": "",
   "kind": "기타",
   "method": "링크에서 참여",
   "difficulty": "1~3분",
@@ -1116,8 +1142,11 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayTitle": "[근로복지공단병원] 울산병원 개원영상 댓글로 배민상품권 받자",
   "host": "근로복지공단병원",
   "displayHost": "근로복지공단병원",
-  "summary": "울산병원 개원영상",
-  "prize": "배민상품권",
+  "summary": "울산병원 개원영상 댓글로 배민상품권",
+  "prize": "배달의민족 상품권 5천원권 (50명)",
+  "winners": 50,
+  "participants": null,
+  "competition": "",
   "kind": "댓글",
   "method": "인스타그램 댓글",
   "difficulty": "1분",
@@ -1135,7 +1164,10 @@ footer{border-top:1px solid var(--line); background:#fff}
   "host": "바이유어",
   "displayHost": "바이유어",
   "summary": "파우더 필요성을 이모지로 표현하고 경품",
-  "prize": "",
+  "prize": "루스파우더 또는 글로우스틱 샤인 랜덤 1종 (3명)",
+  "winners": 3,
+  "participants": null,
+  "competition": "",
   "kind": "SNS",
   "method": "인스타그램에서 참여",
   "difficulty": "1~2분",
@@ -1152,8 +1184,11 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayTitle": "[성평등가족부] 누리집 만족도 설문하고 만원 상품권 받자",
   "host": "성평등가족부",
   "displayHost": "성평등가족부",
-  "summary": "누리집 만족도 설문",
-  "prize": "만원 상품권",
+  "summary": "누리집 만족도 설문하고 만원 상품권",
+  "prize": "커피 및 제과 1만원 상당 상품권 (300명)",
+  "winners": 300,
+  "participants": null,
+  "competition": "",
   "kind": "설문",
   "method": "설문 응답",
   "difficulty": "3~5분",
@@ -1170,8 +1205,11 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayTitle": "[삼양그룹] 스민남 영상퀴즈 풀고 신세계상품권 받자",
   "host": "삼양그룹",
   "displayHost": "삼양그룹",
-  "summary": "스민남 영상퀴즈",
-  "prize": "신세계상품권",
+  "summary": "스민남 영상퀴즈 풀고 신세계상품권",
+  "prize": "신세계상품권 1만원권 (10명)",
+  "winners": 10,
+  "participants": null,
+  "competition": "",
   "kind": "퀴즈",
   "method": "유튜브 퀴즈 정답",
   "difficulty": "2~3분",
@@ -1189,7 +1227,10 @@ footer{border-top:1px solid var(--line); background:#fff}
   "host": "동아제약",
   "displayHost": "동아제약",
   "summary": "연말 건강관리 고민 댓글로 건강식품",
-  "prize": "",
+  "prize": "모닝케어 간솔루션 락토바이브 패밀리 아일로 듀얼 슬림컷 중 선택 (10명)",
+  "winners": 10,
+  "participants": null,
+  "competition": "",
   "kind": "댓글",
   "method": "인스타그램 댓글",
   "difficulty": "1분",
@@ -1206,8 +1247,11 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayTitle": "[울산광역시 울주군] 서생면 맛집 추천하고 커피쿠폰 받자",
   "host": "울산광역시 울주군",
   "displayHost": "울산광역시 울주군",
-  "summary": "서생면 맛집 추천",
-  "prize": "커피쿠폰",
+  "summary": "서생면 맛집 추천하고 커피쿠폰",
+  "prize": "모바일 커피쿠폰 1만원 상당 (20명)",
+  "winners": 20,
+  "participants": null,
+  "competition": "",
   "kind": "SNS",
   "method": "인스타그램에서 참여",
   "difficulty": "1~2분",
@@ -1224,8 +1268,11 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayTitle": "[올영라이브] 올영라이브 팔로우 인증하고 상품권 받자",
   "host": "올영라이브",
   "displayHost": "올영라이브",
-  "summary": "올영라이브 팔로우 인증",
-  "prize": "상품권",
+  "summary": "올영라이브 팔로우 인증하고 상품권",
+  "prize": "올리브영 모바일 상품권",
+  "winners": null,
+  "participants": null,
+  "competition": "",
   "kind": "SNS",
   "method": "인스타그램 팔로우",
   "difficulty": "1~2분",
@@ -1242,8 +1289,11 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayTitle": "[대구문화예술진흥원] 아츠랜드 유튜브 구독하고 배민상품권 받자",
   "host": "대구문화예술진흥원",
   "displayHost": "대구문화예술진흥원",
-  "summary": "아츠랜드 유튜브 구독",
-  "prize": "배민상품권",
+  "summary": "아츠랜드 유튜브 구독하고 배민상품권",
+  "prize": "배달의민족 모바일상품권 5천원권 (20명)",
+  "winners": 20,
+  "participants": null,
+  "competition": "",
   "kind": "SNS",
   "method": "인스타그램 구독",
   "difficulty": "1~2분",
@@ -1261,7 +1311,10 @@ footer{border-top:1px solid var(--line); background:#fff}
   "host": "",
   "displayHost": "소통24",
   "summary": "",
-  "prize": "",
+  "prize": "음료 기프티콘 10,000원 (20명)",
+  "winners": 20,
+  "participants": 297,
+  "competition": "약 14.8:1 · 현재 297명",
   "kind": "기타",
   "method": "링크에서 참여",
   "difficulty": "1~3분",
@@ -1280,6 +1333,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "소통24",
   "summary": "",
   "prize": "",
+  "winners": null,
+  "participants": 70,
+  "competition": "",
   "kind": "투표",
   "method": "투표",
   "difficulty": "1~2분",
@@ -1297,7 +1353,10 @@ footer{border-top:1px solid var(--line); background:#fff}
   "host": "★이벤트, 1만원 커피쿠폰 추첨",
   "displayHost": "★이벤트, 1만원 커피쿠폰 추첨",
   "summary": "월급방위대, 직장인 생계비 경감 아이디어 공모",
-  "prize": "",
+  "prize": "커피쿠폰 10,000원 (30명)",
+  "winners": 30,
+  "participants": 0,
+  "competition": "",
   "kind": "공모전",
   "method": "작품 응모",
   "difficulty": "자료 준비 필요",
@@ -1314,8 +1373,11 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayTitle": "[Flashh] 오늘 한 줄 올리면 메가커피 아아 추첨 · 매일 10명 (12/2~12/31)",
   "host": "Flashh",
   "displayHost": "Flashh",
-  "summary": "오늘 한 줄 올리면 메가커피 아아 추첨 · 매일 10명 (12/2~12/31)",
-  "prize": "",
+  "summary": "오늘 한 줄 올리면 메가 아아 추첨 · 매일 10명 (12/2~12/31)",
+  "prize": "커피",
+  "winners": null,
+  "participants": null,
+  "competition": "",
   "kind": "출석",
   "method": "링크에서 참여",
   "difficulty": "10초",
@@ -1332,8 +1394,11 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayTitle": "[경기도 온라인 여론조사] 연말 신규 패널 가입하고 GS 3천원권 받자",
   "host": "경기도 온라인 여론조사",
   "displayHost": "경기도 온라인 여론조사",
-  "summary": "연말 신규 패널 가입",
-  "prize": "GS 3천원권",
+  "summary": "연말 신규 패널 가입하고 GS 3천원권",
+  "prize": "GS25 3천원권 (1,000명)",
+  "winners": 1000,
+  "participants": null,
+  "competition": "",
   "kind": "기타",
   "method": "링크에서 참여",
   "difficulty": "1~3분",
@@ -1352,6 +1417,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "부평구",
   "summary": "2026년 '부평것들' 구독 꾹~! 응원댓글 쭉",
   "prize": "",
+  "winners": null,
+  "participants": null,
+  "competition": "",
   "kind": "댓글",
   "method": "네이버 블로그 구독·댓글",
   "difficulty": "1분",
@@ -1369,7 +1437,10 @@ footer{border-top:1px solid var(--line); background:#fff}
   "host": "순천관광",
   "displayHost": "순천관광",
   "summary": "관광 SNS 설문하고 네이버페이 챙기자",
-  "prize": "",
+  "prize": "네이버페이 포인트 1만원권 외 1종 (230명)",
+  "winners": 230,
+  "participants": null,
+  "competition": "",
   "kind": "설문",
   "method": "인스타그램 설문 응답",
   "difficulty": "3~5분",
@@ -1386,8 +1457,11 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayTitle": "[한화자산운용] 영상 시청 댓글 남기고 상품권 받자",
   "host": "한화자산운용",
   "displayHost": "한화자산운용",
-  "summary": "영상 시청 댓글",
-  "prize": "상품권",
+  "summary": "영상 시청 댓글 남기고 상품권",
+  "prize": "투썸프레이스 2만원권 외 2종 (25명)",
+  "winners": 25,
+  "participants": null,
+  "competition": "",
   "kind": "댓글",
   "method": "유튜브 댓글",
   "difficulty": "1분",
@@ -1405,7 +1479,10 @@ footer{border-top:1px solid var(--line); background:#fff}
   "host": "채움포용",
   "displayHost": "채움포용",
   "summary": "SNS 만족도 설문하고 네이버페이 챙기자",
-  "prize": "",
+  "prize": "네이버페이 상품권 5천원권 (90명)",
+  "winners": 90,
+  "participants": null,
+  "competition": "",
   "kind": "설문",
   "method": "인스타그램 설문 응답",
   "difficulty": "3~5분",
@@ -1422,8 +1499,11 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayTitle": "[인천광역시 계양구] SNS 만족도 설문하고 티라미수 케이크 받자",
   "host": "인천광역시 계양구",
   "displayHost": "인천광역시 계양구",
-  "summary": "SNS 만족도 설문",
-  "prize": "티라미수 케이크",
+  "summary": "SNS 만족도 설문하고 티라미수 케이크",
+  "prize": "파리바게뜨 티라미수 케이크 (30명)",
+  "winners": 30,
+  "participants": null,
+  "competition": "",
   "kind": "설문",
   "method": "인스타그램 설문 응답",
   "difficulty": "3~5분",
@@ -1441,7 +1521,10 @@ footer{border-top:1px solid var(--line); background:#fff}
   "host": "대한민국 구석구석",
   "displayHost": "대한민국 구석구석",
   "summary": "내맘대로 눈밭 그림대회 참여",
-  "prize": "",
+  "prize": "신세계 20만원권 외 1종 (255명)",
+  "winners": 255,
+  "participants": null,
+  "competition": "",
   "kind": "기타",
   "method": "링크에서 참여",
   "difficulty": "1~3분",
@@ -1459,7 +1542,10 @@ footer{border-top:1px solid var(--line); background:#fff}
   "host": "미래에셋자산운용",
   "displayHost": "미래에셋자산운용",
   "summary": "1화 댓글 작성하고 버거킹 먹자",
-  "prize": "",
+  "prize": "버거킹 몬스터와퍼세트 (80명)",
+  "winners": 80,
+  "participants": null,
+  "competition": "",
   "kind": "댓글",
   "method": "유튜브 댓글",
   "difficulty": "1분",
@@ -1476,8 +1562,11 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayTitle": "[리스너즈] 하루 한 줄 올리고 커피 받자 경품",
   "host": "리스너즈",
   "displayHost": "리스너즈",
-  "summary": "하루 한 줄 올리고 받자 경품",
-  "prize": "커피",
+  "summary": "하루 한 줄 올리고 커피 받자 경품",
+  "prize": "메가커피 아메리카노 (10명)",
+  "winners": 10,
+  "participants": null,
+  "competition": "",
   "kind": "기타",
   "method": "링크에서 참여",
   "difficulty": "1~3분",
@@ -1494,8 +1583,11 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayTitle": "[서울특별시 용산구] 겨울철 아찔했던 순간 남기고 상품권 받자",
   "host": "서울특별시 용산구",
   "displayHost": "서울특별시 용산구",
-  "summary": "겨울철 아찔했던 순간",
-  "prize": "상품권",
+  "summary": "겨울철 아찔했던 순간 남기고 상품권",
+  "prize": "CJ 4만원권 외 2종 (58명)",
+  "winners": 58,
+  "participants": null,
+  "competition": "",
   "kind": "SNS",
   "method": "유튜브에서 참여",
   "difficulty": "1~2분",
