@@ -21,6 +21,7 @@
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hanpun.xyz/">
 <link rel="alternate" type="application/xml" title="사이트맵" href="https://hanpun.xyz/sitemap.xml">
+<link rel="alternate" type="application/rss+xml" title="한푼줍줍 이벤트 피드" href="https://hanpun.xyz/rss.xml">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6376109349543508" crossorigin="anonymous"></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6V70WCF1JD"></script>
@@ -155,6 +156,10 @@ img{max-width:100%}
 .aside-card p{margin:0; font-size:12px; color:var(--muted)}
 .aside-card .tg-btn{display:flex; align-items:center; justify-content:center; gap:6px; margin-top:12px; padding:9px; border-radius:10px; background:#229ED9; color:#fff; font-size:12.5px; font-weight:700}
 .aside-card .kakao-btn{display:flex; align-items:center; justify-content:center; gap:6px; margin-top:8px; padding:9px; border-radius:10px; background:#FEE500; color:#191919; font-size:12.5px; font-weight:700}
+.aside-card .cal-btn{display:flex; align-items:center; justify-content:center; gap:6px; margin-top:12px; padding:9px; border-radius:10px; background:var(--brand); color:#fff; font-size:12.5px; font-weight:700}
+.aside-card .cal-btn:hover{background:#4338ca}
+.aside-card .rss-btn{display:flex; align-items:center; justify-content:center; gap:6px; margin-top:8px; padding:9px; border-radius:10px; background:var(--surface-2); border:1px solid var(--line-strong); color:var(--ink-2); font-size:12.5px; font-weight:700}
+.aside-card .rss-btn:hover{border-color:#b9bed0; color:var(--ink)}
 .aside-ad{min-height:250px}
 .aside-ad-tall{min-height:420px}
 .source-list{margin:10px 0 0; padding:0; list-style:none; display:grid; gap:6px; font-size:12px; color:var(--ink-2)}
@@ -173,6 +178,14 @@ footer{border-top:1px solid var(--line); background:#fff}
 .foot-docs{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:8px; font-size:12px}
 .foot-docs a{color:var(--ink-2); font-weight:600}
 .foot-docs a:hover{color:var(--brand)}
+.foot-extra{margin-top:8px}
+.foot-extra a{color:var(--ink-2); font-weight:600; text-decoration:underline; text-underline-offset:2px}
+.foot-extra a:hover{color:var(--brand)}
+.visit-box{display:flex; align-items:center; gap:9px; margin-top:9px; min-height:20px; font-size:11.5px; color:var(--muted)}
+.visit-box b{color:var(--ink-2); font-weight:800; font-size:12.5px; font-variant-numeric:tabular-nums}
+.visit-box .visit-sep{width:1px; height:11px; background:var(--line-strong)}
+.visit-box img{height:20px; width:auto; display:block}
+.visit-box.is-failed{display:none}
 
 /* ---------- 이용 팁 · FAQ ---------- */
 .info-block{max-width:1200px; margin:24px auto 0; padding:0 20px}
@@ -270,7 +283,7 @@ footer{border-top:1px solid var(--line); background:#fff}
 <main id="top">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-box">
-      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-04 20:02 기준</span>
+      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-04 20:11 기준</span>
       <h1 id="hero-title">오늘 참여할 수 있는<br>경품·설문 이벤트를 한 번에</h1>
       <p>기관·기업 이벤트를 자동으로 모아 마감이 가까운 순서로 정리합니다. 참여 링크는 원문으로 바로 연결됩니다.</p>
       <div class="hero-stats">
@@ -897,6 +910,12 @@ footer{border-top:1px solid var(--line); background:#fff}
         <a class="tg-btn" href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램 @eventhanpun</a>
         <a class="kakao-btn" href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a>
       </div>
+      <div class="aside-card">
+        <h2>📅 마감 캘린더로 받기</h2>
+        <p>마감일이 있는 이벤트를 캘린더 일정으로 받아 두면 놓치지 않습니다.</p>
+        <a class="cal-btn" href="calendar.ics">캘린더(.ics) 내려받기</a>
+        <a class="rss-btn" href="rss.xml">RSS 피드 보기</a>
+      </div>
       <div class="adslot aside-ad-tall" role="complementary" aria-label="사이드 제휴 배너 영역">
         <span class="ad-badge">AD</span>
         <p class="ad-title">제휴 배너 영역</p>
@@ -944,7 +963,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         <div><dt>Q. 마감된 이벤트가 보여요.</dt><dd>주최 측이 마감을 연장하거나 조기 종료하는 경우가 있습니다. 주최 측 공지가 우선이며, 알려 주시면 목록에서 정리하겠습니다.</dd></div>
         <div><dt>Q. 광고는 왜 보이나요?</dt><dd>도메인과 운영 비용을 충당하기 위해 일부 영역에 광고를 게재합니다. 'AD' 표시로 이벤트 목록과 구분하며, 쿠키 사용과 거부 방법은 개인정보처리방침에 안내하고 있습니다.</dd></div>
       </dl>
-      <p class="info-more">자세한 사용법은 <a href="guide.html">이용안내</a>, 사이트 소개는 <a href="about.html">소개</a>, 쿠키·광고 안내는 <a href="privacy.html">개인정보처리방침</a>에서 확인하실 수 있습니다.</p>
+      <p class="info-more">자세한 사용법은 <a href="guide.html">이용안내</a>, 사이트 소개는 <a href="about.html">소개</a>, 쿠키·광고 안내는 <a href="privacy.html">개인정보처리방침</a>에서 확인하실 수 있습니다. 마감일은 <a href="calendar.ics">캘린더(.ics)</a>로 받아 둘 수 있고, 새 이벤트는 <a href="rss.xml">RSS</a>로도 볼 수 있습니다.</p>
     </div>
   </section>
 </main>
@@ -957,14 +976,85 @@ footer{border-top:1px solid var(--line); background:#fff}
         <a href="about.html">사이트 소개</a>
         <a href="guide.html">이용안내</a>
         <a href="privacy.html">개인정보처리방침</a>
+        <a href="calendar.ics">마감 캘린더</a>
+        <a href="rss.xml">RSS</a>
       </div>
       <strong>한푼줍줍</strong> · 텔레그램 <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">@eventhanpun</a> · <a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a><br>
       정확한 참여 조건은 주최 측 원문을 확인해 주세요.<br>
-      광고·제휴 문의: <a href="mailto:quicko888@gmail.com">quicko888@gmail.com</a> · 최종 업데이트 2026-12-04 20:02
+      광고·제휴 문의: <a href="mailto:quicko888@gmail.com">quicko888@gmail.com</a> · 최종 업데이트 2026-12-04 20:11
+      <div class="foot-extra">한푼줍줍 소개 글: <a href="https://dreamboat.kr/discover/hanpun-prize-event-public-survey-quiz-collection" target="_blank" rel="noopener">드림보트(Dreamboat) 앱·서비스 소개</a></div>
+      <div class="visit-box" id="visit-box" aria-label="방문자 수">
+        <span>오늘 방문 <b id="visit-today">–</b></span>
+        <span class="visit-sep" aria-hidden="true"></span>
+        <span>전체 방문 <b id="visit-total">–</b></span>
+      </div>
     </div>
     <div class="foot-links"><a href="#top">맨 위로</a><a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램</a><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">오픈채팅방</a><span>© 2026</span></div>
   </div>
 </footer>
+
+<script>
+/* 방문자 수: 무료 카운터(Abacus)로 오늘·전체 방문을 집계한다. 실패하면 배지 그림으로 대신 보여 준다. */
+(function () {
+  var todayEl = document.getElementById('visit-today');
+  var totalEl = document.getElementById('visit-total');
+  var wrap = document.getElementById('visit-box');
+  if (!todayEl || !totalEl || !wrap || !window.fetch || !window.Promise) return;
+  var API = 'https://abacus.jasoncameron.dev';
+  var NS = 'hanpun.xyz';
+  var SESSION_KEY = 'hanpun-visit-counted';
+
+  function dayKey() {
+    try {
+      return new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit'})
+        .format(new Date()).replace(/-/g, '');
+    } catch (e) {
+      var d = new Date(Date.now() + 9 * 3600 * 1000);
+      return d.getUTCFullYear() + ('0' + (d.getUTCMonth() + 1)).slice(-2) + ('0' + d.getUTCDate()).slice(-2);
+    }
+  }
+
+  function call(mode, key) {
+    return fetch(API + '/' + mode + '/' + NS + '/' + key, {cache: 'no-store'})
+      .then(function (res) {
+        if (!res.ok) throw new Error('counter ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        if (!data || typeof data.value !== 'number') throw new Error('counter value');
+        return data.value;
+      });
+  }
+
+  function num(value) {
+    try { return Number(value).toLocaleString('ko-KR'); } catch (e) { return String(value); }
+  }
+
+  function fallback() {
+    wrap.innerHTML = '';
+    var img = document.createElement('img');
+    img.src = API + '/get/' + NS + '/visits/shield?style=flat&text=' + encodeURIComponent('방문') + '&bgcolor=4f46e5';
+    img.alt = '전체 방문자 수';
+    img.loading = 'lazy';
+    img.onerror = function () { wrap.className = 'visit-box is-failed'; };
+    wrap.appendChild(img);
+  }
+
+  var day = dayKey();
+  var counted = false;
+  try { counted = window.sessionStorage.getItem(SESSION_KEY) === day; } catch (e) {}
+  var mode = counted ? 'get' : 'hit';
+
+  Promise.all([
+    call(mode, 'visits').catch(function () { return call('hit', 'visits'); }),
+    call(mode, 'daily-' + day).catch(function () { return call('hit', 'daily-' + day); })
+  ]).then(function (values) {
+    todayEl.textContent = num(values[1]);
+    totalEl.textContent = num(values[0]);
+    try { window.sessionStorage.setItem(SESSION_KEY, day); } catch (e) {}
+  }).catch(fallback);
+})();
+</script>
 
 <script type="application/json" id="event-data">[
  {

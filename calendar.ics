@@ -1,0 +1,749 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hanpun.xyz//한푼줍줍 마감 캘린더//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:한푼줍줍 마감 캘린더
+X-WR-CALDESC:한푼줍줍(hanpun.xyz)에 올라온 경품·설문 이벤트
+ 의 마감일입니다. 참여 링크는 일정 안내문에 있습니다.
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:hanpun-f92a487756@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:마감 · 2026 여성폭력추방주간 추가 퀴즈 EVENT / 12.6 
+ 마감 / 음료쿠폰(200명)
+DESCRIPTION:경품: 마감 음료쿠폰 (200명)\n참여: 퀴즈 정답\n
+ 주최: 공식 이벤트\n참여 링크: https://www.stopweek.co.kr/reserv
+ e011\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.stopweek.co.kr/reserve011
+CATEGORIES:퀴즈
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321943@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:마감 · [더블에이] 페이퍼트리송 감상평 남기고 한
+ 정판 수건 받자
+DESCRIPTION:경품: 더블에이 한정판 타월북 수건 2P 세트 외 1
+ 종 (60명)\n참여: 인스타그램 댓글\n주최: 더블에이\n참여 
+ 링크: https://www.instagram.com/p/DgPT2JqGUAC\n출처: 한푼줍줍 http
+ s://hanpun.xyz/
+URL:https://www.instagram.com/p/DgPT2JqGUAC
+CATEGORIES:SNS
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321947@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:마감 · [사회적가치연구원] 뉴쓰비레터 구독하고 
+ 네이버페이 챙기자
+DESCRIPTION:경품: 네이버페이 3천원권 (100명)\n참여: 인스타
+ 그램 구독\n주최: 사회적가치연구원\n참여 링크: https://ww
+ w.instagram.com/p/DgGr3N9Eu75\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.instagram.com/p/DgGr3N9Eu75
+CATEGORIES:SNS
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321939@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:마감 · [재정경제부] 직장인 지원정책 아이디어 내
+ 고 커피 받자
+DESCRIPTION:경품: 커피 쿠폰 (30명)\n참여: 인스타그램 작품 
+ 응모\n주최: 재정경제부\n참여 링크: https://www.instagram.com/
+ p/Dge3OCWP2ZA\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.instagram.com/p/Dge3OCWP2ZA
+CATEGORIES:공모전
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321930@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:마감 · [한국콘텐츠진흥원] 콘텐츠 공개 순서 맞히
+ 고 경품에 도전하자
+DESCRIPTION:경품: 네이버페이 5천원 (20명)\n참여: 링크에서 
+ 참여\n주최: 한국콘텐츠진흥원\n참여 링크: https://kocca.kr/
+ n_content/2026/kocca_vol42/sub_4_2.html\n출처: 한푼줍줍 https://hanp
+ un.xyz/
+URL:https://kocca.kr/n_content/2026/kocca_vol42/sub_4_2.html
+CATEGORIES:기타
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-5f7685dc12@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:마감 · 강화질시루 카카오톡 채널 추가
+DESCRIPTION:경품: 커피 기프티콘 (500명)\n참여: 링크에서 참
+ 여\n주최: 공식 이벤트\n참여 링크: https://pf.kakao.com/_hIjwX/
+ 115472642\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://pf.kakao.com/_hIjwX/115472642
+CATEGORIES:기타
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321948@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:마감 · [농협상호금융] 유튜브 영상 감상평 남기고
+  아메리카노 받자
+DESCRIPTION:경품: 투썸플레이스 아메리카노 (30명)\n참여: 유
+ 튜브 댓글·작품 응모\n주최: 농협상호금융\n참여 링크: h
+ ttps://www.youtube.com/watch?v=fj3wRfugvEM\n출처: 한푼줍줍 https://h
+ anpun.xyz/
+URL:https://www.youtube.com/watch?v=fj3wRfugvEM
+CATEGORIES:공모전
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321962@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:마감 · [대전문화재단] 대전문화재단 팔로우하고 
+ 아메리카노 받자
+DESCRIPTION:경품: 아임일리터 아메리카노 (150명)\n참여: 인
+ 스타그램 팔로우\n주최: 대전문화재단\n참여 링크: https:/
+ /www.instagram.com/p/Dgga7Zvzuec\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.instagram.com/p/Dgga7Zvzuec
+CATEGORIES:SNS
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321932@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:마감 · [안산시] 안산시 유튜브 퀴즈 풀고 아메리
+ 카노 받자
+DESCRIPTION:경품: 투썸플레이스 아메리카노 (10명)\n참여: 유
+ 튜브 퀴즈 정답\n주최: 안산시\n참여 링크: https://www.youtub
+ e.com/watch?v=QhbxDW5g5m0\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.youtube.com/watch?v=QhbxDW5g5m0
+CATEGORIES:퀴즈
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321946@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:마감 · [이노엔] 또또가 쏜다 퀴즈 맞히고 컨디션 
+ 챙기자
+DESCRIPTION:경품: 세븐일레븐 5천원권 (10명)\n참여: 유튜브 
+ 퀴즈 정답\n주최: 이노엔\n참여 링크: https://www.youtube.com/w
+ atch?v=-cbiWrMIdvw\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.youtube.com/watch?v=-cbiWrMIdvw
+CATEGORIES:퀴즈
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-sotong:129987263416438896ed80da91b8f647@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:마감 · 2026년 상반기 문화체육관광부 적극행정 우
+ 수사례
+DESCRIPTION:경품: 모바일 상품권 10\,000원\n참여: 링크에서 
+ 참여\n주최: 소통24\n참여 링크: https://modu.go.kr/fron/jdgmn/jdg
+ mnView.do?menu_id=393&qustnr_id=129987263416438896ed80da91b8f647\n출처: 
+ 한푼줍줍 https://hanpun.xyz/
+URL:https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=129987
+ 263416438896ed80da91b8f647
+CATEGORIES:기타
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventskr:332@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:마감 · [EVENT] <로보토피아: 입국심사관> 인스타 릴
+ 스 팔로우+댓글 이벤트 🤖✈️
+DESCRIPTION:경품: 컴포즈커피 아이스 아메리카노 (릴스 편
+ 당 10명\, 총 30명)\n참여: 온라인 폼 팔로우·댓글·투표\n
+ 주최: EVENT\n참여 링크: https://forms.gle/yG8m7iV276Jk8Ri37)\n출처
+ : 한푼줍줍 https://hanpun.xyz/
+URL:https://forms.gle/yG8m7iV276Jk8Ri37)
+CATEGORIES:투표
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321933@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:마감 · [부천시] 부천 빙파니아 개장 퀴즈 풀고 케
+ 이크 받자
+DESCRIPTION:경품: 파리바게뜨 티라미수 조각케이크+아이스 
+ 아메리카노 (30명)\n참여: 인스타그램 퀴즈 정답\n주최: 
+ 부천시\n참여 링크: https://www.instagram.com/p/DgcBYYbj0Yb\n출처:
+  한푼줍줍 https://hanpun.xyz/
+URL:https://www.instagram.com/p/DgcBYYbj0Yb
+CATEGORIES:퀴즈
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321970@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:마감 · [이금기] 올해 가장 맛있던 메뉴 댓글로 굴
+ 소스 받자
+DESCRIPTION:경품: 5천원 (15명)\n참여: 인스타그램 댓글\n주최
+ : 이금기\n참여 링크: https://www.instagram.com/p/Dgeb4WeIQip\n출
+ 처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.instagram.com/p/Dgeb4WeIQip
+CATEGORIES:댓글
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventskr:333@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:마감 · [행복얼라이언스]EVENT)행복상자 포장 자원
+ 봉사 모집\, 투썸플레이스 5천원 쿠폰 증정!(~12/9)
+DESCRIPTION:경품: 투썸플레이스 5천원 권\n참여: 온라인 폼
+ 에서 참여\n주최: 행복얼라이언스\n참여 링크: https://form.
+ naver.com/response/7leTcs40QPW\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://form.naver.com/response/7leTcs40QPW
+CATEGORIES:기타
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-2400f805e6@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:마감 · 2026 광명시 10대 뉴스 선정 설문조사
+DESCRIPTION:경품: 커피 기프티콘 (500명)\n참여: 설문 응답\n
+ 주최: 2026 광명시\n참여 링크: https://naver.me/GlRB02U3\n출처: 
+ 한푼줍줍 https://hanpun.xyz/
+URL:https://naver.me/GlRB02U3
+CATEGORIES:설문
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-sotong:087e6ff9d8404d9c937d77eadde4fd37@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:마감 · 2026년 하반기 고양시 적극행정 우수사례 경
+ 진대회 사전 온라인 국민심사
+DESCRIPTION:경품: 링크에서 확인\n참여: 투표\n주최: 소통24\n
+ 참여 링크: https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qust
+ nr_id=087e6ff9d8404d9c937d77eadde4fd37\n출처: 한푼줍줍 https://hanpu
+ n.xyz/
+URL:https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=087e6f
+ f9d8404d9c937d77eadde4fd37
+CATEGORIES:투표
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321966@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:마감 · [HSAD] HSAD 유튜브 구독하고 댓글로 네이버페
+ 이 받자
+DESCRIPTION:경품: 네이버페이 1만원권 (15명)\n참여: 유튜브 
+ 구독·댓글\n주최: HSAD\n참여 링크: https://www.youtube.com/watch
+ ?v=rLfB9GEWLJw\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.youtube.com/watch?v=rLfB9GEWLJw
+CATEGORIES:댓글
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321951@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:마감 · [부산광역시 부산진구] 부산진구 설문 참여
+ 하고 다이슨 받자
+DESCRIPTION:경품: 다이슨 에어랩 외 1종 (101명)\n참여: 유튜
+ 브 설문 응답\n주최: 부산광역시 부산진구\n참여 링크: ht
+ tps://www.youtube.com/watch?v=IpNfICP7HoY\n출처: 한푼줍줍 https://ha
+ npun.xyz/
+URL:https://www.youtube.com/watch?v=IpNfICP7HoY
+CATEGORIES:설문
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321969@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:마감 · [서울특별시 서초구] 서초 10대 뉴스 투표하
+ 고 커피 기프티콘 받자
+DESCRIPTION:경품: 커피 기프티콘 (300명)\n참여: 투표\n주최: 
+ 서울특별시 서초구\n참여 링크: https://www.seocho.go.kr/site/se
+ ocho/ex/poll/PollUserFForm.do?plIdx=PL00000248&searchType=V\n출처: 한
+ 푼줍줍 https://hanpun.xyz/
+URL:https://www.seocho.go.kr/site/seocho/ex/poll/PollUserFForm.do?plIdx=PL0
+ 0000248&searchType=V
+CATEGORIES:투표
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321974@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:마감 · [한국산업인력공단 과정평..] 과자력 영상 
+ 시청 소감 남기고 도미노피자 받자
+DESCRIPTION:경품: 도미노피자 오리지널 포테이토M+콜라125L (
+ 15명)\n참여: 유튜브 댓글\n주최: 한국산업인력공단 과정
+ 평..\n참여 링크: https://www.youtube.com/watch?v=SdqnuXnoiQw\n출처:
+  한푼줍줍 https://hanpun.xyz/
+URL:https://www.youtube.com/watch?v=SdqnuXnoiQw
+CATEGORIES:댓글
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321937@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:마감 · [한국철도기술연구원] 연말 맞이 유튜브 구
+ 독하고 치킨 받자
+DESCRIPTION:경품: 치킨 상품권 (50명)\n참여: 유튜브 구독\n주
+ 최: 한국철도기술연구원\n참여 링크: https://www.youtube.com/p
+ ost/UgkxHlgY_h8w-CbHnp9YsrgW403B4JY4tuiq\n출처: 한푼줍줍 https://han
+ pun.xyz/
+URL:https://www.youtube.com/post/UgkxHlgY_h8w-CbHnp9YsrgW403B4JY4tuiq
+CATEGORIES:SNS
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-059d97346d@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:마감 · 문화공간 방문이벤트 선착 4천명
+DESCRIPTION:경품: 모바일 문화상품권 5\,000원 (선착순 4\,000
+ 명)\n참여: 온라인 폼에서 참여\n주최: 공식 이벤트\n참여
+  링크: https://forms.gle/cb7zNJn1f3ijy4Yh8\n출처: 한푼줍줍 https:/
+ /hanpun.xyz/
+URL:https://forms.gle/cb7zNJn1f3ijy4Yh8
+CATEGORIES:기타
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-sotong:f0ac9761e1b8441f8af85bec9a6eac04@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:마감 · (사천해양경찰서)좀 더 안전한 내일을 위한
+  국민 설문조사
+DESCRIPTION:경품: 링크에서 확인\n참여: 설문 응답\n주최: 소
+ 통24\n참여 링크: https://modu.go.kr/front/qustnrNew/qustnrNewFrontVie
+ w.do?menu_id=421&qustnr_id=f0ac9761e1b8441f8af85bec9a6eac04\n출처: 한
+ 푼줍줍 https://hanpun.xyz/
+URL:https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qu
+ stnr_id=f0ac9761e1b8441f8af85bec9a6eac04
+CATEGORIES:설문
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321940@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:마감 · [세이브더칠드런] 아이들에게 바라는 새해 
+ 댓글로 커피 받자
+DESCRIPTION:경품: 커피 기프티콘 (30명)\n참여: 인스타그램 
+ 댓글\n주최: 세이브더칠드런\n참여 링크: https://www.instagra
+ m.com/reels/DgcFjNAjffZ/\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.instagram.com/reels/DgcFjNAjffZ/
+CATEGORIES:댓글
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321949@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:마감 · [울산광역시 북구] 북구 주민 건강요구도 
+ 설문하고 커피 받자
+DESCRIPTION:경품: 커피 기프티콘 (30명)\n참여: 인스타그램 
+ 설문 응답\n주최: 울산광역시 북구\n참여 링크: https://www.
+ instagram.com/p/DgbbG2iS-KE\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.instagram.com/p/DgbbG2iS-KE
+CATEGORIES:설문
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-5670bdb93b@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:마감 · [중구청] 유튜브 구독자 2차 퀴즈 EVENT / 12.11
+  마감 / 네이버페이·커피·쿠팡캐시 2만원(75명)
+DESCRIPTION:경품: 마감 네이버페이 (75명)\n참여: 유튜브 구
+ 독·퀴즈 정답\n주최: 중구청\n참여 링크: https://www.youtube.
+ com/redirect?event=video_description&redir_token=QUlxb01IYnNaY3ZfMi1fSUtiW
+ U5nSnQtZTlNeXxBQnJ0NjltWjNjWTBydjZwWXprNml2TXJVM2NXOGpfczY2dUxZczd5Nk5NcW5
+ mTVJsUnA0T19qVW8xR0x0UEhjMC13Q3lDTWdmejFWS0ZYWGYzU0NQMXNCRE5ObmM3WHozVzNQ&
+ q=https%3A//forms.gle/MLDqkY2REhjaecxF8&v=B6URSAI0neE\n출처: 한푼줍
+ 줍 https://hanpun.xyz/
+URL:https://www.youtube.com/redirect?event=video_description&redir_token=QU
+ lxb01IYnNaY3ZfMi1fSUtiWU5nSnQtZTlNeXxBQnJ0NjltWjNjWTBydjZwWXprNml2TXJVM2NX
+ OGpfczY2dUxZczd5Nk5NcW5mTVJsUnA0T19qVW8xR0x0UEhjMC13Q3lDTWdmejFWS0ZYWGYzU0
+ NQMXNCRE5ObmM3WHozVzNQ&q=https%3A//forms.gle/MLDqkY2REhjaecxF8&v=B6URSAI0n
+ eE
+CATEGORIES:퀴즈
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321942@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:마감 · [한국장학재단] 유튜브 구독 인증하고 올리
+ 브영 상품권 받자
+DESCRIPTION:경품: 올리브영 1만원권 (50명)\n참여: 유튜브 구
+ 독\n주최: 한국장학재단\n참여 링크: https://www.youtube.com/po
+ st/UgkxyWQQouJoRzd9wtsTvJFivfF0YDwWWsnW\n출처: 한푼줍줍 https://hanp
+ un.xyz/
+URL:https://www.youtube.com/post/UgkxyWQQouJoRzd9wtsTvJFivfF0YDwWWsnW
+CATEGORIES:SNS
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321973@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:마감 · [한국해외인프라도시개발..] KIND SNS 만족도 
+ 조사하고 네이버페이 받자
+DESCRIPTION:경품: 네이버페이 5천원 (100명)\n참여: 인스타그
+ 램 설문 응답\n주최: 한국해외인프라도시개발..\n참여 링
+ 크: https://www.instagram.com/p/DghQtgiD5tG\n출처: 한푼줍줍 https:/
+ /hanpun.xyz/
+URL:https://www.instagram.com/p/DghQtgiD5tG
+CATEGORIES:설문
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-sotong:1c0e3639e1184f258bdaf9f55d1a400c@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:마감 · 국민과 함께 만드는 광릉숲 세밀화 달력\, 
+ 제목을 선정해 주세요
+DESCRIPTION:경품: 링크에서 확인\n참여: 링크에서 참여\n주
+ 최: 소통24\n참여 링크: https://modu.go.kr/front/qustnrNew/qustnrNew
+ FrontView.do?menu_id=421&qustnr_id=1c0e3639e1184f258bdaf9f55d1a400c\n출
+ 처: 한푼줍줍 https://hanpun.xyz/
+URL:https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qu
+ stnr_id=1c0e3639e1184f258bdaf9f55d1a400c
+CATEGORIES:기타
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-a62bed1781@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:마감 · 2026 국무총리실 SNS 만족도 조사
+DESCRIPTION:경품: 네이버 페이 1만원 (550명)\n참여: 설문 응
+ 답\n주최: 공식 이벤트\n참여 링크: https://naver.me/5suprQm9\n
+ 출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://naver.me/5suprQm9
+CATEGORIES:설문
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321963@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:마감 · [국무조정실 국무총리비서..] 만족도 조사
+ 하고 네이버페이 받자
+DESCRIPTION:경품: 네이버페이 포인트 1만원권 (550명)\n참여: 
+ 인스타그램 설문 응답\n주최: 국무조정실 국무총리비서.
+ .\n참여 링크: https://www.instagram.com/p/DggeWx3Enoy\n출처: 한푼
+ 줍줍 https://hanpun.xyz/
+URL:https://www.instagram.com/p/DggeWx3Enoy
+CATEGORIES:설문
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321965@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:마감 · [법제처] 법제처 십자말풀이 풀고 GS25 상품
+ 권 받자
+DESCRIPTION:경품: GS25 모바일상품권 5천원권 (20명)\n참여: 인
+ 스타그램 퀴즈 정답\n주최: 법제처\n참여 링크: https://www.
+ instagram.com/p/DggoUvbI6Xc\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.instagram.com/p/DggoUvbI6Xc
+CATEGORIES:퀴즈
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321950@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:마감 · [청년정책] 나에게 주는 상과 수상 이유 적
+ 고 커피 받자
+DESCRIPTION:경품: 커피 모바일쿠폰 2만원권 (10명)\n참여: 인
+ 스타그램에서 참여\n주최: 청년정책\n참여 링크: https://ww
+ w.instagram.com/p/Dgevlq8ExNo\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.instagram.com/p/Dgevlq8ExNo
+CATEGORIES:SNS
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321967@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:마감 · [평창군] 겨울 평창 별명 짓고 네이버페이 5
+ 천원 받자
+DESCRIPTION:경품: 네이버페이 포인트 5천원 (200명)\n참여: 네
+ 이버 블로그에서 참여\n주최: 평창군\n참여 링크: https://b
+ log.naver.com/pc_happy700/224504032389\n출처: 한푼줍줍 https://hanpu
+ n.xyz/
+URL:https://blog.naver.com/pc_happy700/224504032389
+CATEGORIES:SNS
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321938@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:마감 · [한국화학연구원] 희망 콘텐츠 설문하고 올
+ 리브영 상품권 받자
+DESCRIPTION:경품: 올리브영 1만원권 (30명)\n참여: 인스타그
+ 램 설문 응답\n주최: 한국화학연구원\n참여 링크: https://w
+ ww.instagram.com/p/DgegldXhTFE\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.instagram.com/p/DgegldXhTFE
+CATEGORIES:설문
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321944@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:마감 · [해양환경공단] SNS 만족도 조사하고 GS25 상
+ 품권 받자
+DESCRIPTION:경품: GS25 기프티콘 5천원권 (80명)\n참여: 인스타
+ 그램 설문 응답\n주최: 해양환경공단\n참여 링크: https://w
+ ww.instagram.com/p/Dgeb9YRktie\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.instagram.com/p/Dgeb9YRktie
+CATEGORIES:설문
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321968@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:마감 · [국가인권위원회] 인권위 SNS 만족도 조사하
+ 고 황금올리브 받자
+DESCRIPTION:경품: 황금올리브치킨+콜라125L (포함 총) (20명)\n
+ 참여: 설문 응답\n주최: 국가인권위원회\n참여 링크: https
+ ://www.facebook.com/nhrckr/posts/pfbid02p8KPMwMkhfvxcTsYnaMfP628G1ZR8fNTmu
+ Esx98TAQab5x4jgGRRKsi1JphKqDvkl\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.facebook.com/nhrckr/posts/pfbid02p8KPMwMkhfvxcTsYnaMfP628G1
+ ZR8fNTmuEsx98TAQab5x4jgGRRKsi1JphKqDvkl
+CATEGORIES:설문
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321934@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:마감 · [삼척시] 2027년 새해 소망 댓글로 네이버페
+ 이 1만원 받자
+DESCRIPTION:경품: 네이버페이 포인트 1만원권 (30명)\n참여: 
+ 인스타그램 댓글\n주최: 삼척시\n참여 링크: https://www.inst
+ agram.com/p/Dgbd541IkkE\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.instagram.com/p/Dgbd541IkkE
+CATEGORIES:댓글
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321941@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:마감 · [한성기업] 홈파티 메뉴 선택하고 소시지 
+ 어묵 챙기자
+DESCRIPTION:경품: 콤비부어스트 파티 330g 2개+맛있는 전골어
+ 묵 270g (30명)\n참여: 인스타그램에서 참여\n주최: 한성기
+ 업\n참여 링크: https://www.instagram.com/reels/DgduHfjpNg5/\n출처: 
+ 한푼줍줍 https://hanpun.xyz/
+URL:https://www.instagram.com/reels/DgduHfjpNg5/
+CATEGORIES:SNS
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-sotong:e248ba113c44458e80d815cbc373a6b5@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:마감 · 산림청 국립수목원에서 운영 중인 국가생
+ 물종지식정보시스템 이용 및 개선 수요 조사
+DESCRIPTION:경품: 링크에서 확인\n참여: 링크에서 참여\n주
+ 최: 소통24\n참여 링크: https://modu.go.kr/front/qustnrNew/qustnrNew
+ FrontView.do?menu_id=421&qustnr_id=e248ba113c44458e80d815cbc373a6b5\n출
+ 처: 한푼줍줍 https://hanpun.xyz/
+URL:https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qu
+ stnr_id=e248ba113c44458e80d815cbc373a6b5
+CATEGORIES:기타
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-7af1015880@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:마감 · 1Q ETF 퀴즈(이디야 딸기주스 100명추첨)
+DESCRIPTION:경품: 딸기주스 100명\n참여: 퀴즈 정답\n주최: 공
+ 식 이벤트\n참여 링크: https://www.hanaam.com/1qetf/cs/event/detail
+ ?seq=13\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.hanaam.com/1qetf/cs/event/detail?seq=13
+CATEGORIES:퀴즈
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321931@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:마감 · [강릉시] 강릉시 유튜브 구독하고 배라 파
+ 인트 받자
+DESCRIPTION:경품: 배스킨라빈스 파인트 (10명)\n참여: 인스타
+ 그램 구독\n주최: 강릉시\n참여 링크: https://www.instagram.com
+ /p/Dgen0f7oB4p\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.instagram.com/p/Dgen0f7oB4p
+CATEGORIES:SNS
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321935@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:마감 · [서천군] 눈 속 캐릭터 맞히고 배민상품권 
+ 받자
+DESCRIPTION:경품: 배달의민족 상품권 5천원권 (40명)\n참여: 
+ 인스타그램에서 참여\n주최: 서천군\n참여 링크: https://ww
+ w.instagram.com/p/DgefPa4vzEh\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.instagram.com/p/DgefPa4vzEh
+CATEGORIES:SNS
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321945@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:마감 · [한촌설렁탕] 한촌에서 식사하고 350만원 안
+ 마의자 노리자
+DESCRIPTION:경품: 바디프랜드 안마의자 외 6종 (116명)\n참여:
+  인스타그램에서 참여\n주최: 한촌설렁탕\n참여 링크: htt
+ ps://www.instagram.com/p/DgY9bpukpCQ\n출처: 한푼줍줍 https://hanpun.
+ xyz/
+URL:https://www.instagram.com/p/DgY9bpukpCQ
+CATEGORIES:SNS
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-842059ccd0@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:마감 · 아트모아 만족도 조사
+DESCRIPTION:경품: 배달의 민족 상품권 5\,000원 (1\,000명)\n참
+ 여: 설문 응답\n주최: 아트모아\n참여 링크: https://www.artmo
+ re.kr/main/main.do\n출처: 한푼줍줍 https://hanpun.xyz/
+URL:https://www.artmore.kr/main/main.do
+CATEGORIES:설문
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpun-eventhouse:321936@hanpun.xyz
+DTSTAMP:20261204T111137Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:마감 · [슈마커] 올해 가장 갖고 싶은 신발 남기고 
+ 신발 받자
+DESCRIPTION:경품: 소원 신발 외 1종 (35명)\n참여: 링크에서 
+ 참여\n주최: 슈마커\n참여 링크: https://www.shoemarker.co.kr/ASP
+ /Event/AddPage/EventView_WishShoe.asp\n출처: 한푼줍줍 https://hanpun
+ .xyz/
+URL:https://www.shoemarker.co.kr/ASP/Event/AddPage/EventView_WishShoe.asp
+CATEGORIES:기타
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
