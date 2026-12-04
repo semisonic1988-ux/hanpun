@@ -4,7 +4,7 @@
  "description": "한푼줍줍(hanpun.xyz)에 올라온 진행 중 경품·설문·퀴즈·댓글 이벤트 전체 목록입니다. 마감이 가까운 순서입니다.",
  "fields": "id, title, host, prize, category, deadline(YYYY-MM-DD 또는 null), daysLeft(null=상시), method, url, tip(있을 때만), tipType(정답|팁)",
  "note": "이벤트를 소개할 뿐 응모를 대신하지 않습니다. 참여 조건·경품·마감은 주최 측 공지가 우선합니다. 1인 1회 등 주최 측 규정을 따릅니다.",
- "generatedAt": "2026-12-04T22:03:03+09:00",
+ "generatedAt": "2026-12-04T22:05:34+09:00",
  "date": "2026-12-04",
  "count": 455,
  "tipCount": 28,
