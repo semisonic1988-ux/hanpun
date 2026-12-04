@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:14:35 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:17:22 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>스웨치 신규가입</title>
+      <link>https://link.sweatch.ai/s/La1KH9</link>
+      <guid isPermaLink="false">hanpun:9c05d92e4b</guid>
+      <pubDate>Fri, 04 Dec 2026 23:17:10 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 1만 포인트 (네이버 페이 1,000원)
+참여: 링크에서 참여
+주최: 스웨치
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[충북청년희망센터] 만족도조사-올영1만100명</title>
       <link>https://docs.google.com/forms/d/e/1FAIpQLSdbvjAaDsI1xY5BDUKgWAiG3C75II-Bz62gBfwyKJrU25895g/viewform?utm_content=link_in_bio&amp;fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaeGzwncmdRjOpJs9wL5JaY6e4TT0gkycmW7gSYIer4ziCWxCbt0kQx8yUEY_A_aem_EChmXy2pFrHRLi4HaVILOA</link>
@@ -633,19 +645,6 @@
 경품: 세븐일레븐 5천원권 (10명)
 참여: 유튜브 퀴즈 정답
 주최: 이노엔
-마감: 2026-12-08
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[대전문화재단] 대전문화재단 팔로우하고 아메리카노 받자</title>
-      <link>https://www.instagram.com/p/Dgga7Zvzuec</link>
-      <guid isPermaLink="false">hanpun:eventhouse:321962</guid>
-      <pubDate>Fri, 04 Dec 2026 10:01:50 +0900</pubDate>
-      <category>SNS</category>
-      <description>대전문화재단 팔로우하고 아메리카노
-경품: 아임일리터 아메리카노 (150명)
-참여: 인스타그램 팔로우
-주최: 대전문화재단
 마감: 2026-12-08
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
