@@ -6,13 +6,26 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:12:33 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:18:46 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>KREAM 네이버페이 결제시 적립 시작일입니다</title>
+      <link>https://kream.co.kr/content/16873</link>
+      <guid isPermaLink="false">hanpun:97829482fc</guid>
+      <pubDate>Sat, 05 Dec 2026 00:17:55 +0900</pubDate>
+      <category>기타</category>
+      <description>결제시 적립 시작일입니다
+경품: KREAM 네이버페이
+참여: 링크에서 참여
+주최: KREAM 네이버페이
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[서점ON 만족도] 설문조사-다이소5천100명</title>
       <link>https://docs.google.com/forms/u/0/d/e/1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg/formResponse</link>
@@ -633,19 +646,6 @@
 참여: 인스타그램에서 참여
 주최: 한촌설렁탕
 마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[해양환경공단] SNS 만족도 조사하고 GS25 상품권 받자</title>
-      <link>https://www.instagram.com/p/Dgeb9YRktie</link>
-      <guid isPermaLink="false">hanpun:eventhouse:321944</guid>
-      <pubDate>Fri, 04 Dec 2026 10:01:54 +0900</pubDate>
-      <category>설문</category>
-      <description>SNS 만족도 조사하고 GS25 상품권
-경품: GS25 기프티콘 5천원권 (80명)
-참여: 인스타그램 설문 응답
-주최: 해양환경공단
-마감: 2026-12-13
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
