@@ -36,6 +36,11 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://hanpun.xyz/events.json</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://hanpun.xyz/llms.txt</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.2</priority>

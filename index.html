@@ -162,6 +162,21 @@ img{max-width:100%}
 .heat{display:none; align-self:flex-end; margin:0 0 8px; padding:2px 9px; border-radius:999px; background:#fff3e9; color:#c2410c; font-size:11px; font-weight:800; letter-spacing:-0.01em}
 .heat.is-on{display:inline-flex; align-items:center; gap:3px}
 .heat b{font-variant-numeric:tabular-nums}
+
+/* ---------- 💡 정답·참여 팁 (접이식) ---------- */
+.tip-toggle{margin:0 0 10px; border:1px solid #e6e2fb; border-radius:10px; background:#f8f6ff; overflow:hidden}
+.tip-toggle>summary{list-style:none; display:flex; align-items:center; padding:7px 10px; font-size:12px; font-weight:800; color:#5b4bd6; cursor:pointer; user-select:none; letter-spacing:-0.01em}
+.tip-toggle>summary::-webkit-details-marker{display:none}
+.tip-toggle>summary::after{content:"▾"; margin-left:auto; font-size:10px; color:#8b83c9; transition:transform .15s}
+.tip-toggle>summary:hover{background:#f1edff}
+.tip-toggle>summary:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:-2px}
+.tip-toggle[open]>summary{border-bottom:1px solid #e6e2fb}
+.tip-toggle[open]>summary::after{transform:rotate(180deg)}
+.tip-body{padding:9px 11px 10px; font-size:12.5px; line-height:1.62; color:#3f3a5c; white-space:pre-line; word-break:break-word}
+.tip-tag{display:inline-block; margin-right:6px; padding:1px 6px; border-radius:6px; background:#ede8ff; color:#5b4bd6; font-size:10.5px; font-weight:800; vertical-align:1px}
+.tip-tag.info{background:#e3f4f1; color:#0f766e}
+.card.is-done .tip-toggle{background:#fbfbfd; border-color:#e9e9f1}
+.card.is-done .tip-body{color:#8e93a3}
 .view-toggle{flex:0 0 auto; display:inline-flex; align-items:center; gap:6px; padding:8px 12px; border:1px solid var(--line-strong); border-radius:999px; background:var(--surface); color:var(--ink-2); font:inherit; font-size:12.5px; font-weight:700; cursor:pointer; white-space:nowrap; transition:all .15s}
 .view-toggle .vt-ico{width:15px; height:15px; border-radius:5px; border:1.5px solid #c2c7d4; display:grid; place-items:center; font-size:9px; color:transparent; line-height:1}
 .view-toggle:hover{border-color:#b9bed0; color:var(--ink)}
@@ -306,7 +321,7 @@ footer{border-top:1px solid var(--line); background:#fff}
 <main id="top">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-box">
-      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-04 20:46 기준</span>
+      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-04 22:03 기준</span>
       <h1 id="hero-title">오늘 참여할 수 있는<br>경품·설문 이벤트를 한 번에</h1>
       <p>기관·기업 이벤트를 자동으로 모아 마감이 가까운 순서로 정리합니다. 참여 링크는 원문으로 바로 연결됩니다.</p>
       <div class="hero-stats">
@@ -340,7 +355,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       <div class="result-line"><span><b id="result-count">30</b>건 표시 중 · 전체 455건 중 최신 30건</span><span class="done-summary" id="done-summary"></span><span>마감일은 주최 측 공지 기준</span></div>
 
       <div class="cards" id="cards" role="tabpanel" aria-labelledby="tab-all">
-      <article class="card" data-id="815da6c1f8" data-heat-key="ev-815da6c1f8-71ebda85" data-kind="survey" data-days="" data-published="2026-12-04T20:46:19" data-text="[충북청년희망센터] 만족도조사-올영1만100명 충북청년희망센터 올리브영 기프트카드 10,000원 (100명)  설문 ">
+      <article class="card" data-id="815da6c1f8" data-heat-key="ev-815da6c1f8-71ebda85" data-kind="survey" data-days="" data-published="2026-12-04T20:46:19" data-text="[충북청년희망센터] 만족도조사-올영1만100명 충북청년희망센터 올리브영 기프트카드 10,000원 (100명)  설문  충북청년희망센터 이용자·사업 참여자만 참여할 수 있는 만족도 조사입니다. 거주지 문항도 충북 시·군으로만 되어 있습니다.">
         <div class="card-top">
           <span class="host" title="충북청년희망센터">충북청년희망센터</span>
           <span class="dday always">상시</span>
@@ -353,6 +368,10 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>설문 응답</dd></div>
           <div><dt>난이도</dt><dd>3~5분</dd></div>
         </dl>
+        <details class="tip-toggle">
+          <summary class="tip-sum">💡 정답·참여 팁 보기</summary>
+          <div class="tip-body"><span class="tip-tag info">팁</span><span class="tip-text">충북청년희망센터 이용자·사업 참여자만 참여할 수 있는 만족도 조사입니다. 거주지 문항도 충북 시·군으로만 되어 있습니다.</span></div>
+        </details>
         <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind survey">📝 설문</span>
@@ -361,7 +380,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="eventhouse:321972" data-heat-key="ev-eventhouse-321972-f6735f66" data-kind="contest" data-days="9" data-published="2026-12-04T20:46:17" data-text="[세븐일레븐] 세븐일레븐 점포 사진 찍고 상금 100만원 도전 이벤트!! 세븐일레븐 3만원 (4명)  공모전 이벤트하우스">
+      <article class="card" data-id="eventhouse:321972" data-heat-key="ev-eventhouse-321972-f6735f66" data-kind="contest" data-days="9" data-published="2026-12-04T20:46:17" data-text="[세븐일레븐] 세븐일레븐 점포 사진 찍고 상금 100만원 도전 이벤트!! 세븐일레븐 3만원 (4명)  공모전 이벤트하우스 ">
         <div class="card-top">
           <span class="host" title="세븐일레븐">세븐일레븐</span>
           <span class="dday normal">D-9</span>
@@ -382,7 +401,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="eventhouse:321971" data-heat-key="ev-eventhouse-321971-8da8c10c" data-kind="comment" data-days="9" data-published="2026-12-04T20:46:15" data-text="[서울미래인재재단] 올해의 추억과 새해 기대 댓글로 선물 받자 이벤트!! 서울미래인재재단 gs25 5천원권 (30명)  댓글 이벤트하우스">
+      <article class="card" data-id="eventhouse:321971" data-heat-key="ev-eventhouse-321971-8da8c10c" data-kind="comment" data-days="9" data-published="2026-12-04T20:46:15" data-text="[서울미래인재재단] 올해의 추억과 새해 기대 댓글로 선물 받자 이벤트!! 서울미래인재재단 gs25 5천원권 (30명)  댓글 이벤트하우스 유튜브 구독 → 영상 시청 후 댓글 → 구글폼 순서입니다. 폼에 댓글 캡처·유튜브 아이디·연락처를 넣습니다.">
         <div class="card-top">
           <span class="host" title="서울미래인재재단">서울미래인재재단</span>
           <span class="dday normal">D-9</span>
@@ -395,6 +414,10 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
           <div><dt>난이도</dt><dd>1분</dd></div>
         </dl>
+        <details class="tip-toggle">
+          <summary class="tip-sum">💡 정답·참여 팁 보기</summary>
+          <div class="tip-body"><span class="tip-tag info">팁</span><span class="tip-text">유튜브 구독 → 영상 시청 후 댓글 → 구글폼 순서입니다. 폼에 댓글 캡처·유튜브 아이디·연락처를 넣습니다.</span></div>
+        </details>
         <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind comment">💬 댓글</span>
@@ -403,7 +426,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="eventhouse:321975" data-heat-key="ev-eventhouse-321975-30edcb8a" data-kind="comment" data-days="9" data-published="2026-12-04T20:46:13" data-text="[국민체력100] 새해 건강 목표 댓글로 올리브영 1만원 받자 이벤트!! 국민체력100 올리브영 모바일상품권 1만원 (10명)  댓글 이벤트하우스">
+      <article class="card" data-id="eventhouse:321975" data-heat-key="ev-eventhouse-321975-30edcb8a" data-kind="comment" data-days="9" data-published="2026-12-04T20:46:13" data-text="[국민체력100] 새해 건강 목표 댓글로 올리브영 1만원 받자 이벤트!! 국민체력100 올리브영 모바일상품권 1만원 (10명)  댓글 이벤트하우스 인스타그램 팔로우 + 댓글 남기기가 전부입니다. 구글폼·네이버폼은 따로 없고, 새해 건강 목표를 적으면 됩니다.">
         <div class="card-top">
           <span class="host" title="국민체력100">국민체력100</span>
           <span class="dday normal">D-9</span>
@@ -416,6 +439,10 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
           <div><dt>난이도</dt><dd>1분</dd></div>
         </dl>
+        <details class="tip-toggle">
+          <summary class="tip-sum">💡 정답·참여 팁 보기</summary>
+          <div class="tip-body"><span class="tip-tag info">팁</span><span class="tip-text">인스타그램 팔로우 + 댓글 남기기가 전부입니다. 구글폼·네이버폼은 따로 없고, 새해 건강 목표를 적으면 됩니다.</span></div>
+        </details>
         <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind comment">💬 댓글</span>
@@ -424,7 +451,8 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="db1ae28290" data-heat-key="ev-db1ae28290-b14bb253" data-kind="quiz" data-days="4" data-published="2026-12-04T20:46:11" data-text="민주화운동기념관 빛의 혁명 민주주의 역사 퀴즈 공식 이벤트 투썸플레이스 커피 (80명)  퀴즈 ">
+      <article class="card" data-id="db1ae28290" data-heat-key="ev-db1ae28290-b14bb253" data-kind="quiz" data-days="4" data-published="2026-12-04T20:46:11" data-text="민주화운동기념관 빛의 혁명 민주주의 역사 퀴즈 공식 이벤트 투썸플레이스 커피 (80명)  퀴즈  2024년 12월 3일 — &#x27;빛의 혁명&#x27; 2주년 퀴즈의 정답입니다.
+인스타 팔로우·게시물 좋아요·정답 댓글을 남긴 뒤 구글폼(이름·연락처·정답)까지 제출해야 참여가 끝납니다.">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday soon">D-4</span>
@@ -437,6 +465,11 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>온라인 폼 퀴즈 정답</dd></div>
           <div><dt>난이도</dt><dd>2~3분</dd></div>
         </dl>
+        <details class="tip-toggle">
+          <summary class="tip-sum">💡 정답·참여 팁 보기</summary>
+          <div class="tip-body"><span class="tip-tag answer">정답</span><span class="tip-text">2024년 12월 3일 — &#x27;빛의 혁명&#x27; 2주년 퀴즈의 정답입니다.
+인스타 팔로우·게시물 좋아요·정답 댓글을 남긴 뒤 구글폼(이름·연락처·정답)까지 제출해야 참여가 끝납니다.</span></div>
+        </details>
         <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind quiz">🧠 퀴즈</span>
@@ -445,7 +478,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="noely:Dghkkv8hjIP" data-heat-key="ev-noely-dghkkv8hjip-d0487e93" data-kind="comment" data-days="10" data-published="2026-12-04T20:15:59" data-text="노엘리 팔로우 &amp; 댓글 이벤트 노엘리 투웨이 하이넥 니트 집업 (2명) + 메가커피 아메리카노 (20명)  댓글 노엘리">
+      <article class="card" data-id="noely:Dghkkv8hjIP" data-heat-key="ev-noely-dghkkv8hjip-d0487e93" data-kind="comment" data-days="10" data-published="2026-12-04T20:15:59" data-text="노엘리 팔로우 &amp; 댓글 이벤트 노엘리 투웨이 하이넥 니트 집업 (2명) + 메가커피 아메리카노 (20명)  댓글 노엘리 ">
         <div class="card-top">
           <span class="host" title="노엘리">노엘리</span>
           <span class="dday normal">D-10</span>
@@ -466,7 +499,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="a62bed1781" data-heat-key="ev-a62bed1781-27ec2b39" data-kind="survey" data-days="9" data-published="2026-12-04T20:01:39" data-text="2026 국무총리실 sns 만족도 조사 이벤트 공식 이벤트 네이버 페이 1만원 (550명)  설문 ">
+      <article class="card" data-id="a62bed1781" data-heat-key="ev-a62bed1781-27ec2b39" data-kind="survey" data-days="9" data-published="2026-12-04T20:01:39" data-text="2026 국무총리실 sns 만족도 조사 이벤트 공식 이벤트 네이버 페이 1만원 (550명)  설문  ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday normal">D-9</span>
@@ -487,7 +520,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="eventhouse:321973" data-heat-key="ev-eventhouse-321973-2d7309fc" data-kind="survey" data-days="7" data-published="2026-12-04T20:01:37" data-text="[한국해외인프라도시개발..] kind sns 만족도 조사하고 네이버페이 받자 이벤트!! 한국해외인프라도시개발.. 네이버페이 5천원 (100명)  설문 이벤트하우스">
+      <article class="card" data-id="eventhouse:321973" data-heat-key="ev-eventhouse-321973-2d7309fc" data-kind="survey" data-days="7" data-published="2026-12-04T20:01:37" data-text="[한국해외인프라도시개발..] kind sns 만족도 조사하고 네이버페이 받자 이벤트!! 한국해외인프라도시개발.. 네이버페이 5천원 (100명)  설문 이벤트하우스 ">
         <div class="card-top">
           <span class="host" title="한국해외인프라도시개발..">한국해외인프라도시개발..</span>
           <span class="dday soon">D-7</span>
@@ -508,7 +541,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="059d97346d" data-heat-key="ev-059d97346d-5ef433e0" data-kind="etc" data-days="6" data-published="2026-12-04T20:01:35" data-text="문화공간 방문이벤트 선착 4천명 공식 이벤트 모바일 문화상품권 5,000원 (선착순 4,000명)  기타 ">
+      <article class="card" data-id="059d97346d" data-heat-key="ev-059d97346d-5ef433e0" data-kind="etc" data-days="6" data-published="2026-12-04T20:01:35" data-text="문화공간 방문이벤트 선착 4천명 공식 이벤트 모바일 문화상품권 5,000원 (선착순 4,000명)  기타  ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday soon">D-6</span>
@@ -529,7 +562,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="eventhouse:321974" data-heat-key="ev-eventhouse-321974-ed921f36" data-kind="comment" data-days="6" data-published="2026-12-04T20:01:33" data-text="[한국산업인력공단 과정평..] 과자력 영상 시청 소감 남기고 도미노피자 받자 이벤트!! 한국산업인력공단 과정평.. 도미노피자 오리지널 포테이토m+콜라125l (15명)  댓글 이벤트하우스">
+      <article class="card" data-id="eventhouse:321974" data-heat-key="ev-eventhouse-321974-ed921f36" data-kind="comment" data-days="6" data-published="2026-12-04T20:01:33" data-text="[한국산업인력공단 과정평..] 과자력 영상 시청 소감 남기고 도미노피자 받자 이벤트!! 한국산업인력공단 과정평.. 도미노피자 오리지널 포테이토m+콜라125l (15명)  댓글 이벤트하우스 ">
         <div class="card-top">
           <span class="host" title="한국산업인력공단 과정평..">한국산업인력공단 과정평..</span>
           <span class="dday soon">D-6</span>
@@ -550,7 +583,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="5f7685dc12" data-heat-key="ev-5f7685dc12-192bed8a" data-kind="etc" data-days="2" data-published="2026-12-04T20:01:31" data-text="강화질시루 카카오톡 채널 추가 이벤트 공식 이벤트 커피 기프티콘 (500명)  기타 ">
+      <article class="card" data-id="5f7685dc12" data-heat-key="ev-5f7685dc12-192bed8a" data-kind="etc" data-days="2" data-published="2026-12-04T20:01:31" data-text="강화질시루 카카오톡 채널 추가 이벤트 공식 이벤트 커피 기프티콘 (500명)  기타  ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday urgent">D-2</span>
@@ -571,7 +604,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="842059ccd0" data-heat-key="ev-842059ccd0-a8ab67ee" data-kind="survey" data-days="27" data-published="2026-12-04T17:30:14" data-text="아트모아 만족도 조사 이벤트 아트모아 배달의 민족 상품권 5,000원 (1,000명)  설문 ">
+      <article class="card" data-id="842059ccd0" data-heat-key="ev-842059ccd0-a8ab67ee" data-kind="survey" data-days="27" data-published="2026-12-04T17:30:14" data-text="아트모아 만족도 조사 이벤트 아트모아 배달의 민족 상품권 5,000원 (1,000명)  설문  ">
         <div class="card-top">
           <span class="host" title="아트모아">아트모아</span>
           <span class="dday normal">D-27</span>
@@ -592,7 +625,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="sotong:f0ac9761e1b8441f8af85bec9a6eac04" data-heat-key="ev-sotong-f0ac9761e1b8441f8-1ff77546" data-kind="survey" data-days="7" data-published="2026-12-04T17:30:12" data-text="(사천해양경찰서)좀 더 안전한 내일을 위한 국민 설문조사 소통24   설문 소통24">
+      <article class="card" data-id="sotong:f0ac9761e1b8441f8af85bec9a6eac04" data-heat-key="ev-sotong-f0ac9761e1b8441f8-1ff77546" data-kind="survey" data-days="7" data-published="2026-12-04T17:30:12" data-text="(사천해양경찰서)좀 더 안전한 내일을 위한 국민 설문조사 소통24   설문 소통24 ">
         <div class="card-top">
           <span class="host" title="소통24">소통24</span>
           <span class="dday soon">D-7</span>
@@ -613,7 +646,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="88d6221eaa" data-heat-key="ev-88d6221eaa-816c72a7" data-kind="etc" data-days="" data-published="2026-12-04T17:03:05" data-text="강화질 시루 카톡 친구 추가 이벤트(커피쿠폰 500명 강화질 시루 카톡 친구 커피쿠폰 (500명)  기타 ">
+      <article class="card" data-id="88d6221eaa" data-heat-key="ev-88d6221eaa-816c72a7" data-kind="etc" data-days="" data-published="2026-12-04T17:03:05" data-text="강화질 시루 카톡 친구 추가 이벤트(커피쿠폰 500명 강화질 시루 카톡 친구 커피쿠폰 (500명)  기타  ">
         <div class="card-top">
           <span class="host" title="강화질 시루 카톡 친구">강화질 시루 카톡 친구</span>
           <span class="dday always">상시</span>
@@ -634,7 +667,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="efa9aa9828" data-heat-key="ev-efa9aa9828-bfd2fcea" data-kind="etc" data-days="" data-published="2026-12-04T17:03:03" data-text="[예고/키움증권] 발행어음 특판 5.25% 3개월(첫주가입 시 추첨50명 잔망루피굿즈) 예고/키움증권 추첨 50명  기타 ">
+      <article class="card" data-id="efa9aa9828" data-heat-key="ev-efa9aa9828-bfd2fcea" data-kind="etc" data-days="" data-published="2026-12-04T17:03:03" data-text="[예고/키움증권] 발행어음 특판 5.25% 3개월(첫주가입 시 추첨50명 잔망루피굿즈) 예고/키움증권 추첨 50명  기타  ">
         <div class="card-top">
           <span class="host" title="예고/키움증권">예고/키움증권</span>
           <span class="dday always">상시</span>
@@ -655,7 +688,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="81a640c6e0" data-heat-key="ev-81a640c6e0-90e6103e" data-kind="etc" data-days="" data-published="2026-12-04T17:03:01" data-text="[kb카드] 듄 vs 어벤져스 영화 양자택일 응모~ kb카드   기타 ">
+      <article class="card" data-id="81a640c6e0" data-heat-key="ev-81a640c6e0-90e6103e" data-kind="etc" data-days="" data-published="2026-12-04T17:03:01" data-text="[kb카드] 듄 vs 어벤져스 영화 양자택일 응모~ kb카드   기타  ">
         <div class="card-top">
           <span class="host" title="KB카드">KB카드</span>
           <span class="dday always">상시</span>
@@ -676,7 +709,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="eventhouse:321936" data-heat-key="ev-eventhouse-321936-219219c5" data-kind="etc" data-days="33" data-published="2026-12-04T17:02:59" data-text="[슈마커] 올해 가장 갖고 싶은 신발 남기고 신발 받자 이벤트!! 슈마커 소원 신발 외 1종 (35명)  기타 이벤트하우스">
+      <article class="card" data-id="eventhouse:321936" data-heat-key="ev-eventhouse-321936-219219c5" data-kind="etc" data-days="33" data-published="2026-12-04T17:02:59" data-text="[슈마커] 올해 가장 갖고 싶은 신발 남기고 신발 받자 이벤트!! 슈마커 소원 신발 외 1종 (35명)  기타 이벤트하우스 ">
         <div class="card-top">
           <span class="host" title="슈마커">슈마커</span>
           <span class="dday normal">D-33</span>
@@ -697,7 +730,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="eventhouse:321935" data-heat-key="ev-eventhouse-321935-83b05560" data-kind="sns" data-days="27" data-published="2026-12-04T17:00:55" data-text="[서천군] 눈 속 캐릭터 맞히고 배민상품권 받자 이벤트!! 서천군 배달의민족 상품권 5천원권 (40명)  sns 이벤트하우스">
+      <article class="card" data-id="eventhouse:321935" data-heat-key="ev-eventhouse-321935-83b05560" data-kind="sns" data-days="27" data-published="2026-12-04T17:00:55" data-text="[서천군] 눈 속 캐릭터 맞히고 배민상품권 받자 이벤트!! 서천군 배달의민족 상품권 5천원권 (40명)  sns 이벤트하우스 ">
         <div class="card-top">
           <span class="host" title="서천군">서천군</span>
           <span class="dday normal">D-27</span>
@@ -718,7 +751,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="eventhouse:321931" data-heat-key="ev-eventhouse-321931-f5853c9a" data-kind="sns" data-days="16" data-published="2026-12-04T17:00:53" data-text="[강릉시] 강릉시 유튜브 구독하고 배라 파인트 받자 이벤트!! 강릉시 배스킨라빈스 파인트 (10명)  sns 이벤트하우스">
+      <article class="card" data-id="eventhouse:321931" data-heat-key="ev-eventhouse-321931-f5853c9a" data-kind="sns" data-days="16" data-published="2026-12-04T17:00:53" data-text="[강릉시] 강릉시 유튜브 구독하고 배라 파인트 받자 이벤트!! 강릉시 배스킨라빈스 파인트 (10명)  sns 이벤트하우스 ">
         <div class="card-top">
           <span class="host" title="강릉시">강릉시</span>
           <span class="dday normal">D-16</span>
@@ -739,7 +772,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="7af1015880" data-heat-key="ev-7af1015880-f0e7ae64" data-kind="quiz" data-days="16" data-published="2026-12-04T17:00:51" data-text="1q etf 퀴즈(이디야 딸기주스 100명추첨) 공식 이벤트 딸기주스 100명  퀴즈 ">
+      <article class="card" data-id="7af1015880" data-heat-key="ev-7af1015880-f0e7ae64" data-kind="quiz" data-days="16" data-published="2026-12-04T17:00:51" data-text="1q etf 퀴즈(이디야 딸기주스 100명추첨) 공식 이벤트 딸기주스 100명  퀴즈  ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday normal">D-16</span>
@@ -760,7 +793,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="eventhouse:321970" data-heat-key="ev-eventhouse-321970-1d36b49c" data-kind="comment" data-days="5" data-published="2026-12-04T17:00:49" data-text="[이금기] 올해 가장 맛있던 메뉴 댓글로 굴소스 받자 이벤트!! 이금기 5천원 (15명)  댓글 이벤트하우스">
+      <article class="card" data-id="eventhouse:321970" data-heat-key="ev-eventhouse-321970-1d36b49c" data-kind="comment" data-days="5" data-published="2026-12-04T17:00:49" data-text="[이금기] 올해 가장 맛있던 메뉴 댓글로 굴소스 받자 이벤트!! 이금기 5천원 (15명)  댓글 이벤트하우스 ">
         <div class="card-top">
           <span class="host" title="이금기">이금기</span>
           <span class="dday soon">D-5</span>
@@ -781,7 +814,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="sotong:e248ba113c44458e80d815cbc373a6b5" data-heat-key="ev-sotong-e248ba113c44458e8-8a3702e9" data-kind="etc" data-days="14" data-published="2026-12-04T16:32:44" data-text="산림청 국립수목원에서 운영 중인 국가생물종지식정보시스템 이용 및 개선 수요 조사 소통24   기타 소통24">
+      <article class="card" data-id="sotong:e248ba113c44458e80d815cbc373a6b5" data-heat-key="ev-sotong-e248ba113c44458e8-8a3702e9" data-kind="etc" data-days="14" data-published="2026-12-04T16:32:44" data-text="산림청 국립수목원에서 운영 중인 국가생물종지식정보시스템 이용 및 개선 수요 조사 소통24   기타 소통24 ">
         <div class="card-top">
           <span class="host" title="소통24">소통24</span>
           <span class="dday normal">D-14</span>
@@ -802,7 +835,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="eventhouse:321941" data-heat-key="ev-eventhouse-321941-262bef58" data-kind="sns" data-days="12" data-published="2026-12-04T16:32:43" data-text="[한성기업] 홈파티 메뉴 선택하고 소시지 어묵 챙기자 이벤트!! 한성기업 콤비부어스트 파티 330g 2개+맛있는 전골어묵 270g (30명)  sns 이벤트하우스">
+      <article class="card" data-id="eventhouse:321941" data-heat-key="ev-eventhouse-321941-262bef58" data-kind="sns" data-days="12" data-published="2026-12-04T16:32:43" data-text="[한성기업] 홈파티 메뉴 선택하고 소시지 어묵 챙기자 이벤트!! 한성기업 콤비부어스트 파티 330g 2개+맛있는 전골어묵 270g (30명)  sns 이벤트하우스 ">
         <div class="card-top">
           <span class="host" title="한성기업">한성기업</span>
           <span class="dday normal">D-12</span>
@@ -823,7 +856,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="eventhouse:321934" data-heat-key="ev-eventhouse-321934-555789c4" data-kind="comment" data-days="12" data-published="2026-12-04T16:32:41" data-text="[삼척시] 2027년 새해 소망 댓글로 네이버페이 1만원 받자 이벤트!! 삼척시 네이버페이 포인트 1만원권 (30명)  댓글 이벤트하우스">
+      <article class="card" data-id="eventhouse:321934" data-heat-key="ev-eventhouse-321934-555789c4" data-kind="comment" data-days="12" data-published="2026-12-04T16:32:41" data-text="[삼척시] 2027년 새해 소망 댓글로 네이버페이 1만원 받자 이벤트!! 삼척시 네이버페이 포인트 1만원권 (30명)  댓글 이벤트하우스 ">
         <div class="card-top">
           <span class="host" title="삼척시">삼척시</span>
           <span class="dday normal">D-12</span>
@@ -844,7 +877,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="eventhouse:321968" data-heat-key="ev-eventhouse-321968-273eea9e" data-kind="survey" data-days="11" data-published="2026-12-04T16:32:38" data-text="[국가인권위원회] 인권위 sns 만족도 조사하고 황금올리브 받자 이벤트!! 국가인권위원회 황금올리브치킨+콜라125l (포함 총) (20명)  설문 이벤트하우스">
+      <article class="card" data-id="eventhouse:321968" data-heat-key="ev-eventhouse-321968-273eea9e" data-kind="survey" data-days="11" data-published="2026-12-04T16:32:38" data-text="[국가인권위원회] 인권위 sns 만족도 조사하고 황금올리브 받자 이벤트!! 국가인권위원회 황금올리브치킨+콜라125l (포함 총) (20명)  설문 이벤트하우스 ">
         <div class="card-top">
           <span class="host" title="국가인권위원회">국가인권위원회</span>
           <span class="dday normal">D-11</span>
@@ -865,7 +898,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="eventskr:333" data-heat-key="ev-eventskr-333-1290be66" data-kind="etc" data-days="5" data-published="2026-12-04T16:32:36" data-text="[행복얼라이언스]event)행복상자 포장 자원봉사 모집, 투썸플레이스 5천원 쿠폰 증정!(~12/9) 행복얼라이언스 투썸플레이스 5천원 권  기타 이벤트코리아">
+      <article class="card" data-id="eventskr:333" data-heat-key="ev-eventskr-333-1290be66" data-kind="etc" data-days="5" data-published="2026-12-04T16:32:36" data-text="[행복얼라이언스]event)행복상자 포장 자원봉사 모집, 투썸플레이스 5천원 쿠폰 증정!(~12/9) 행복얼라이언스 투썸플레이스 5천원 권  기타 이벤트코리아 ">
         <div class="card-top">
           <span class="host" title="행복얼라이언스">행복얼라이언스</span>
           <span class="dday soon">D-5</span>
@@ -886,7 +919,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="eventhouse:321938" data-heat-key="ev-eventhouse-321938-18e3f4dc" data-kind="survey" data-days="9" data-published="2026-12-04T16:05:33" data-text="[한국화학연구원] 희망 콘텐츠 설문하고 올리브영 상품권 받자 이벤트!! 한국화학연구원 올리브영 1만원권 (30명)  설문 이벤트하우스">
+      <article class="card" data-id="eventhouse:321938" data-heat-key="ev-eventhouse-321938-18e3f4dc" data-kind="survey" data-days="9" data-published="2026-12-04T16:05:33" data-text="[한국화학연구원] 희망 콘텐츠 설문하고 올리브영 상품권 받자 이벤트!! 한국화학연구원 올리브영 1만원권 (30명)  설문 이벤트하우스 인스타 팔로우 + 유튜브 구독 화면을 캡처 1장으로 만들어 구글폼에 올리는 방식입니다. 댓글·좋아요·친구 태그 요건은 없습니다.">
         <div class="card-top">
           <span class="host" title="한국화학연구원">한국화학연구원</span>
           <span class="dday normal">D-9</span>
@@ -899,6 +932,10 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
           <div><dt>난이도</dt><dd>3~5분</dd></div>
         </dl>
+        <details class="tip-toggle">
+          <summary class="tip-sum">💡 정답·참여 팁 보기</summary>
+          <div class="tip-body"><span class="tip-tag info">팁</span><span class="tip-text">인스타 팔로우 + 유튜브 구독 화면을 캡처 1장으로 만들어 구글폼에 올리는 방식입니다. 댓글·좋아요·친구 태그 요건은 없습니다.</span></div>
+        </details>
         <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind survey">📝 설문</span>
@@ -907,7 +944,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="eventhouse:321967" data-heat-key="ev-eventhouse-321967-8d89f947" data-kind="sns" data-days="9" data-published="2026-12-04T16:05:31" data-text="[평창군] 겨울 평창 별명 짓고 네이버페이 5천원 받자 이벤트!! 평창군 네이버페이 포인트 5천원 (200명)  sns 이벤트하우스">
+      <article class="card" data-id="eventhouse:321967" data-heat-key="ev-eventhouse-321967-8d89f947" data-kind="sns" data-days="9" data-published="2026-12-04T16:05:31" data-text="[평창군] 겨울 평창 별명 짓고 네이버페이 5천원 받자 이벤트!! 평창군 네이버페이 포인트 5천원 (200명)  sns 이벤트하우스 별명과 이유를 댓글로 남겨야 해서 네이버 로그인이 필요합니다. 이어서 네이버폼에 팔로우 캡처를 올리는 3단계입니다.">
         <div class="card-top">
           <span class="host" title="평창군">평창군</span>
           <span class="dday normal">D-9</span>
@@ -920,6 +957,10 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>네이버 블로그에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~2분</dd></div>
         </dl>
+        <details class="tip-toggle">
+          <summary class="tip-sum">💡 정답·참여 팁 보기</summary>
+          <div class="tip-body"><span class="tip-tag info">팁</span><span class="tip-text">별명과 이유를 댓글로 남겨야 해서 네이버 로그인이 필요합니다. 이어서 네이버폼에 팔로우 캡처를 올리는 3단계입니다.</span></div>
+        </details>
         <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind sns">📣 SNS</span>
@@ -928,7 +969,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="eventhouse:321969" data-heat-key="ev-eventhouse-321969-cb79982a" data-kind="vote" data-days="6" data-published="2026-12-04T16:05:29" data-text="[서울특별시 서초구] 서초 10대 뉴스 투표하고 커피 기프티콘 받자 이벤트!! 서울특별시 서초구 커피 기프티콘 (300명)  투표 이벤트하우스">
+      <article class="card" data-id="eventhouse:321969" data-heat-key="ev-eventhouse-321969-cb79982a" data-kind="vote" data-days="6" data-published="2026-12-04T16:05:29" data-text="[서울특별시 서초구] 서초 10대 뉴스 투표하고 커피 기프티콘 받자 이벤트!! 서울특별시 서초구 커피 기프티콘 (300명)  투표 이벤트하우스 로그인 없이 투표할 수 있고, 16개 뉴스 중 3개를 고른 뒤 이름·휴대폰 번호만 넣으면 됩니다.">
         <div class="card-top">
           <span class="host" title="서울특별시 서초구">서울특별시 서초구</span>
           <span class="dday soon">D-6</span>
@@ -941,6 +982,10 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>투표</dd></div>
           <div><dt>난이도</dt><dd>1~2분</dd></div>
         </dl>
+        <details class="tip-toggle">
+          <summary class="tip-sum">💡 정답·참여 팁 보기</summary>
+          <div class="tip-body"><span class="tip-tag info">팁</span><span class="tip-text">로그인 없이 투표할 수 있고, 16개 뉴스 중 3개를 고른 뒤 이름·휴대폰 번호만 넣으면 됩니다.</span></div>
+        </details>
         <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind vote">🗳 투표</span>
@@ -949,7 +994,8 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="eventhouse:321932" data-heat-key="ev-eventhouse-321932-013ae3a8" data-kind="quiz" data-days="4" data-published="2026-12-04T16:05:27" data-text="[안산시] 안산시 유튜브 퀴즈 풀고 아메리카노 받자 이벤트!! 안산시 투썸플레이스 아메리카노 (10명)  퀴즈 이벤트하우스">
+      <article class="card" data-id="eventhouse:321932" data-heat-key="ev-eventhouse-321932-013ae3a8" data-kind="quiz" data-days="4" data-published="2026-12-04T16:05:27" data-text="[안산시] 안산시 유튜브 퀴즈 풀고 아메리카노 받자 이벤트!! 안산시 투썸플레이스 아메리카노 (10명)  퀴즈 이벤트하우스 대부도 — 대부도 포도로 와인을 만든다는 3글자 퀴즈입니다.
+문제는 영상 설명란에 있고, 별도 폼 없이 유튜브 댓글로 정답을 남기는 방식입니다.">
         <div class="card-top">
           <span class="host" title="안산시">안산시</span>
           <span class="dday soon">D-4</span>
@@ -962,6 +1008,11 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>유튜브 퀴즈 정답</dd></div>
           <div><dt>난이도</dt><dd>2~3분</dd></div>
         </dl>
+        <details class="tip-toggle">
+          <summary class="tip-sum">💡 정답·참여 팁 보기</summary>
+          <div class="tip-body"><span class="tip-tag answer">정답</span><span class="tip-text">대부도 — 대부도 포도로 와인을 만든다는 3글자 퀴즈입니다.
+문제는 영상 설명란에 있고, 별도 폼 없이 유튜브 댓글로 정답을 남기는 방식입니다.</span></div>
+        </details>
         <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind quiz">🧠 퀴즈</span>
@@ -1049,7 +1100,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       </div>
       <strong>한푼줍줍</strong> · 텔레그램 <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">@eventhanpun</a> · <a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a><br>
       정확한 참여 조건은 주최 측 원문을 확인해 주세요.<br>
-      광고·제휴 문의: <a href="mailto:quicko888@gmail.com">quicko888@gmail.com</a> · 최종 업데이트 2026-12-04 20:46
+      광고·제휴 문의: <a href="mailto:quicko888@gmail.com">quicko888@gmail.com</a> · 최종 업데이트 2026-12-04 22:03
       <div class="foot-extra">한푼줍줍 소개 글: <a href="https://dreamboat.kr/discover/hanpun-prize-event-public-survey-quiz-collection" target="_blank" rel="noopener">드림보트(Dreamboat) 앱·서비스 소개</a></div>
       <div class="visit-box" id="visit-box" aria-label="방문자 수">
         <span>오늘 방문 <b id="visit-today">–</b></span>
@@ -1144,7 +1195,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "official",
   "sourceLabel": "",
   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdbvjAaDsI1xY5BDUKgWAiG3C75II-Bz62gBfwyKJrU25895g/viewform?utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaeGzwncmdRjOpJs9wL5JaY6e4TT0gkycmW7gSYIer4ziCWxCbt0kQx8yUEY_A_aem_EChmXy2pFrHRLi4HaVILOA",
-  "publishedAt": "2026-12-04T20:46:19"
+  "publishedAt": "2026-12-04T20:46:19",
+  "tip": "충북청년희망센터 이용자·사업 참여자만 참여할 수 있는 만족도 조사입니다. 거주지 문항도 충북 시·군으로만 되어 있습니다.",
+  "tipType": "팁"
  },
  {
   "id": "eventhouse:321972",
@@ -1165,7 +1218,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "eventhouse",
   "sourceLabel": "이벤트하우스",
   "url": "https://www.instagram.com/p/Dgefbr2IwXT",
-  "publishedAt": "2026-12-04T20:46:17"
+  "publishedAt": "2026-12-04T20:46:17",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "eventhouse:321971",
@@ -1186,7 +1241,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "eventhouse",
   "sourceLabel": "이벤트하우스",
   "url": "https://www.instagram.com/p/DghAr3zjffP",
-  "publishedAt": "2026-12-04T20:46:15"
+  "publishedAt": "2026-12-04T20:46:15",
+  "tip": "유튜브 구독 → 영상 시청 후 댓글 → 구글폼 순서입니다. 폼에 댓글 캡처·유튜브 아이디·연락처를 넣습니다.",
+  "tipType": "팁"
  },
  {
   "id": "eventhouse:321975",
@@ -1207,7 +1264,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "eventhouse",
   "sourceLabel": "이벤트하우스",
   "url": "https://www.instagram.com/p/Dgg2YERjw8a",
-  "publishedAt": "2026-12-04T20:46:13"
+  "publishedAt": "2026-12-04T20:46:13",
+  "tip": "인스타그램 팔로우 + 댓글 남기기가 전부입니다. 구글폼·네이버폼은 따로 없고, 새해 건강 목표를 적으면 됩니다.",
+  "tipType": "팁"
  },
  {
   "id": "db1ae28290",
@@ -1228,7 +1287,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "official",
   "sourceLabel": "",
   "url": "https://forms.gle/mtVYaWWsK4ifwboV8",
-  "publishedAt": "2026-12-04T20:46:11"
+  "publishedAt": "2026-12-04T20:46:11",
+  "tip": "2024년 12월 3일 — '빛의 혁명' 2주년 퀴즈의 정답입니다.\n인스타 팔로우·게시물 좋아요·정답 댓글을 남긴 뒤 구글폼(이름·연락처·정답)까지 제출해야 참여가 끝납니다.",
+  "tipType": "정답"
  },
  {
   "id": "noely:Dghkkv8hjIP",
@@ -1249,7 +1310,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "noely",
   "sourceLabel": "노엘리",
   "url": "https://www.instagram.com/noely_ely/p/Dghkkv8hjIP/",
-  "publishedAt": "2026-12-04T20:15:59"
+  "publishedAt": "2026-12-04T20:15:59",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "a62bed1781",
@@ -1270,7 +1333,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "official",
   "sourceLabel": "",
   "url": "https://naver.me/5suprQm9",
-  "publishedAt": "2026-12-04T20:01:39"
+  "publishedAt": "2026-12-04T20:01:39",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "eventhouse:321973",
@@ -1291,7 +1356,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "eventhouse",
   "sourceLabel": "이벤트하우스",
   "url": "https://www.instagram.com/p/DghQtgiD5tG",
-  "publishedAt": "2026-12-04T20:01:37"
+  "publishedAt": "2026-12-04T20:01:37",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "059d97346d",
@@ -1312,7 +1379,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "official",
   "sourceLabel": "",
   "url": "https://forms.gle/cb7zNJn1f3ijy4Yh8",
-  "publishedAt": "2026-12-04T20:01:35"
+  "publishedAt": "2026-12-04T20:01:35",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "eventhouse:321974",
@@ -1333,7 +1402,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "eventhouse",
   "sourceLabel": "이벤트하우스",
   "url": "https://www.youtube.com/watch?v=SdqnuXnoiQw",
-  "publishedAt": "2026-12-04T20:01:33"
+  "publishedAt": "2026-12-04T20:01:33",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "5f7685dc12",
@@ -1354,7 +1425,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "official",
   "sourceLabel": "",
   "url": "https://pf.kakao.com/_hIjwX/115472642",
-  "publishedAt": "2026-12-04T20:01:31"
+  "publishedAt": "2026-12-04T20:01:31",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "842059ccd0",
@@ -1375,7 +1448,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "official",
   "sourceLabel": "",
   "url": "https://www.artmore.kr/main/main.do",
-  "publishedAt": "2026-12-04T17:30:14"
+  "publishedAt": "2026-12-04T17:30:14",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "sotong:f0ac9761e1b8441f8af85bec9a6eac04",
@@ -1396,7 +1471,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "sotong",
   "sourceLabel": "소통24",
   "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=f0ac9761e1b8441f8af85bec9a6eac04",
-  "publishedAt": "2026-12-04T17:30:12"
+  "publishedAt": "2026-12-04T17:30:12",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "88d6221eaa",
@@ -1417,7 +1494,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "official",
   "sourceLabel": "",
   "url": "http://pf.kakao.com/_hIjwX/115472642",
-  "publishedAt": "2026-12-04T17:03:05"
+  "publishedAt": "2026-12-04T17:03:05",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "efa9aa9828",
@@ -1438,7 +1517,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "official",
   "sourceLabel": "",
   "url": "https://www.kiwoom.com/e/m/wm/event/evtUserEC260117View",
-  "publishedAt": "2026-12-04T17:03:03"
+  "publishedAt": "2026-12-04T17:03:03",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "81a640c6e0",
@@ -1459,7 +1540,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "official",
   "sourceLabel": "",
   "url": "https://m.kbcard.com/z/e1002752",
-  "publishedAt": "2026-12-04T17:03:01"
+  "publishedAt": "2026-12-04T17:03:01",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "eventhouse:321936",
@@ -1480,7 +1563,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "eventhouse",
   "sourceLabel": "이벤트하우스",
   "url": "https://www.shoemarker.co.kr/ASP/Event/AddPage/EventView_WishShoe.asp",
-  "publishedAt": "2026-12-04T17:02:59"
+  "publishedAt": "2026-12-04T17:02:59",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "eventhouse:321935",
@@ -1501,7 +1586,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "eventhouse",
   "sourceLabel": "이벤트하우스",
   "url": "https://www.instagram.com/p/DgefPa4vzEh",
-  "publishedAt": "2026-12-04T17:00:55"
+  "publishedAt": "2026-12-04T17:00:55",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "eventhouse:321931",
@@ -1522,7 +1609,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "eventhouse",
   "sourceLabel": "이벤트하우스",
   "url": "https://www.instagram.com/p/Dgen0f7oB4p",
-  "publishedAt": "2026-12-04T17:00:53"
+  "publishedAt": "2026-12-04T17:00:53",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "7af1015880",
@@ -1543,7 +1632,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "official",
   "sourceLabel": "",
   "url": "https://www.hanaam.com/1qetf/cs/event/detail?seq=13",
-  "publishedAt": "2026-12-04T17:00:51"
+  "publishedAt": "2026-12-04T17:00:51",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "eventhouse:321970",
@@ -1564,7 +1655,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "eventhouse",
   "sourceLabel": "이벤트하우스",
   "url": "https://www.instagram.com/p/Dgeb4WeIQip",
-  "publishedAt": "2026-12-04T17:00:49"
+  "publishedAt": "2026-12-04T17:00:49",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "sotong:e248ba113c44458e80d815cbc373a6b5",
@@ -1585,7 +1678,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "sotong",
   "sourceLabel": "소통24",
   "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=e248ba113c44458e80d815cbc373a6b5",
-  "publishedAt": "2026-12-04T16:32:44"
+  "publishedAt": "2026-12-04T16:32:44",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "eventhouse:321941",
@@ -1606,7 +1701,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "eventhouse",
   "sourceLabel": "이벤트하우스",
   "url": "https://www.instagram.com/reels/DgduHfjpNg5/",
-  "publishedAt": "2026-12-04T16:32:43"
+  "publishedAt": "2026-12-04T16:32:43",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "eventhouse:321934",
@@ -1627,7 +1724,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "eventhouse",
   "sourceLabel": "이벤트하우스",
   "url": "https://www.instagram.com/p/Dgbd541IkkE",
-  "publishedAt": "2026-12-04T16:32:41"
+  "publishedAt": "2026-12-04T16:32:41",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "eventhouse:321968",
@@ -1648,7 +1747,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "eventhouse",
   "sourceLabel": "이벤트하우스",
   "url": "https://www.facebook.com/nhrckr/posts/pfbid02p8KPMwMkhfvxcTsYnaMfP628G1ZR8fNTmuEsx98TAQab5x4jgGRRKsi1JphKqDvkl",
-  "publishedAt": "2026-12-04T16:32:38"
+  "publishedAt": "2026-12-04T16:32:38",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "eventskr:333",
@@ -1669,7 +1770,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "eventskr",
   "sourceLabel": "이벤트코리아",
   "url": "https://form.naver.com/response/7leTcs40QPW",
-  "publishedAt": "2026-12-04T16:32:36"
+  "publishedAt": "2026-12-04T16:32:36",
+  "tip": "",
+  "tipType": ""
  },
  {
   "id": "eventhouse:321938",
@@ -1690,7 +1793,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "eventhouse",
   "sourceLabel": "이벤트하우스",
   "url": "https://www.instagram.com/p/DgegldXhTFE",
-  "publishedAt": "2026-12-04T16:05:33"
+  "publishedAt": "2026-12-04T16:05:33",
+  "tip": "인스타 팔로우 + 유튜브 구독 화면을 캡처 1장으로 만들어 구글폼에 올리는 방식입니다. 댓글·좋아요·친구 태그 요건은 없습니다.",
+  "tipType": "팁"
  },
  {
   "id": "eventhouse:321967",
@@ -1711,7 +1816,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "eventhouse",
   "sourceLabel": "이벤트하우스",
   "url": "https://blog.naver.com/pc_happy700/224504032389",
-  "publishedAt": "2026-12-04T16:05:31"
+  "publishedAt": "2026-12-04T16:05:31",
+  "tip": "별명과 이유를 댓글로 남겨야 해서 네이버 로그인이 필요합니다. 이어서 네이버폼에 팔로우 캡처를 올리는 3단계입니다.",
+  "tipType": "팁"
  },
  {
   "id": "eventhouse:321969",
@@ -1732,7 +1839,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "eventhouse",
   "sourceLabel": "이벤트하우스",
   "url": "https://www.seocho.go.kr/site/seocho/ex/poll/PollUserFForm.do?plIdx=PL00000248&searchType=V",
-  "publishedAt": "2026-12-04T16:05:29"
+  "publishedAt": "2026-12-04T16:05:29",
+  "tip": "로그인 없이 투표할 수 있고, 16개 뉴스 중 3개를 고른 뒤 이름·휴대폰 번호만 넣으면 됩니다.",
+  "tipType": "팁"
  },
  {
   "id": "eventhouse:321932",
@@ -1753,7 +1862,9 @@ footer{border-top:1px solid var(--line); background:#fff}
   "source": "eventhouse",
   "sourceLabel": "이벤트하우스",
   "url": "https://www.youtube.com/watch?v=QhbxDW5g5m0",
-  "publishedAt": "2026-12-04T16:05:27"
+  "publishedAt": "2026-12-04T16:05:27",
+  "tip": "대부도 — 대부도 포도로 와인을 만든다는 3글자 퀴즈입니다.\n문제는 영상 설명란에 있고, 별도 폼 없이 유튜브 댓글로 정답을 남기는 방식입니다.",
+  "tipType": "정답"
  }
 ]</script>
 <script>
