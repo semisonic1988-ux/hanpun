@@ -118,7 +118,7 @@ img{max-width:100%}
 .card:hover{transform:translateY(-2px); border-color:#cfd3e2; box-shadow:0 2px 4px rgba(18,20,29,.05), 0 16px 30px -18px rgba(18,20,29,.3)}
 .card.is-hidden,.adslot.is-hidden{display:none}
 .card-top{display:flex; align-items:center; gap:8px; margin-bottom:9px}
-.host{font-size:11.5px; font-weight:700; color:var(--brand); background:var(--brand-soft); padding:3px 9px; border-radius:7px; max-width:70%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.host{font-size:11.5px; font-weight:700; color:var(--brand); background:var(--brand-soft); padding:3px 9px; border-radius:7px; max-width:70%; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
 .dday{margin-left:auto; font-size:11.5px; font-weight:800; padding:3px 8px; border-radius:7px; letter-spacing:-0.01em}
 .dday.urgent{color:var(--urgent); background:var(--urgent-soft)}
 .dday.soon{color:var(--soon); background:var(--soon-soft)}
@@ -146,7 +146,29 @@ img{max-width:100%}
 .deadline{margin-left:auto; font-size:12px; color:var(--muted)}
 .join{flex-shrink:0; padding:7px 13px; border-radius:9px; background:var(--ink); color:#fff; font-size:12.5px; font-weight:700; transition:background .15s}
 .join:hover{background:var(--brand)}
-.join:focus-visible,.tab:focus-visible,.header-cta:focus-visible,.tg-btn:focus-visible,.kakao-btn:focus-visible,.header-search input:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:2px}
+.join:focus-visible,.done-toggle:focus-visible,.view-toggle:focus-visible,.tab:focus-visible,.header-cta:focus-visible,.tg-btn:focus-visible,.kakao-btn:focus-visible,.header-search input:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:2px}
+
+/* ---------- 참여 완료 표시 · 🔥 확인 배지 ---------- */
+.done-toggle{flex:0 0 auto; display:inline-flex; align-items:center; gap:3px; height:25px; padding:0 7px; border:1px solid var(--line-strong); border-radius:8px; background:var(--surface); color:#a8adba; font:inherit; font-size:11px; font-weight:800; line-height:1; cursor:pointer; transition:background .15s, border-color .15s, color .15s}
+.done-toggle .done-ico{font-size:12px; line-height:1}
+.done-toggle .done-txt{display:none}
+.done-toggle:hover{border-color:#b9bed0; color:var(--ink-2); background:#f7f8fb}
+.done-toggle[aria-pressed="true"]{background:var(--ok-soft); border-color:#b7e3dc; color:var(--ok)}
+.done-toggle[aria-pressed="true"] .done-txt{display:inline}
+.card.is-done{background:#fbfcfc; border-color:#e3ebe8; box-shadow:none}
+.card.is-done .card-title{color:#868d9b}
+.card.is-done .card-summary{color:#a8adb8}
+.card.is-done .card-meta dd,.card.is-done .card-meta dd.prize{color:#969dab}
+.heat{display:none; align-self:flex-end; margin:0 0 8px; padding:2px 9px; border-radius:999px; background:#fff3e9; color:#c2410c; font-size:11px; font-weight:800; letter-spacing:-0.01em}
+.heat.is-on{display:inline-flex; align-items:center; gap:3px}
+.heat b{font-variant-numeric:tabular-nums}
+.view-toggle{flex:0 0 auto; display:inline-flex; align-items:center; gap:6px; padding:8px 12px; border:1px solid var(--line-strong); border-radius:999px; background:var(--surface); color:var(--ink-2); font:inherit; font-size:12.5px; font-weight:700; cursor:pointer; white-space:nowrap; transition:all .15s}
+.view-toggle .vt-ico{width:15px; height:15px; border-radius:5px; border:1.5px solid #c2c7d4; display:grid; place-items:center; font-size:9px; color:transparent; line-height:1}
+.view-toggle:hover{border-color:#b9bed0; color:var(--ink)}
+.view-toggle[aria-pressed="true"]{background:var(--ok-soft); border-color:#b7e3dc; color:var(--ok)}
+.view-toggle[aria-pressed="true"] .vt-ico{background:var(--ok); border-color:var(--ok); color:#fff}
+.result-line .done-summary{display:none; color:var(--ok); font-weight:700}
+.result-line .done-summary.is-on{display:inline}
 
 .adslot.infeed{min-height:120px; margin:0; grid-column:1/-1}
 
@@ -231,7 +253,8 @@ footer{border-top:1px solid var(--line); background:#fff}
   .layout{padding:0 14px 32px; gap:18px; margin-top:16px}
   .toolbar{gap:8px}
   .tabs{flex:1 1 100%; width:100%}
-  .sort-wrap{margin-left:0; width:100%}
+  .view-toggle{order:3; flex:0 0 auto; padding:7px 11px; font-size:12px}
+  .sort-wrap{order:4; margin-left:0; width:auto; flex:1 1 0}
   .result-line span:last-child{display:none}
   .sort-wrap select{flex:1}
   .cards{grid-template-columns:minmax(0,1fr); gap:11px}
@@ -283,7 +306,7 @@ footer{border-top:1px solid var(--line); background:#fff}
 <main id="top">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-box">
-      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-04 20:16 기준</span>
+      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-04 20:31 기준</span>
       <h1 id="hero-title">오늘 참여할 수 있는<br>경품·설문 이벤트를 한 번에</h1>
       <p>기관·기업 이벤트를 자동으로 모아 마감이 가까운 순서로 정리합니다. 참여 링크는 원문으로 바로 연결됩니다.</p>
       <div class="hero-stats">
@@ -293,20 +316,18 @@ footer{border-top:1px solid var(--line); background:#fff}
     </div>
   </section>
 
-  <div class="adslot leaderboard" role="complementary" aria-label="상단 리더보드 광고 영역">
-    <span class="ad-badge">AD</span>
-    <p class="ad-title">상단 리더보드 광고 영역</p>
-    <p class="ad-desc">데스크톱 728×90 · 모바일 320×100 (반응형)</p>
-  </div>
 
   <div class="layout">
     <div class="main-col">
       <div class="toolbar" role="tablist" aria-label="이벤트 필터">
+        <div class="tabs">
         <button class="tab" role="tab" id="tab-all" aria-selected="true" aria-controls="cards" data-filter="all">전체<span class="n">30</span></button>
         <button class="tab" role="tab" id="tab-urgent" aria-selected="false" aria-controls="cards" data-filter="urgent">마감 임박<span class="n">2</span></button>
         <button class="tab" role="tab" id="tab-survey" aria-selected="false" aria-controls="cards" data-filter="survey">설문·퀴즈<span class="n">8</span></button>
         <button class="tab" role="tab" id="tab-sns" aria-selected="false" aria-controls="cards" data-filter="sns">SNS·댓글<span class="n">8</span></button>
         <button class="tab" role="tab" id="tab-prize" aria-selected="false" aria-controls="cards" data-filter="prize">경품 확인됨<span class="n">26</span></button>
+        </div>
+        <button class="view-toggle" id="only-undone" type="button" aria-pressed="false" title="참여 완료로 표시한 이벤트를 숨깁니다"><span class="vt-ico" aria-hidden="true">✓</span>미참여만 보기</button>
         <div class="sort-wrap">
           <label for="sort">정렬</label>
           <select id="sort">
@@ -316,13 +337,14 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </div>
 
-      <div class="result-line"><span><b id="result-count">30</b>건 표시 중 · 전체 450건 중 최신 30건</span><span>마감일은 주최 측 공지 기준</span></div>
+      <div class="result-line"><span><b id="result-count">30</b>건 표시 중 · 전체 450건 중 최신 30건</span><span class="done-summary" id="done-summary"></span><span>마감일은 주최 측 공지 기준</span></div>
 
       <div class="cards" id="cards" role="tabpanel" aria-labelledby="tab-all">
-      <article class="card" data-kind="comment" data-days="10" data-published="2026-12-04T20:15:59" data-text="노엘리 팔로우 &amp; 댓글 이벤트 노엘리 투웨이 하이넥 니트 집업 (2명) + 메가커피 아메리카노 (20명)  댓글 노엘리">
+      <article class="card" data-id="noely:Dghkkv8hjIP" data-heat-key="ev-noely-dghkkv8hjip-d0487e93" data-kind="comment" data-days="10" data-published="2026-12-04T20:15:59" data-text="노엘리 팔로우 &amp; 댓글 이벤트 노엘리 투웨이 하이넥 니트 집업 (2명) + 메가커피 아메리카노 (20명)  댓글 노엘리">
         <div class="card-top">
           <span class="host" title="노엘리">노엘리</span>
           <span class="dday normal">D-10</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">노엘리 팔로우 &amp; 댓글</h3>
         <p class="card-summary"></p>
@@ -331,6 +353,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>인스타그램 팔로우·댓글</dd></div>
           <div><dt>난이도</dt><dd>1분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind comment">💬 댓글</span>
           <span class="deadline">~ 12/14</span>
@@ -338,10 +361,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="survey" data-days="9" data-published="2026-12-04T20:01:39" data-text="2026 국무총리실 sns 만족도 조사 이벤트 공식 이벤트 네이버 페이 1만원 (550명)  설문 ">
+      <article class="card" data-id="a62bed1781" data-heat-key="ev-a62bed1781-27ec2b39" data-kind="survey" data-days="9" data-published="2026-12-04T20:01:39" data-text="2026 국무총리실 sns 만족도 조사 이벤트 공식 이벤트 네이버 페이 1만원 (550명)  설문 ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday normal">D-9</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">2026 국무총리실 SNS 만족도 조사</h3>
         <p class="card-summary"></p>
@@ -350,6 +374,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>설문 응답</dd></div>
           <div><dt>난이도</dt><dd>3~5분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind survey">📝 설문</span>
           <span class="deadline">~ 12/13</span>
@@ -357,10 +382,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="survey" data-days="7" data-published="2026-12-04T20:01:37" data-text="[한국해외인프라도시개발..] kind sns 만족도 조사하고 네이버페이 받자 이벤트!! 한국해외인프라도시개발.. 네이버페이 5천원 (100명)  설문 이벤트하우스">
+      <article class="card" data-id="eventhouse:321973" data-heat-key="ev-eventhouse-321973-2d7309fc" data-kind="survey" data-days="7" data-published="2026-12-04T20:01:37" data-text="[한국해외인프라도시개발..] kind sns 만족도 조사하고 네이버페이 받자 이벤트!! 한국해외인프라도시개발.. 네이버페이 5천원 (100명)  설문 이벤트하우스">
         <div class="card-top">
           <span class="host" title="한국해외인프라도시개발..">한국해외인프라도시개발..</span>
           <span class="dday soon">D-7</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[한국해외인프라도시개발..] KIND SNS 만족도 조사하고 네이버페이 받자</h3>
         <p class="card-summary">KIND SNS 만족도 조사하고 네이버페이</p>
@@ -369,6 +395,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
           <div><dt>난이도</dt><dd>3~5분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind survey">📝 설문</span>
           <span class="deadline">~ 12/11</span>
@@ -376,10 +403,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="etc" data-days="6" data-published="2026-12-04T20:01:35" data-text="문화공간 방문이벤트 선착 4천명 공식 이벤트 모바일 문화상품권 5,000원 (선착순 4,000명)  기타 ">
+      <article class="card" data-id="059d97346d" data-heat-key="ev-059d97346d-5ef433e0" data-kind="etc" data-days="6" data-published="2026-12-04T20:01:35" data-text="문화공간 방문이벤트 선착 4천명 공식 이벤트 모바일 문화상품권 5,000원 (선착순 4,000명)  기타 ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday soon">D-6</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">문화공간 방문이벤트 선착 4천명</h3>
         <p class="card-summary"></p>
@@ -388,6 +416,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>온라인 폼에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~3분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind etc">🎯 기타</span>
           <span class="deadline">~ 12/10</span>
@@ -395,10 +424,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="comment" data-days="6" data-published="2026-12-04T20:01:33" data-text="[한국산업인력공단 과정평..] 과자력 영상 시청 소감 남기고 도미노피자 받자 이벤트!! 한국산업인력공단 과정평.. 도미노피자 오리지널 포테이토m+콜라125l (15명)  댓글 이벤트하우스">
+      <article class="card" data-id="eventhouse:321974" data-heat-key="ev-eventhouse-321974-ed921f36" data-kind="comment" data-days="6" data-published="2026-12-04T20:01:33" data-text="[한국산업인력공단 과정평..] 과자력 영상 시청 소감 남기고 도미노피자 받자 이벤트!! 한국산업인력공단 과정평.. 도미노피자 오리지널 포테이토m+콜라125l (15명)  댓글 이벤트하우스">
         <div class="card-top">
           <span class="host" title="한국산업인력공단 과정평..">한국산업인력공단 과정평..</span>
           <span class="dday soon">D-6</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[한국산업인력공단 과정평..] 과자력 영상 시청 소감 남기고 도미노피자 받자</h3>
         <p class="card-summary">과자력 영상 시청 소감 남기고 도미노피자</p>
@@ -407,6 +437,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>유튜브 댓글</dd></div>
           <div><dt>난이도</dt><dd>1분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind comment">💬 댓글</span>
           <span class="deadline">~ 12/10</span>
@@ -414,10 +445,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="etc" data-days="2" data-published="2026-12-04T20:01:31" data-text="강화질시루 카카오톡 채널 추가 이벤트 공식 이벤트 커피 기프티콘 (500명)  기타 ">
+      <article class="card" data-id="5f7685dc12" data-heat-key="ev-5f7685dc12-192bed8a" data-kind="etc" data-days="2" data-published="2026-12-04T20:01:31" data-text="강화질시루 카카오톡 채널 추가 이벤트 공식 이벤트 커피 기프티콘 (500명)  기타 ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday urgent">D-2</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">강화질시루 카카오톡 채널 추가</h3>
         <p class="card-summary"></p>
@@ -426,6 +458,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>링크에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~3분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind etc">🎯 기타</span>
           <span class="deadline">~ 12/6</span>
@@ -433,15 +466,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <div class="adslot infeed" role="complementary" aria-label="인피드 광고 영역">
-        <span class="ad-badge">AD</span>
-        <p class="ad-title">목록 인피드 광고 영역</p>
-        <p class="ad-desc">애드센스 인피드 광고 (반응형) · 카드와 같은 톤으로 스타일링</p>
-      </div>
-      <article class="card" data-kind="survey" data-days="27" data-published="2026-12-04T17:30:14" data-text="아트모아 만족도 조사 이벤트 아트모아 배달의 민족 상품권 5,000원 (1,000명)  설문 ">
+      <article class="card" data-id="842059ccd0" data-heat-key="ev-842059ccd0-a8ab67ee" data-kind="survey" data-days="27" data-published="2026-12-04T17:30:14" data-text="아트모아 만족도 조사 이벤트 아트모아 배달의 민족 상품권 5,000원 (1,000명)  설문 ">
         <div class="card-top">
           <span class="host" title="아트모아">아트모아</span>
           <span class="dday normal">D-27</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">아트모아 만족도 조사</h3>
         <p class="card-summary"></p>
@@ -450,6 +479,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>설문 응답</dd></div>
           <div><dt>난이도</dt><dd>3~5분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind survey">📝 설문</span>
           <span class="deadline">~ 12/31</span>
@@ -457,10 +487,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="survey" data-days="7" data-published="2026-12-04T17:30:12" data-text="(사천해양경찰서)좀 더 안전한 내일을 위한 국민 설문조사 소통24   설문 소통24">
+      <article class="card" data-id="sotong:f0ac9761e1b8441f8af85bec9a6eac04" data-heat-key="ev-sotong-f0ac9761e1b8441f8-1ff77546" data-kind="survey" data-days="7" data-published="2026-12-04T17:30:12" data-text="(사천해양경찰서)좀 더 안전한 내일을 위한 국민 설문조사 소통24   설문 소통24">
         <div class="card-top">
           <span class="host" title="소통24">소통24</span>
           <span class="dday soon">D-7</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">(사천해양경찰서)좀 더 안전한 내일을 위한 국민 설문조사</h3>
         <p class="card-summary"></p>
@@ -469,6 +500,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>설문 응답</dd></div>
           <div><dt>난이도</dt><dd>3~5분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind survey">📝 설문</span>
           <span class="deadline">~ 12/11</span>
@@ -476,10 +508,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="etc" data-days="" data-published="2026-12-04T17:03:05" data-text="강화질 시루 카톡 친구 추가 이벤트(커피쿠폰 500명 강화질 시루 카톡 친구 커피쿠폰 (500명)  기타 ">
+      <article class="card" data-id="88d6221eaa" data-heat-key="ev-88d6221eaa-816c72a7" data-kind="etc" data-days="" data-published="2026-12-04T17:03:05" data-text="강화질 시루 카톡 친구 추가 이벤트(커피쿠폰 500명 강화질 시루 카톡 친구 커피쿠폰 (500명)  기타 ">
         <div class="card-top">
           <span class="host" title="강화질 시루 카톡 친구">강화질 시루 카톡 친구</span>
           <span class="dday always">상시</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">강화질 시루 카톡 친구 추가 이벤트(커피쿠폰 500명</h3>
         <p class="card-summary"></p>
@@ -488,6 +521,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>링크에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~3분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind etc">🎯 기타</span>
           <span class="deadline">~ 상시</span>
@@ -495,10 +529,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="etc" data-days="" data-published="2026-12-04T17:03:03" data-text="[예고/키움증권] 발행어음 특판 5.25% 3개월(첫주가입 시 추첨50명 잔망루피굿즈) 예고/키움증권 추첨 50명  기타 ">
+      <article class="card" data-id="efa9aa9828" data-heat-key="ev-efa9aa9828-bfd2fcea" data-kind="etc" data-days="" data-published="2026-12-04T17:03:03" data-text="[예고/키움증권] 발행어음 특판 5.25% 3개월(첫주가입 시 추첨50명 잔망루피굿즈) 예고/키움증권 추첨 50명  기타 ">
         <div class="card-top">
           <span class="host" title="예고/키움증권">예고/키움증권</span>
           <span class="dday always">상시</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[예고/키움증권] 발행어음 특판 5.25% 3개월(첫주가입 시 추첨50명 잔망루피굿즈)</h3>
         <p class="card-summary">발행어음 특판 5.25% 3개월(첫주가입 시 추첨50명 잔망루피굿즈)</p>
@@ -507,6 +542,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>링크에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~3분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind etc">🎯 기타</span>
           <span class="deadline">~ 상시</span>
@@ -514,10 +550,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="etc" data-days="" data-published="2026-12-04T17:03:01" data-text="[kb카드] 듄 vs 어벤져스 영화 양자택일 응모~ kb카드   기타 ">
+      <article class="card" data-id="81a640c6e0" data-heat-key="ev-81a640c6e0-90e6103e" data-kind="etc" data-days="" data-published="2026-12-04T17:03:01" data-text="[kb카드] 듄 vs 어벤져스 영화 양자택일 응모~ kb카드   기타 ">
         <div class="card-top">
           <span class="host" title="KB카드">KB카드</span>
           <span class="dday always">상시</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[KB카드] 듄 vs 어벤져스 영화 양자택일 응모</h3>
         <p class="card-summary">듄 vs 어벤져스 영화 양자택일 응모</p>
@@ -526,6 +563,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>링크에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~3분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind etc">🎯 기타</span>
           <span class="deadline">~ 상시</span>
@@ -533,10 +571,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="etc" data-days="33" data-published="2026-12-04T17:02:59" data-text="[슈마커] 올해 가장 갖고 싶은 신발 남기고 신발 받자 이벤트!! 슈마커 소원 신발 외 1종 (35명)  기타 이벤트하우스">
+      <article class="card" data-id="eventhouse:321936" data-heat-key="ev-eventhouse-321936-219219c5" data-kind="etc" data-days="33" data-published="2026-12-04T17:02:59" data-text="[슈마커] 올해 가장 갖고 싶은 신발 남기고 신발 받자 이벤트!! 슈마커 소원 신발 외 1종 (35명)  기타 이벤트하우스">
         <div class="card-top">
           <span class="host" title="슈마커">슈마커</span>
           <span class="dday normal">D-33</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[슈마커] 올해 가장 갖고 싶은 신발 남기고 신발 받자</h3>
         <p class="card-summary">올해 가장 갖고 싶은 신발 남기고 신발</p>
@@ -545,6 +584,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>링크에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~3분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind etc">🎯 기타</span>
           <span class="deadline">~ 1/6</span>
@@ -552,10 +592,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="sns" data-days="27" data-published="2026-12-04T17:00:55" data-text="[서천군] 눈 속 캐릭터 맞히고 배민상품권 받자 이벤트!! 서천군 배달의민족 상품권 5천원권 (40명)  sns 이벤트하우스">
+      <article class="card" data-id="eventhouse:321935" data-heat-key="ev-eventhouse-321935-83b05560" data-kind="sns" data-days="27" data-published="2026-12-04T17:00:55" data-text="[서천군] 눈 속 캐릭터 맞히고 배민상품권 받자 이벤트!! 서천군 배달의민족 상품권 5천원권 (40명)  sns 이벤트하우스">
         <div class="card-top">
           <span class="host" title="서천군">서천군</span>
           <span class="dday normal">D-27</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[서천군] 눈 속 캐릭터 맞히고 배민상품권 받자</h3>
         <p class="card-summary">눈 속 캐릭터 맞히고 배민상품권</p>
@@ -564,6 +605,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~2분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind sns">📣 SNS</span>
           <span class="deadline">~ 12/31</span>
@@ -571,10 +613,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="sns" data-days="16" data-published="2026-12-04T17:00:53" data-text="[강릉시] 강릉시 유튜브 구독하고 배라 파인트 받자 이벤트!! 강릉시 배스킨라빈스 파인트 (10명)  sns 이벤트하우스">
+      <article class="card" data-id="eventhouse:321931" data-heat-key="ev-eventhouse-321931-f5853c9a" data-kind="sns" data-days="16" data-published="2026-12-04T17:00:53" data-text="[강릉시] 강릉시 유튜브 구독하고 배라 파인트 받자 이벤트!! 강릉시 배스킨라빈스 파인트 (10명)  sns 이벤트하우스">
         <div class="card-top">
           <span class="host" title="강릉시">강릉시</span>
           <span class="dday normal">D-16</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[강릉시] 강릉시 유튜브 구독하고 배라 파인트 받자</h3>
         <p class="card-summary">강릉시 유튜브 구독하고 배라 파인트</p>
@@ -583,6 +626,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>인스타그램 구독</dd></div>
           <div><dt>난이도</dt><dd>1~2분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind sns">📣 SNS</span>
           <span class="deadline">~ 12/20</span>
@@ -590,10 +634,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="quiz" data-days="16" data-published="2026-12-04T17:00:51" data-text="1q etf 퀴즈(이디야 딸기주스 100명추첨) 공식 이벤트 딸기주스 100명  퀴즈 ">
+      <article class="card" data-id="7af1015880" data-heat-key="ev-7af1015880-f0e7ae64" data-kind="quiz" data-days="16" data-published="2026-12-04T17:00:51" data-text="1q etf 퀴즈(이디야 딸기주스 100명추첨) 공식 이벤트 딸기주스 100명  퀴즈 ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday normal">D-16</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">1Q ETF 퀴즈(이디야 딸기주스 100명추첨)</h3>
         <p class="card-summary">1Q ETF 퀴즈(이디야 추첨)</p>
@@ -602,6 +647,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>퀴즈 정답</dd></div>
           <div><dt>난이도</dt><dd>2~3분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind quiz">🧠 퀴즈</span>
           <span class="deadline">~ 12/20</span>
@@ -609,10 +655,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="comment" data-days="5" data-published="2026-12-04T17:00:49" data-text="[이금기] 올해 가장 맛있던 메뉴 댓글로 굴소스 받자 이벤트!! 이금기 5천원 (15명)  댓글 이벤트하우스">
+      <article class="card" data-id="eventhouse:321970" data-heat-key="ev-eventhouse-321970-1d36b49c" data-kind="comment" data-days="5" data-published="2026-12-04T17:00:49" data-text="[이금기] 올해 가장 맛있던 메뉴 댓글로 굴소스 받자 이벤트!! 이금기 5천원 (15명)  댓글 이벤트하우스">
         <div class="card-top">
           <span class="host" title="이금기">이금기</span>
           <span class="dday soon">D-5</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[이금기] 올해 가장 맛있던 메뉴 댓글로 굴소스 받자</h3>
         <p class="card-summary">올해 가장 맛있던 메뉴 댓글로 굴소스</p>
@@ -621,6 +668,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
           <div><dt>난이도</dt><dd>1분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind comment">💬 댓글</span>
           <span class="deadline">~ 12/9</span>
@@ -628,10 +676,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="etc" data-days="14" data-published="2026-12-04T16:32:44" data-text="산림청 국립수목원에서 운영 중인 국가생물종지식정보시스템 이용 및 개선 수요 조사 소통24   기타 소통24">
+      <article class="card" data-id="sotong:e248ba113c44458e80d815cbc373a6b5" data-heat-key="ev-sotong-e248ba113c44458e8-8a3702e9" data-kind="etc" data-days="14" data-published="2026-12-04T16:32:44" data-text="산림청 국립수목원에서 운영 중인 국가생물종지식정보시스템 이용 및 개선 수요 조사 소통24   기타 소통24">
         <div class="card-top">
           <span class="host" title="소통24">소통24</span>
           <span class="dday normal">D-14</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">산림청 국립수목원에서 운영 중인 국가생물종지식정보시스템 이용 및 개선 수요 조사</h3>
         <p class="card-summary"></p>
@@ -640,6 +689,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>링크에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~3분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind etc">🎯 기타</span>
           <span class="deadline">~ 12/18</span>
@@ -647,10 +697,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="sns" data-days="12" data-published="2026-12-04T16:32:43" data-text="[한성기업] 홈파티 메뉴 선택하고 소시지 어묵 챙기자 이벤트!! 한성기업 콤비부어스트 파티 330g 2개+맛있는 전골어묵 270g (30명)  sns 이벤트하우스">
+      <article class="card" data-id="eventhouse:321941" data-heat-key="ev-eventhouse-321941-262bef58" data-kind="sns" data-days="12" data-published="2026-12-04T16:32:43" data-text="[한성기업] 홈파티 메뉴 선택하고 소시지 어묵 챙기자 이벤트!! 한성기업 콤비부어스트 파티 330g 2개+맛있는 전골어묵 270g (30명)  sns 이벤트하우스">
         <div class="card-top">
           <span class="host" title="한성기업">한성기업</span>
           <span class="dday normal">D-12</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[한성기업] 홈파티 메뉴 선택하고 소시지 어묵 챙기자</h3>
         <p class="card-summary">홈파티 메뉴 선택하고 소시지 어묵 챙기자</p>
@@ -659,6 +710,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~2분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind sns">📣 SNS</span>
           <span class="deadline">~ 12/16</span>
@@ -666,10 +718,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="comment" data-days="12" data-published="2026-12-04T16:32:41" data-text="[삼척시] 2027년 새해 소망 댓글로 네이버페이 1만원 받자 이벤트!! 삼척시 네이버페이 포인트 1만원권 (30명)  댓글 이벤트하우스">
+      <article class="card" data-id="eventhouse:321934" data-heat-key="ev-eventhouse-321934-555789c4" data-kind="comment" data-days="12" data-published="2026-12-04T16:32:41" data-text="[삼척시] 2027년 새해 소망 댓글로 네이버페이 1만원 받자 이벤트!! 삼척시 네이버페이 포인트 1만원권 (30명)  댓글 이벤트하우스">
         <div class="card-top">
           <span class="host" title="삼척시">삼척시</span>
           <span class="dday normal">D-12</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[삼척시] 2027년 새해 소망 댓글로 네이버페이 1만원 받자</h3>
         <p class="card-summary">2027년 새해 소망 댓글로 네이버페이 1만원</p>
@@ -678,6 +731,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
           <div><dt>난이도</dt><dd>1분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind comment">💬 댓글</span>
           <span class="deadline">~ 12/16</span>
@@ -685,10 +739,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="survey" data-days="11" data-published="2026-12-04T16:32:38" data-text="[국가인권위원회] 인권위 sns 만족도 조사하고 황금올리브 받자 이벤트!! 국가인권위원회 황금올리브치킨+콜라125l (포함 총) (20명)  설문 이벤트하우스">
+      <article class="card" data-id="eventhouse:321968" data-heat-key="ev-eventhouse-321968-273eea9e" data-kind="survey" data-days="11" data-published="2026-12-04T16:32:38" data-text="[국가인권위원회] 인권위 sns 만족도 조사하고 황금올리브 받자 이벤트!! 국가인권위원회 황금올리브치킨+콜라125l (포함 총) (20명)  설문 이벤트하우스">
         <div class="card-top">
           <span class="host" title="국가인권위원회">국가인권위원회</span>
           <span class="dday normal">D-11</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[국가인권위원회] 인권위 SNS 만족도 조사하고 황금올리브 받자</h3>
         <p class="card-summary">인권위 SNS 만족도 조사하고 황금올리브</p>
@@ -697,6 +752,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>설문 응답</dd></div>
           <div><dt>난이도</dt><dd>3~5분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind survey">📝 설문</span>
           <span class="deadline">~ 12/15</span>
@@ -704,10 +760,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="etc" data-days="5" data-published="2026-12-04T16:32:36" data-text="[행복얼라이언스]event)행복상자 포장 자원봉사 모집, 투썸플레이스 5천원 쿠폰 증정!(~12/9) 행복얼라이언스 투썸플레이스 5천원 권  기타 이벤트코리아">
+      <article class="card" data-id="eventskr:333" data-heat-key="ev-eventskr-333-1290be66" data-kind="etc" data-days="5" data-published="2026-12-04T16:32:36" data-text="[행복얼라이언스]event)행복상자 포장 자원봉사 모집, 투썸플레이스 5천원 쿠폰 증정!(~12/9) 행복얼라이언스 투썸플레이스 5천원 권  기타 이벤트코리아">
         <div class="card-top">
           <span class="host" title="행복얼라이언스">행복얼라이언스</span>
           <span class="dday soon">D-5</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[행복얼라이언스]EVENT)행복상자 포장 자원봉사 모집, 투썸플레이스 5천원 쿠폰 증정!(~12/9)</h3>
         <p class="card-summary">EVENT)행복상자 포장 자원봉사 모집, 투썸플레이스 5천원 쿠폰 증정!(~12/9)</p>
@@ -716,6 +773,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>온라인 폼에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~3분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind etc">🎯 기타</span>
           <span class="deadline">~ 12/9</span>
@@ -723,10 +781,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="survey" data-days="9" data-published="2026-12-04T16:05:33" data-text="[한국화학연구원] 희망 콘텐츠 설문하고 올리브영 상품권 받자 이벤트!! 한국화학연구원 올리브영 1만원권 (30명)  설문 이벤트하우스">
+      <article class="card" data-id="eventhouse:321938" data-heat-key="ev-eventhouse-321938-18e3f4dc" data-kind="survey" data-days="9" data-published="2026-12-04T16:05:33" data-text="[한국화학연구원] 희망 콘텐츠 설문하고 올리브영 상품권 받자 이벤트!! 한국화학연구원 올리브영 1만원권 (30명)  설문 이벤트하우스">
         <div class="card-top">
           <span class="host" title="한국화학연구원">한국화학연구원</span>
           <span class="dday normal">D-9</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[한국화학연구원] 희망 콘텐츠 설문하고 올리브영 상품권 받자</h3>
         <p class="card-summary">희망 콘텐츠 설문하고 올리브영 상품권</p>
@@ -735,6 +794,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
           <div><dt>난이도</dt><dd>3~5분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind survey">📝 설문</span>
           <span class="deadline">~ 12/13</span>
@@ -742,10 +802,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="sns" data-days="9" data-published="2026-12-04T16:05:31" data-text="[평창군] 겨울 평창 별명 짓고 네이버페이 5천원 받자 이벤트!! 평창군 네이버페이 포인트 5천원 (200명)  sns 이벤트하우스">
+      <article class="card" data-id="eventhouse:321967" data-heat-key="ev-eventhouse-321967-8d89f947" data-kind="sns" data-days="9" data-published="2026-12-04T16:05:31" data-text="[평창군] 겨울 평창 별명 짓고 네이버페이 5천원 받자 이벤트!! 평창군 네이버페이 포인트 5천원 (200명)  sns 이벤트하우스">
         <div class="card-top">
           <span class="host" title="평창군">평창군</span>
           <span class="dday normal">D-9</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[평창군] 겨울 평창 별명 짓고 네이버페이 5천원 받자</h3>
         <p class="card-summary">겨울 평창 별명 짓고 네이버페이 5천원</p>
@@ -754,6 +815,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>네이버 블로그에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~2분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind sns">📣 SNS</span>
           <span class="deadline">~ 12/13</span>
@@ -761,10 +823,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="vote" data-days="6" data-published="2026-12-04T16:05:29" data-text="[서울특별시 서초구] 서초 10대 뉴스 투표하고 커피 기프티콘 받자 이벤트!! 서울특별시 서초구 커피 기프티콘 (300명)  투표 이벤트하우스">
+      <article class="card" data-id="eventhouse:321969" data-heat-key="ev-eventhouse-321969-cb79982a" data-kind="vote" data-days="6" data-published="2026-12-04T16:05:29" data-text="[서울특별시 서초구] 서초 10대 뉴스 투표하고 커피 기프티콘 받자 이벤트!! 서울특별시 서초구 커피 기프티콘 (300명)  투표 이벤트하우스">
         <div class="card-top">
           <span class="host" title="서울특별시 서초구">서울특별시 서초구</span>
           <span class="dday soon">D-6</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[서울특별시 서초구] 서초 10대 뉴스 투표하고 커피 기프티콘 받자</h3>
         <p class="card-summary">서초 10대 뉴스 투표하고 커피 기프티콘</p>
@@ -773,6 +836,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>투표</dd></div>
           <div><dt>난이도</dt><dd>1~2분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind vote">🗳 투표</span>
           <span class="deadline">~ 12/10</span>
@@ -780,10 +844,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="quiz" data-days="4" data-published="2026-12-04T16:05:27" data-text="[안산시] 안산시 유튜브 퀴즈 풀고 아메리카노 받자 이벤트!! 안산시 투썸플레이스 아메리카노 (10명)  퀴즈 이벤트하우스">
+      <article class="card" data-id="eventhouse:321932" data-heat-key="ev-eventhouse-321932-013ae3a8" data-kind="quiz" data-days="4" data-published="2026-12-04T16:05:27" data-text="[안산시] 안산시 유튜브 퀴즈 풀고 아메리카노 받자 이벤트!! 안산시 투썸플레이스 아메리카노 (10명)  퀴즈 이벤트하우스">
         <div class="card-top">
           <span class="host" title="안산시">안산시</span>
           <span class="dday soon">D-4</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[안산시] 안산시 유튜브 퀴즈 풀고 아메리카노 받자</h3>
         <p class="card-summary">안산시 유튜브 퀴즈 풀고 아메리카노</p>
@@ -792,6 +857,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>유튜브 퀴즈 정답</dd></div>
           <div><dt>난이도</dt><dd>2~3분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind quiz">🧠 퀴즈</span>
           <span class="deadline">~ 12/8</span>
@@ -799,10 +865,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="etc" data-days="2" data-published="2026-12-04T16:05:25" data-text="[한국콘텐츠진흥원] 콘텐츠 공개 순서 맞히고 경품에 도전하자 이벤트!! 한국콘텐츠진흥원 네이버페이 5천원 (20명)  기타 이벤트하우스">
+      <article class="card" data-id="eventhouse:321930" data-heat-key="ev-eventhouse-321930-047edd2e" data-kind="etc" data-days="2" data-published="2026-12-04T16:05:25" data-text="[한국콘텐츠진흥원] 콘텐츠 공개 순서 맞히고 경품에 도전하자 이벤트!! 한국콘텐츠진흥원 네이버페이 5천원 (20명)  기타 이벤트하우스">
         <div class="card-top">
           <span class="host" title="한국콘텐츠진흥원">한국콘텐츠진흥원</span>
           <span class="dday urgent">D-2</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[한국콘텐츠진흥원] 콘텐츠 공개 순서 맞히고 경품에 도전하자</h3>
         <p class="card-summary">콘텐츠 공개 순서 맞히고 경품에 도전하자</p>
@@ -811,6 +878,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>링크에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~3분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind etc">🎯 기타</span>
           <span class="deadline">~ 12/6</span>
@@ -818,10 +886,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="quiz" data-days="9" data-published="2026-12-04T15:31:53" data-text="[법제처] 법제처 십자말풀이 풀고 gs25 상품권 받자 이벤트!! 법제처 gs25 모바일상품권 5천원권 (20명)  퀴즈 이벤트하우스">
+      <article class="card" data-id="eventhouse:321965" data-heat-key="ev-eventhouse-321965-b7f601e4" data-kind="quiz" data-days="9" data-published="2026-12-04T15:31:53" data-text="[법제처] 법제처 십자말풀이 풀고 gs25 상품권 받자 이벤트!! 법제처 gs25 모바일상품권 5천원권 (20명)  퀴즈 이벤트하우스">
         <div class="card-top">
           <span class="host" title="법제처">법제처</span>
           <span class="dday normal">D-9</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[법제처] 법제처 십자말풀이 풀고 GS25 상품권 받자</h3>
         <p class="card-summary">법제처 십자말풀이 풀고 GS25 상품권</p>
@@ -830,6 +899,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>인스타그램 퀴즈 정답</dd></div>
           <div><dt>난이도</dt><dd>2~3분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind quiz">🧠 퀴즈</span>
           <span class="deadline">~ 12/13</span>
@@ -837,10 +907,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="survey" data-days="9" data-published="2026-12-04T15:31:51" data-text="[국무조정실 국무총리비서..] 만족도 조사하고 네이버페이 받자 이벤트!! 국무조정실 국무총리비서.. 네이버페이 포인트 1만원권 (550명)  설문 이벤트하우스">
+      <article class="card" data-id="eventhouse:321963" data-heat-key="ev-eventhouse-321963-810c9d97" data-kind="survey" data-days="9" data-published="2026-12-04T15:31:51" data-text="[국무조정실 국무총리비서..] 만족도 조사하고 네이버페이 받자 이벤트!! 국무조정실 국무총리비서.. 네이버페이 포인트 1만원권 (550명)  설문 이벤트하우스">
         <div class="card-top">
           <span class="host" title="국무조정실 국무총리비서..">국무조정실 국무총리비서..</span>
           <span class="dday normal">D-9</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[국무조정실 국무총리비서..] 만족도 조사하고 네이버페이 받자</h3>
         <p class="card-summary">만족도 조사하고 네이버페이</p>
@@ -849,6 +920,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
           <div><dt>난이도</dt><dd>3~5분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind survey">📝 설문</span>
           <span class="deadline">~ 12/13</span>
@@ -856,10 +928,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="etc" data-days="7" data-published="2026-12-04T15:31:49" data-text="국민과 함께 만드는 광릉숲 세밀화 달력, 제목을 선정해 주세요! 소통24   기타 소통24">
+      <article class="card" data-id="sotong:1c0e3639e1184f258bdaf9f55d1a400c" data-heat-key="ev-sotong-1c0e3639e1184f258-ff4b5313" data-kind="etc" data-days="7" data-published="2026-12-04T15:31:49" data-text="국민과 함께 만드는 광릉숲 세밀화 달력, 제목을 선정해 주세요! 소통24   기타 소통24">
         <div class="card-top">
           <span class="host" title="소통24">소통24</span>
           <span class="dday soon">D-7</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">국민과 함께 만드는 광릉숲 세밀화 달력, 제목을 선정해 주세요</h3>
         <p class="card-summary"></p>
@@ -868,6 +941,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>링크에서 참여</dd></div>
           <div><dt>난이도</dt><dd>1~3분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind etc">🎯 기타</span>
           <span class="deadline">~ 12/11</span>
@@ -875,10 +949,11 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-kind="quiz" data-days="5" data-published="2026-12-04T15:31:47" data-text="[부천시] 부천 빙파니아 개장 퀴즈 풀고 케이크 받자 이벤트!! 부천시 파리바게뜨 티라미수 조각케이크+아이스 아메리카노 (30명)  퀴즈 이벤트하우스">
+      <article class="card" data-id="eventhouse:321933" data-heat-key="ev-eventhouse-321933-2b997f60" data-kind="quiz" data-days="5" data-published="2026-12-04T15:31:47" data-text="[부천시] 부천 빙파니아 개장 퀴즈 풀고 케이크 받자 이벤트!! 부천시 파리바게뜨 티라미수 조각케이크+아이스 아메리카노 (30명)  퀴즈 이벤트하우스">
         <div class="card-top">
           <span class="host" title="부천시">부천시</span>
           <span class="dday soon">D-5</span>
+          <button class="done-toggle" type="button" aria-pressed="false" aria-label="참여 완료로 표시" title="참여 완료로 표시"><span class="done-ico" aria-hidden="true">✓</span><span class="done-txt">참여완료</span></button>
         </div>
         <h3 class="card-title">[부천시] 부천 빙파니아 개장 퀴즈 풀고 케이크 받자</h3>
         <p class="card-summary">부천 빙파니아 개장 퀴즈 풀고 케이크</p>
@@ -887,6 +962,7 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>참여</dt><dd>인스타그램 퀴즈 정답</dd></div>
           <div><dt>난이도</dt><dd>2~3분</dd></div>
         </dl>
+        <p class="heat" hidden><span aria-hidden="true">🔥</span> <b class="heat-n">0</b>명 확인</p>
         <div class="card-foot">
           <span class="kind quiz">🧠 퀴즈</span>
           <span class="deadline">~ 12/9</span>
@@ -899,11 +975,7 @@ footer{border-top:1px solid var(--line); background:#fff}
     </div>
 
     <aside class="aside-col" aria-label="사이드 영역">
-      <div class="adslot aside-ad" role="complementary" aria-label="사이드 광고 영역">
-        <span class="ad-badge">AD</span>
-        <p class="ad-title">사이드 광고 영역</p>
-        <p class="ad-desc">300×250 (데스크톱)</p>
-      </div>
+
       <div class="aside-card">
         <h2>📮 알림으로 먼저 받기</h2>
         <p>새 이벤트가 올라오면 바로 알림으로 보내드려요.</p>
@@ -916,20 +988,12 @@ footer{border-top:1px solid var(--line); background:#fff}
         <a class="cal-btn" href="calendar.ics">캘린더(.ics) 내려받기</a>
         <a class="rss-btn" href="rss.xml">RSS 피드 보기</a>
       </div>
-      <div class="adslot aside-ad-tall" role="complementary" aria-label="사이드 제휴 배너 영역">
-        <span class="ad-badge">AD</span>
-        <p class="ad-title">제휴 배너 영역</p>
-        <p class="ad-desc">160×600 또는 300×600<br>쿠팡파트너스·제휴 링크</p>
-      </div>
+
       <p class="notice">※ 본 페이지의 이벤트 정보는 각 주최 기관의 공개 페이지에서 수집한 요약이며, 참여 조건·경품·마감은 주최 측 공지가 우선합니다. 일부 링크는 제휴 링크일 수 있습니다.</p>
     </aside>
   </div>
 
-  <div class="adslot partner-ad" role="complementary" aria-label="하단 제휴 배너 영역">
-    <span class="ad-badge">AD</span>
-    <p class="ad-title">하단 제휴 배너 영역</p>
-    <p class="ad-desc">반응형 970×250 / 모바일 320×100 · 제휴·협찬 배너</p>
-  </div>
+
 
   <section class="info-block" aria-labelledby="tips-title">
     <div class="info-card">
@@ -951,6 +1015,10 @@ footer{border-top:1px solid var(--line); background:#fff}
         <article>
           <h3>사칭 연락에 주의</h3>
           <p>경품 발송을 이유로 인증번호·비밀번호·수수료를 요구하는 연락은 사기인 경우가 많습니다. 주최 측은 이런 정보를 묻지 않습니다.</p>
+        </article>
+        <article>
+          <h3>참여 완료는 내 브라우저에만</h3>
+          <p>카드의 ✓를 누르면 '참여 완료'로 표시되고, '미참여만 보기'로 아직 안 한 이벤트만 골라 볼 수 있습니다. 이 표시는 내 브라우저에만 저장되고 서버로 보내지 않습니다.</p>
         </article>
       </div>
 
@@ -981,7 +1049,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       </div>
       <strong>한푼줍줍</strong> · 텔레그램 <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">@eventhanpun</a> · <a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a><br>
       정확한 참여 조건은 주최 측 원문을 확인해 주세요.<br>
-      광고·제휴 문의: <a href="mailto:quicko888@gmail.com">quicko888@gmail.com</a> · 최종 업데이트 2026-12-04 20:16
+      광고·제휴 문의: <a href="mailto:quicko888@gmail.com">quicko888@gmail.com</a> · 최종 업데이트 2026-12-04 20:31
       <div class="foot-extra">한푼줍줍 소개 글: <a href="https://dreamboat.kr/discover/hanpun-prize-event-public-survey-quiz-collection" target="_blank" rel="noopener">드림보트(Dreamboat) 앱·서비스 소개</a></div>
       <div class="visit-box" id="visit-box" aria-label="방문자 수">
         <span>오늘 방문 <b id="visit-today">–</b></span>
@@ -1690,6 +1758,16 @@ footer{border-top:1px solid var(--line); background:#fff}
 ]</script>
 <script>
 (function () {
+  /* 참여 완료 체크(localStorage) · 미참여만 보기 · 참여하기 클릭 수(🔥 N명 확인) · 필터·정렬 */
+  var DONE_KEY = 'hanpun_done_ids';
+  var HIT_KEY = 'hanpun_hit_ids';
+  var HEAT_MIN = 5;        // 이 이상 눌린 이벤트만 '🔥 N명 확인' 배지를 보여 준다
+  var HEAT_CAP = 15;       // 한 번 열 때 조회하는 최대 건수 (Abacus IP당 10초 30회 제한 보호)
+  var HEAT_GAP = 550;      // 조회 요청 사이 최소 간격(ms)
+  var HEAT_TIMEOUT = 7000;
+  var HEAT_API = 'https://abacus.jasoncameron.dev';
+  var HEAT_NS = 'hanpun.xyz';
+
   var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
   var input = document.getElementById('q');
@@ -1697,7 +1775,84 @@ footer{border-top:1px solid var(--line); background:#fff}
   var resultCount = document.getElementById('result-count');
   var empty = document.getElementById('empty');
   var grid = document.getElementById('cards');
+  var onlyUndoneBtn = document.getElementById('only-undone');
+  var doneSummary = document.getElementById('done-summary');
+  var emptyDefault = empty ? (empty.textContent || '') : '';
   var activeFilter = 'all';
+  var onlyUndone = false;
+  var hasTimer = (typeof setTimeout === 'function');
+  var canFetch = (typeof fetch === 'function' && typeof Promise === 'function');
+  var canWatch = (typeof IntersectionObserver === 'function');
+
+  function later(fn, ms) {
+    if (hasTimer) return setTimeout(fn, ms);
+    fn();
+    return 0;
+  }
+  function nowMs() {
+    try { return Date.now(); } catch (e) { return 0; }
+  }
+
+  /* ---------- 방문자 브라우저에만 남는 '참여 완료' ---------- */
+  function store(kind) {
+    try { return window[kind] || null; } catch (e) { return null; }
+  }
+  function loadMap(kind, key) {
+    var map = {};
+    try {
+      var st = store(kind);
+      var raw = st ? st.getItem(key) : null;
+      var arr = raw ? JSON.parse(raw) : null;
+      if (arr && arr.length) {
+        for (var i = 0; i < arr.length; i += 1) {
+          if (typeof arr[i] === 'string' && arr[i]) map[arr[i]] = true;
+        }
+      }
+    } catch (e) { map = {}; }
+    return map;
+  }
+  function saveMap(kind, key, map) {
+    try {
+      var st = store(kind);
+      if (!st) return;
+      var arr = [];
+      for (var k in map) {
+        if (Object.prototype.hasOwnProperty.call(map, k)) arr.push(k);
+      }
+      st.setItem(key, JSON.stringify(arr));
+    } catch (e) {}
+  }
+
+  var doneMap = loadMap('localStorage', DONE_KEY);
+  var sentMap = loadMap('sessionStorage', HIT_KEY);
+
+  function cardId(card) { return card.getAttribute('data-id') || ''; }
+  function isDone(card) { var id = cardId(card); return !!(id && doneMap[id]); }
+  function doneTotal() {
+    var n = 0;
+    for (var k in doneMap) {
+      if (Object.prototype.hasOwnProperty.call(doneMap, k)) n += 1;
+    }
+    return n;
+  }
+
+  function syncDone(card) {
+    var on = isDone(card);
+    card.classList.toggle('is-done', on);
+    var btn = card.querySelector('.done-toggle');
+    if (!btn) return;
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.setAttribute('aria-label', on ? '참여 완료 해제' : '참여 완료로 표시');
+    btn.setAttribute('title', on ? '참여 완료 해제' : '참여 완료로 표시');
+  }
+  function syncDoneSummary() {
+    var n = doneTotal();
+    if (doneSummary) {
+      doneSummary.textContent = n ? '✓ 참여완료 ' + n + '개' : '';
+      doneSummary.classList.toggle('is-on', n > 0);
+    }
+    if (onlyUndoneBtn) onlyUndoneBtn.setAttribute('data-done', String(n));
+  }
 
   function daysOf(card) {
     var v = card.getAttribute('data-days');
@@ -1705,6 +1860,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   }
 
   function matches(card, filter, term) {
+    if (onlyUndone && isDone(card)) return false;
     var text = card.getAttribute('data-text') || '';
     if (term && text.indexOf(term) === -1) return false;
     if (filter === 'all') return true;
@@ -1733,8 +1889,15 @@ footer{border-top:1px solid var(--line); background:#fff}
       if (ok) shown += 1;
     });
     if (resultCount) resultCount.textContent = String(shown);
-    empty.classList.toggle('show', shown === 0);
-    var ad = grid.querySelector('.adslot.infeed');
+    if (empty) {
+      empty.classList.toggle('show', shown === 0);
+      if (shown === 0) {
+        empty.textContent = onlyUndone
+          ? '미참여 이벤트를 모두 확인했습니다. ‘미참여만 보기’를 끄면 완료한 이벤트도 볼 수 있어요.'
+          : emptyDefault;
+      }
+    }
+    var ad = grid ? grid.querySelector('.adslot.infeed') : null;
     if (ad) ad.classList.toggle('is-hidden', shown === 0);
     placeInfeed();
   }
@@ -1760,12 +1923,20 @@ footer{border-top:1px solid var(--line); background:#fff}
     });
   });
 
+  if (onlyUndoneBtn) {
+    onlyUndoneBtn.addEventListener('click', function () {
+      onlyUndone = !onlyUndone;
+      onlyUndoneBtn.setAttribute('aria-pressed', onlyUndone ? 'true' : 'false');
+      apply();
+    });
+  }
+
   input.addEventListener('input', apply);
   sort.addEventListener('change', function () { sortCards(); apply(); });
 
-  // 인피드 광고: 데스크톱은 6번째 카드 뒤, 모바일은 4번째 카드 뒤
+  // 인피드 광고: 데스크톱은 6번째 카드 뒤, 모바일은 4번째 카드 뒤 (광고 지면이 켜져 있을 때만)
   function placeInfeed() {
-    var ad = grid.querySelector('.adslot.infeed');
+    var ad = grid ? grid.querySelector('.adslot.infeed') : null;
     if (!ad) return;
     var visible = Array.prototype.filter.call(grid.children, function (c) {
       return c.classList.contains('card') && !c.classList.contains('is-hidden');
@@ -1778,8 +1949,143 @@ footer{border-top:1px solid var(--line); background:#fff}
   }
   window.addEventListener('resize', placeInfeed);
 
+  /* ---------- 🔥 N명 확인: 참여하기를 누른 수 ---------- */
+  var heatQueue = [];
+  var heatSeen = {};
+  var heatInflight = 0;
+  var heatBudget = HEAT_CAP;
+  var heatLast = 0;
+  var heatTimer = null;
+  var heatStopped = false;
+  var heatGap = hasTimer ? HEAT_GAP : 0;
+
+  function heatUrl(mode, key) {
+    return HEAT_API + '/' + mode + '/' + HEAT_NS + '/' + key;
+  }
+
+  // Abacus는 IP당 10초에 30회까지만 받는다. 429를 받으면 이번 방문에서는 조회를 멈춘다.
+  function heatRequest(mode, key) {
+    if (!canFetch) return Promise.reject(new Error('unavailable'));
+    var opts = {cache: 'no-store', keepalive: true};
+    var ctrl = null;
+    var timer = null;
+    if (typeof AbortController === 'function') {
+      try {
+        ctrl = new AbortController();
+        opts.signal = ctrl.signal;
+        timer = later(function () { try { ctrl.abort(); } catch (e) {} }, HEAT_TIMEOUT);
+      } catch (e) {}
+    }
+    return fetch(heatUrl(mode, key), opts).then(function (res) {
+      if (timer && typeof clearTimeout === 'function') { try { clearTimeout(timer); } catch (e) {} }
+      if (res.status === 429) { heatStopped = true; throw new Error('rate-limited'); }
+      if (!res.ok) throw new Error('http ' + res.status);
+      return res.json();
+    }).then(function (data) {
+      if (!data || typeof data.value !== 'number' || !isFinite(data.value)) throw new Error('bad value');
+      return data.value;
+    });
+  }
+
+  function showHeat(card, value) {
+    var n = Number(value);
+    if (!isFinite(n) || n < HEAT_MIN) return;
+    var el = card.querySelector('.heat');
+    if (!el) return;
+    var numEl = el.querySelector ? el.querySelector('.heat-n') : null;
+    if (numEl) numEl.textContent = String(n);
+    el.classList.add('is-on');
+    if (el.removeAttribute) el.removeAttribute('hidden');
+    el.setAttribute('aria-label', '참여하기를 누른 사람 ' + n + '명');
+  }
+
+  function pumpHeat() {
+    if (heatStopped || !canFetch || heatInflight >= 2 || !heatQueue.length) return;
+    var wait = heatGap - (nowMs() - heatLast);
+    if (wait > 0) {
+      if (heatTimer !== null) return;
+      heatTimer = 1;
+      var fire = function () { heatTimer = null; pumpHeat(); };
+      heatTimer = hasTimer ? setTimeout(fire, wait) : (fire(), null);
+      return;
+    }
+    var job = heatQueue.shift();
+    heatLast = nowMs();
+    heatInflight += 1;
+    var done = function () { heatInflight -= 1; pumpHeat(); };
+    try { job().then(done, done); } catch (e) { done(); }
+  }
+
+  function queueLookup(card) {
+    if (!canFetch || heatStopped || heatBudget <= 0) return;
+    var key = card.getAttribute('data-heat-key');
+    if (!key || heatSeen[key]) return;
+    heatSeen[key] = true;
+    heatBudget -= 1;
+    heatQueue.push(function () {
+      return heatRequest('get', key).then(function (value) { showHeat(card, value); });
+    });
+    pumpHeat();
+  }
+
+  // 카운터는 세션당 한 번만 올린다(같은 사람이 여러 번 눌러도 숫자가 부풀지 않게).
+  function countHit(card) {
+    if (!canFetch || heatStopped) return;
+    var id = cardId(card);
+    var key = card.getAttribute('data-heat-key');
+    if (!id || !key || sentMap[id]) return;
+    sentMap[id] = true;
+    saveMap('sessionStorage', HIT_KEY, sentMap);
+    heatRequest('hit', key).then(function (value) { showHeat(card, value); }, function () {});
+  }
+
+  // 처음 화면에 보이는 카드 몇 장만 조회하고, 나머지는 스크롤해서 보일 때 조회한다(최대 HEAT_CAP건).
+  function startHeat() {
+    if (!canFetch || !cards.length) return;
+    var visible = [];
+    var i;
+    for (i = 0; i < cards.length; i += 1) {
+      if (!cards[i].classList.contains('is-hidden')) visible.push(cards[i]);
+    }
+    for (i = 0; i < visible.length && i < 4; i += 1) queueLookup(visible[i]);
+    if (!canWatch) {
+      for (i = 4; i < visible.length && i < 8; i += 1) queueLookup(visible[i]);
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      for (var e = 0; e < entries.length; e += 1) {
+        if (!entries[e].isIntersecting) continue;
+        queueLookup(entries[e].target);
+        io.unobserve(entries[e].target);
+      }
+    }, {rootMargin: '240px 0px'});
+    for (i = 0; i < visible.length; i += 1) io.observe(visible[i]);
+  }
+
+  /* ---------- 카드별 연결 ---------- */
+  cards.forEach(function (card) {
+    var btn = card.querySelector('.done-toggle');
+    if (btn) {
+      btn.addEventListener('click', function (ev) {
+        if (ev && ev.preventDefault) ev.preventDefault();
+        var id = cardId(card);
+        if (!id) return;
+        if (doneMap[id]) delete doneMap[id]; else doneMap[id] = true;
+        saveMap('localStorage', DONE_KEY, doneMap);
+        syncDone(card);
+        syncDoneSummary();
+        apply();
+      });
+    }
+    var join = card.querySelector('.join');
+    if (join) join.addEventListener('click', function () { countHit(card); });
+    syncDone(card);
+  });
+  syncDoneSummary();
+
   sortCards();
   apply();
+  startHeat();
 })();
 </script>
 </body>
