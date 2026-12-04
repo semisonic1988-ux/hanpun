@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:11:37 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:16:15 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>노엘리 팔로우 &amp; 댓글</title>
+      <link>https://www.instagram.com/noely_ely/p/Dghkkv8hjIP/</link>
+      <guid isPermaLink="false">hanpun:noely:Dghkkv8hjIP</guid>
+      <pubDate>Fri, 04 Dec 2026 20:15:59 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: 투웨이 하이넥 니트 집업 (2명) + 메가커피 아메리카노 (20명)
+참여: 인스타그램 팔로우·댓글
+주최: 노엘리
+마감: 2026-12-14
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>2026 국무총리실 SNS 만족도 조사</title>
       <link>https://naver.me/5suprQm9</link>
@@ -636,19 +648,6 @@
 참여: 유튜브 댓글·작품 응모
 주최: 농협상호금융
 마감: 2026-12-08
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[사회적가치연구원] 뉴쓰비레터 구독하고 네이버페이 챙기자</title>
-      <link>https://www.instagram.com/p/DgGr3N9Eu75</link>
-      <guid isPermaLink="false">hanpun:eventhouse:321947</guid>
-      <pubDate>Fri, 04 Dec 2026 09:31:17 +0900</pubDate>
-      <category>SNS</category>
-      <description>뉴쓰비레터 구독하고 네이버페이 챙기자
-경품: 네이버페이 3천원권 (100명)
-참여: 인스타그램 구독
-주최: 사회적가치연구원
-마감: 2026-12-06
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
