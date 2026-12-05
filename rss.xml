@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 16:17:43 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:48:14 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>농심 누룽지팝 미니 취향 투표</title>
+      <link>https://www.instagram.com/p/DgeOKWFErVu/</link>
+      <guid isPermaLink="false">hanpun:29be2e62ad</guid>
+      <pubDate>Sat, 05 Dec 2026 16:48:05 +0900</pubDate>
+      <category>투표</category>
+      <description>경품: 은 누룽지팝 미니 달콤한맛 2봉+매콤한맛 2봉, 10명이에요
+참여: 인스타그램 투표
+주최: 공식 이벤트
+마감: 2026-12-08
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>TIME ETF 이벤트 (투썸 200명, 여행상품권 100만원·신라호텔 숙박권 등 추첨</title>
       <link>https://forms.gle/jsUQuu1idkzYGz3A8</link>
@@ -622,18 +634,6 @@
       <description>경품: 링크에서 확인
 참여: 투표
 주최: 경기도 고양시 기획조정실 법무담당관
-마감: 2026-12-10
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2026 광명시 10대 뉴스 선정 설문조사</title>
-      <link>https://naver.me/GlRB02U3</link>
-      <guid isPermaLink="false">hanpun:2400f805e6</guid>
-      <pubDate>Fri, 04 Dec 2026 14:34:36 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 커피 기프티콘 (500명)
-참여: 설문 응답
-주최: 2026 광명시
 마감: 2026-12-10
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
