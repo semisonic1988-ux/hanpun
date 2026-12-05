@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:55:37 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:18:10 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>올리브영 운세 확인하고 포인트와 응모권 받기</title>
+      <link>https://oy.run/4PbhdVsMcv8upe</link>
+      <guid isPermaLink="false">hanpun:b9a77a4184</guid>
+      <pubDate>Sun, 06 Dec 2026 01:18:04 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 링크에서 확인
+참여: 링크에서 참여
+주최: 공식 이벤트
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>농심 누룽지팝 미니 취향 투표</title>
       <link>https://www.instagram.com/p/DgeOKWFErVu/</link>
@@ -622,18 +634,6 @@
 경품: 네이버페이 1만원권 (15명)
 참여: 유튜브 구독·댓글
 주최: HSAD
-마감: 2026-12-10
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2026년 하반기 고양시 적극행정 우수사례 경진대회 사전 온라인 국민심사</title>
-      <link>https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&amp;qustnr_id=087e6ff9d8404d9c937d77eadde4fd37</link>
-      <guid isPermaLink="false">hanpun:sotong:087e6ff9d8404d9c937d77eadde4fd37</guid>
-      <pubDate>Fri, 04 Dec 2026 14:34:38 +0900</pubDate>
-      <category>투표</category>
-      <description>경품: 링크에서 확인
-참여: 투표
-주최: 경기도 고양시 기획조정실 법무담당관
 마감: 2026-12-10
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
