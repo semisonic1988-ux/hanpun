@@ -82,7 +82,7 @@ img{max-width:100%}
 .promo-bar-emoji{flex:0 0 auto; width:38px; height:38px; border-radius:12px; display:grid; place-items:center; font-size:18px; background:linear-gradient(135deg,#ecfdf5,#e0f2fe); box-shadow:inset 0 0 0 1px rgba(16,185,129,.16)}
 .promo-bar-main{flex:1 1 auto; min-width:0; display:flex; align-items:center; gap:8px; flex-wrap:wrap}
 .promo-badge{flex:0 0 auto; padding:4px 9px; border-radius:999px; background:linear-gradient(135deg,#10b981,#047857); color:#fff; font-size:10.5px; font-weight:800; letter-spacing:.04em; box-shadow:0 6px 12px -8px rgba(4,120,87,.85)}
-.promo-bar-text{min-width:0; font-size:13.5px; font-weight:800; color:#0f172a; letter-spacing:-0.015em; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.promo-bar-text{min-width:0; font-size:13.5px; font-weight:800; color:#0f172a; letter-spacing:-0.015em; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; word-break:keep-all; overflow-wrap:anywhere}
 .promo-bar-deadline{flex:0 0 auto; padding:3px 8px; border-radius:999px; background:#f1f5f9; color:#475569; font-size:11.5px; font-weight:700; white-space:nowrap; font-variant-numeric:tabular-nums}
 .promo-bar-cta{flex:0 0 auto; margin-left:auto; display:inline-flex; align-items:center; gap:5px; padding:9px 16px; border-radius:999px; background:linear-gradient(135deg,#4f46e5,#7c3aed); color:#fff; font-size:12.5px; font-weight:800; letter-spacing:-0.01em; white-space:nowrap; box-shadow:0 10px 20px -14px rgba(79,70,229,.95); transition:filter .15s ease, box-shadow .15s ease}
 .promo-bar-link:hover .promo-bar-cta{filter:brightness(1.07); box-shadow:0 12px 22px -14px rgba(79,70,229,1)}
@@ -296,7 +296,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   .foot-inner{padding:18px 14px 32px}
   .promo-bar{margin-top:10px; padding:0 12px}
   .promo-bar-link{display:grid; grid-template-columns:auto minmax(0,1fr); grid-template-areas:"icon main" "cta cta"; align-items:center; gap:8px 10px; padding:11px; border-radius:16px}
-  .promo-bar-emoji{grid-area:icon; width:34px; height:34px; border-radius:10px; font-size:16px}
+  .promo-bar-emoji{grid-area:icon; align-self:start; width:34px; height:34px; border-radius:10px; font-size:16px}
   .promo-bar-main{grid-area:main; gap:6px}
   .promo-bar-text{order:2; flex:1 1 100%; white-space:normal; font-size:13px; line-height:1.42}
   .promo-bar-deadline{order:1; font-size:11px}
@@ -353,7 +353,7 @@ footer{border-top:1px solid var(--line); background:#fff}
 <main id="top">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-box">
-      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-05 09:57 기준</span>
+      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-05 09:59 기준</span>
       <h1 id="hero-title">오늘 참여할 수 있는<br>경품·설문 이벤트를 한 번에</h1>
       <p>기관·기업 이벤트를 자동으로 모아 마감이 가까운 순서로 정리합니다. 참여 링크는 원문으로 바로 연결됩니다.</p>
       <div class="hero-stats">
@@ -1122,7 +1122,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       </div>
       <strong>한푼줍줍</strong> · 텔레그램 <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">@eventhanpun</a> · <a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a><br>
       정확한 참여 조건은 주최 측 원문을 확인해 주세요.<br>
-      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · 최종 업데이트 2026-12-05 09:57
+      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · 최종 업데이트 2026-12-05 09:59
       <p class="foot-notice">※ 이 사이트가 정리한 이벤트 목록·요약 데이터의 <b>무단 복제·재배포 및 유사 서비스·미러 사이트 구축은 금지</b>합니다. 개인 알림(메모·RSS·캘린더)과 AI 검색·요약에서 출처를 밝혀 참조하는 경우 외의 사용은 제한됩니다. 자세한 내용은 <a href="about.html#copyright">저작권과 이용 조건</a>을 보세요.</p>
       <div class="foot-extra">한푼줍줍 소개 글: <a href="https://dreamboat.kr/discover/hanpun-prize-event-public-survey-quiz-collection" target="_blank" rel="noopener">드림보트(Dreamboat) 앱·서비스 소개</a></div>
       <div class="visit-box" id="visit-box" aria-label="방문자 수">
