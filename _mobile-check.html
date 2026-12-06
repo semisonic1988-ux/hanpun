@@ -17,10 +17,14 @@
       var withChip = cards.filter(function (c) {
         return c.querySelector('.igstat') && !c.classList.contains('is-hidden');
       });
+      withChip.sort(function (a, b) {
+        function n(c) { var m = c.querySelector('.igstat b'); return m ? Number(m.textContent.replace(/[^0-9]/g, '')) : 0; }
+        return n(b) - n(a);
+      });
       var target = withChip.filter(function (c) { return c.textContent.indexOf('당첨') !== -1; })[0] || withChip[0];
       if (!target) return;
       var box = target.getBoundingClientRect();
-      win.scrollTo(0, Math.max(0, box.top + win.scrollY - 120));
+      win.scrollTo(0, Math.max(0, box.top + win.scrollY - 168));
     } catch (e) {}
   }
   frame.addEventListener('load', function () { setTimeout(go, 900); });
