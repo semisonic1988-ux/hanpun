@@ -203,6 +203,13 @@ footer{border-top:1px solid var(--line); background:#fff}
 .card-title{margin:0 0 6px; font-size:15.5px; line-height:1.42; font-weight:700; letter-spacing:-0.025em; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden}
 .card-summary:empty{display:none}
 .card-summary{margin:0 0 10px; font-size:12.5px; color:var(--muted); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; min-height:2.6em}
+/* 인스타그램 댓글 수 · 당첨 인원 칩 (2026-12-07) — 카드 안에서 혼자 줄바꿈되지 않게 */
+.igstat{display:inline-flex; align-self:flex-start; align-items:center; flex-wrap:wrap; gap:2px 3px; max-width:100%; margin:0 0 10px; padding:3px 9px; border:1px solid #fbe0c8; border-radius:8px; background:#fff8f1; color:#b45309; font-size:11.5px; font-weight:700; line-height:1.45; letter-spacing:-0.01em; word-break:keep-all}
+.igstat .k-ico{color:#e2823a}
+.igstat-n{display:inline-flex; align-items:center; flex-wrap:wrap; gap:0 3px}
+.igstat b{font-weight:800; font-variant-numeric:tabular-nums}
+.igstat-dot{color:#d9b291; font-weight:700}
+.igstat-when{margin-left:4px; padding-left:6px; border-left:1px solid #f3d9c3; color:#a9855f; font-size:10.5px; font-weight:700; white-space:nowrap}
 .card-meta{margin:0 0 12px; display:grid; gap:4px; font-size:12.5px}
 .card-meta>div{display:flex; gap:8px; min-width:0}
 .card-meta dt{flex:0 0 42px; color:#9aa0ad; font-weight:600}
@@ -251,6 +258,13 @@ footer{border-top:1px solid var(--line); background:#fff}
 .card.is-done .card-title{color:#868d9b}
 .card.is-done .card-summary{color:#a8adb8}
 .card.is-done .card-meta dd,.card.is-done .card-meta dd.prize{color:#969dab}
+.card.is-done .igstat{background:#fbfbfd; border-color:#e9e9f1; color:#969dab}
+.card.is-done .igstat .k-ico{color:#b4b9c4}
+@media (max-width:430px){
+  /* 390px 폰에서 카드 폭이 좁아져도 칩이 카드 밖으로 넘치지 않게 */
+  .igstat{max-width:100%; padding:3px 8px; gap:1px 2px; font-size:11px}
+  .igstat-when{margin-left:2px; padding-left:4px}
+}
 .heat{display:none; align-self:flex-end; margin:0 0 8px; padding:2px 9px; border-radius:999px; background:#fff3e9; color:#c2410c; font-size:11px; font-weight:800; letter-spacing:-0.01em}
 .heat.is-on{display:inline-flex; align-items:center; gap:3px}
 .heat b{font-variant-numeric:tabular-nums}
@@ -563,7 +577,7 @@ body.ai-open{overflow:hidden}
 
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-box">
-      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-07 08:28 기준</span>
+      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-07 08:42 기준</span>
       <h1 id="hero-title">오늘 참여할 수 있는<br>경품·설문 이벤트를 한 번에</h1>
       <p>기관·기업 이벤트를 자동으로 모아 마감이 가까운 순서로 정리합니다. 참여 링크는 원문으로 바로 연결됩니다.</p>
       <div class="hero-stats">
@@ -809,6 +823,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[하나생명] 내게 필요한 보험 댓글로 다이소 상품권 받자</h3>
         <p class="card-summary">내게 필요한 보험 댓글로 다이소 상품권</p>
+        <p class="igstat" title="인스타그램 댓글 908개 · 당첨 15명 · 방금 전 집계" aria-label="인스타그램 댓글 908개 · 당첨 15명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>908</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>15</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">다이소 모바일 금액권 1만원권 (15명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -835,6 +850,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[하기스] 케이크 나눌 사람에게 댓글 남기고 케이크 받자</h3>
         <p class="card-summary">케이크 나눌 사람에게 댓글 남기고 케이크</p>
+        <p class="igstat" title="인스타그램 댓글 1,189개 · 당첨 15명 · 방금 전 집계" aria-label="인스타그램 댓글 1,189개 · 당첨 15명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,189</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>15</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">투썸플레이스 스초생 R 외 1종 (15명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -861,6 +877,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[영양군] 영양군 관광브랜드 이름 짓고 상금 5만원 받자</h3>
         <p class="card-summary">영양군 관광브랜드 이름 짓고 상금 5만원</p>
+        <p class="igstat" title="인스타그램 댓글 48개 · 당첨 6명 · 방금 전 집계" aria-label="인스타그램 댓글 48개 · 당첨 6명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>48</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>6</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">상금 5만원 외 1종 (6명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
@@ -886,6 +903,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[광주인재평생교육진흥원] 성인학습자 역량진단 설문하고 네이버페이 받자</h3>
         <p class="card-summary">성인학습자 역량진단 설문하고 네이버페이</p>
+        <p class="igstat" title="인스타그램 댓글 33개 · 당첨 120명 · 방금 전 집계" aria-label="인스타그램 댓글 33개 · 당첨 120명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>33</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>120</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">네이버페이 5천원권 (120명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
@@ -986,6 +1004,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[한국원자력환경공단] 혁신 적극행정 우수사례 뽑고 커피쿠폰 받자</h3>
         <p class="card-summary">혁신 적극행정 우수사례 뽑고 커피쿠폰</p>
+        <p class="igstat" title="인스타그램 댓글 125개 · 당첨 200명 · 방금 전 집계" aria-label="인스타그램 댓글 125개 · 당첨 200명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>125</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>200</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">커피쿠폰 1만원 상당 (200명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
@@ -1011,6 +1030,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[키사] 갖고 싶은 부츠 번호 댓글로 키사 부츠 받자</h3>
         <p class="card-summary">갖고 싶은 부츠 번호 댓글로 키사 부츠</p>
+        <p class="igstat" title="인스타그램 댓글 607개 · 당첨 16명 · 방금 전 집계" aria-label="인스타그램 댓글 607개 · 당첨 16명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>607</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>16</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">KISSA 부츠 외 2종 (16명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -1063,6 +1083,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[계림바스] 새해 포춘쿠키 고르고 배민 1만원 챙기자</h3>
         <p class="card-summary"></p>
+        <p class="igstat" title="인스타그램 댓글 1,653개 · 당첨 26명 · 방금 전 집계" aria-label="인스타그램 댓글 1,653개 · 당첨 26명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,653</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>26</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">LS650SE 비데 외 2종 (26명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
@@ -1088,6 +1109,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[EBS AI이솦] AI이솦 빈칸 퀴즈 맞히고 투썸케이크 받자</h3>
         <p class="card-summary">AI이솦 빈칸 퀴즈 맞히고 투썸케이크</p>
+        <p class="igstat" title="인스타그램 댓글 1,162개 · 당첨 14명 · 방금 전 집계" aria-label="인스타그램 댓글 1,162개 · 당첨 14명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,162</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>14</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">투썸 스트로베리 초콜릿 생크림 케이크 외 2종 (14명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 퀴즈 정답</dd></div>
@@ -1213,6 +1235,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">농심 누룽지팝 미니 취향 투표</h3>
         <p class="card-summary"></p>
+        <p class="igstat" title="인스타그램 댓글 1,041개 · 당첨 10명 · 방금 전 집계" aria-label="인스타그램 댓글 1,041개 · 당첨 10명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,041</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>10</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">누룽지팝 미니 달콤한맛 2봉+매콤한맛 2봉 (10명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 투표</dd></div>
@@ -1887,6 +1910,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[이금기] 올해 가장 맛있던 메뉴 댓글로 굴소스 받자</h3>
         <p class="card-summary">올해 가장 맛있던 메뉴 댓글로 굴소스</p>
+        <p class="igstat" title="인스타그램 댓글 904개 · 당첨 15명 · 방금 전 집계" aria-label="인스타그램 댓글 904개 · 당첨 15명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>904</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>15</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">5천원 (15명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -2240,6 +2264,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[부천시] 부천 빙파니아 개장 퀴즈 풀고 케이크 받자</h3>
         <p class="card-summary">부천 빙파니아 개장 퀴즈 풀고 케이크</p>
+        <p class="igstat" title="인스타그램 댓글 924개 · 당첨 30명 · 방금 전 집계" aria-label="인스타그램 댓글 924개 · 당첨 30명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>924</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>30</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">파리바게뜨 티라미수 조각케이크+아이스 아메리카노 (30명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 퀴즈 정답</dd></div>
@@ -2590,6 +2615,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[대전문화재단] 대전문화재단 팔로우하고 아메리카노 받자</h3>
         <p class="card-summary">대전문화재단 팔로우하고 아메리카노</p>
+        <p class="igstat" title="인스타그램 댓글 1,224개 · 당첨 150명 · 방금 전 집계" aria-label="인스타그램 댓글 1,224개 · 당첨 150명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,224</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>150</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">아임일리터 아메리카노 (150명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 팔로우</dd></div>
@@ -2824,6 +2850,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[한국산림복지진흥원] 복권기금 초성퀴즈 풀고 네이버페이 받자</h3>
         <p class="card-summary">복권기금 초성퀴즈 풀고 네이버페이</p>
+        <p class="igstat" title="인스타그램 댓글 3,494개 · 당첨 20명 · 방금 전 집계" aria-label="인스타그램 댓글 3,494개 · 당첨 20명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>3,494</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>20</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">네이버페이 1만원권 (20명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 퀴즈 정답</dd></div>
@@ -3063,6 +3090,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[북로그컴퍼니] 연말연시 선물할 책 설문하고 네이버페이 받자</h3>
         <p class="card-summary">연말연시 선물할 책 설문하고 네이버페이</p>
+        <p class="igstat" title="인스타그램 댓글 192개 · 당첨 10명 · 방금 전 집계" aria-label="인스타그램 댓글 192개 · 당첨 10명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>192</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>10</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">네이버페이 5천원권 (10명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
@@ -3442,6 +3470,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[바이유어] 파우더 필요성을 이모지로 표현하고 경품 받자</h3>
         <p class="card-summary">파우더 필요성을 이모지로 표현하고 경품</p>
+        <p class="igstat" title="인스타그램 댓글 310개 · 당첨 3명 · 방금 전 집계" aria-label="인스타그램 댓글 310개 · 당첨 3명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>310</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>3</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">루스파우더 또는 글로우스틱 샤인 랜덤 1종 (3명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
@@ -3523,6 +3552,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[동아제약] 연말 건강관리 고민 댓글로 건강식품 받자</h3>
         <p class="card-summary">연말 건강관리 고민 댓글로 건강식품</p>
+        <p class="igstat" title="인스타그램 댓글 395개 · 당첨 10명 · 방금 전 집계" aria-label="인스타그램 댓글 395개 · 당첨 10명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>395</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>10</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">모닝케어 간솔루션 락토바이브 패밀리 아일로 듀얼 슬림컷 중 선택 (10명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -3575,6 +3605,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[대구문화예술진흥원] 아츠랜드 유튜브 구독하고 배민상품권 받자</h3>
         <p class="card-summary">아츠랜드 유튜브 구독하고 배민상품권</p>
+        <p class="igstat" title="인스타그램 댓글 27개 · 당첨 20명 · 방금 전 집계" aria-label="인스타그램 댓글 27개 · 당첨 20명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>27</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>20</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">배달의민족 모바일상품권 5천원권 (20명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 구독</dd></div>
@@ -3752,6 +3783,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[순천관광] 관광 SNS 설문하고 네이버페이 챙기자</h3>
         <p class="card-summary"></p>
+        <p class="igstat" title="인스타그램 댓글 1,690개 · 당첨 230명 · 방금 전 집계" aria-label="인스타그램 댓글 1,690개 · 당첨 230명 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,690</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>230</b>명</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">네이버페이 포인트 1만원권 외 1종 (230명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
@@ -4013,6 +4045,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[LG유플러스] 트리 이모지 연속댓글로 스초생 받자</h3>
         <p class="card-summary">트리 이모지 연속댓글로 스초생</p>
+        <p class="igstat" title="인스타그램 댓글 2,977개 · 방금 전 집계" aria-label="인스타그램 댓글 2,977개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>2,977</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -4115,6 +4148,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[사리풀빌라] 경주 댓글 쓰고 풀빌라 숙박권 노리자</h3>
         <p class="card-summary">경주 댓글</p>
+        <p class="igstat" title="인스타그램 댓글 971개 · 방금 전 집계" aria-label="인스타그램 댓글 971개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>971</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">풀빌라 숙박권</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -4141,6 +4175,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[KBS N] 계약결혼 시청 인증하고 스타벅스 핫초코 받자</h3>
         <p class="card-summary">계약결혼 시청 인증</p>
+        <p class="igstat" title="인스타그램 댓글 4개 · 방금 전 집계" aria-label="인스타그램 댓글 4개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>4</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">스타벅스 핫초코</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
@@ -4420,6 +4455,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[한국산림복지진흥원] 산림복지 SNS 만족도 설문하고 네이버페이 받자</h3>
         <p class="card-summary">산림복지 SNS 만족도 설문</p>
+        <p class="igstat" title="인스타그램 댓글 214개 · 방금 전 집계" aria-label="인스타그램 댓글 214개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>214</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">네이버페이</dd></div>
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
@@ -4634,6 +4670,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[한국청소년상담복지개발..] SNS 사용습관 실천미션 쓰고 상품권 받자</h3>
         <p class="card-summary">SNS 사용습관 실천미션</p>
+        <p class="igstat" title="인스타그램 댓글 38개 · 방금 전 집계" aria-label="인스타그램 댓글 38개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>38</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">상품권</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
@@ -5223,6 +5260,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[국립수산물품질관리원] 천일염이력제 설문하고 네이버페이 받자</h3>
         <p class="card-summary">천일염이력제 설문</p>
+        <p class="igstat" title="인스타그램 댓글 224개 · 방금 전 집계" aria-label="인스타그램 댓글 224개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>224</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">네이버페이</dd></div>
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
@@ -5457,6 +5495,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[임실군] 임실치즈 사행시 짓고 치즈세트 받자</h3>
         <p class="card-summary">임실치즈 사행시 짓고 치즈세트</p>
+        <p class="igstat" title="인스타그램 댓글 399개 · 방금 전 집계" aria-label="인스타그램 댓글 399개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>399</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
           <div><dt>참여</dt><dd>인스타그램 퀴즈 정답</dd></div>
@@ -5508,6 +5547,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[한국산업기술기획평가원] 기관 인지도 설문하고 커피교환권 받자</h3>
         <p class="card-summary">기관 인지도 설문</p>
+        <p class="igstat" title="인스타그램 댓글 91개 · 방금 전 집계" aria-label="인스타그램 댓글 91개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>91</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">커피교환권</dd></div>
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
@@ -5533,6 +5573,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[국가과학기술지식정보] 성과홍보 만족도 설문하고 투썸커피 받자</h3>
         <p class="card-summary">성과홍보 만족도 설문</p>
+        <p class="igstat" title="인스타그램 댓글 63개 · 방금 전 집계" aria-label="인스타그램 댓글 63개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>63</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">투썸커피</dd></div>
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
@@ -5616,6 +5657,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[한국남부발전] 기후 시민증 꾸며 올리고 네이버페이 받자</h3>
         <p class="card-summary">기후 시민증 꾸며</p>
+        <p class="igstat" title="인스타그램 댓글 29개 · 방금 전 집계" aria-label="인스타그램 댓글 29개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>29</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">네이버페이</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
@@ -5843,6 +5885,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[통영시] 통영시 페이스북 구독하고 아메리카노 받자</h3>
         <p class="card-summary">통영시 페이스북 구독</p>
+        <p class="igstat" title="인스타그램 댓글 353개 · 방금 전 집계" aria-label="인스타그램 댓글 353개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>353</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">아메리카노</dd></div>
           <div><dt>참여</dt><dd>인스타그램 구독</dd></div>
@@ -5894,6 +5937,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[한국양성평등교육진흥원] 양평원 인지도 설문하고 네이버페이 1만원 타자</h3>
         <p class="card-summary"></p>
+        <p class="igstat" title="인스타그램 댓글 399개 · 방금 전 집계" aria-label="인스타그램 댓글 399개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>399</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
@@ -5919,6 +5963,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[방송미디어통신위원회] 정책홍보 만족도 설문하고 커피쿠폰 받자</h3>
         <p class="card-summary">정책홍보 만족도 설문</p>
+        <p class="igstat" title="인스타그램 댓글 175개 · 방금 전 집계" aria-label="인스타그램 댓글 175개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>175</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">커피쿠폰</dd></div>
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
@@ -6805,6 +6850,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[축산물품질평가원] 카톡 채널 친구추가 올리브영권 챙기자</h3>
         <p class="card-summary"></p>
+        <p class="igstat" title="인스타그램 댓글 84개 · 방금 전 집계" aria-label="인스타그램 댓글 84개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>84</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
@@ -7006,6 +7052,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[안양시] 안양 매력 설문하고 커피쿠폰 챙기자</h3>
         <p class="card-summary"></p>
+        <p class="igstat" title="인스타그램 댓글 467개 · 방금 전 집계" aria-label="인스타그램 댓글 467개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>467</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
@@ -8213,6 +8260,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[소비자공익네트워크] 장바구니 재료 찾고 네이버페이 챙기자</h3>
         <p class="card-summary"></p>
+        <p class="igstat" title="인스타그램 댓글 536개 · 방금 전 집계" aria-label="인스타그램 댓글 536개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>536</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">링크에서 확인</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
@@ -8415,6 +8463,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[남원시립김병종미술관] 미술관 전시 공유하고 상품권 노리자</h3>
         <p class="card-summary">미술관 전시 공유</p>
+        <p class="igstat" title="인스타그램 댓글 641개 · 방금 전 집계" aria-label="인스타그램 댓글 641개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>641</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">상품권</dd></div>
           <div><dt>참여</dt><dd>인스타그램 공유</dd></div>
@@ -8565,6 +8614,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[과정평가형 국가기술자격] 과정평가형 자격 SNS 설문하고 CU상품권 받자</h3>
         <p class="card-summary">과정평가형 자격 SNS 설문</p>
+        <p class="igstat" title="인스타그램 댓글 460개 · 방금 전 집계" aria-label="인스타그램 댓글 460개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>460</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">CU상품권</dd></div>
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
@@ -8640,6 +8690,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[한국저작권위원회] 저작권 강의 추천해 네이버페이 받자</h3>
         <p class="card-summary">저작권 강의 추천해</p>
+        <p class="igstat" title="인스타그램 댓글 851개 · 방금 전 집계" aria-label="인스타그램 댓글 851개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>851</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">네이버페이</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -8666,6 +8717,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[한국도로공사] 겨울 드라이브 추천곡 쓰고 음료쿠폰 받자</h3>
         <p class="card-summary">겨울 드라이브 추천곡</p>
+        <p class="igstat" title="인스타그램 댓글 1,201개 · 방금 전 집계" aria-label="인스타그램 댓글 1,201개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,201</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">음료쿠폰</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -8768,6 +8820,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[한국산업기술진흥원] i-Tube 서비스 만족도 조사하고 치킨 받자</h3>
         <p class="card-summary">i-Tube 서비스 만족도 조사</p>
+        <p class="igstat" title="인스타그램 댓글 107개 · 방금 전 집계" aria-label="인스타그램 댓글 107개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>107</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">치킨</dd></div>
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
@@ -9097,6 +9150,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[고용노동부] 커리어 성향 테스트 인증하고 투썸 1만원 받자</h3>
         <p class="card-summary">커리어 성향 테스트 인증</p>
+        <p class="igstat" title="인스타그램 댓글 1,090개 · 방금 전 집계" aria-label="인스타그램 댓글 1,090개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,090</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">투썸 1만원</dd></div>
           <div><dt>참여</dt><dd>인스타그램 퀴즈 정답</dd></div>
@@ -9147,6 +9201,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[수원시] 수원이 순간포착 단어 맞히고 치킨 받자</h3>
         <p class="card-summary">수원이 순간포착 단어</p>
+        <p class="igstat" title="인스타그램 댓글 3,383개 · 방금 전 집계" aria-label="인스타그램 댓글 3,383개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>3,383</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">치킨</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
@@ -9450,6 +9505,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[울산광역시교육청] 울산교육 홍보 설문하고 편의점상품권 받자</h3>
         <p class="card-summary">울산교육 홍보 설문</p>
+        <p class="igstat" title="인스타그램 댓글 84개 · 방금 전 집계" aria-label="인스타그램 댓글 84개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>84</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">편의점상품권</dd></div>
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
@@ -9525,6 +9581,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title">[서울특별시 강서구] 강서구 SNS 설문하고 올리브영 상품권 받자</h3>
         <p class="card-summary">강서구 SNS 설문</p>
+        <p class="igstat" title="인스타그램 댓글 277개 · 방금 전 집계" aria-label="인스타그램 댓글 277개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>277</b>개</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">올리브영 상품권</dd></div>
           <div><dt>참여</dt><dd>인스타그램 설문 응답</dd></div>
@@ -19073,7 +19130,7 @@ body.ai-open{overflow:hidden}
       <p class="foot-channels">알림 채널 · <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램 채널 @eventhanpun</a><span aria-hidden="true"> · </span><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a></p>
       <strong>한푼줍줍</strong><br>
       정확한 참여 조건은 주최 측 원문을 확인해 주세요.<br>
-      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · 최종 업데이트 2026-12-07 08:28
+      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · 최종 업데이트 2026-12-07 08:42
       <p class="foot-notice">※ 이 사이트가 정리한 이벤트 목록·요약 데이터의 <b>무단 복제·재배포 및 유사 서비스·미러 사이트 구축은 금지</b>합니다. 개인 알림(메모·RSS·캘린더)과 AI 검색·요약에서 출처를 밝혀 참조하는 경우 외의 사용은 제한됩니다. 자세한 내용은 <a href="about.html#copyright">저작권과 이용 조건</a>을 보세요.</p>
       <div class="foot-extra">한푼줍줍 소개 글: <a href="https://dreamboat.kr/discover/hanpun-prize-event-public-survey-quiz-collection" target="_blank" rel="noopener">드림보트(Dreamboat) 앱·서비스 소개</a></div>
       <div class="visit-box" id="visit-box" aria-label="방문자 수">
@@ -19312,7 +19369,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "인천공항 ESG경영 아이디어 제출하고 상품권"
+  "aiDesc": "인천공항 ESG경영 아이디어 제출하고 상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:322082",
@@ -19341,7 +19401,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "세종시 SNS 설문하고 신세계 5만원"
+  "aiDesc": "세종시 SNS 설문하고 신세계 5만원",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:322081",
@@ -19370,7 +19433,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "범죄예방 SNS 설문하고 배민 3천원"
+  "aiDesc": "범죄예방 SNS 설문하고 배민 3천원",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:322080",
@@ -19399,7 +19465,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "KTX 유아동반칸 의견내고 상품권"
+  "aiDesc": "KTX 유아동반칸 의견내고 상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:322083",
@@ -19428,7 +19497,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 투표",
-  "aiDesc": "예스구미 디자인 투표하고 먹깨비 상품권"
+  "aiDesc": "예스구미 디자인 투표하고 먹깨비 상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321992",
@@ -19457,7 +19529,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "내게 필요한 보험 댓글로 다이소 상품권"
+  "aiDesc": "내게 필요한 보험 댓글로 다이소 상품권",
+  "comments": 908,
+  "likes": 807,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321991",
@@ -19486,7 +19561,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "케이크 나눌 사람에게 댓글 남기고 케이크"
+  "aiDesc": "케이크 나눌 사람에게 댓글 남기고 케이크",
+  "comments": 1189,
+  "likes": 1010,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321989",
@@ -19515,7 +19593,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "영양군 관광브랜드 이름 짓고 상금 5만원"
+  "aiDesc": "영양군 관광브랜드 이름 짓고 상금 5만원",
+  "comments": 48,
+  "likes": 59,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321993",
@@ -19544,7 +19625,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "성인학습자 역량진단 설문하고 네이버페이"
+  "aiDesc": "성인학습자 역량진단 설문하고 네이버페이",
+  "comments": 33,
+  "likes": 100,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "f4a5301751",
@@ -19573,7 +19657,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "노루페인트 2027 다이어리 & 캘린더 증정"
+  "aiDesc": "노루페인트 2027 다이어리 & 캘린더 증정",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "bc370bc29f",
@@ -19602,7 +19689,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "캐릭터이름 퀴즈"
+  "aiDesc": "캐릭터이름 퀴즈",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "704396674b",
@@ -19631,7 +19721,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "만족도 설문조사"
+  "aiDesc": "만족도 설문조사",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321984",
@@ -19660,7 +19753,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "혁신 적극행정 우수사례 뽑고 커피쿠폰"
+  "aiDesc": "혁신 적극행정 우수사례 뽑고 커피쿠폰",
+  "comments": 125,
+  "likes": 321,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321982",
@@ -19689,7 +19785,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "갖고 싶은 부츠 번호 댓글로 키사 부츠"
+  "aiDesc": "갖고 싶은 부츠 번호 댓글로 키사 부츠",
+  "comments": 607,
+  "likes": 408,
+  "statsAt": "2026-12-07T08:36:49+09:00"
  },
  {
   "id": "eventhouse:321981",
@@ -19718,7 +19817,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브에서 참여",
-  "aiDesc": "나에게 필요한 절세 TIP 남기고 디저트 세트"
+  "aiDesc": "나에게 필요한 절세 TIP 남기고 디저트 세트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321980",
@@ -19747,7 +19849,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "새해 포춘쿠키 고르고 배민 1만원"
+  "aiDesc": "새해 포춘쿠키 고르고 배민 1만원",
+  "comments": 1653,
+  "likes": 1527,
+  "statsAt": "2026-12-07T08:36:49+09:00"
  },
  {
   "id": "eventhouse:321983",
@@ -19776,7 +19881,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "AI이솦 빈칸 퀴즈 맞히고 투썸케이크"
+  "aiDesc": "AI이솦 빈칸 퀴즈 맞히고 투썸케이크",
+  "comments": 1162,
+  "likes": 945,
+  "statsAt": "2026-12-07T08:36:49+09:00"
  },
  {
   "id": "84eac1cf63",
@@ -19805,7 +19913,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "인스타그램 퀴즈 이벤트 추첨"
+  "aiDesc": "인스타그램 퀴즈 이벤트 추첨",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "09d23acc71",
@@ -19834,7 +19945,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "SNS 만족도 조사 이벤트"
+  "aiDesc": "SNS 만족도 조사 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "2dac7b70b2",
@@ -19863,7 +19977,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "투표",
-  "aiDesc": "2026 직잭 어워즈 투표 이벤트"
+  "aiDesc": "2026 직잭 어워즈 투표 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "b9a77a4184",
@@ -19892,7 +20009,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "올리브영 운세 확인하고 포인트와 응모권"
+  "aiDesc": "올리브영 운세 확인하고 포인트와 응모권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "29be2e62ad",
@@ -19921,7 +20041,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 투표",
-  "aiDesc": "농심 누룽지팝 미니 취향 투표 이벤트"
+  "aiDesc": "농심 누룽지팝 미니 취향 투표 이벤트",
+  "comments": 1041,
+  "likes": 918,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "3240a2ed3d",
@@ -19950,7 +20073,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "온라인 폼에서 참여",
-  "aiDesc": "연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트"
+  "aiDesc": "연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321977",
@@ -19979,7 +20105,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "문화재단 SNS 설문하고 네이버페이"
+  "aiDesc": "문화재단 SNS 설문하고 네이버페이",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321976",
@@ -20008,7 +20137,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "독도 SNS 만족도 조사하고 메가커피"
+  "aiDesc": "독도 SNS 만족도 조사하고 메가커피",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "hanpun:DgjBu1hKmB3",
@@ -20037,7 +20169,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 팔로우·좋아요·댓글",
-  "aiDesc": "인스타그램 @hanpun.jup을 팔로우하고 게시물에 좋아요를 누른 뒤, 프로필 링크(hanpun.xyz)에서 가장 탐나는 이벤트 1개를 댓글로 남기면 추첨으로 에게 기프티콘을 드립니다. 기간 2026-12-05~12-14, 발표 2026-12-16 개별 DM"
+  "aiDesc": "인스타그램 @hanpun.jup을 팔로우하고 게시물에 좋아요를 누른 뒤, 프로필 링크(hanpun.xyz)에서 가장 탐나는 이벤트 1개를 댓글로 남기면 추첨으로 에게 기프티콘을 드립니다. 기간 2026-12-05~12-14, 발표 2026-12-16 개별 DM",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "28a20f75ab",
@@ -20066,7 +20201,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "설문조사-다이소5천100명"
+  "aiDesc": "설문조사-다이소5천100명",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "9c05d92e4b",
@@ -20095,7 +20233,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "퀴즈 정답 · 스웨치 홈페이지 로 들어가서 신규 회원가입을 진행해주세요 (카카오톡으로 진행하면 간단해요)",
-  "aiDesc": "스웨치 신규가입 이벤트"
+  "aiDesc": "스웨치 신규가입 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "815da6c1f8",
@@ -20124,7 +20265,10 @@ body.ai-open{overflow:hidden}
   "tip": "충북청년희망센터 이용자·사업 참여자만 참여할 수 있는 만족도 조사입니다. 거주지 문항도 충북 시·군으로만 되어 있습니다.",
   "tipType": "팁",
   "aiSteps": "설문 응답",
-  "aiDesc": "만족도조사-올영1만100명"
+  "aiDesc": "만족도조사-올영1만100명",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321972",
@@ -20153,7 +20297,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 작품 응모",
-  "aiDesc": "세븐일레븐 점포 사진 찍고 상금 100만원 도전 이벤트"
+  "aiDesc": "세븐일레븐 점포 사진 찍고 상금 100만원 도전 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321971",
@@ -20182,7 +20329,10 @@ body.ai-open{overflow:hidden}
   "tip": "유튜브 구독 → 영상 시청 후 댓글 → 구글폼 순서입니다. 폼에 댓글 캡처·유튜브 아이디·연락처를 넣습니다.",
   "tipType": "팁",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "올해의 추억과 새해 기대 댓글로 선물"
+  "aiDesc": "올해의 추억과 새해 기대 댓글로 선물",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321975",
@@ -20211,7 +20361,10 @@ body.ai-open{overflow:hidden}
   "tip": "인스타그램 팔로우 + 댓글 남기기가 전부입니다. 구글폼·네이버폼은 따로 없고, 새해 건강 목표를 적으면 됩니다.",
   "tipType": "팁",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "새해 건강 목표 댓글로 올리브영 1만원"
+  "aiDesc": "새해 건강 목표 댓글로 올리브영 1만원",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "db1ae28290",
@@ -20240,7 +20393,10 @@ body.ai-open{overflow:hidden}
   "tip": "2024년 12월 3일 — '빛의 혁명' 2주년 퀴즈의 정답입니다.\n인스타 팔로우·게시물 좋아요·정답 댓글을 남긴 뒤 구글폼(이름·연락처·정답)까지 제출해야 참여가 끝납니다.",
   "tipType": "정답",
   "aiSteps": "온라인 폼 퀴즈 정답",
-  "aiDesc": "민주화운동기념관 빛의 혁명 민주주의 역사 퀴즈"
+  "aiDesc": "민주화운동기념관 빛의 혁명 민주주의 역사 퀴즈",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "noely:Dghkkv8hjIP",
@@ -20269,7 +20425,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 팔로우·좋아요·댓글",
-  "aiDesc": "인스타그램 @noely_ely를 팔로우하고 좋아요를 누른 뒤, 입고 싶은 컬러나 응원 댓글을 남기면 추첨으로 선물을 드립니다. 투웨이 하이넥 니트 집업 2명, 메가커피 아메리카노 20명"
+  "aiDesc": "인스타그램 @noely_ely를 팔로우하고 좋아요를 누른 뒤, 입고 싶은 컬러나 응원 댓글을 남기면 추첨으로 선물을 드립니다. 투웨이 하이넥 니트 집업 2명, 메가커피 아메리카노 20명",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "a62bed1781",
@@ -20298,7 +20457,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답 · 네이버 폼 으로 들어가서 만족도 조사를 진행해주시면 참여완료",
-  "aiDesc": "2026 국무총리실 SNS 만족도 조사 이벤트"
+  "aiDesc": "2026 국무총리실 SNS 만족도 조사 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321973",
@@ -20327,7 +20489,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "KIND SNS 만족도 조사하고 네이버페이"
+  "aiDesc": "KIND SNS 만족도 조사하고 네이버페이",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "059d97346d",
@@ -20356,7 +20521,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "온라인 폼에서 참여",
-  "aiDesc": "문화공간 방문이벤트 선착 4천명"
+  "aiDesc": "문화공간 방문이벤트 선착 4천명",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321974",
@@ -20385,7 +20553,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글",
-  "aiDesc": "과자력 영상 시청 소감 남기고 도미노피자"
+  "aiDesc": "과자력 영상 시청 소감 남기고 도미노피자",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "842059ccd0",
@@ -20414,7 +20585,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답 · 아트모아 홈페이지 로 들어가서 회원가입을 진행해주세요 (설문지 아이디 제출 필요)",
-  "aiDesc": "아트모아 만족도 조사 이벤트"
+  "aiDesc": "아트모아 만족도 조사 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:f0ac9761e1b8441f8af85bec9a6eac04",
@@ -20443,7 +20617,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "사천해양경찰서는 국민들의 생활 안전과 질서있는 해양환경 조성을 위해 국민 여러분의 의견을 듣고자합니다. 소중한 시간 내시어 의견 부탁드립니다"
+  "aiDesc": "사천해양경찰서는 국민들의 생활 안전과 질서있는 해양환경 조성을 위해 국민 여러분의 의견을 듣고자합니다. 소중한 시간 내시어 의견 부탁드립니다",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "88d6221eaa",
@@ -20472,7 +20649,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "강화질 시루 카톡 친구 추가 이벤트(커피쿠폰 500명"
+  "aiDesc": "강화질 시루 카톡 친구 추가 이벤트(커피쿠폰 500명",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "efa9aa9828",
@@ -20501,7 +20681,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "발행어음 특판 5.25% 3개월(첫주가입 시 추첨50명 잔망루피굿즈)"
+  "aiDesc": "발행어음 특판 5.25% 3개월(첫주가입 시 추첨50명 잔망루피굿즈)",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "81a640c6e0",
@@ -20530,7 +20713,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "듄 vs 어벤져스 영화 양자택일 응모"
+  "aiDesc": "듄 vs 어벤져스 영화 양자택일 응모",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321936",
@@ -20559,7 +20745,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "올해 가장 갖고 싶은 신발 남기고 신발"
+  "aiDesc": "올해 가장 갖고 싶은 신발 남기고 신발",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321935",
@@ -20588,7 +20777,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "눈 속 캐릭터 맞히고 배민상품권"
+  "aiDesc": "눈 속 캐릭터 맞히고 배민상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321931",
@@ -20617,7 +20809,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 구독",
-  "aiDesc": "강릉시 유튜브 구독하고 배라 파인트"
+  "aiDesc": "강릉시 유튜브 구독하고 배라 파인트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "7af1015880",
@@ -20646,7 +20841,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "퀴즈 정답",
-  "aiDesc": "1Q ETF 퀴즈(이디야"
+  "aiDesc": "1Q ETF 퀴즈(이디야",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321970",
@@ -20675,7 +20873,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "올해 가장 맛있던 메뉴 댓글로 굴소스"
+  "aiDesc": "올해 가장 맛있던 메뉴 댓글로 굴소스",
+  "comments": 904,
+  "likes": 865,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "sotong:e248ba113c44458e80d815cbc373a6b5",
@@ -20704,7 +20905,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "산림청 국립수목원에서 운영 중인 국가생물종지식정보시스템 이용 및 개선 수요 조사"
+  "aiDesc": "산림청 국립수목원에서 운영 중인 국가생물종지식정보시스템 이용 및 개선 수요 조사",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321941",
@@ -20733,7 +20937,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "홈파티 메뉴 선택하고 소시지 어묵"
+  "aiDesc": "홈파티 메뉴 선택하고 소시지 어묵",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321934",
@@ -20762,7 +20969,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "2027년 새해 소망 댓글로 네이버페이 1만원"
+  "aiDesc": "2027년 새해 소망 댓글로 네이버페이 1만원",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321968",
@@ -20791,7 +21001,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "인권위 SNS 만족도 조사하고 황금올리브"
+  "aiDesc": "인권위 SNS 만족도 조사하고 황금올리브",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventskr:333",
@@ -20820,7 +21033,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "온라인 폼에서 참여",
-  "aiDesc": "EVENT 진행중! 행복상자 포장 자원봉사에 함께할 기부니들을 모집합니다! 오는 12월 14일 허그데이를 맞아 결식우려아동에게 따뜻한 마음을 전해요! 행복상자 포장부터 손편지 작성, 행복상자 꾸미기까지"
+  "aiDesc": "EVENT 진행중! 행복상자 포장 자원봉사에 함께할 기부니들을 모집합니다! 오는 12월 14일 허그데이를 맞아 결식우려아동에게 따뜻한 마음을 전해요! 행복상자 포장부터 손편지 작성, 행복상자 꾸미기까지",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321938",
@@ -20849,7 +21065,10 @@ body.ai-open{overflow:hidden}
   "tip": "인스타 팔로우 + 유튜브 구독 화면을 캡처 1장으로 만들어 구글폼에 올리는 방식입니다. 댓글·좋아요·친구 태그 요건은 없습니다.",
   "tipType": "팁",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "희망 콘텐츠 설문하고 올리브영 상품권"
+  "aiDesc": "희망 콘텐츠 설문하고 올리브영 상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321967",
@@ -20878,7 +21097,10 @@ body.ai-open{overflow:hidden}
   "tip": "별명과 이유를 댓글로 남겨야 해서 네이버 로그인이 필요합니다. 이어서 네이버폼에 팔로우 캡처를 올리는 3단계입니다.",
   "tipType": "팁",
   "aiSteps": "네이버 블로그에서 참여",
-  "aiDesc": "겨울 평창 별명 짓고 네이버페이 5천원"
+  "aiDesc": "겨울 평창 별명 짓고 네이버페이 5천원",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321969",
@@ -20907,7 +21129,10 @@ body.ai-open{overflow:hidden}
   "tip": "로그인 없이 투표할 수 있고, 16개 뉴스 중 3개를 고른 뒤 이름·휴대폰 번호만 넣으면 됩니다.",
   "tipType": "팁",
   "aiSteps": "투표",
-  "aiDesc": "서초 10대 뉴스 투표하고 커피 기프티콘"
+  "aiDesc": "서초 10대 뉴스 투표하고 커피 기프티콘",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321932",
@@ -20936,7 +21161,10 @@ body.ai-open{overflow:hidden}
   "tip": "대부도 — 대부도 포도로 와인을 만든다는 3글자 퀴즈입니다.\n문제는 영상 설명란에 있고, 별도 폼 없이 유튜브 댓글로 정답을 남기는 방식입니다.",
   "tipType": "정답",
   "aiSteps": "유튜브 퀴즈 정답",
-  "aiDesc": "안산시 유튜브 퀴즈 풀고 아메리카노"
+  "aiDesc": "안산시 유튜브 퀴즈 풀고 아메리카노",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321965",
@@ -20965,7 +21193,10 @@ body.ai-open{overflow:hidden}
   "tip": "세로1 AI법령검색 · 가로1 세계법제정보 · 가로2 형벌합리화\n힌트: 'AI 기술로 원하는 법령을 쉽게 찾는 서비스' / '세계 각국의 법령과 최신 입법동향' / '위법행위 경중에 맞춘 형법·제재 조정'. 인스타 팔로우 후 댓글로 정답을 남기면 되고 친구 태그·좋아요 요건은 없습니다.",
   "tipType": "정답",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "법제처 십자말풀이 풀고 GS25 상품권"
+  "aiDesc": "법제처 십자말풀이 풀고 GS25 상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321963",
@@ -20994,7 +21225,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "만족도 조사하고 네이버페이"
+  "aiDesc": "만족도 조사하고 네이버페이",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:1c0e3639e1184f258bdaf9f55d1a400c",
@@ -21023,7 +21257,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "국민과 함께 만드는 광릉숲 세밀화 달력, 제목을 선정해 주세요!\" 국립수목원은 광릉숲에 살아가는 다양한 생물의 아름다운 모습을 세밀화로 담은 달력을 제작하고 있습니다. 광릉숲의 생명과 아름다움을 담은 달력에 어울리는 제목을 여러분의 손으로 선정해 주세요"
+  "aiDesc": "국민과 함께 만드는 광릉숲 세밀화 달력, 제목을 선정해 주세요!\" 국립수목원은 광릉숲에 살아가는 다양한 생물의 아름다운 모습을 세밀화로 담은 달력을 제작하고 있습니다. 광릉숲의 생명과 아름다움을 담은 달력에 어울리는 제목을 여러분의 손으로 선정해 주세요",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321933",
@@ -21052,7 +21289,10 @@ body.ai-open{overflow:hidden}
   "tip": "빙파니아 (참여자 댓글 다수 기준)\n다만 이 이벤트는 친구 태그까지 해야 참여 완료로 인정됩니다. 지인에게 부담을 주고 싶지 않으면 건너뛰어도 됩니다.",
   "tipType": "정답",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "부천 빙파니아 개장 퀴즈 풀고 케이크"
+  "aiDesc": "부천 빙파니아 개장 퀴즈 풀고 케이크",
+  "comments": 924,
+  "likes": 818,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "sotong:129987263416438896ed80da91b8f647",
@@ -21081,7 +21321,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여 · 2026년 하반기 문화체육관광부 적극행정 우수사례 온라인 국민투표 ㅇ 심사기간 : 12",
-  "aiDesc": "문화체육관광부는 국민이 체감하는 적극행정 우수사례를 선정하고자 온라인 국민투표를 다음과 같이 실시합니다. 가장 우수하다고 생각되는 사례에 국민 여러분의 소중한 표를 행사해주세요! 2026년 하반기 문화체육관광부 적극행정 우수사례 온라인 국민투표 ㅇ 심사기간 : 12"
+  "aiDesc": "문화체육관광부는 국민이 체감하는 적극행정 우수사례를 선정하고자 온라인 국민투표를 다음과 같이 실시합니다. 가장 우수하다고 생각되는 사례에 국민 여러분의 소중한 표를 행사해주세요! 2026년 하반기 문화체육관광부 적극행정 우수사례 온라인 국민투표 ㅇ 심사기간 : 12",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321942",
@@ -21110,7 +21353,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 구독",
-  "aiDesc": "유튜브 구독 인증하고 올리브영 상품권"
+  "aiDesc": "유튜브 구독 인증하고 올리브영 상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "5670bdb93b",
@@ -21139,7 +21385,10 @@ body.ai-open{overflow:hidden}
   "tip": "1번 내편중구버스 주말 야간 연장 운행 · 2번 승차대 뒤 비좁던 통행로가 넓어졌다 · 3번 회현역\n영상 3편을 봐야 하고, 3문제 모두 맞힌 사람 중에서 추첨합니다. 1차 당첨자는 제외됩니다.",
   "tipType": "정답",
   "aiSteps": "유튜브 구독·퀴즈 정답",
-  "aiDesc": "유튜브 구독자 2차 퀴즈 EVENT / 12.11 마감 / 네이버페이·커피·쿠팡캐시 2만원(75명)"
+  "aiDesc": "유튜브 구독자 2차 퀴즈 EVENT / 12.11 마감 / 네이버페이·커피·쿠팡캐시 2만원(75명)",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321940",
@@ -21168,7 +21417,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "아이들에게 바라는 새해 댓글로 커피"
+  "aiDesc": "아이들에게 바라는 새해 댓글로 커피",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321937",
@@ -21197,7 +21449,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 구독",
-  "aiDesc": "연말 맞이 유튜브 구독하고 치킨"
+  "aiDesc": "연말 맞이 유튜브 구독하고 치킨",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321966",
@@ -21226,7 +21481,10 @@ body.ai-open{overflow:hidden}
   "tip": "유튜브 구독 + 알림벨 설정 후 영상에 댓글을 남기고, 구글폼으로 구독 인증까지 제출하는 3단계입니다.",
   "tipType": "팁",
   "aiSteps": "유튜브 구독·댓글",
-  "aiDesc": "HSAD 유튜브 구독하고 댓글로 네이버페이"
+  "aiDesc": "HSAD 유튜브 구독하고 댓글로 네이버페이",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:087e6ff9d8404d9c937d77eadde4fd37",
@@ -21255,7 +21513,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "투표",
-  "aiDesc": "공직 내 적극행정 문화 활성화를 위한 2026년 하반기 고양시 적극행정 우수사례 경진대회 온라인 국민심사 에 많은 관심과 참여 부탁드립니다. 본 심사 결과는 경진대회 본선 점수에 반영될 예정이오니, 신중한 심사 부탁드립니다. * 심사 기간 : 2026. 12"
+  "aiDesc": "공직 내 적극행정 문화 활성화를 위한 2026년 하반기 고양시 적극행정 우수사례 경진대회 온라인 국민심사 에 많은 관심과 참여 부탁드립니다. 본 심사 결과는 경진대회 본선 점수에 반영될 예정이오니, 신중한 심사 부탁드립니다. * 심사 기간 : 2026. 12",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "2400f805e6",
@@ -21284,7 +21545,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "2026 광명시 10대 뉴스 선정 설문조사 이벤트"
+  "aiDesc": "2026 광명시 10대 뉴스 선정 설문조사 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventskr:332",
@@ -21313,7 +21577,10 @@ body.ai-open{overflow:hidden}
   "tip": "릴스 3편에 각각 댓글을 남기고 네이버폼까지 제출하는 방식입니다.\n정해진 정답은 없고, 영상 감상평이면 됩니다.",
   "tipType": "팁",
   "aiSteps": "온라인 폼 팔로우·댓글·투표 · <로보토피아: 입국심사관> 인스타 릴스 팔로우+댓글 이벤트",
-  "aiDesc": "로봇심사관 이준, 과연 무사히 입국 심사를 마칠 수 있을까?! 지금 바로 <로보토피아> 릴스 3편을 정주행하고 커피 기프티콘 받아 가세요"
+  "aiDesc": "로봇심사관 이준, 과연 무사히 입국 심사를 마칠 수 있을까?! 지금 바로 <로보토피아> 릴스 3편을 정주행하고 커피 기프티콘 받아 가세요",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321945",
@@ -21342,7 +21609,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "한촌에서 식사하고 350만원 안마의자"
+  "aiDesc": "한촌에서 식사하고 350만원 안마의자",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321944",
@@ -21371,7 +21641,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "SNS 만족도 조사하고 GS25 상품권"
+  "aiDesc": "SNS 만족도 조사하고 GS25 상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321946",
@@ -21400,7 +21673,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 퀴즈 정답",
-  "aiDesc": "또또가 쏜다 퀴즈 맞히고 컨디션"
+  "aiDesc": "또또가 쏜다 퀴즈 맞히고 컨디션",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321962",
@@ -21429,7 +21705,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 팔로우",
-  "aiDesc": "대전문화재단 팔로우하고 아메리카노"
+  "aiDesc": "대전문화재단 팔로우하고 아메리카노",
+  "comments": 1224,
+  "likes": 1029,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "eventhouse:321950",
@@ -21458,7 +21737,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "나에게 주는 상과 수상 이유 적고 커피"
+  "aiDesc": "나에게 주는 상과 수상 이유 적고 커피",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321949",
@@ -21487,7 +21769,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "북구 주민 건강요구도 설문하고 커피"
+  "aiDesc": "북구 주민 건강요구도 설문하고 커피",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321951",
@@ -21516,7 +21801,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 설문 응답",
-  "aiDesc": "부산진구 설문 참여하고 다이슨"
+  "aiDesc": "부산진구 설문 참여하고 다이슨",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321948",
@@ -21545,7 +21833,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글·작품 응모",
-  "aiDesc": "유튜브 영상 감상평 남기고 아메리카노"
+  "aiDesc": "유튜브 영상 감상평 남기고 아메리카노",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321955",
@@ -21574,7 +21865,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "가족 소원을 소원트리에 걸고 커피쿠폰"
+  "aiDesc": "가족 소원을 소원트리에 걸고 커피쿠폰",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321954",
@@ -21603,7 +21897,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "공유",
-  "aiDesc": "꿈마루 콘텐츠 공유하고 스타벅스 2만원"
+  "aiDesc": "꿈마루 콘텐츠 공유하고 스타벅스 2만원",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321953",
@@ -21632,7 +21929,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "꿈마루 검색 인증하고 메가커피 금액권"
+  "aiDesc": "꿈마루 검색 인증하고 메가커피 금액권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321956",
@@ -21661,7 +21961,10 @@ body.ai-open{overflow:hidden}
   "tip": "OX 7문항 정답: X · X · X · O · X · O · O\n로그인이나 이름 입력 없이 연락처만 넣으면 되고, 응원 메시지는 100자까지입니다.",
   "tipType": "정답",
   "aiSteps": "퀴즈 정답",
-  "aiDesc": "소년원 관련 OX 퀴즈 풀고 상품권"
+  "aiDesc": "소년원 관련 OX 퀴즈 풀고 상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321952",
@@ -21690,7 +21993,10 @@ body.ai-open{overflow:hidden}
   "tip": "복권기금 — 초성 'ㅂㄱㄱㄱ' 문제입니다.\n정답자에 한해 추첨하며 1인 1회입니다. 인스타 팔로우 후 게시물에 정답 댓글을 남깁니다.",
   "tipType": "정답",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "복권기금 초성퀴즈 풀고 네이버페이"
+  "aiDesc": "복권기금 초성퀴즈 풀고 네이버페이",
+  "comments": 3494,
+  "likes": 2561,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321959",
@@ -21719,7 +22025,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "개관 12주년 12자 축하댓글로 커피"
+  "aiDesc": "개관 12주년 12자 축하댓글로 커피",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321961",
@@ -21748,7 +22057,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "부산경찰 치안정책 설문하고 텀블러"
+  "aiDesc": "부산경찰 치안정책 설문하고 텀블러",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321957",
@@ -21777,7 +22089,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "소방청 SNS 만족도 조사하고 상품권"
+  "aiDesc": "소방청 SNS 만족도 조사하고 상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321958",
@@ -21806,7 +22121,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "산타에게 소원 댓글 남기고 배민상품권"
+  "aiDesc": "산타에게 소원 댓글 남기고 배민상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321960",
@@ -21835,7 +22153,10 @@ body.ai-open{overflow:hidden}
   "tip": "3번 — 공식 판매처를 확인하고 정품을 구매한다.\n블로그 이웃 추가 → 게시물 댓글에 정답 → 네이버폼 제출 3단계이고, 폼에 인증 캡처 3장을 첨부해야 합니다.",
   "tipType": "정답",
   "aiSteps": "네이버 블로그 퀴즈 정답",
-  "aiDesc": "지식재산 보호 퀴즈 풀고 아메리카노"
+  "aiDesc": "지식재산 보호 퀴즈 풀고 아메리카노",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321873",
@@ -21864,7 +22185,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "SNS 만족도 설문하고 교촌치킨"
+  "aiDesc": "SNS 만족도 설문하고 교촌치킨",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321870",
@@ -21893,7 +22217,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 팔로우",
-  "aiDesc": "유교랜드 팔로우하고 친구 태그해 치킨"
+  "aiDesc": "유교랜드 팔로우하고 친구 태그해 치킨",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321869",
@@ -21922,7 +22249,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 팔로우",
-  "aiDesc": "사학연금 매거진 팔로우하고 요거젤라또"
+  "aiDesc": "사학연금 매거진 팔로우하고 요거젤라또",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321872",
@@ -21951,7 +22281,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "연말연시 선물할 책 설문하고 네이버페이"
+  "aiDesc": "연말연시 선물할 책 설문하고 네이버페이",
+  "comments": 192,
+  "likes": 295,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "0cb53eb1f2",
@@ -21980,7 +22313,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여 · 키링앱 을 설치 후 간단 회원가입을 진행해주세요",
-  "aiDesc": "키링 신규가입하고 상품권 받기"
+  "aiDesc": "키링 신규가입하고 상품권 받기",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:83087e02037a4d3e82966ad3ddd50064",
@@ -22009,7 +22345,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "투표",
-  "aiDesc": "소방청에서는 국민 여러분들의 소중한 의견을 반영하여 2026년 수시 특별성과(현장활동 우수) 포상금 규모(시 단위)에 활용하기 위해 온라인 국민심사를 아래와 같이 진행합니다. 국민 여러분의 많은 참여를 부탁드립니다"
+  "aiDesc": "소방청에서는 국민 여러분들의 소중한 의견을 반영하여 2026년 수시 특별성과(현장활동 우수) 포상금 규모(시 단위)에 활용하기 위해 온라인 국민심사를 아래와 같이 진행합니다. 국민 여러분의 많은 참여를 부탁드립니다",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "fb41ffc428",
@@ -22038,7 +22377,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "토스 배민 룰렛"
+  "aiDesc": "토스 배민 룰렛",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "3438b62186",
@@ -22067,7 +22409,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "투표",
-  "aiDesc": "올해의 10대 과학기술 투표-스벅250명"
+  "aiDesc": "올해의 10대 과학기술 투표-스벅250명",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "e63273d3a3",
@@ -22096,7 +22441,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "룰렛이벤트"
+  "aiDesc": "룰렛이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "ad2237dea2",
@@ -22125,7 +22473,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "PASS앱 리뷰이벤트 스타벅스70명"
+  "aiDesc": "PASS앱 리뷰이벤트 스타벅스70명",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:caf42a7b26ed430a8ac8da658ea773a9",
@@ -22154,7 +22505,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "댓글",
-  "aiDesc": "중소벤처기업부는 올해 중소기업과 소상공인에게 실질적인 도움이 된 정책과, 이를 위해 적극적으로 일한 공무원을 찾아 포상하고자 합니다. 정부 지원을 받는 과정에서 문제를 빠르게 해결해 주었거나, 불편한 제도를 바꿔 준 공무원이 있었다면 추천해 주세요"
+  "aiDesc": "중소벤처기업부는 올해 중소기업과 소상공인에게 실질적인 도움이 된 정책과, 이를 위해 적극적으로 일한 공무원을 찾아 포상하고자 합니다. 정부 지원을 받는 과정에서 문제를 빠르게 해결해 주었거나, 불편한 제도를 바꿔 준 공무원이 있었다면 추천해 주세요",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "5621b6f049",
@@ -22183,7 +22537,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여 · KT M 모바일 네이버 카페 에 가입해주세요 · 가입인사 게시판 에 게시글을 작성하고 (최소 50자 이상) 이벤트게시글 에 올라와있는 네이버 폼을 제출해주세요 한번씩 정기적으로 꾸준히… 선착순 무물닷컴 카페",
-  "aiDesc": "선착순 무물닷컴 카페 가입 이벤트"
+  "aiDesc": "선착순 무물닷컴 카페 가입 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321860",
@@ -22212,7 +22569,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "공영쇼핑 구매내역 인증하고 다이슨 에어랩"
+  "aiDesc": "공영쇼핑 구매내역 인증하고 다이슨 에어랩",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321857",
@@ -22241,7 +22601,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "올해 최애 유튜브 영상 댓글로 컴포즈커피"
+  "aiDesc": "올해 최애 유튜브 영상 댓글로 컴포즈커피",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321858",
@@ -22270,7 +22633,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 퀴즈 정답·투표",
-  "aiDesc": "히어로 유형테스트 하고 네이버페이"
+  "aiDesc": "히어로 유형테스트 하고 네이버페이",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:e36d1b6b20bb463a859df674212128e1",
@@ -22299,7 +22665,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "2027년 ASF 대응 서식밀도 외부조사원 모집"
+  "aiDesc": "2027년 ASF 대응 서식밀도 외부조사원 모집",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:9fd21beb798f427384af1a524c01c4c9",
@@ -22328,7 +22697,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "산림청 국제산림협력(ODA) 사업에 대한 국민 인식 및 개선방안 조사"
+  "aiDesc": "산림청 국제산림협력(ODA) 사업에 대한 국민 인식 및 개선방안 조사",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321856",
@@ -22357,7 +22729,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "울산병원 개원영상 댓글로 배민상품권"
+  "aiDesc": "울산병원 개원영상 댓글로 배민상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321855",
@@ -22386,7 +22761,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "파우더 필요성을 이모지로 표현하고 경품"
+  "aiDesc": "파우더 필요성을 이모지로 표현하고 경품",
+  "comments": 310,
+  "likes": 251,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "eventhouse:321854",
@@ -22415,7 +22793,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "누리집 만족도 설문하고 만원 상품권"
+  "aiDesc": "누리집 만족도 설문하고 만원 상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321852",
@@ -22444,7 +22825,10 @@ body.ai-open{overflow:hidden}
   "tip": "수술용봉합사 — 6글자 답입니다.\n고정 댓글에 문제가 있고, 정답 댓글만 남기면 됩니다(별도 폼 없음).",
   "tipType": "정답",
   "aiSteps": "유튜브 퀴즈 정답",
-  "aiDesc": "스민남 영상퀴즈 풀고 신세계상품권"
+  "aiDesc": "스민남 영상퀴즈 풀고 신세계상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321853",
@@ -22473,7 +22857,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "연말 건강관리 고민 댓글로 건강식품"
+  "aiDesc": "연말 건강관리 고민 댓글로 건강식품",
+  "comments": 395,
+  "likes": 321,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "eventhouse:321850",
@@ -22502,7 +22889,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "서생면 맛집 추천하고 커피쿠폰"
+  "aiDesc": "서생면 맛집 추천하고 커피쿠폰",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321849",
@@ -22531,7 +22921,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 구독",
-  "aiDesc": "아츠랜드 유튜브 구독하고 배민상품권"
+  "aiDesc": "아츠랜드 유튜브 구독하고 배민상품권",
+  "comments": 27,
+  "likes": 57,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "sotong:1d192a0064364cfb87f7d7fefa8c3307",
@@ -22560,7 +22953,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "준법윤리 개선과제 우수사례 국민심사 안내 올 한 해 더욱 청렴하고 건강한 서울올림픽기념국민체육진흥공단을 만들기 위해 각 부서에서 열심히 추진한 12개의 준법윤리 개선과제가 국민 여러분의 투표를 기다리고 있습니다. 국민 여러분에게 가장 큰 공감을 준 사례 3가지를 선정해주세요"
+  "aiDesc": "준법윤리 개선과제 우수사례 국민심사 안내 올 한 해 더욱 청렴하고 건강한 서울올림픽기념국민체육진흥공단을 만들기 위해 각 부서에서 열심히 추진한 12개의 준법윤리 개선과제가 국민 여러분의 투표를 기다리고 있습니다. 국민 여러분에게 가장 큰 공감을 준 사례 3가지를 선정해주세요",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:693e876310ee43d481c2fa55934b9982",
@@ -22589,7 +22985,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "투표 · 참여기간: 2026",
-  "aiDesc": "산림공공데이터는 어떻게 활용되고 있을까요? 산림청 공공데이터의 숨은 활용 사례를 살펴보고, 활용 효과가 유용할 것으로 생각되는 사례에 투표해 주세요! 참여기간: 2026. 12. 3.(목) ~ 12"
+  "aiDesc": "산림공공데이터는 어떻게 활용되고 있을까요? 산림청 공공데이터의 숨은 활용 사례를 살펴보고, 활용 효과가 유용할 것으로 생각되는 사례에 투표해 주세요! 참여기간: 2026. 12. 3.(목) ~ 12",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:4323d9b869c04ea6aa339a233431410c",
@@ -22618,7 +23017,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "작품 응모",
-  "aiDesc": "정부는 직장인들의 생활비 부담을 경감하고, 실질적인 가처분 소득을 증대시키기 위한 방안을 마련하고자,관계부처 합동으로 를 구성해 운영하고 있습니다"
+  "aiDesc": "정부는 직장인들의 생활비 부담을 경감하고, 실질적인 가처분 소득을 증대시키기 위한 방안을 마련하고자,관계부처 합동으로 를 구성해 운영하고 있습니다",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "myevent:8999352",
@@ -22647,7 +23049,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "동네 사진·글을 올리는 위치기반 SNS Flashh에서 커피 이벤트를 열어요"
+  "aiDesc": "동네 사진·글을 올리는 위치기반 SNS Flashh에서 커피 이벤트를 열어요",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321810",
@@ -22676,7 +23081,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "연말 신규 패널 가입하고 GS 3천원권"
+  "aiDesc": "연말 신규 패널 가입하고 GS 3천원권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "myevent:52629469",
@@ -22705,7 +23113,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "네이버 블로그 구독·댓글",
-  "aiDesc": "부평것들 유튜브 구독 & 응원 댓글 이벤트 부평의 재미있는 이야기, 알고 보면 더 많다는 사실! 동네 곳곳의 매력부터 흥미로운 콘텐츠까지, 부평것들에서 함께 만나보세요! 그냥 보고 지나치기엔 아쉬우니까! 이번엔 구독도 꾹~ 응원댓글도 쭉~ 남겨주실 거죠"
+  "aiDesc": "부평것들 유튜브 구독 & 응원 댓글 이벤트 부평의 재미있는 이야기, 알고 보면 더 많다는 사실! 동네 곳곳의 매력부터 흥미로운 콘텐츠까지, 부평것들에서 함께 만나보세요! 그냥 보고 지나치기엔 아쉬우니까! 이번엔 구독도 꾹~ 응원댓글도 쭉~ 남겨주실 거죠",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321809",
@@ -22734,7 +23145,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "관광 SNS 설문하고 네이버페이"
+  "aiDesc": "관광 SNS 설문하고 네이버페이",
+  "comments": 1690,
+  "likes": 1806,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "eventhouse:321811",
@@ -22763,7 +23177,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글",
-  "aiDesc": "영상 시청 댓글 남기고 상품권"
+  "aiDesc": "영상 시청 댓글 남기고 상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321815",
@@ -22792,7 +23209,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "SNS 만족도 설문하고 네이버페이"
+  "aiDesc": "SNS 만족도 설문하고 네이버페이",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321812",
@@ -22821,7 +23241,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "SNS 만족도 설문하고 티라미수 케이크"
+  "aiDesc": "SNS 만족도 설문하고 티라미수 케이크",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321813",
@@ -22850,7 +23273,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "내맘대로 눈밭 그림대회 참여하고 이벤트"
+  "aiDesc": "내맘대로 눈밭 그림대회 참여하고 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321814",
@@ -22879,7 +23305,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글",
-  "aiDesc": "1화 댓글 작성하고 버거킹 먹자 이벤트"
+  "aiDesc": "1화 댓글 작성하고 버거킹 먹자 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321816",
@@ -22908,7 +23337,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "하루 한 줄 올리고 커피 받자 경품이벤트"
+  "aiDesc": "하루 한 줄 올리고 커피 받자 경품이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321817",
@@ -22937,7 +23369,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브에서 참여",
-  "aiDesc": "겨울철 아찔했던 순간 남기고 상품권"
+  "aiDesc": "겨울철 아찔했던 순간 남기고 상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321820",
@@ -22966,7 +23401,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브에서 참여",
-  "aiDesc": "가장 인상 깊은 부분 남기고"
+  "aiDesc": "가장 인상 깊은 부분 남기고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321819",
@@ -22995,7 +23433,10 @@ body.ai-open{overflow:hidden}
   "tip": "국립경국대학교 — 7글자 빈칸입니다.\n'정답 확인하기'를 누른 뒤 이름·연락처를 넣어야 응모됩니다. 인스타 팔로우·유튜브 구독은 당첨확률 UP 조건입니다.",
   "tipType": "정답",
   "aiSteps": "퀴즈 정답",
-  "aiDesc": "국립경국대학교 퀴즈 풀고"
+  "aiDesc": "국립경국대학교 퀴즈 풀고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321818",
@@ -23024,7 +23465,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "트리 이모지 연속댓글로 스초생"
+  "aiDesc": "트리 이모지 연속댓글로 스초생",
+  "comments": 2977,
+  "likes": 5987,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321823",
@@ -23053,7 +23497,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "아르코 SNS 설문하고"
+  "aiDesc": "아르코 SNS 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321822",
@@ -23082,7 +23529,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브에서 참여",
-  "aiDesc": "가장 기억에 남는 추천템 남기고"
+  "aiDesc": "가장 기억에 남는 추천템 남기고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321830",
@@ -23111,7 +23561,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "SNS 만족도 설문하고"
+  "aiDesc": "SNS 만족도 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321821",
@@ -23140,7 +23593,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "경주 댓글 쓰고"
+  "aiDesc": "경주 댓글 쓰고",
+  "comments": 971,
+  "likes": 940,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321824",
@@ -23169,7 +23625,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "계약결혼 시청 인증하고"
+  "aiDesc": "계약결혼 시청 인증하고",
+  "comments": 4,
+  "likes": 27,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321825",
@@ -23198,7 +23657,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "나라사랑카드 출시알림 신청하고 아이패드 타자 이벤트"
+  "aiDesc": "나라사랑카드 출시알림 신청하고 아이패드 타자 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321827",
@@ -23227,7 +23689,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 투표",
-  "aiDesc": "안양시 10대 뉴스 투표하고"
+  "aiDesc": "안양시 10대 뉴스 투표하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321826",
@@ -23256,7 +23721,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글",
-  "aiDesc": "금융사기 예방수칙 댓글로"
+  "aiDesc": "금융사기 예방수칙 댓글로",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321828",
@@ -23285,7 +23753,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "누리집과 SNS 설문하고"
+  "aiDesc": "누리집과 SNS 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321847",
@@ -23314,7 +23785,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "탠디 소원 말하고 메가커피 마시자 이벤트"
+  "aiDesc": "탠디 소원 말하고 메가커피 마시자 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321832",
@@ -23343,7 +23817,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글",
-  "aiDesc": "보이소TV 12월 댓글 달고"
+  "aiDesc": "보이소TV 12월 댓글 달고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321829",
@@ -23372,7 +23849,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글",
-  "aiDesc": "유튜브 시청소감 남기고"
+  "aiDesc": "유튜브 시청소감 남기고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321842",
@@ -23401,7 +23881,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "투표",
-  "aiDesc": "올해의 10대 과학기술뉴스 투표하고"
+  "aiDesc": "올해의 10대 과학기술뉴스 투표하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321833",
@@ -23430,7 +23913,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "교원라이프 상품명 맞히고"
+  "aiDesc": "교원라이프 상품명 맞히고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321836",
@@ -23459,7 +23945,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "소비자24 만족도 조사 참여하고"
+  "aiDesc": "소비자24 만족도 조사 참여하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321838",
@@ -23488,7 +23977,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "산림복지 SNS 만족도 설문하고"
+  "aiDesc": "산림복지 SNS 만족도 설문하고",
+  "comments": 214,
+  "likes": 630,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321837",
@@ -23517,7 +24009,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글",
-  "aiDesc": "스쿨로그인 댓글 달고"
+  "aiDesc": "스쿨로그인 댓글 달고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321835",
@@ -23546,7 +24041,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글",
-  "aiDesc": "유튜브 댓글 작성하고"
+  "aiDesc": "유튜브 댓글 작성하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:8b6b4ebab93a4a71b30e267273a192a8",
@@ -23575,7 +24073,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "투표",
-  "aiDesc": "2026년 해양수산부 민원제도개선 우수사례를 뽑아주세요! 해양수산부는 국민 여러분의 의견을 모아 민원제도개선 우수사례를 선정하고자 대국민 투표를 진행합니다. ㅇ 투표기간: 2026. 12. 3.(목) ~ 12"
+  "aiDesc": "2026년 해양수산부 민원제도개선 우수사례를 뽑아주세요! 해양수산부는 국민 여러분의 의견을 모아 민원제도개선 우수사례를 선정하고자 대국민 투표를 진행합니다. ㅇ 투표기간: 2026. 12. 3.(목) ~ 12",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321841",
@@ -23604,7 +24105,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "대구경찰 치안정책 설문하고"
+  "aiDesc": "대구경찰 치안정책 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321840",
@@ -23633,7 +24137,10 @@ body.ai-open{overflow:hidden}
   "tip": "② 20년 — 퇴직연금 보증형 실적배당보험의 약정 지급 보증 기간입니다.\n영상 설명란에 정답이 적혀 있고, 구독·좋아요·댓글이 모두 필수입니다.",
   "tipType": "정답",
   "aiSteps": "유튜브 퀴즈 정답",
-  "aiDesc": "신상품 출시 기념 퀴즈 풀고"
+  "aiDesc": "신상품 출시 기념 퀴즈 풀고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventskr:327",
@@ -23662,7 +24169,10 @@ body.ai-open{overflow:hidden}
   "tip": "3번 — 공식 판매처를 확인하고 정품을 구매한다.\n블로그 이웃 추가 → 게시물 댓글에 정답 → 네이버폼 제출 3단계이고, 폼에 인증 캡처 3장을 첨부해야 합니다.",
   "tipType": "정답",
   "aiSteps": "퀴즈 정답",
-  "aiDesc": "한국지식재산보호원 12월 지식재산 보호 퀴즈 이벤트 정품보다 저렴한 위조상품, 사면 왜 안 될까요? 일상 속에서 지식재산을 보호하는 올바른 소비 습관! 여러분은 얼마나 잘 알고 계신가요"
+  "aiDesc": "한국지식재산보호원 12월 지식재산 보호 퀴즈 이벤트 정품보다 저렴한 위조상품, 사면 왜 안 될까요? 일상 속에서 지식재산을 보호하는 올바른 소비 습관! 여러분은 얼마나 잘 알고 계신가요",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321839",
@@ -23691,7 +24201,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "온라인 설문조사 참여하고"
+  "aiDesc": "온라인 설문조사 참여하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321843",
@@ -23720,7 +24233,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "SNS 사용습관 실천미션 쓰고"
+  "aiDesc": "SNS 사용습관 실천미션 쓰고",
+  "comments": 38,
+  "likes": 113,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321845",
@@ -23749,7 +24265,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "네이버 블로그 댓글",
-  "aiDesc": "이달의 수산물 이모지 댓글로 캐릭터 굿즈"
+  "aiDesc": "이달의 수산물 이모지 댓글로 캐릭터 굿즈",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:19a743dfccbb4e379b49ee225d36f56a",
@@ -23778,7 +24297,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "現경영가치체계 진단을 위한 2차 국민설문"
+  "aiDesc": "現경영가치체계 진단을 위한 2차 국민설문",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321848",
@@ -23807,7 +24329,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "부평것들 영상 응원댓글로 네이버페이 타자 이벤트"
+  "aiDesc": "부평것들 영상 응원댓글로 네이버페이 타자 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321844",
@@ -23836,7 +24361,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글",
-  "aiDesc": "유성구 홍보영상 응원댓글로"
+  "aiDesc": "유성구 홍보영상 응원댓글로",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321846",
@@ -23865,7 +24393,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "팔로우",
-  "aiDesc": "경주시 X 팔로우 리트윗하고"
+  "aiDesc": "경주시 X 팔로우 리트윗하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:d75898a747b34e4c98b99e332c5bb337",
@@ -23894,7 +24425,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "온라인 설문조사에 참여만 해도 추첨을 통해 커피 모바일 쿠폰을 드립니다"
+  "aiDesc": "온라인 설문조사에 참여만 해도 추첨을 통해 커피 모바일 쿠폰을 드립니다",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:557c3bb0b97b4d2ba7f5e08d3cb3f16a",
@@ -23923,7 +24457,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "투표 · 투표기간 : 2026",
-  "aiDesc": "[주택도시보증공사] 2026년 HUG 우수 혁신과제 국민투표 안내 국민 여러분이 생각하는 HUG의 혁신 성과 중 가장 우수한 과제 는 무엇인가요? 우수사례로 제출된 혁신과제 중 우수 혁신과제 를 3개 선택 해 주세요! 투표기간 : 2026. 12. 3.(목) ~ 12"
+  "aiDesc": "[주택도시보증공사] 2026년 HUG 우수 혁신과제 국민투표 안내 국민 여러분이 생각하는 HUG의 혁신 성과 중 가장 우수한 과제 는 무엇인가요? 우수사례로 제출된 혁신과제 중 우수 혁신과제 를 3개 선택 해 주세요! 투표기간 : 2026. 12. 3.(목) ~ 12",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321706",
@@ -23952,7 +24489,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글",
-  "aiDesc": "모비템 유튜브 12월 댓글 남기고"
+  "aiDesc": "모비템 유튜브 12월 댓글 남기고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "1f9620013a",
@@ -23981,7 +24521,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "카카오뱅크 AI 이체 및 질문 체험 이벤트"
+  "aiDesc": "카카오뱅크 AI 이체 및 질문 체험 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321720",
@@ -24010,7 +24553,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "SNS 만족도 설문하고"
+  "aiDesc": "SNS 만족도 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:7f58658c39eb471b959a082bfeea2aa5",
@@ -24039,7 +24585,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "2차 국가어항 인식도 설문조사"
+  "aiDesc": "2차 국가어항 인식도 설문조사",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:89edcef0c92c4cbda910063920487e2f",
@@ -24068,7 +24617,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "퀴즈 정답",
-  "aiDesc": "AI디지털배움터 웹드라마 퀴즈(12.02~12.16, 경품증정)"
+  "aiDesc": "AI디지털배움터 웹드라마 퀴즈(12.02~12.16, 경품증정)",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:878ba6c080ec4c489f40d6f23ae30fa2",
@@ -24097,7 +24649,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "공유·투표 · 투표기간 : 2026 · 7.(월) / 6일간 투표대상 : 예천군 실과소 및 읍면에서 제출한 업무추진 혁신 우수사례 투표방법 1",
-  "aiDesc": "예천군은 군정 혁신 우수사례를 발굴하고 공유하기 위해 국민투표를 실시합니다. 투표기간 : 2026. 12. 2.(수) ~ 12. 7.(월) / 6일간 투표대상 : 예천군 실과소 및 읍면에서 제출한 업무추진 혁신 우수사례 투표방법 1"
+  "aiDesc": "예천군은 군정 혁신 우수사례를 발굴하고 공유하기 위해 국민투표를 실시합니다. 투표기간 : 2026. 12. 2.(수) ~ 12. 7.(월) / 6일간 투표대상 : 예천군 실과소 및 읍면에서 제출한 업무추진 혁신 우수사례 투표방법 1",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventskr:325",
@@ -24126,7 +24681,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "온라인 폼 댓글·투표",
-  "aiDesc": "<K-로봇의 자존심을 건 로보토피아 입국심사 > 본편 영상을 시청하고, 해당 영상에 가장 인상 깊었던 로봇을 댓글로 남겨주세요! 추첨을 통해 30분께 시원한 아메리카노를 쏩니다"
+  "aiDesc": "<K-로봇의 자존심을 건 로보토피아 입국심사 > 본편 영상을 시청하고, 해당 영상에 가장 인상 깊었던 로봇을 댓글로 남겨주세요! 추첨을 통해 30분께 시원한 아메리카노를 쏩니다",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:2ad1aa805f7f478dbdf500c23edb099a",
@@ -24155,7 +24713,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "창원해양경찰서에서는 관내 해양재난구조대 정보안내 효율성 제고 및 전달방식 개선을 통해 참여율 활성화를 도모하고 현장부서의 업무 부담을 완화하기 위하여 안내방법 설문조사를 진행중입니다"
+  "aiDesc": "창원해양경찰서에서는 관내 해양재난구조대 정보안내 효율성 제고 및 전달방식 개선을 통해 참여율 활성화를 도모하고 현장부서의 업무 부담을 완화하기 위하여 안내방법 설문조사를 진행중입니다",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321699",
@@ -24184,7 +24745,10 @@ body.ai-open{overflow:hidden}
   "tip": "존경과 예우 — 보훈공단 핵심가치 초성 퀴즈의 정답입니다.\n인스타 팔로우 후 프로필 링크의 네이버폼에서 정답과 연락처만 넣으면 됩니다.",
   "tipType": "정답",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "보훈공단 핵심가치 초성 맞히고 카페금액권 타자 이벤트"
+  "aiDesc": "보훈공단 핵심가치 초성 맞히고 카페금액권 타자 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "myevent:6509082",
@@ -24213,7 +24777,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "#EVENT 안녕! 이거 제 이모지양~ 제주 여행하다 보면 한 번쯤 겪게 되는 순간들... 이 중에 내 얘기다! 싶은 이모지가 있나요"
+  "aiDesc": "#EVENT 안녕! 이거 제 이모지양~ 제주 여행하다 보면 한 번쯤 겪게 되는 순간들... 이 중에 내 얘기다! 싶은 이모지가 있나요",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "myevent:4915614",
@@ -24242,7 +24809,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "온라인 폼 공유·설문 응답",
-  "aiDesc": "옷 관리만 하기엔 아까운 스타일러! 인형 뽑기에서 뽑은 키링, 반려견 용품, 캠핑 침낭, 바디필로우등 평소 생각하지 못했던 아이템 관리부터 나만 알고 있기 아까운 활용 꿀팁까지 여러분만의 색다른 스타일러 활용법을 릴스로 자유롭게 공유해 주세요"
+  "aiDesc": "옷 관리만 하기엔 아까운 스타일러! 인형 뽑기에서 뽑은 키링, 반려견 용품, 캠핑 침낭, 바디필로우등 평소 생각하지 못했던 아이템 관리부터 나만 알고 있기 아까운 활용 꿀팁까지 여러분만의 색다른 스타일러 활용법을 릴스로 자유롭게 공유해 주세요",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:d7472ff22cd0483c9bb3667a628ef983",
@@ -24271,7 +24841,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "내가 추천하는 AI디지털배움터 콘텐츠(11.30~12.14, 경품증정)"
+  "aiDesc": "내가 추천하는 AI디지털배움터 콘텐츠(11.30~12.14, 경품증정)",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventskr:323",
@@ -24300,7 +24873,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "댓글·설문 응답",
-  "aiDesc": "축구부터 피구, 응원, 패션까지! 2026 남서울대 대동체전에서 가장 빛났던 MVP는 누구?! 남서울대학교 공식 유튜브에서 영상을 시청하고 여러분의 원픽 MVP를 댓글로 남겨주세요"
+  "aiDesc": "축구부터 피구, 응원, 패션까지! 2026 남서울대 대동체전에서 가장 빛났던 MVP는 누구?! 남서울대학교 공식 유튜브에서 영상을 시청하고 여러분의 원픽 MVP를 댓글로 남겨주세요",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321733",
@@ -24329,7 +24905,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 투표",
-  "aiDesc": "과천시 10대 뉴스 투표하고"
+  "aiDesc": "과천시 10대 뉴스 투표하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321732",
@@ -24358,7 +24937,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "여수 10대 시정성과 뽑고"
+  "aiDesc": "여수 10대 시정성과 뽑고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321731",
@@ -24387,7 +24969,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "천일염이력제 설문하고"
+  "aiDesc": "천일염이력제 설문하고",
+  "comments": 224,
+  "likes": 581,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321686",
@@ -24416,7 +25001,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "SNS 만족도 설문하고"
+  "aiDesc": "SNS 만족도 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "66e40e8488",
@@ -24445,7 +25033,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "좋아요",
-  "aiDesc": "미드나잇 코리아 x 크라이치즈버거 보너스 이벤트 8주차 보너스 이벤트로 간단한 SNS 미션이 공개되었는데, 크게 어려운 내용은 없어서 한번씩 구경해보셔도 좋을 것 같아요 :)"
+  "aiDesc": "미드나잇 코리아 x 크라이치즈버거 보너스 이벤트 8주차 보너스 이벤트로 간단한 SNS 미션이 공개되었는데, 크게 어려운 내용은 없어서 한번씩 구경해보셔도 좋을 것 같아요 :)",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321685",
@@ -24474,7 +25065,10 @@ body.ai-open{overflow:hidden}
   "tip": "이주민 — 초성 'ㅇㅈㅁ' 문제입니다.\n인스타 팔로우·좋아요 후 네이버폼에 정답을 넣습니다. 실물 경품이라 주소까지 입력합니다.",
   "tipType": "정답",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "이주인권 초성퀴즈 풀고"
+  "aiDesc": "이주인권 초성퀴즈 풀고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321687",
@@ -24503,7 +25097,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글",
-  "aiDesc": "러닝메이트 2화 댓글 작성하고"
+  "aiDesc": "러닝메이트 2화 댓글 작성하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:05d02d933cd1415d9b044eb3fb21caa8",
@@ -24532,7 +25129,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "투표",
-  "aiDesc": "기획예산처에서 기관 내 적극행정 활성화 및 우수사례 발굴을 위하여 『2026년 하반기 기획예산처 적극행정 우수사례』를 국민 여러분의 의견을 반영하여 선정하고자 합니다"
+  "aiDesc": "기획예산처에서 기관 내 적극행정 활성화 및 우수사례 발굴을 위하여 『2026년 하반기 기획예산처 적극행정 우수사례』를 국민 여러분의 의견을 반영하여 선정하고자 합니다",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321693",
@@ -24561,7 +25161,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브에서 참여",
-  "aiDesc": "나만의 음식 조합 레시피 남기고"
+  "aiDesc": "나만의 음식 조합 레시피 남기고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321692",
@@ -24590,7 +25193,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 투표",
-  "aiDesc": "올해의 콘텐츠 투표하고"
+  "aiDesc": "올해의 콘텐츠 투표하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321697",
@@ -24619,7 +25225,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "헌화 추모댓글 남기고"
+  "aiDesc": "헌화 추모댓글 남기고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321689",
@@ -24648,7 +25257,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "임실치즈 사행시 짓고 치즈세트"
+  "aiDesc": "임실치즈 사행시 짓고 치즈세트",
+  "comments": 399,
+  "likes": 316,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321694",
@@ -24677,7 +25289,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "곡성 추억이나 새해 소원 쓰고"
+  "aiDesc": "곡성 추억이나 새해 소원 쓰고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321722",
@@ -24706,7 +25321,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "기관 인지도 설문하고"
+  "aiDesc": "기관 인지도 설문하고",
+  "comments": 91,
+  "likes": 271,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "eventhouse:321721",
@@ -24735,7 +25353,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "성과홍보 만족도 설문하고"
+  "aiDesc": "성과홍보 만족도 설문하고",
+  "comments": 63,
+  "likes": 201,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "eventhouse:321695",
@@ -24764,7 +25385,10 @@ body.ai-open{overflow:hidden}
   "tip": "3번 — 버섯 도감 4개 항목 중 '말릴수록 특유의 향이 사라진다'가 틀린 설명입니다.\n영상(1분 37초)을 끝까지 봐야 하고, 구글폼에 댓글·구독 캡처 2장을 올려야 합니다.",
   "tipType": "정답",
   "aiSteps": "유튜브 댓글",
-  "aiDesc": "버섯 도감 감상평 남기고"
+  "aiDesc": "버섯 도감 감상평 남기고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "myevent:56021194",
@@ -24793,7 +25417,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "2027년, 유니세프 SNS에서 보고 싶은 이야기와 바라는 점을 #설문조사 로 들려주세요"
+  "aiDesc": "2027년, 유니세프 SNS에서 보고 싶은 이야기와 바라는 점을 #설문조사 로 들려주세요",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321698",
@@ -24822,7 +25449,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "기후 시민증 꾸며 올리고"
+  "aiDesc": "기후 시민증 꾸며 올리고",
+  "comments": 29,
+  "likes": 65,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "eventhouse:321700",
@@ -24851,7 +25481,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글·작품 응모",
-  "aiDesc": "현장스케치 영상 감상평 남기고"
+  "aiDesc": "현장스케치 영상 감상평 남기고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321704",
@@ -24880,7 +25513,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "재정경제부 정책 MVP 선정하고"
+  "aiDesc": "재정경제부 정책 MVP 선정하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321702",
@@ -24909,7 +25545,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "철도연 영상 댓글 달고 뿌링클"
+  "aiDesc": "철도연 영상 댓글 달고 뿌링클",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321703",
@@ -24938,7 +25577,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 설문 응답",
-  "aiDesc": "군포 유튜브 설문하고"
+  "aiDesc": "군포 유튜브 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321709",
@@ -24967,7 +25609,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글·작품 응모",
-  "aiDesc": "이시아 영상 감상평 남기고"
+  "aiDesc": "이시아 영상 감상평 남기고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321708",
@@ -24996,7 +25641,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 퀴즈 정답",
-  "aiDesc": "환경상식 OX퀴즈 3문제 풀고"
+  "aiDesc": "환경상식 OX퀴즈 3문제 풀고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321707",
@@ -25025,7 +25673,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "한류 연구자료 아카이브 설문하고"
+  "aiDesc": "한류 연구자료 아카이브 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventskr:319",
@@ -25054,7 +25705,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "온라인 폼 댓글",
-  "aiDesc": "입사 한 달 차 홍보협력팀 인턴 의 생애 첫 출장 브이로그 182개 기업 중 단 6개 기업만 오른 「2026 연구개발특구 딥테크 스타트업 챌린지」 파이널 데이 현장을 지금 유튜브에서 만나보세요 과연 대상의 주인공은 어느 기업일까요"
+  "aiDesc": "입사 한 달 차 홍보협력팀 인턴 의 생애 첫 출장 브이로그 182개 기업 중 단 6개 기업만 오른 「2026 연구개발특구 딥테크 스타트업 챌린지」 파이널 데이 현장을 지금 유튜브에서 만나보세요 과연 대상의 주인공은 어느 기업일까요",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321705",
@@ -25083,7 +25737,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 구독",
-  "aiDesc": "통영시 페이스북 구독하고"
+  "aiDesc": "통영시 페이스북 구독하고",
+  "comments": 353,
+  "likes": 575,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321711",
@@ -25112,7 +25769,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "올해 이룬 목표 댓글로"
+  "aiDesc": "올해 이룬 목표 댓글로",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321712",
@@ -25141,7 +25801,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "양평원 인지도 설문하고 네이버페이 1만원 타자 이벤트"
+  "aiDesc": "양평원 인지도 설문하고 네이버페이 1만원 타자 이벤트",
+  "comments": 399,
+  "likes": 363,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "eventhouse:321713",
@@ -25170,7 +25833,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "정책홍보 만족도 설문하고"
+  "aiDesc": "정책홍보 만족도 설문하고",
+  "comments": 175,
+  "likes": 403,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321715",
@@ -25199,7 +25865,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "KTX매거진 독자 설문하고"
+  "aiDesc": "KTX매거진 독자 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321719",
@@ -25228,7 +25897,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "해외봉사단 영상 응원댓글로"
+  "aiDesc": "해외봉사단 영상 응원댓글로",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321717",
@@ -25257,7 +25929,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "새해 보고"
+  "aiDesc": "새해 보고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321718",
@@ -25286,7 +25961,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "네이버 블로그에서 참여",
-  "aiDesc": "우리집 맞춤상품 고르고 신세계상품권 타자 이벤트"
+  "aiDesc": "우리집 맞춤상품 고르고 신세계상품권 타자 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "9a4d650ec9",
@@ -25315,7 +25993,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "온라인 폼 설문 응답 · 사진의 QR 코드 또는 구글폼 으로 들어가서 설문조사에 참여해주시면 참여완료",
-  "aiDesc": "선착순 광진사무소 기관 인식 조사"
+  "aiDesc": "선착순 광진사무소 기관 인식 조사",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "2b97b39560",
@@ -25344,7 +26025,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "카카오페이 카드 영수증 가입 및 사용 이벤트"
+  "aiDesc": "카카오페이 카드 영수증 가입 및 사용 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:0883752e17aa4b3691c44d104522a9c7",
@@ -25373,7 +26057,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "2026년 성동구 행정 혁신·협업 우수부서 선정을 위한 온라인 국민심사를 진행합니다. 기 간: 2026. 12. 2.(수) 09:00 ~ 12"
+  "aiDesc": "2026년 성동구 행정 혁신·협업 우수부서 선정을 위한 온라인 국민심사를 진행합니다. 기 간: 2026. 12. 2.(수) 09:00 ~ 12",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "03d117aa98",
@@ -25402,7 +26089,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "댓글",
-  "aiDesc": "2026 나 자신 어워즈 재미있는 상 이름 남기기 이벤트"
+  "aiDesc": "2026 나 자신 어워즈 재미있는 상 이름 남기기 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "118277d227",
@@ -25431,7 +26121,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "KB 국민은행 자산관리 간식 앵콜 이벤트"
+  "aiDesc": "KB 국민은행 자산관리 간식 앵콜 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321616",
@@ -25460,7 +26153,10 @@ body.ai-open{overflow:hidden}
   "tip": "정답 번호는 3번입니다.\n인스타 팔로우 + 게시물 좋아요 + 정답 댓글을 남기면 참여 완료입니다.",
   "tipType": "정답",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "보일러 안전퀴즈 풀고 배민상품권"
+  "aiDesc": "보일러 안전퀴즈 풀고 배민상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321615",
@@ -25489,7 +26185,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "SNS 만족도 설문하고"
+  "aiDesc": "SNS 만족도 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321614",
@@ -25518,7 +26217,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 투표",
-  "aiDesc": "종이가방 디자인 투표하고"
+  "aiDesc": "종이가방 디자인 투표하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "412b14a124",
@@ -25547,7 +26249,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여 · 이벤트페이지 로 들어가서 회원가입을 진행해주세요",
-  "aiDesc": "투자플러스 신규 회원가입 이벤트 (12월)"
+  "aiDesc": "투자플러스 신규 회원가입 이벤트 (12월)",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:414fbc18002840f8b9c34f9813655168",
@@ -25576,7 +26281,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "수입수산물 유통이력 관리 제도 설문조사"
+  "aiDesc": "수입수산물 유통이력 관리 제도 설문조사",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:946c72312abc4ce7aa0bedba08de6e6b",
@@ -25605,7 +26313,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "통일+센터 명칭에 대한 국민인식 조사 (모바일상품권 1만원권 200명 지급)"
+  "aiDesc": "통일+센터 명칭에 대한 국민인식 조사 (모바일상품권 1만원권 200명 지급)",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321612",
@@ -25634,7 +26345,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "네이버 블로그 퀴즈 정답",
-  "aiDesc": "블로그 이름 초성퀴즈 풀고"
+  "aiDesc": "블로그 이름 초성퀴즈 풀고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321611",
@@ -25663,7 +26377,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "네이버 블로그 댓글",
-  "aiDesc": "통큰세일 구매희망 상품 댓글로"
+  "aiDesc": "통큰세일 구매희망 상품 댓글로",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventskr:318",
@@ -25692,7 +26409,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "HEY, XI. 미래의 나의 일상을 부탁해 EVENT 내가 말하면, 때로는 말하기 전에. 나의 일상을 헤아리는 AI HOME. 우리 집에 바라는 점이 있나요"
+  "aiDesc": "HEY, XI. 미래의 나의 일상을 부탁해 EVENT 내가 말하면, 때로는 말하기 전에. 나의 일상을 헤아리는 AI HOME. 우리 집에 바라는 점이 있나요",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "a61aa977cf",
@@ -25721,7 +26441,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "국제스포츠정보센터 홈페이지 만족도 조사"
+  "aiDesc": "국제스포츠정보센터 홈페이지 만족도 조사",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "2f89de8e0b",
@@ -25750,7 +26473,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "우리은행 트리 완성하고 커피 받기"
+  "aiDesc": "우리은행 트리 완성하고 커피 받기",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321608",
@@ -25779,7 +26505,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "온라인채널 만족도 설문하고"
+  "aiDesc": "온라인채널 만족도 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:9eded1ed50e14f6cafcc4dfcce25462c",
@@ -25808,7 +26537,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "(목포해양경찰서)안전한 조업, 질서있는 바다를 위한 국민 설문조사"
+  "aiDesc": "(목포해양경찰서)안전한 조업, 질서있는 바다를 위한 국민 설문조사",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321607",
@@ -25837,7 +26569,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "빛의거리 장소 맞히고"
+  "aiDesc": "빛의거리 장소 맞히고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "6e66e1d53a",
@@ -25866,7 +26601,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "퀴즈 정답",
-  "aiDesc": "엘지닷 연말결산 파이널 퀴즈 이벤트"
+  "aiDesc": "엘지닷 연말결산 파이널 퀴즈 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321573",
@@ -25895,7 +26633,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "퀴즈 정답",
-  "aiDesc": "가로세로 낱말퀴즈 풀고"
+  "aiDesc": "가로세로 낱말퀴즈 풀고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321598",
@@ -25924,7 +26665,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "청년정책 참여하고"
+  "aiDesc": "청년정책 참여하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "61abeacdec",
@@ -25953,7 +26697,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답 · 설문조사 홈페이지 로 들어가서 순서대로 진행해주시면 참여할 수 있어요",
-  "aiDesc": "한국관광 콘텐츠랩 만족도 조사"
+  "aiDesc": "한국관광 콘텐츠랩 만족도 조사",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "c6ad1c0f39",
@@ -25982,7 +26729,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "온라인 폼에서 참여 · 네이버폼 1번 에 들어가서 순신의 동작에 한마디를 남겨주세요",
-  "aiDesc": "서울 중구청 캐릭터 출시 기념 이벤트"
+  "aiDesc": "서울 중구청 캐릭터 출시 기념 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321567",
@@ -26011,7 +26761,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "10글자 축하댓글로 버거세트"
+  "aiDesc": "10글자 축하댓글로 버거세트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321577",
@@ -26040,7 +26793,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "SNS 만족도 조사하고 배민상품권"
+  "aiDesc": "SNS 만족도 조사하고 배민상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321574",
@@ -26069,7 +26825,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "투표",
-  "aiDesc": "양천구를 빛낸 10대 뉴스 투표하고"
+  "aiDesc": "양천구를 빛낸 10대 뉴스 투표하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321579",
@@ -26098,7 +26857,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 구독",
-  "aiDesc": "블로그 클립 구독인증하고"
+  "aiDesc": "블로그 클립 구독인증하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321582",
@@ -26127,7 +26889,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 설문 응답",
-  "aiDesc": "SNS 설문 참여하고"
+  "aiDesc": "SNS 설문 참여하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321576",
@@ -26156,7 +26921,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "자전거장 사행시 짓고"
+  "aiDesc": "자전거장 사행시 짓고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321578",
@@ -26185,7 +26953,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "카톡 채널 친구추가 올리브영권"
+  "aiDesc": "카톡 채널 친구추가 올리브영권",
+  "comments": 84,
+  "likes": 206,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321605",
@@ -26214,7 +26985,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "소비자중심경영 초성퀴즈 풀고"
+  "aiDesc": "소비자중심경영 초성퀴즈 풀고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321583",
@@ -26243,7 +27017,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 팔로우·댓글",
-  "aiDesc": "인스타 팔로우 완료댓글로"
+  "aiDesc": "인스타 팔로우 완료댓글로",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321580",
@@ -26272,7 +27049,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "SNS 만족도 설문하고 GS25상품권"
+  "aiDesc": "SNS 만족도 설문하고 GS25상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "0506b53d3e",
@@ -26301,7 +27081,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "토스 박스 쌓기 이벤트"
+  "aiDesc": "토스 박스 쌓기 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321586",
@@ -26330,7 +27113,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "남원 맛과 멋 뽑고"
+  "aiDesc": "남원 맛과 멋 뽑고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321588",
@@ -26359,7 +27145,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "SNS 만족도 설문하고"
+  "aiDesc": "SNS 만족도 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321584",
@@ -26388,7 +27177,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "암모니아 퀴즈 풀고"
+  "aiDesc": "암모니아 퀴즈 풀고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321585",
@@ -26417,7 +27209,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "안양 매력 설문하고 커피쿠폰"
+  "aiDesc": "안양 매력 설문하고 커피쿠폰",
+  "comments": 467,
+  "likes": 364,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "eventhouse:321593",
@@ -26446,7 +27241,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브에서 참여",
-  "aiDesc": "슬기로운 부산생활 시청하고"
+  "aiDesc": "슬기로운 부산생활 시청하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321589",
@@ -26475,7 +27273,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "모바일신분증 만족도 조사하고"
+  "aiDesc": "모바일신분증 만족도 조사하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321591",
@@ -26504,7 +27305,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "웹서비스 만족도 설문하고"
+  "aiDesc": "웹서비스 만족도 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321592",
@@ -26533,7 +27337,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "인천항 SNS 소통수준 설문하고"
+  "aiDesc": "인천항 SNS 소통수준 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321596",
@@ -26562,7 +27369,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "제주도 유튜브 만족도 설문하고"
+  "aiDesc": "제주도 유튜브 만족도 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321595",
@@ -26591,7 +27401,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "제주도 블로그 만족도 설문하고"
+  "aiDesc": "제주도 블로그 만족도 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321597",
@@ -26620,7 +27433,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "제주 SNS 설문하고 배민상품권"
+  "aiDesc": "제주 SNS 설문하고 배민상품권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321604",
@@ -26649,7 +27465,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "이용자 만족도 조사 참여하고"
+  "aiDesc": "이용자 만족도 조사 참여하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321602",
@@ -26678,7 +27497,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "버거세트 구매하고"
+  "aiDesc": "버거세트 구매하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321603",
@@ -26707,7 +27529,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "토크대구 이용자 만족도 조사하고"
+  "aiDesc": "토크대구 이용자 만족도 조사하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "rewardrank:ev-20261108-28",
@@ -26736,7 +27561,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "키움증권 첫 종합계좌 개설 현금 지급"
+  "aiDesc": "키움증권 첫 종합계좌 개설 현금 지급",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:4a84cff2e650488581a28bd2eb02776a",
@@ -26765,7 +27593,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "투표",
-  "aiDesc": "2026년도 혁신 우수사례 선정 심사"
+  "aiDesc": "2026년도 혁신 우수사례 선정 심사",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:2f1617a8a1a843eaa17dc12c812f1dad",
@@ -26794,7 +27625,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "지역의 \"저출생 및 지역소멸 위기에 대응\" 하기 위해 대전교통공사에서 대응전략을 수립합니다. 여러분의 소중한 의견 하나하나가 지역사회 위기에 능동적으로 대응하고, 지속가능한 지역사회 발전을 위한 전략을 수립하는 데 큰 도움이 될 것입니다. 적극적인 참여과 관심 부탁드립니다"
+  "aiDesc": "지역의 \"저출생 및 지역소멸 위기에 대응\" 하기 위해 대전교통공사에서 대응전략을 수립합니다. 여러분의 소중한 의견 하나하나가 지역사회 위기에 능동적으로 대응하고, 지속가능한 지역사회 발전을 위한 전략을 수립하는 데 큰 도움이 될 것입니다. 적극적인 참여과 관심 부탁드립니다",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:ef661585a3144393bdf1d6d3cae88069",
@@ -26823,7 +27657,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "2026년 3차 혁신제품 스카우터 데모데이 국민평가단(대면) 모집"
+  "aiDesc": "2026년 3차 혁신제품 스카우터 데모데이 국민평가단(대면) 모집",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321504",
@@ -26852,7 +27689,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "비전 빈칸퀴즈 풀고"
+  "aiDesc": "비전 빈칸퀴즈 풀고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "1a347274c9",
@@ -26881,7 +27721,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "온라인 폼 설문 응답",
-  "aiDesc": "대한민국 정부 SNS 디지털 소통 온라인 조사"
+  "aiDesc": "대한민국 정부 SNS 디지털 소통 온라인 조사",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventskr:315",
@@ -26910,7 +27753,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "퀴즈 정답",
-  "aiDesc": "#이벤트 <화영이의 성장일기> 시청하고 퀴즈 맞히면 추첨을 통해 선물 을 드립니다! Q. 기침할 땐 옷소매로 입과 코를 가리고, 기침 후에는 비누로 30초 이상 손을 씻어야 한다? O/X"
+  "aiDesc": "#이벤트 <화영이의 성장일기> 시청하고 퀴즈 맞히면 추첨을 통해 선물 을 드립니다! Q. 기침할 땐 옷소매로 입과 코를 가리고, 기침 후에는 비누로 30초 이상 손을 씻어야 한다? O/X",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:b90925b6921b4beab276cb8f93fa2466",
@@ -26939,7 +27785,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "작품 응모",
-  "aiDesc": "우리가 쓰는 국민추천제 첫 문장! - 국민추천제 홍보 문구 공모"
+  "aiDesc": "우리가 쓰는 국민추천제 첫 문장! - 국민추천제 홍보 문구 공모",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321457",
@@ -26968,7 +27817,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "퀴즈 정답",
-  "aiDesc": "경기도 뉴스레터 퀴즈 풀고"
+  "aiDesc": "경기도 뉴스레터 퀴즈 풀고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321477",
@@ -26997,7 +27849,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "중구광장 만족도 조사하고"
+  "aiDesc": "중구광장 만족도 조사하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:85465a24f6f3436987918efc09073e77",
@@ -27026,7 +27881,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "투표",
-  "aiDesc": "AI혁신 우수사례 국민심사"
+  "aiDesc": "AI혁신 우수사례 국민심사",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "1a882df166",
@@ -27055,7 +27913,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "카카오 같이가치 공감 선물 이벤트"
+  "aiDesc": "카카오 같이가치 공감 선물 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321492",
@@ -27084,7 +27945,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "레드플래그 테스트 인증하고"
+  "aiDesc": "레드플래그 테스트 인증하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321453",
@@ -27113,7 +27977,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "항생제 내성 예방 퀴즈 풀고"
+  "aiDesc": "항생제 내성 예방 퀴즈 풀고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321461",
@@ -27142,7 +28009,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "구독",
-  "aiDesc": "삼다소담 구독하고"
+  "aiDesc": "삼다소담 구독하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321479",
@@ -27171,7 +28041,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브에서 참여",
-  "aiDesc": "나만의 한 줄 만들고"
+  "aiDesc": "나만의 한 줄 만들고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventskr:312",
@@ -27200,7 +28073,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "댓글",
-  "aiDesc": "고드래곤과 함께 K-뉴딜 아카데미 참여기업을 찾아 떠나며 한 칸 한 칸 나의 직무 스탯을 쌓아가는 KNDA 뉴딜마불 마지막으로 도착한 곳은 바로! SK가 직접 개발한 생성형 AI 교육 프로그램을 통해"
+  "aiDesc": "고드래곤과 함께 K-뉴딜 아카데미 참여기업을 찾아 떠나며 한 칸 한 칸 나의 직무 스탯을 쌓아가는 KNDA 뉴딜마불 마지막으로 도착한 곳은 바로! SK가 직접 개발한 생성형 AI 교육 프로그램을 통해",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321452",
@@ -27229,7 +28105,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "감 개수 맞혀"
+  "aiDesc": "감 개수 맞혀",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321459",
@@ -27258,7 +28137,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "완도군 SNS 만족도 설문하고"
+  "aiDesc": "완도군 SNS 만족도 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321491",
@@ -27287,7 +28169,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 퀴즈 정답",
-  "aiDesc": "러브온탑 영상 퀴즈 맞히고"
+  "aiDesc": "러브온탑 영상 퀴즈 맞히고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321454",
@@ -27316,7 +28201,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "공연 기대평 남기고 커피만원"
+  "aiDesc": "공연 기대평 남기고 커피만원",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "2e9e6489d4",
@@ -27345,7 +28233,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "구독·댓글 · 토스 안정식당 이벤트페이지로 들어가면 자동으로 참여 가능해요 (댓글의 다른 구독자분 링크로 들어가주세요)",
-  "aiDesc": "토스 안정식당 친구초대 이벤트"
+  "aiDesc": "토스 안정식당 친구초대 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "myevent:62986784",
@@ -27374,7 +28265,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 팔로우",
-  "aiDesc": "팔로우하고 야마자키 제품 받아가세요"
+  "aiDesc": "팔로우하고 야마자키 제품 받아가세요",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "9a94713a4b",
@@ -27403,7 +28297,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "투표 · 메가커피 이벤트페이지 로 들어가서 가장 좋아하는 메뉴에 투표를 진행해주시면 참여완료",
-  "aiDesc": "메가커피 최애 투표 출석체크 이벤트"
+  "aiDesc": "메가커피 최애 투표 출석체크 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "f3c242d19f",
@@ -27432,7 +28329,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답 · 안내 순서대로 설문을 진행해주시면 참여완료 링크로 정상적인 접속이 되지 않을 경우 사진의 QR코드를 스캔 후 들어가주세요 참여 난이도 … 2026 인천항",
-  "aiDesc": "2026 인천항 소통수준 검사 이벤트"
+  "aiDesc": "2026 인천항 소통수준 검사 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321471",
@@ -27461,7 +28361,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "의령 최애 여행지 댓글로"
+  "aiDesc": "의령 최애 여행지 댓글로",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321472",
@@ -27490,7 +28393,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "사천 영상퀴즈 풀고"
+  "aiDesc": "사천 영상퀴즈 풀고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321474",
@@ -27519,7 +28425,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "원주시 누리집 설문조사하고"
+  "aiDesc": "원주시 누리집 설문조사하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventskr:310",
@@ -27548,7 +28457,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "퀴즈 정답",
-  "aiDesc": "나의 커리어 성향을 알려주는 특별한 코드가 있다고? 12가지 큰다(KNDA) 코드 중 나와 가장 닮은 코드는 무엇일까요? 간단한 테스트로 나의 커리어 성향을 알아보고, 두 글자의 큰다(KNDA) 코드를 찾아보세요"
+  "aiDesc": "나의 커리어 성향을 알려주는 특별한 코드가 있다고? 12가지 큰다(KNDA) 코드 중 나와 가장 닮은 코드는 무엇일까요? 간단한 테스트로 나의 커리어 성향을 알아보고, 두 글자의 큰다(KNDA) 코드를 찾아보세요",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321478",
@@ -27577,7 +28489,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "용산 곳곳 다른 그림 찾고"
+  "aiDesc": "용산 곳곳 다른 그림 찾고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321483",
@@ -27606,7 +28521,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "주민 건강요구도 설문하고"
+  "aiDesc": "주민 건강요구도 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "428e4be9f0",
@@ -27635,7 +28553,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "KB PAY 올 연말의 나는? PICK 이벤트"
+  "aiDesc": "KB PAY 올 연말의 나는? PICK 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321475",
@@ -27664,7 +28585,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "목우촌 할인상품 고르고"
+  "aiDesc": "목우촌 할인상품 고르고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321476",
@@ -27693,7 +28617,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "네이버 블로그 퀴즈 정답",
-  "aiDesc": "뉴스 빈칸퀴즈 풀고"
+  "aiDesc": "뉴스 빈칸퀴즈 풀고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:4ccb0c5e9c71444a9fc5193319adb439",
@@ -27722,7 +28649,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "퀴즈 정답",
-  "aiDesc": "경영가치 퀴즈 이벤트("
+  "aiDesc": "경영가치 퀴즈 이벤트(",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321487",
@@ -27751,7 +28681,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "친구 가족에게 연말 덕담하고"
+  "aiDesc": "친구 가족에게 연말 덕담하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321485",
@@ -27780,7 +28713,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글",
-  "aiDesc": "고립 은둔 청년 응원 댓글 쓰고 선물"
+  "aiDesc": "고립 은둔 청년 응원 댓글 쓰고 선물",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321489",
@@ -27809,7 +28745,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "장바구니 재료 찾고 네이버페이"
+  "aiDesc": "장바구니 재료 찾고 네이버페이",
+  "comments": 536,
+  "likes": 664,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "eventhouse:321465",
@@ -27838,7 +28777,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "퀴즈 정답",
-  "aiDesc": "철길로 미래로 OX 퀴즈풀고"
+  "aiDesc": "철길로 미래로 OX 퀴즈풀고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321463",
@@ -27867,7 +28809,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "희망북구 만족도 설문하고"
+  "aiDesc": "희망북구 만족도 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321466",
@@ -27896,7 +28841,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "힐링명소 추천해"
+  "aiDesc": "힐링명소 추천해",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321464",
@@ -27925,7 +28873,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 설문 응답",
-  "aiDesc": "송파TV 만족도 조사하고"
+  "aiDesc": "송파TV 만족도 조사하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321462",
@@ -27954,7 +28905,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "탄소저금통 만족도 설문하고"
+  "aiDesc": "탄소저금통 만족도 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "88179b6ece",
@@ -27983,7 +28937,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 팔로우·댓글·퀴즈 정답 · 중재원 인스타그램 으로 들어가서 채널을 팔로우하고 댓글로 퀴즈 정답을 남겨주시면 참여완료",
-  "aiDesc": "한국의료분쟁조정중재원 릴레이 퀴즈쇼 이벤트"
+  "aiDesc": "한국의료분쟁조정중재원 릴레이 퀴즈쇼 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321389",
@@ -28012,7 +28969,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "네이버 블로그 댓글",
-  "aiDesc": "참여하고픈 연구 댓글로"
+  "aiDesc": "참여하고픈 연구 댓글로",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321376",
@@ -28041,7 +29001,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 공유",
-  "aiDesc": "미술관 전시 공유하고"
+  "aiDesc": "미술관 전시 공유하고",
+  "comments": 641,
+  "likes": 1093,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "eventhouse:321375",
@@ -28070,7 +29033,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "대한체육회 SNS 설문하고"
+  "aiDesc": "대한체육회 SNS 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321367",
@@ -28099,7 +29065,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "쉐보레 전시장 시승하고"
+  "aiDesc": "쉐보레 전시장 시승하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321374",
@@ -28128,7 +29097,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "연금 고민 설문하고"
+  "aiDesc": "연금 고민 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321368",
@@ -28157,7 +29129,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 공유",
-  "aiDesc": "눈 내리는 빛의 숲 소문내고"
+  "aiDesc": "눈 내리는 빛의 숲 소문내고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:8fc96b641c9c4e19977f2464216468ad",
@@ -28186,7 +29161,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "2026년 산림용 종자 정선 부산물 나눔 신청 접수"
+  "aiDesc": "2026년 산림용 종자 정선 부산물 나눔 신청 접수",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321370",
@@ -28215,7 +29193,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "과정평가형 자격 SNS 설문하고"
+  "aiDesc": "과정평가형 자격 SNS 설문하고",
+  "comments": 460,
+  "likes": 590,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "eventhouse:321362",
@@ -28244,7 +29225,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "평생학습 수요조사 참여하고"
+  "aiDesc": "평생학습 수요조사 참여하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321361",
@@ -28273,7 +29257,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글·작품 응모",
-  "aiDesc": "생태길 영상 감상평 쓰고"
+  "aiDesc": "생태길 영상 감상평 쓰고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321365",
@@ -28302,7 +29289,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "저작권 강의 추천해"
+  "aiDesc": "저작권 강의 추천해",
+  "comments": 851,
+  "likes": 492,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321360",
@@ -28331,7 +29321,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "겨울 드라이브 추천곡 쓰고"
+  "aiDesc": "겨울 드라이브 추천곡 쓰고",
+  "comments": 1201,
+  "likes": 894,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "eventhouse:321317",
@@ -28360,7 +29353,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "웹진 독자 설문하고"
+  "aiDesc": "웹진 독자 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321316",
@@ -28389,7 +29385,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 공유",
-  "aiDesc": "청년 공감토크 홍보물 공유하고"
+  "aiDesc": "청년 공감토크 홍보물 공유하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321326",
@@ -28418,7 +29417,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글",
-  "aiDesc": "영상 감상평 댓글로 와규 세트"
+  "aiDesc": "영상 감상평 댓글로 와규 세트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321319",
@@ -28447,7 +29449,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "i-Tube 서비스 만족도 조사하고"
+  "aiDesc": "i-Tube 서비스 만족도 조사하고",
+  "comments": 107,
+  "likes": 229,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321324",
@@ -28476,7 +29481,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "지역상생 영상 댓글로"
+  "aiDesc": "지역상생 영상 댓글로",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321330",
@@ -28505,7 +29513,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "리스본에서 하고"
+  "aiDesc": "리스본에서 하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321331",
@@ -28534,7 +29545,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "이시카와현에서 하고싶은 것 고르고"
+  "aiDesc": "이시카와현에서 하고싶은 것 고르고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321328",
@@ -28563,7 +29577,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "관광인 만족도 조사하고"
+  "aiDesc": "관광인 만족도 조사하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321333",
@@ -28592,7 +29609,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "네이버 블로그 작품 응모",
-  "aiDesc": "그때 그 농업전망 사진 응모하고"
+  "aiDesc": "그때 그 농업전망 사진 응모하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321332",
@@ -28621,7 +29641,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "유튜브 댓글",
-  "aiDesc": "한화청소년오케스트라 응원하고"
+  "aiDesc": "한화청소년오케스트라 응원하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321336",
@@ -28650,7 +29673,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "네이버 블로그 댓글",
-  "aiDesc": "블로그 대상 축하 댓글 남기고"
+  "aiDesc": "블로그 대상 축하 댓글 남기고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321334",
@@ -28679,7 +29705,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "하고"
+  "aiDesc": "하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321338",
@@ -28708,7 +29737,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "문화셈터 및 국가승인통계 설문하고"
+  "aiDesc": "문화셈터 및 국가승인통계 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321342",
@@ -28737,7 +29769,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "네이버 블로그 설문 응답",
-  "aiDesc": "만족도 설문조사 참여하고"
+  "aiDesc": "만족도 설문조사 참여하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321343",
@@ -28766,7 +29801,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "네이버 블로그 퀴즈 정답",
-  "aiDesc": "금연길라잡이 N행시 짓고"
+  "aiDesc": "금연길라잡이 N행시 짓고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321351",
@@ -28795,7 +29833,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "국민 제안 캠페인 건강 궁금증 톡하고"
+  "aiDesc": "국민 제안 캠페인 건강 궁금증 톡하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321348",
@@ -28824,7 +29865,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 퀴즈 정답",
-  "aiDesc": "커리어 성향 테스트 인증하고"
+  "aiDesc": "커리어 성향 테스트 인증하고",
+  "comments": 1090,
+  "likes": 1188,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "eventhouse:321355",
@@ -28853,7 +29897,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "뉴스레터 만족도 설문하고"
+  "aiDesc": "뉴스레터 만족도 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321353",
@@ -28882,7 +29929,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "수원이 순간포착 단어 맞히고"
+  "aiDesc": "수원이 순간포착 단어 맞히고",
+  "comments": 3383,
+  "likes": 2375,
+  "statsAt": "2026-12-07T08:38:45+09:00"
  },
  {
   "id": "eventhouse:321283",
@@ -28911,7 +29961,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "치매정보 신뢰도 설문하고"
+  "aiDesc": "치매정보 신뢰도 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321285",
@@ -28940,7 +29993,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "포천댕댕여행 만족도 설문하고"
+  "aiDesc": "포천댕댕여행 만족도 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321281",
@@ -28969,7 +30025,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "블로그 응원댓글로 마니커 제품"
+  "aiDesc": "블로그 응원댓글로 마니커 제품",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "rewardrank:ev-20261108-27",
@@ -28998,7 +30057,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "퀴즈 정답",
-  "aiDesc": "신한 SOL페이 퀴즈팡팡"
+  "aiDesc": "신한 SOL페이 퀴즈팡팡",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "ccaf05de04",
@@ -29027,7 +30089,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답 · EBS 이벤트페이지 로 들어가서 로그인해주세요",
-  "aiDesc": "2026 EBS 고객만족도 설문조사"
+  "aiDesc": "2026 EBS 고객만족도 설문조사",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "myevent:7284335",
@@ -29056,7 +30121,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "1분 가입하고 Visa 기프트카드(총 US$400·17명) 응모 — 12/13 마감"
+  "aiDesc": "1분 가입하고 Visa 기프트카드(총 US$400·17명) 응모 — 12/13 마감",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "560fac6794",
@@ -29085,7 +30153,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여 · 마음에 드는 상품을 고르고 0원뽑기를 진행하면 출석체크를 완료할 수 있는데, 참여일수에 따라서 경품을 받을 수 있어요 최대 30일차까지 출석을 완료하면 원",
-  "aiDesc": "토스쇼핑 출석체크 이벤트"
+  "aiDesc": "토스쇼핑 출석체크 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "37d53b1849",
@@ -29114,7 +30185,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "빗썸 x 페이코 포인트 적립 이벤트"
+  "aiDesc": "빗썸 x 페이코 포인트 적립 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "c5ab35b7e8",
@@ -29143,7 +30217,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "댓글 · PLUS 트라이브 앱 으로 들어가서 회원가입 또는 로그인해주세요 · 매거진의 NEW 영화 또는 시리즈를 10개 이상 추천해주세요",
-  "aiDesc": "PLUS 트라이브 완독 이벤트 (n주차)"
+  "aiDesc": "PLUS 트라이브 완독 이벤트 (n주차)",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321239",
@@ -29172,7 +30249,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "서대문구 만족도 조사 참여하고"
+  "aiDesc": "서대문구 만족도 조사 참여하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321214",
@@ -29201,7 +30281,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 댓글",
-  "aiDesc": "문화예술패스 활용팁 댓글로 문화"
+  "aiDesc": "문화예술패스 활용팁 댓글로 문화",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321213",
@@ -29230,7 +30313,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "울산교육 홍보 설문하고"
+  "aiDesc": "울산교육 홍보 설문하고",
+  "comments": 84,
+  "likes": 218,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "eventhouse:321215",
@@ -29259,7 +30345,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "야간관광 테마관 운영 설문하고"
+  "aiDesc": "야간관광 테마관 운영 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321238",
@@ -29288,7 +30377,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "퀴즈 정답",
-  "aiDesc": "가로세로 낱말 QUIZ 풀고 경품이벤트"
+  "aiDesc": "가로세로 낱말 QUIZ 풀고 경품이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321228",
@@ -29317,7 +30409,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "강서구 SNS 설문하고"
+  "aiDesc": "강서구 SNS 설문하고",
+  "comments": 277,
+  "likes": 793,
+  "statsAt": "2026-12-07T08:40:07+09:00"
  },
  {
   "id": "eventhouse:321243",
@@ -29346,7 +30441,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "네이버 블로그 투표",
-  "aiDesc": "연수구 최고의 순간 투표하고"
+  "aiDesc": "연수구 최고의 순간 투표하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321247",
@@ -29375,7 +30473,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램에서 참여",
-  "aiDesc": "기후시민약속 실천 인증하고"
+  "aiDesc": "기후시민약속 실천 인증하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321249",
@@ -29404,7 +30505,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 구독",
-  "aiDesc": "유튜브 인스타 구독하고"
+  "aiDesc": "유튜브 인스타 구독하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321245",
@@ -29433,7 +30537,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "인스타그램 설문 응답",
-  "aiDesc": "SNS 연말 만족도 설문하고"
+  "aiDesc": "SNS 연말 만족도 설문하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "rewardrank:ev-20261108-26",
@@ -29462,7 +30569,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "스마일페이 결제계좌 개설 스마일머니"
+  "aiDesc": "스마일페이 결제계좌 개설 스마일머니",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:bcba91155c814587a7b215552adb1223",
@@ -29491,7 +30601,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "설문 응답",
-  "aiDesc": "조사원TV' 개선을 위한 설문조사"
+  "aiDesc": "조사원TV' 개선을 위한 설문조사",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "e4660e46a5",
@@ -29520,7 +30633,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여 · 세이피안 키즈 앱을 설치 후 '카카오톡 가입' 을 진행해주세요 ( 구글플레이 앱스토어 )",
-  "aiDesc": "선착순 세이피안 키즈 회원가입 이벤트"
+  "aiDesc": "선착순 세이피안 키즈 회원가입 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:afd147bfa004cc768869822e",
@@ -29549,7 +30665,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "한파 피해 저감, 국민의 목소리를 들려주세요. – 겨울철 한파 종합대책 국민제안"
+  "aiDesc": "한파 피해 저감, 국민의 목소리를 들려주세요. – 겨울철 한파 종합대책 국민제안",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "2e66308218",
@@ -29578,7 +30697,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "펑키콩즈 생일파티! 인기 NFT 1,120개 선착순 증정 이벤트 11월 20일 펑키콩즈 생일 기념으로 인기 캐릭터 NFT 총 1,120개를 선착순으로 에어드랍 진행한다고하는데 참여방법이 어렵지 않고 간단하네요"
+  "aiDesc": "펑키콩즈 생일파티! 인기 NFT 1,120개 선착순 증정 이벤트 11월 20일 펑키콩즈 생일 기념으로 인기 캐릭터 NFT 총 1,120개를 선착순으로 에어드랍 진행한다고하는데 참여방법이 어렵지 않고 간단하네요",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:7ad9490bae26787e55686d4c",
@@ -29607,7 +30729,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "전국민이 즐기는 대한민국 소비축제, 2026년 코리아그랜드페스티벌"
+  "aiDesc": "전국민이 즐기는 대한민국 소비축제, 2026년 코리아그랜드페스티벌",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "d64f5ee545",
@@ -29636,7 +30761,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "퀴즈 정답",
-  "aiDesc": "업비트 RLUSD 선착순 퀴즈 랜덤박스 이벤트"
+  "aiDesc": "업비트 RLUSD 선착순 퀴즈 랜덤박스 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:e74c4513bd6707e22a0c64b7",
@@ -29665,7 +30793,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "겨울철 대설 피해, 함께 대비합시다 (겨울철 자연재난 종합대책 함께 만들기)"
+  "aiDesc": "겨울철 대설 피해, 함께 대비합시다 (겨울철 자연재난 종합대책 함께 만들기)",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "adc425754f",
@@ -29694,7 +30825,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여 · 카카오뱅크 이벤트페이지 에서 참여 가능하며 내용 확인 후 진행 가능",
-  "aiDesc": "카카오뱅크 모바일 신분증 발급 이벤트"
+  "aiDesc": "카카오뱅크 모바일 신분증 발급 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "rewardrank:ev-20261108-25",
@@ -29723,7 +30857,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "첫 다이렉트 주식계좌 투자지원금"
+  "aiDesc": "첫 다이렉트 주식계좌 투자지원금",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "myevent:370438",
@@ -29752,7 +30889,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "꽝 없는 룰렛 이벤트 - 시세 확인하면 룰렛 1회, 1등 아이패드 11세대"
+  "aiDesc": "꽝 없는 룰렛 이벤트 - 시세 확인하면 룰렛 1회, 1등 아이패드 11세대",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "rewardrank:ev-20261108-24",
@@ -29781,7 +30921,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "4대연금 첫 수급 현금 캐시백"
+  "aiDesc": "4대연금 첫 수급 현금 캐시백",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "seoul:2000320",
@@ -29810,7 +30953,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "말하면척척 신규 가입 & 친구 추천 이벤트"
+  "aiDesc": "말하면척척 신규 가입 & 친구 추천 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "seoul:2000322",
@@ -29839,7 +30985,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "통쾌한 한끼 식당을 찾아라 시민 참여 이벤트"
+  "aiDesc": "통쾌한 한끼 식당을 찾아라 시민 참여 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "a50e143f33",
@@ -29868,7 +31017,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "PLUS 파이 첫 생일 이벤트"
+  "aiDesc": "PLUS 파이 첫 생일 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321128",
@@ -29897,7 +31049,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "공유",
-  "aiDesc": "장애인 통합돌봄 소문내고"
+  "aiDesc": "장애인 통합돌봄 소문내고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "6cfa9e925e",
@@ -29926,7 +31081,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "퀴즈 정답 · 구글폼 으로 들어가서 퀴즈를 풀어주시면 참여완료",
-  "aiDesc": "2026 쌀력고사 듣기평가 이벤트"
+  "aiDesc": "2026 쌀력고사 듣기평가 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321130",
@@ -29955,7 +31113,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "구독·설문 응답",
-  "aiDesc": "유튜브 구독 인증하고"
+  "aiDesc": "유튜브 구독 인증하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321113",
@@ -29984,7 +31145,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "수강한 강좌 추천하고"
+  "aiDesc": "수강한 강좌 추천하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "sotong:687c7f1a6e5a4538930b16160159a370",
@@ -30013,7 +31177,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "작품 응모",
-  "aiDesc": "대국민 안전제안 공모전"
+  "aiDesc": "대국민 안전제안 공모전",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "717bcb9c6d",
@@ -30042,7 +31209,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "퀴즈 정답",
-  "aiDesc": "경기도 온라인 여론조사 '미래가 있다, 경기가 잇다' 십자말풀이 이벤트"
+  "aiDesc": "경기도 온라인 여론조사 '미래가 있다, 경기가 잇다' 십자말풀이 이벤트",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321099",
@@ -30071,7 +31241,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "링크에서 참여",
-  "aiDesc": "청년문화예술패스 알리고"
+  "aiDesc": "청년문화예술패스 알리고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321115",
@@ -30100,7 +31273,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "댓글",
-  "aiDesc": "국군 장병 응원 메시지 남기고"
+  "aiDesc": "국군 장병 응원 메시지 남기고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321134",
@@ -30129,7 +31305,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "투표",
-  "aiDesc": "참여단 콘텐츠 투표하고 커피"
+  "aiDesc": "참여단 콘텐츠 투표하고 커피",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321131",
@@ -30158,7 +31337,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "댓글",
-  "aiDesc": "군의회 응원 댓글로 편의점 만원권"
+  "aiDesc": "군의회 응원 댓글로 편의점 만원권",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  },
  {
   "id": "eventhouse:321123",
@@ -30187,7 +31369,10 @@ body.ai-open{overflow:hidden}
   "tip": "",
   "tipType": "",
   "aiSteps": "투표",
-  "aiDesc": "경북 힐링 관광지 투표하고"
+  "aiDesc": "경북 힐링 관광지 투표하고",
+  "comments": null,
+  "likes": null,
+  "statsAt": ""
  }
 ]</script>
 <script>
