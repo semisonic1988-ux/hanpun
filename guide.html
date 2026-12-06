@@ -166,6 +166,9 @@ footer{border-top:1px solid var(--line); background:#fff}
 .visit-box img{height:20px; width:auto; display:block}
 .visit-box.is-failed{display:none}
 
+@media (max-width:860px){
+  .header-count{display:none}
+}
 @media (max-width:720px){
   .header-inner{padding:10px 14px 0; gap:10px; flex-wrap:wrap}
   .header-search{order:3; width:100%; margin-left:0}
@@ -180,6 +183,24 @@ footer{border-top:1px solid var(--line); background:#fff}
   .brand-sub{display:none}
   .header-nav .nav-item{font-size:12px; padding:5px 7px 6px}
 }
+
+/* ---- 아이콘 + 글자 한 줄 정렬 (공통) ---- */
+.sec-ico,.k-ico,.pc-ico,.rr-ico,.done-ico,.vt-ico{display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto; vertical-align:middle; line-height:1}
+.sec-ico svg,.k-ico svg,.pc-ico svg,.rr-ico svg,.done-ico svg,.vt-ico svg,.tip-sum svg,.heat svg,.push-btn-ico svg{display:block; flex:0 0 auto}
+.sec-ico{margin-right:6px; color:var(--brand)}
+.k-ico{margin-right:4px}
+.pc-ico{margin-right:1px; opacity:.85}
+.pchip[aria-pressed="true"] .pc-ico{opacity:1}
+.hot-top-head .sec-ico{color:#c2410c}
+.tip-sum .k-ico{color:#5b4bd6; margin-right:2px}
+.heat .k-ico{color:#c2410c; margin-right:2px}
+/* 아이콘이 들어간 뱃지·제목·토글은 플렉스로 가운데 정렬하고 gap으로 띄운다 */
+.kind{display:inline-flex; align-items:center; gap:4px; line-height:1.15}
+.kind .k-ico{margin-right:0}
+.quick-head h2,.hot-top-head h2{display:inline-flex; align-items:center; gap:6px}
+.quick-head h2 .sec-ico,.hot-top-head h2 .sec-ico{margin-right:0}
+.tip-toggle>summary{gap:2px}
+.heat{gap:3px}
 </style>
 </head>
 <body>
@@ -334,7 +355,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       <p class="foot-channels">알림 채널 · <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램 채널 @eventhanpun</a><span aria-hidden="true"> · </span><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a></p>
       <strong>한푼줍줍</strong><br>
       정확한 참여 조건은 주최 측 원문을 확인해 주세요.<br>
-      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · 최종 업데이트 2026-12-06 20:18
+      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · 최종 업데이트 2026-12-06 20:24
       <p class="foot-notice">※ 이 사이트가 정리한 이벤트 목록·요약 데이터의 <b>무단 복제·재배포 및 유사 서비스·미러 사이트 구축은 금지</b>합니다. 개인 알림(메모·RSS·캘린더)과 AI 검색·요약에서 출처를 밝혀 참조하는 경우 외의 사용은 제한됩니다. 자세한 내용은 <a href="about.html#copyright">저작권과 이용 조건</a>을 보세요.</p>
       <div class="foot-extra">한푼줍줍 소개 글: <a href="https://dreamboat.kr/discover/hanpun-prize-event-public-survey-quiz-collection" target="_blank" rel="noopener">드림보트(Dreamboat) 앱·서비스 소개</a></div>
       <div class="visit-box" id="visit-box" aria-label="방문자 수">
