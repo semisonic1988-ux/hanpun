@@ -249,17 +249,12 @@ img{max-width:100%}
 
 .adslot.infeed{min-height:120px; margin:0; grid-column:1/-1}
 
-/* ---------- ☕ 인기 경품 칩 (검색창 아래) ---------- */
-.prize-chips{max-width:1200px; margin:12px auto 0; padding:0 20px; display:flex; align-items:center; gap:10px; justify-content:flex-end; flex-wrap:wrap}
-.pc-lead{font-size:11.5px; font-weight:700; color:var(--muted); letter-spacing:.02em; white-space:nowrap}
-.pc-row{display:flex; gap:6px; flex-wrap:wrap; min-width:0}
-.pchip{appearance:none; display:inline-flex; align-items:center; gap:5px; padding:7px 12px; border:1px solid var(--line-strong); border-radius:999px; background:var(--surface); color:var(--ink-2); font:inherit; font-size:12.5px; font-weight:700; line-height:1.2; white-space:nowrap; cursor:pointer; transition:border-color .15s, background .15s, color .15s, box-shadow .15s}
-.pchip:hover{border-color:#b9bed0; color:var(--ink); background:#f7f8fb}
+/* ---------- ☕ 인기 경품 칩 (빠른 필터와 같은 줄·같은 모양) ---------- */
+.qf-lead{font-size:11.5px; font-weight:700; color:var(--muted); margin-right:2px; white-space:nowrap}
+.qf-div{flex:0 0 auto; width:1px; height:18px; background:var(--line-strong); margin:0 3px}
 .pchip .pc-ico{font-size:13px; line-height:1}
-.pchip .pc-n{font-size:10.5px; font-weight:800; color:var(--muted); background:#f1f2f7; border-radius:999px; padding:1px 6px; margin-left:1px; font-variant-numeric:tabular-nums}
-.pchip[aria-pressed="true"]{border-color:transparent; background:linear-gradient(135deg,#4f46e5,#6d4bd8); color:#fff; box-shadow:0 8px 16px -10px rgba(67,56,202,.85)}
-.pchip[aria-pressed="true"] .pc-n{background:rgba(255,255,255,.22); color:#fff}
-.pchip:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:2px}
+.pchip .pc-n{margin-left:3px; font-size:10.5px; font-weight:800; opacity:.6; font-variant-numeric:tabular-nums}
+.pchip[aria-pressed="true"] .pc-n{opacity:.85}
 
 /* ---------- 🎯 빠른 필터 칩 (탭 아래) ---------- */
 .quick-filters{display:flex; gap:6px; flex-wrap:wrap; margin:0 2px 12px}
@@ -269,9 +264,6 @@ img{max-width:100%}
 .qfilter[aria-pressed="true"]{border-style:solid; border-color:#b7e3dc; background:var(--ok-soft); color:var(--ok)}
 .qfilter[aria-pressed="true"] .n{opacity:.85}
 .qfilter:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:2px}
-.hidden-undo{display:none; appearance:none; margin-left:8px; padding:3px 9px; border:1px solid var(--line-strong); border-radius:999px; background:var(--surface); color:var(--ink-2); font:inherit; font-size:11.5px; font-weight:700; cursor:pointer}
-.hidden-undo.is-on{display:inline-block}
-.hidden-undo:hover{border-color:#b9bed0; color:var(--ink)}
 
 /* ---------- 🔥 지금 인기 TOP 3 ---------- */
 .hot-top{max-width:1200px; margin:14px auto 0; padding:0 20px}
@@ -393,10 +385,8 @@ footer{border-top:1px solid var(--line); background:#fff}
 @media (max-width:720px){
   body{font-size:14.5px}
   .hot-list{grid-template-columns:minmax(0,1fr)}
-  .prize-chips{margin-top:10px; padding:0 14px; justify-content:flex-start; gap:4px 8px}
-  .pc-lead{order:-1; width:100%}
-  .pc-row{overflow-x:auto; flex-wrap:nowrap; padding-bottom:2px; scrollbar-width:none}
-  .pc-row::-webkit-scrollbar{display:none}
+  .qf-lead{display:none}
+  .qf-div{display:none}
   .report-modal{place-items:end center; padding:0}
   .report-sheet{width:100%; max-width:560px; border-radius:22px 22px 0 0; padding:10px 18px calc(16px + env(safe-area-inset-bottom)); animation:hp-sheet-up .28s cubic-bezier(.22,.9,.24,1)}
   .report-handle{display:block}
@@ -490,19 +480,9 @@ footer{border-top:1px solid var(--line); background:#fff}
 
 <main id="top">
 
-  <section class="prize-chips" aria-label="인기 경품 빠른 검색">
-    <span class="pc-lead">인기 경품</span>
-    <div class="pc-row">
-      <button class="pchip" type="button" data-keyword="커피" aria-pressed="false" title="‘커피’ 관련 이벤트만 보기"><span class="pc-ico" aria-hidden="true">☕</span>커피<span class="pc-n">81</span></button>
-      <button class="pchip" type="button" data-keyword="네이버페이" aria-pressed="false" title="‘네이버페이’ 관련 이벤트만 보기"><span class="pc-ico" aria-hidden="true">💚</span>네이버페이<span class="pc-n">44</span></button>
-      <button class="pchip" type="button" data-keyword="치킨" aria-pressed="false" title="‘치킨’ 관련 이벤트만 보기"><span class="pc-ico" aria-hidden="true">🍗</span>치킨<span class="pc-n">17</span></button>
-      <button class="pchip" type="button" data-keyword="상품권" aria-pressed="false" title="‘상품권’ 관련 이벤트만 보기"><span class="pc-ico" aria-hidden="true">🎟️</span>상품권<span class="pc-n">78</span></button>
-    </div>
-  </section>
-
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-box">
-      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-06 16:21 기준</span>
+      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-06 16:34 기준</span>
       <h1 id="hero-title">오늘 참여할 수 있는<br>경품·설문 이벤트를 한 번에</h1>
       <p>기관·기업 이벤트를 자동으로 모아 마감이 가까운 순서로 정리합니다. 참여 링크는 원문으로 바로 연결됩니다.</p>
       <div class="hero-stats">
@@ -600,13 +580,19 @@ footer{border-top:1px solid var(--line); background:#fff}
       </div>
 
       <div class="quick-filters" role="group" aria-label="빠른 필터">
-        <button class="qfilter" id="f-wide" type="button" aria-pressed="false" title="당첨 인원이 300명을 넘는 이벤트만 보기"><span aria-hidden="true">🎯</span> 정원 300명+<span class="n">12</span></button>
+        <span class="qf-lead">인기 경품</span>
+        <button class="qfilter pchip" type="button" data-keyword="커피" aria-pressed="false" title="‘커피’ 관련 이벤트만 보기"><span class="pc-ico" aria-hidden="true">☕</span>커피<span class="pc-n">81</span></button>
+        <button class="qfilter pchip" type="button" data-keyword="네이버페이" aria-pressed="false" title="‘네이버페이’ 관련 이벤트만 보기"><span class="pc-ico" aria-hidden="true">💚</span>네이버페이<span class="pc-n">44</span></button>
+        <button class="qfilter pchip" type="button" data-keyword="치킨" aria-pressed="false" title="‘치킨’ 관련 이벤트만 보기"><span class="pc-ico" aria-hidden="true">🍗</span>치킨<span class="pc-n">17</span></button>
+        <button class="qfilter pchip" type="button" data-keyword="상품권" aria-pressed="false" title="‘상품권’ 관련 이벤트만 보기"><span class="pc-ico" aria-hidden="true">🎟️</span>상품권<span class="pc-n">78</span></button>
+        <span class="qf-div" aria-hidden="true"></span>
+        <button class="qfilter" id="f-wide" type="button" aria-pressed="false" title="당첨 인원이 300명을 넘는 이벤트만 보기"><span aria-hidden="true">🎯</span> 정원 300명+<span class="n">33</span></button>
         <button class="qfilter" id="f-guaranteed" type="button" aria-pressed="false" title="선착순·전언 증정처럼 모두 받는 이벤트만 보기"><span aria-hidden="true">⚡</span> 선착순·100%<span class="n">19</span></button>
       </div>
 
       <p class="closed-note" id="closed-note" hidden>최근 14일 내 마감된 이벤트입니다. 응모했던 이벤트의 당첨자 발표를 원문 링크에서 확인해 보세요.</p>
 
-      <div class="result-line"><span><b id="result-count">30</b>건 표시 중 · 전체 <b id="result-total">436</b>건<button class="hidden-undo" id="hidden-undo" type="button" title="제보로 숨긴 이벤트를 다시 보여 줍니다" hidden>숨김 <b id="hidden-n">0</b>건 되돌리기</button></span><span class="done-summary" id="done-summary"></span><span>마감일은 주최 측 공지 기준</span></div>
+      <div class="result-line"><span><b id="result-count">30</b>건 표시 중 · 전체 <b id="result-total">436</b>건</span><span class="done-summary" id="done-summary"></span><span>마감일은 주최 측 공지 기준</span></div>
 
       <div class="cards" id="cards" role="tabpanel" aria-labelledby="tab-all">
       <article class="card is-hidden" data-id="eventhouse:321984" data-heat-key="ev-eventhouse-321984-77259db3" data-kind="sns" data-days="2" data-published="2026-12-06T16:06:36" data-winners="200" data-guaranteed="0" data-text="[한국원자력환경공단] 혁신 적극행정 우수사례 뽑고 커피쿠폰 받자 이벤트!! 한국원자력환경공단 커피쿠폰 1만원 상당 (200명)  sns 이벤트하우스 ">
@@ -1152,7 +1138,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="noely:Dghkkv8hjIP" data-heat-key="ev-noely-dghkkv8hjip-d0487e93" data-kind="comment" data-days="8" data-published="2026-12-04T20:15:59" data-winners="0" data-guaranteed="0" data-text="노엘리 팔로우 &amp; 댓글 이벤트 노엘리 투웨이 하이넥 니트 집업 (2명) + 메가커피 아메리카노 (20명)  댓글 노엘리 ">
+      <article class="card is-hidden" data-id="noely:Dghkkv8hjIP" data-heat-key="ev-noely-dghkkv8hjip-d0487e93" data-kind="comment" data-days="8" data-published="2026-12-04T20:15:59" data-winners="20" data-guaranteed="0" data-text="노엘리 팔로우 &amp; 댓글 이벤트 노엘리 투웨이 하이넥 니트 집업 (2명) + 메가커피 아메리카노 (20명)  댓글 노엘리 ">
         <div class="card-top">
           <span class="host" title="노엘리">노엘리</span>
           <span class="dday normal">D-8</span>
@@ -1177,7 +1163,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="a62bed1781" data-heat-key="ev-a62bed1781-27ec2b39" data-kind="survey" data-days="7" data-published="2026-12-04T20:01:39" data-winners="0" data-guaranteed="0" data-text="2026 국무총리실 sns 만족도 조사 이벤트 공식 이벤트 네이버 페이 1만원 (550명)  설문  ">
+      <article class="card is-hidden" data-id="a62bed1781" data-heat-key="ev-a62bed1781-27ec2b39" data-kind="survey" data-days="7" data-published="2026-12-04T20:01:39" data-winners="550" data-guaranteed="0" data-text="2026 국무총리실 sns 만족도 조사 이벤트 공식 이벤트 네이버 페이 1만원 (550명)  설문  ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday soon">D-7</span>
@@ -1277,7 +1263,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="5f7685dc12" data-heat-key="ev-5f7685dc12-192bed8a" data-kind="etc" data-days="0" data-published="2026-12-04T20:01:31" data-winners="0" data-guaranteed="0" data-text="강화질시루 카카오톡 채널 추가 이벤트 공식 이벤트 커피 기프티콘 (500명)  기타  ">
+      <article class="card" data-id="5f7685dc12" data-heat-key="ev-5f7685dc12-192bed8a" data-kind="etc" data-days="0" data-published="2026-12-04T20:01:31" data-winners="500" data-guaranteed="0" data-text="강화질시루 카카오톡 채널 추가 이벤트 공식 이벤트 커피 기프티콘 (500명)  기타  ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday urgent">D-DAY</span>
@@ -1302,7 +1288,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="842059ccd0" data-heat-key="ev-842059ccd0-a8ab67ee" data-kind="survey" data-days="25" data-published="2026-12-04T17:30:14" data-winners="0" data-guaranteed="0" data-text="아트모아 만족도 조사 이벤트 아트모아 배달의 민족 상품권 5,000원 (1,000명)  설문  ">
+      <article class="card is-hidden" data-id="842059ccd0" data-heat-key="ev-842059ccd0-a8ab67ee" data-kind="survey" data-days="25" data-published="2026-12-04T17:30:14" data-winners="1000" data-guaranteed="0" data-text="아트모아 만족도 조사 이벤트 아트모아 배달의 민족 상품권 5,000원 (1,000명)  설문  ">
         <div class="card-top">
           <span class="host" title="아트모아">아트모아</span>
           <span class="dday normal">D-25</span>
@@ -2152,7 +2138,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="2400f805e6" data-heat-key="ev-2400f805e6-17bb4570" data-kind="survey" data-days="4" data-published="2026-12-04T14:34:36" data-winners="0" data-guaranteed="0" data-text="2026 광명시 10대 뉴스 선정 설문조사 이벤트 2026 광명시 커피 기프티콘 (500명)  설문  ">
+      <article class="card is-hidden" data-id="2400f805e6" data-heat-key="ev-2400f805e6-17bb4570" data-kind="survey" data-days="4" data-published="2026-12-04T14:34:36" data-winners="500" data-guaranteed="0" data-text="2026 광명시 10대 뉴스 선정 설문조사 이벤트 2026 광명시 커피 기프티콘 (500명)  설문  ">
         <div class="card-top">
           <span class="host" title="2026 광명시">2026 광명시</span>
           <span class="dday soon">D-4</span>
@@ -2177,7 +2163,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="eventskr:332" data-heat-key="ev-eventskr-332-28cfa9bd" data-kind="vote" data-days="3" data-published="2026-12-04T14:34:34" data-winners="0" data-guaranteed="0" data-text="[event] &lt;로보토피아: 입국심사관&gt; 인스타 릴스 팔로우+댓글 이벤트 🤖✈️ 한국로봇산업진흥원 컴포즈커피 아이스 아메리카노 (릴스 편당 10명, 총 30명)  투표 이벤트코리아 릴스 3편에 각각 댓글을 남기고 네이버폼까지 제출하는 방식입니다.
+      <article class="card is-hidden" data-id="eventskr:332" data-heat-key="ev-eventskr-332-28cfa9bd" data-kind="vote" data-days="3" data-published="2026-12-04T14:34:34" data-winners="30" data-guaranteed="0" data-text="[event] &lt;로보토피아: 입국심사관&gt; 인스타 릴스 팔로우+댓글 이벤트 🤖✈️ 한국로봇산업진흥원 컴포즈커피 아이스 아메리카노 (릴스 편당 10명, 총 30명)  투표 이벤트코리아 릴스 3편에 각각 댓글을 남기고 네이버폼까지 제출하는 방식입니다.
 정해진 정답은 없고, 영상 감상평이면 됩니다.">
         <div class="card-top">
           <span class="host" title="한국로봇산업진흥원">한국로봇산업진흥원</span>
@@ -5063,7 +5049,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="66e40e8488" data-heat-key="ev-66e40e8488-a85350c9" data-kind="etc" data-days="7" data-published="2026-12-02T15:58:43" data-winners="0" data-guaranteed="0" data-text="미드나잇 코리아 x 크라이치즈버거 보너스 이벤트 공식 이벤트 싱글치즈버거 쿠폰 (10명) 외 1종  기타  ">
+      <article class="card is-hidden" data-id="66e40e8488" data-heat-key="ev-66e40e8488-a85350c9" data-kind="etc" data-days="7" data-published="2026-12-02T15:58:43" data-winners="10" data-guaranteed="0" data-text="미드나잇 코리아 x 크라이치즈버거 보너스 이벤트 공식 이벤트 싱글치즈버거 쿠폰 (10명) 외 1종  기타  ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday soon">D-7</span>
@@ -5475,7 +5461,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="myevent:0311878" data-heat-key="ev-myevent-0311878-d22e28d6" data-kind="comment" data-days="0" data-published="2026-12-02T13:27:15" data-winners="0" data-guaranteed="0" data-text="[서울다누림관광] 신세계상품권 5만 원·네이버페이 증정 / 산타 다님이를 찾아라 댓글 이벤트 (~12/6) 서울다누림관광 상품권 5만 원·네이버페이 (총 115명)  댓글 마이이벤트 5명 — 사진 속 산타 다님이가 5명입니다. 굴뚝 위 대형 산타는 장식이라 세지 않습니다.
+      <article class="card" data-id="myevent:0311878" data-heat-key="ev-myevent-0311878-d22e28d6" data-kind="comment" data-days="0" data-published="2026-12-02T13:27:15" data-winners="115" data-guaranteed="0" data-text="[서울다누림관광] 신세계상품권 5만 원·네이버페이 증정 / 산타 다님이를 찾아라 댓글 이벤트 (~12/6) 서울다누림관광 상품권 5만 원·네이버페이 (총 115명)  댓글 마이이벤트 5명 — 사진 속 산타 다님이가 5명입니다. 굴뚝 위 대형 산타는 장식이라 세지 않습니다.
 인스타 팔로우 + 정답 댓글 후 네이버폼에 인증샷 2장(팔로잉·댓글 화면)을 올려야 합니다.">
         <div class="card-top">
           <span class="host" title="서울다누림관광">서울다누림관광</span>
@@ -6006,7 +5992,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="03d117aa98" data-heat-key="ev-03d117aa98-f0bdc7f0" data-kind="etc" data-days="25" data-published="2026-12-01T23:33:13" data-winners="0" data-guaranteed="0" data-text="2026 나 자신 어워즈 재미있는 상 이름 남기기 이벤트 우리은행 메가커피 기프티콘 (3,000명)  기타  ">
+      <article class="card is-hidden" data-id="03d117aa98" data-heat-key="ev-03d117aa98-f0bdc7f0" data-kind="etc" data-days="25" data-published="2026-12-01T23:33:13" data-winners="3000" data-guaranteed="0" data-text="2026 나 자신 어워즈 재미있는 상 이름 남기기 이벤트 우리은행 메가커피 기프티콘 (3,000명)  기타  ">
         <div class="card-top">
           <span class="host" title="우리은행">우리은행</span>
           <span class="dday normal">D-25</span>
@@ -6031,7 +6017,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="118277d227" data-heat-key="ev-118277d227-fd03bc41" data-kind="etc" data-days="14" data-published="2026-12-01T23:33:11" data-winners="0" data-guaranteed="0" data-text="kb 국민은행 자산관리 간식 앵콜 이벤트 kb 국민은행 스타벅스 아메리카노 (200명) 외 4종  기타  ">
+      <article class="card is-hidden" data-id="118277d227" data-heat-key="ev-118277d227-fd03bc41" data-kind="etc" data-days="14" data-published="2026-12-01T23:33:11" data-winners="200" data-guaranteed="0" data-text="kb 국민은행 자산관리 간식 앵콜 이벤트 kb 국민은행 스타벅스 아메리카노 (200명) 외 4종  기타  ">
         <div class="card-top">
           <span class="host" title="KB 국민은행">KB 국민은행</span>
           <span class="dday normal">D-14</span>
@@ -6187,7 +6173,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="sotong:946c72312abc4ce7aa0bedba08de6e6b" data-heat-key="ev-sotong-946c72312abc4ce7a-0d516beb" data-kind="etc" data-days="4" data-published="2026-12-01T18:04:10" data-winners="0" data-guaranteed="0" data-text="통일+센터 명칭에 대한 국민인식 조사 (모바일상품권 1만원권 200명 지급) 소통24   기타 소통24 ">
+      <article class="card is-hidden" data-id="sotong:946c72312abc4ce7aa0bedba08de6e6b" data-heat-key="ev-sotong-946c72312abc4ce7a-0d516beb" data-kind="etc" data-days="4" data-published="2026-12-01T18:04:10" data-winners="200" data-guaranteed="0" data-text="통일+센터 명칭에 대한 국민인식 조사 (모바일상품권 1만원권 200명 지급) 소통24   기타 소통24 ">
         <div class="card-top">
           <span class="host" title="소통24">소통24</span>
           <span class="dday soon">D-4</span>
@@ -6412,7 +6398,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="6e66e1d53a" data-heat-key="ev-6e66e1d53a-2e12f309" data-kind="quiz" data-days="11" data-published="2026-12-01T15:03:21" data-winners="0" data-guaranteed="0" data-text="엘지닷 연말결산 파이널 퀴즈 이벤트 lge 네이버 페이 50만원 (1명) 외 1종  퀴즈  ">
+      <article class="card is-hidden" data-id="6e66e1d53a" data-heat-key="ev-6e66e1d53a-2e12f309" data-kind="quiz" data-days="11" data-published="2026-12-01T15:03:21" data-winners="4000" data-guaranteed="0" data-text="엘지닷 연말결산 파이널 퀴즈 이벤트 lge 네이버 페이 50만원 (1명) 외 1종  퀴즈  ">
         <div class="card-top">
           <span class="host" title="LGE">LGE</span>
           <span class="dday normal">D-11</span>
@@ -6487,7 +6473,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="61abeacdec" data-heat-key="ev-61abeacdec-7d78d84c" data-kind="survey" data-days="3" data-published="2026-12-01T13:33:29" data-winners="0" data-guaranteed="0" data-text="한국관광 콘텐츠랩 만족도 조사 공식 이벤트 아이스 아메리카노 기프티콘 (1,270명) 외 1종  설문  ">
+      <article class="card is-hidden" data-id="61abeacdec" data-heat-key="ev-61abeacdec-7d78d84c" data-kind="survey" data-days="3" data-published="2026-12-01T13:33:29" data-winners="1270" data-guaranteed="0" data-text="한국관광 콘텐츠랩 만족도 조사 공식 이벤트 아이스 아메리카노 기프티콘 (1,270명) 외 1종  설문  ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday urgent">D-3</span>
@@ -6512,7 +6498,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="c6ad1c0f39" data-heat-key="ev-c6ad1c0f39-fb758d80" data-kind="etc" data-days="14" data-published="2026-12-01T13:04:03" data-winners="0" data-guaranteed="0" data-text="서울 중구청 캐릭터 출시 기념 이벤트 서울 중구청 투썸플레이스 아메리카노 (1,000명)  기타  ">
+      <article class="card is-hidden" data-id="c6ad1c0f39" data-heat-key="ev-c6ad1c0f39-fb758d80" data-kind="etc" data-days="14" data-published="2026-12-01T13:04:03" data-winners="1000" data-guaranteed="0" data-text="서울 중구청 캐릭터 출시 기념 이벤트 서울 중구청 투썸플레이스 아메리카노 (1,000명)  기타  ">
         <div class="card-top">
           <span class="host" title="서울 중구청">서울 중구청</span>
           <span class="dday normal">D-14</span>
@@ -7562,7 +7548,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="1a347274c9" data-heat-key="ev-1a347274c9-20d2595a" data-kind="etc" data-days="7" data-published="2026-11-30T19:21:12" data-winners="0" data-guaranteed="0" data-text="대한민국 정부 sns 디지털 소통 온라인 조사 공식 이벤트 커피 교환권 (450명) 외 1종  기타  ">
+      <article class="card is-hidden" data-id="1a347274c9" data-heat-key="ev-1a347274c9-20d2595a" data-kind="etc" data-days="7" data-published="2026-11-30T19:21:12" data-winners="450" data-guaranteed="0" data-text="대한민국 정부 sns 디지털 소통 온라인 조사 공식 이벤트 커피 교환권 (450명) 외 1종  기타  ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday soon">D-7</span>
@@ -7812,7 +7798,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="1a882df166" data-heat-key="ev-1a882df166-76a62128" data-kind="etc" data-days="3" data-published="2026-11-30T16:22:24" data-winners="0" data-guaranteed="0" data-text="카카오 같이가치 공감 선물 이벤트 카카오 맥도날드 치즈버거 세트 (2,000명)  기타  ">
+      <article class="card is-hidden" data-id="1a882df166" data-heat-key="ev-1a882df166-76a62128" data-kind="etc" data-days="3" data-published="2026-11-30T16:22:24" data-winners="2000" data-guaranteed="0" data-text="카카오 같이가치 공감 선물 이벤트 카카오 맥도날드 치즈버거 세트 (2,000명)  기타  ">
         <div class="card-top">
           <span class="host" title="카카오">카카오</span>
           <span class="dday urgent">D-3</span>
@@ -7862,7 +7848,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card" data-id="9581d6dd8b" data-heat-key="ev-9581d6dd8b-475ef6dc" data-kind="etc" data-days="0" data-published="2026-11-30T15:51:47" data-winners="0" data-guaranteed="0" data-text="kb 스타뱅킹 연말선물 flex 룰렛 이벤트 공식 이벤트 네이버 포인트 100만원 (3명) 외 3종  기타  ">
+      <article class="card" data-id="9581d6dd8b" data-heat-key="ev-9581d6dd8b-475ef6dc" data-kind="etc" data-days="0" data-published="2026-11-30T15:51:47" data-winners="1000" data-guaranteed="0" data-text="kb 스타뱅킹 연말선물 flex 룰렛 이벤트 공식 이벤트 네이버 포인트 100만원 (3명) 외 3종  기타  ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday urgent">D-DAY</span>
@@ -8112,7 +8098,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="2e9e6489d4" data-heat-key="ev-2e9e6489d4-65d2bd7f" data-kind="etc" data-days="" data-published="2026-11-30T12:51:52" data-winners="0" data-guaranteed="1" data-text="토스 안정식당 친구초대 이벤트 토스 안정식당 랜덤 경품 (선착순 500명)  기타  ">
+      <article class="card is-hidden" data-id="2e9e6489d4" data-heat-key="ev-2e9e6489d4-65d2bd7f" data-kind="etc" data-days="" data-published="2026-11-30T12:51:52" data-winners="500" data-guaranteed="1" data-text="토스 안정식당 친구초대 이벤트 토스 안정식당 랜덤 경품 (선착순 500명)  기타  ">
         <div class="card-top">
           <span class="host" title="토스 안정식당">토스 안정식당</span>
           <span class="dday always">상시</span>
@@ -8137,7 +8123,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="myevent:62986784" data-heat-key="ev-myevent-62986784-e08ee131" data-kind="sns" data-days="10" data-published="2026-11-30T12:51:50" data-winners="0" data-guaranteed="0" data-text="야마자키 인스타그램 팔로우 이벤트 마이이벤트 평소 눈여겨보셨던 야마자키 제품을 직접 경험해 보실 수 있는 특별한 기회, 지금 바로 참여해 보세요✨ 🎁 경품 원하는 야마자키 제품 1개 자유선택 (3명) 투썸플레이스 커피 쿠폰 10,000원권 (10명)  sns 마이이벤트 ">
+      <article class="card is-hidden" data-id="myevent:62986784" data-heat-key="ev-myevent-62986784-e08ee131" data-kind="sns" data-days="10" data-published="2026-11-30T12:51:50" data-winners="10" data-guaranteed="0" data-text="야마자키 인스타그램 팔로우 이벤트 마이이벤트 평소 눈여겨보셨던 야마자키 제품을 직접 경험해 보실 수 있는 특별한 기회, 지금 바로 참여해 보세요✨ 🎁 경품 원하는 야마자키 제품 1개 자유선택 (3명) 투썸플레이스 커피 쿠폰 10,000원권 (10명)  sns 마이이벤트 ">
         <div class="card-top">
           <span class="host" title="마이이벤트">마이이벤트</span>
           <span class="dday normal">D-10</span>
@@ -8212,7 +8198,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="f3c242d19f" data-heat-key="ev-f3c242d19f-0d1357df" data-kind="etc" data-days="5" data-published="2026-11-30T12:21:53" data-winners="0" data-guaranteed="0" data-text="2026 인천항 소통수준 검사 이벤트 공식 이벤트 커피 기프티콘 (400명)  기타  ">
+      <article class="card is-hidden" data-id="f3c242d19f" data-heat-key="ev-f3c242d19f-0d1357df" data-kind="etc" data-days="5" data-published="2026-11-30T12:21:53" data-winners="400" data-guaranteed="0" data-text="2026 인천항 소통수준 검사 이벤트 공식 이벤트 커피 기프티콘 (400명)  기타  ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday soon">D-5</span>
@@ -8562,7 +8548,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="428e4be9f0" data-heat-key="ev-428e4be9f0-85cb61ad" data-kind="survey" data-days="7" data-published="2026-11-30T09:52:05" data-winners="0" data-guaranteed="0" data-text="kb pay 올 연말의 나는? pick 이벤트 kb pay 마켓컬리 상품권 3만원 (1,000명) 외 1종  설문  ">
+      <article class="card is-hidden" data-id="428e4be9f0" data-heat-key="ev-428e4be9f0-85cb61ad" data-kind="survey" data-days="7" data-published="2026-11-30T09:52:05" data-winners="1000" data-guaranteed="0" data-text="kb pay 올 연말의 나는? pick 이벤트 kb pay 마켓컬리 상품권 3만원 (1,000명) 외 1종  설문  ">
         <div class="card-top">
           <span class="host" title="KB PAY">KB PAY</span>
           <span class="dday soon">D-7</span>
@@ -9462,7 +9448,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="eventskr:296" data-heat-key="ev-eventskr-296-bc9de520" data-kind="etc" data-days="0" data-published="2026-11-27T14:33:02" data-winners="0" data-guaranteed="0" data-text="소상공인 지식배움터 첫 수료 이벤트(총 3,700명에게 쏟아지는 혜택) 이벤트코리아   기타 이벤트코리아 ">
+      <article class="card is-hidden" data-id="eventskr:296" data-heat-key="ev-eventskr-296-bc9de520" data-kind="etc" data-days="0" data-published="2026-11-27T14:33:02" data-winners="3700" data-guaranteed="0" data-text="소상공인 지식배움터 첫 수료 이벤트(총 3,700명에게 쏟아지는 혜택) 이벤트코리아   기타 이벤트코리아 ">
         <div class="card-top">
           <span class="host" title="이벤트코리아">이벤트코리아</span>
           <span class="dday urgent">D-DAY</span>
@@ -10312,7 +10298,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="ccaf05de04" data-heat-key="ev-ccaf05de04-66a33478" data-kind="survey" data-days="22" data-published="2026-11-26T20:32:59" data-winners="0" data-guaranteed="0" data-text="2026 ebs 고객만족도 설문조사 ebs 네이버 페이 5,000원 (400명)  설문  ">
+      <article class="card is-hidden" data-id="ccaf05de04" data-heat-key="ev-ccaf05de04-66a33478" data-kind="survey" data-days="22" data-published="2026-11-26T20:32:59" data-winners="400" data-guaranteed="0" data-text="2026 ebs 고객만족도 설문조사 ebs 네이버 페이 5,000원 (400명)  설문  ">
         <div class="card-top">
           <span class="host" title="EBS">EBS</span>
           <span class="dday normal">D-22</span>
@@ -10362,7 +10348,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="51e38f2e65" data-heat-key="ev-51e38f2e65-0a264255" data-kind="quiz" data-days="0" data-published="2026-11-26T17:02:10" data-winners="0" data-guaranteed="0" data-text="한국어촌어항공단 간단 퀴즈 이벤트 한국어촌어항공단 투썸 카페라떼 (400명)  퀴즈  ">
+      <article class="card is-hidden" data-id="51e38f2e65" data-heat-key="ev-51e38f2e65-0a264255" data-kind="quiz" data-days="0" data-published="2026-11-26T17:02:10" data-winners="400" data-guaranteed="0" data-text="한국어촌어항공단 간단 퀴즈 이벤트 한국어촌어항공단 투썸 카페라떼 (400명)  퀴즈  ">
         <div class="card-top">
           <span class="host" title="한국어촌어항공단">한국어촌어항공단</span>
           <span class="dday urgent">D-DAY</span>
@@ -11037,7 +11023,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="d64f5ee545" data-heat-key="ev-d64f5ee545-4c9fd9d3" data-kind="quiz" data-days="" data-published="2026-11-25T17:24:00" data-winners="0" data-guaranteed="1" data-text="업비트 rlusd 선착순 퀴즈 랜덤박스 이벤트 공식 이벤트 $rlusd (선착순 12,500명)  퀴즈  ">
+      <article class="card is-hidden" data-id="d64f5ee545" data-heat-key="ev-d64f5ee545-4c9fd9d3" data-kind="quiz" data-days="" data-published="2026-11-25T17:24:00" data-winners="12500" data-guaranteed="1" data-text="업비트 rlusd 선착순 퀴즈 랜덤박스 이벤트 공식 이벤트 $rlusd (선착순 12,500명)  퀴즈  ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday always">상시</span>
@@ -11237,7 +11223,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="a50e143f33" data-heat-key="ev-a50e143f33-d31114cb" data-kind="etc" data-days="10" data-published="2026-11-25T16:24:19" data-winners="0" data-guaranteed="0" data-text="plus 파이 첫 생일 이벤트 공식 이벤트 순금 1돈 돌반지 (3명) 외 4종  기타  ">
+      <article class="card is-hidden" data-id="a50e143f33" data-heat-key="ev-a50e143f33-d31114cb" data-kind="etc" data-days="10" data-published="2026-11-25T16:24:19" data-winners="300" data-guaranteed="0" data-text="plus 파이 첫 생일 이벤트 공식 이벤트 순금 1돈 돌반지 (3명) 외 4종  기타  ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday normal">D-10</span>
@@ -11287,7 +11273,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="6cfa9e925e" data-heat-key="ev-6cfa9e925e-efe06e22" data-kind="etc" data-days="8" data-published="2026-11-25T16:24:15" data-winners="0" data-guaranteed="0" data-text="2026 쌀력고사 듣기평가 이벤트 공식 이벤트 네이버 페이 5,000원 (1,000명)  기타  ">
+      <article class="card is-hidden" data-id="6cfa9e925e" data-heat-key="ev-6cfa9e925e-efe06e22" data-kind="etc" data-days="8" data-published="2026-11-25T16:24:15" data-winners="1000" data-guaranteed="0" data-text="2026 쌀력고사 듣기평가 이벤트 공식 이벤트 네이버 페이 5,000원 (1,000명)  기타  ">
         <div class="card-top">
           <span class="host" title="공식 이벤트">공식 이벤트</span>
           <span class="dday normal">D-8</span>
@@ -11387,7 +11373,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="717bcb9c6d" data-heat-key="ev-717bcb9c6d-b1fe732e" data-kind="quiz" data-days="7" data-published="2026-11-25T15:24:17" data-winners="0" data-guaranteed="0" data-text="경기도 온라인 여론조사 &#x27;미래가 있다, 경기가 잇다&#x27; 십자말풀이 이벤트 경기도 온라인 여론조사 편의점 상품권 3천원 (500명)  퀴즈  ">
+      <article class="card is-hidden" data-id="717bcb9c6d" data-heat-key="ev-717bcb9c6d-b1fe732e" data-kind="quiz" data-days="7" data-published="2026-11-25T15:24:17" data-winners="500" data-guaranteed="0" data-text="경기도 온라인 여론조사 &#x27;미래가 있다, 경기가 잇다&#x27; 십자말풀이 이벤트 경기도 온라인 여론조사 편의점 상품권 3천원 (500명)  퀴즈  ">
         <div class="card-top">
           <span class="host" title="경기도 온라인 여론조사">경기도 온라인 여론조사</span>
           <span class="dday soon">D-7</span>
@@ -11887,7 +11873,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="eventskr:320" data-heat-key="ev-eventskr-320-0fbc15e7" data-kind="sns" data-days="" data-closed="1" data-closed-days="2" data-published="2026-12-02T14:57:34" data-winners="0" data-guaranteed="0" data-text="[선릉역 카페] 콜드브루 커피 1병 무료 증정 이벤트 (~12/4) 선릉역 카페 커피 1병 무료 (20명)  sns 이벤트코리아 ">
+      <article class="card is-hidden" data-id="eventskr:320" data-heat-key="ev-eventskr-320-0fbc15e7" data-kind="sns" data-days="" data-closed="1" data-closed-days="2" data-published="2026-12-02T14:57:34" data-winners="20" data-guaranteed="0" data-text="[선릉역 카페] 콜드브루 커피 1병 무료 증정 이벤트 (~12/4) 선릉역 카페 커피 1병 무료 (20명)  sns 이벤트코리아 ">
         <div class="card-top">
           <span class="host" title="선릉역 카페">선릉역 카페</span>
           <span class="dday over">마감 (12/04)</span>
@@ -11993,7 +11979,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="611976557d" data-heat-key="ev-611976557d-7f38717c" data-kind="survey" data-days="" data-closed="1" data-closed-days="2" data-published="2026-12-01T16:04:12" data-winners="0" data-guaranteed="0" data-text="경기도 뉴스포털 만족도 조사 이벤트 경기도 네이버 페이 5천원 (400명)  설문  ">
+      <article class="card is-hidden" data-id="611976557d" data-heat-key="ev-611976557d-7f38717c" data-kind="survey" data-days="" data-closed="1" data-closed-days="2" data-published="2026-12-01T16:04:12" data-winners="400" data-guaranteed="0" data-text="경기도 뉴스포털 만족도 조사 이벤트 경기도 네이버 페이 5천원 (400명)  설문  ">
         <div class="card-top">
           <span class="host" title="경기도">경기도</span>
           <span class="dday over">마감 (12/04)</span>
@@ -12618,7 +12604,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="eventskr:326" data-heat-key="ev-eventskr-326-f5106b2c" data-kind="sns" data-days="" data-closed="1" data-closed-days="3" data-published="2026-12-02T19:55:43" data-winners="0" data-guaranteed="0" data-text="깐깐한어부 대방어회 무료 증정 이벤트 (3명) 이벤트코리아   sns 이벤트코리아 ">
+      <article class="card is-hidden" data-id="eventskr:326" data-heat-key="ev-eventskr-326-f5106b2c" data-kind="sns" data-days="" data-closed="1" data-closed-days="3" data-published="2026-12-02T19:55:43" data-winners="3" data-guaranteed="0" data-text="깐깐한어부 대방어회 무료 증정 이벤트 (3명) 이벤트코리아   sns 이벤트코리아 ">
         <div class="card-top">
           <span class="host" title="이벤트코리아">이벤트코리아</span>
           <span class="dday over">마감 (12/03)</span>
@@ -12943,7 +12929,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="4d51cbd0a6" data-heat-key="ev-4d51cbd0a6-12cf51c0" data-kind="survey" data-days="" data-closed="1" data-closed-days="3" data-published="2026-11-30T11:22:27" data-winners="0" data-guaranteed="0" data-text="공영쇼핑 설문조사 이벤트 공영쇼핑 메가커피 기프티콘 (1,000명)  설문  ">
+      <article class="card is-hidden" data-id="4d51cbd0a6" data-heat-key="ev-4d51cbd0a6-12cf51c0" data-kind="survey" data-days="" data-closed="1" data-closed-days="3" data-published="2026-11-30T11:22:27" data-winners="1000" data-guaranteed="0" data-text="공영쇼핑 설문조사 이벤트 공영쇼핑 메가커피 기프티콘 (1,000명)  설문  ">
         <div class="card-top">
           <span class="host" title="공영쇼핑">공영쇼핑</span>
           <span class="dday over">마감 (12/03)</span>
@@ -15368,7 +15354,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="myevent:823138" data-heat-key="ev-myevent-823138-79b1b051" data-kind="etc" data-days="" data-closed="1" data-closed-days="6" data-published="2026-11-25T16:24:11" data-winners="0" data-guaranteed="1" data-text="그림맘 신규 가입 시 스타벅스 5,000원 상당 쿠폰 (선착순 1,000명) 마이이벤트 5,000원 상당 쿠폰 (선착순 1,000명)  기타 마이이벤트 ">
+      <article class="card is-hidden" data-id="myevent:823138" data-heat-key="ev-myevent-823138-79b1b051" data-kind="etc" data-days="" data-closed="1" data-closed-days="6" data-published="2026-11-25T16:24:11" data-winners="1000" data-guaranteed="1" data-text="그림맘 신규 가입 시 스타벅스 5,000원 상당 쿠폰 (선착순 1,000명) 마이이벤트 5,000원 상당 쿠폰 (선착순 1,000명)  기타 마이이벤트 ">
         <div class="card-top">
           <span class="host" title="마이이벤트">마이이벤트</span>
           <span class="dday over">마감 (11/30)</span>
@@ -15418,7 +15404,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="myevent:562711" data-heat-key="ev-myevent-562711-eb17cb02" data-kind="form" data-days="" data-closed="1" data-closed-days="6" data-published="2026-11-25T15:54:00" data-winners="0" data-guaranteed="0" data-text="[wiset] 이공계 여학생 커리어 플렛폼 w브릿지 신규회원 이벤트 wiset   폼제출 마이이벤트 ">
+      <article class="card is-hidden" data-id="myevent:562711" data-heat-key="ev-myevent-562711-eb17cb02" data-kind="form" data-days="" data-closed="1" data-closed-days="6" data-published="2026-11-25T15:54:00" data-winners="600" data-guaranteed="0" data-text="[wiset] 이공계 여학생 커리어 플렛폼 w브릿지 신규회원 이벤트 wiset   폼제출 마이이벤트 ">
         <div class="card-top">
           <span class="host" title="WISET">WISET</span>
           <span class="dday over">마감 (11/30)</span>
@@ -17943,7 +17929,7 @@ footer{border-top:1px solid var(--line); background:#fff}
         </div>
       </article>
 
-      <article class="card is-hidden" data-id="95a39e8ecf" data-heat-key="ev-95a39e8ecf-fb9930c2" data-kind="vote" data-days="" data-closed="1" data-closed-days="10" data-published="2026-11-25T05:25:50" data-winners="0" data-guaranteed="0" data-text="업비트 2026년 lck 투표 이벤트 업비트 업비트 로고 마우스 (20명)  투표  ">
+      <article class="card is-hidden" data-id="95a39e8ecf" data-heat-key="ev-95a39e8ecf-fb9930c2" data-kind="vote" data-days="" data-closed="1" data-closed-days="10" data-published="2026-11-25T05:25:50" data-winners="20" data-guaranteed="0" data-text="업비트 2026년 lck 투표 이벤트 업비트 업비트 로고 마우스 (20명)  투표  ">
         <div class="card-top">
           <span class="host" title="업비트">업비트</span>
           <span class="dday over">마감 (11/26)</span>
@@ -18541,7 +18527,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       </div>
       <strong>한푼줍줍</strong> · 텔레그램 <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">@eventhanpun</a> · <a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a><br>
       정확한 참여 조건은 주최 측 원문을 확인해 주세요.<br>
-      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · 최종 업데이트 2026-12-06 16:21
+      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · 최종 업데이트 2026-12-06 16:34
       <p class="foot-notice">※ 이 사이트가 정리한 이벤트 목록·요약 데이터의 <b>무단 복제·재배포 및 유사 서비스·미러 사이트 구축은 금지</b>합니다. 개인 알림(메모·RSS·캘린더)과 AI 검색·요약에서 출처를 밝혀 참조하는 경우 외의 사용은 제한됩니다. 자세한 내용은 <a href="about.html#copyright">저작권과 이용 조건</a>을 보세요.</p>
       <div class="foot-extra">한푼줍줍 소개 글: <a href="https://dreamboat.kr/discover/hanpun-prize-event-public-survey-quiz-collection" target="_blank" rel="noopener">드림보트(Dreamboat) 앱·서비스 소개</a></div>
       <div class="visit-box" id="visit-box" aria-label="방문자 수">
@@ -18566,20 +18552,20 @@ footer{border-top:1px solid var(--line); background:#fff}
       <p class="report-ev-meta" id="report-ev-meta"></p>
     </div>
     <div class="report-reasons" role="group" aria-label="제보 항목">
-      <button class="report-reason" type="button" data-reason="마감" data-hide="1">
+      <button class="report-reason" type="button" data-reason="마감">
         <span class="rr-ico" aria-hidden="true">⏰</span>
         <span class="rr-text"><b>이미 마감됨</b><span>공고 기간이 지났어요</span></span>
       </button>
-      <button class="report-reason" type="button" data-reason="링크" data-hide="1">
+      <button class="report-reason" type="button" data-reason="링크">
         <span class="rr-ico" aria-hidden="true">🔗</span>
         <span class="rr-text"><b>링크 오류</b><span>응모 페이지가 안 열려요</span></span>
       </button>
-      <button class="report-reason" type="button" data-reason="기타" data-hide="0">
+      <button class="report-reason" type="button" data-reason="기타">
         <span class="rr-ico" aria-hidden="true">💬</span>
         <span class="rr-text"><b>기타 오류</b><span>정보가 달라요 · 참여가 안 돼요</span></span>
       </button>
     </div>
-    <p class="report-note">한 번 누르면 바로 접수됩니다. 마감·링크 오류는 이 화면에서도 바로 숨겨 드려요. 숨긴 기록은 내 브라우저에만 남습니다.</p>
+    <p class="report-note">한 번 누르면 바로 접수됩니다. 보내 주신 내용은 확인 후 원문·정보에 반영하고, 해당 이벤트는 검토 후 정리할게요.</p>
   </div>
 </div>
 <div class="hp-toast" id="hp-toast" role="status" aria-live="polite"></div>
@@ -19223,7 +19209,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "노엘리",
   "summary": "",
   "prize": "투웨이 하이넥 니트 집업 (2명) + 메가커피 아메리카노 (20명)",
-  "winners": null,
+  "winners": 20,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -19250,7 +19236,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "공식 이벤트",
   "summary": "",
   "prize": "네이버 페이 1만원 (550명)",
-  "winners": null,
+  "winners": 550,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -19358,7 +19344,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "공식 이벤트",
   "summary": "",
   "prize": "커피 기프티콘 (500명)",
-  "winners": null,
+  "winners": 500,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -19385,7 +19371,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "아트모아",
   "summary": "",
   "prize": "배달의 민족 상품권 5,000원 (1,000명)",
-  "winners": null,
+  "winners": 1000,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -20249,7 +20235,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "2026 광명시",
   "summary": "",
   "prize": "커피 기프티콘 (500명)",
-  "winners": null,
+  "winners": 500,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -20276,7 +20262,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "한국로봇산업진흥원",
   "summary": "",
   "prize": "컴포즈커피 아이스 아메리카노 (릴스 편당 10명, 총 30명)",
-  "winners": null,
+  "winners": 30,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -23327,7 +23313,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "공식 이벤트",
   "summary": "",
   "prize": "싱글치즈버거 쿠폰 (10명) 외 1종",
-  "winners": null,
+  "winners": 10,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -23759,7 +23745,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "서울다누림관광",
   "summary": "",
   "prize": "상품권 5만 원·네이버페이 (총 115명)",
-  "winners": null,
+  "winners": 115,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -24326,7 +24312,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "우리은행",
   "summary": "",
   "prize": "메가커피 기프티콘 (3,000명)",
-  "winners": null,
+  "winners": 3000,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -24353,7 +24339,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "KB 국민은행",
   "summary": "",
   "prize": "스타벅스 아메리카노 (200명) 외 4종",
-  "winners": null,
+  "winners": 200,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -24515,7 +24501,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "소통24",
   "summary": "",
   "prize": "",
-  "winners": null,
+  "winners": 200,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -24758,7 +24744,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "LGE",
   "summary": "",
   "prize": "네이버 페이 50만원 (1명) 외 1종",
-  "winners": null,
+  "winners": 4000,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -24839,7 +24825,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "공식 이벤트",
   "summary": "",
   "prize": "아이스 아메리카노 기프티콘 (1,270명) 외 1종",
-  "winners": null,
+  "winners": 1270,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -24866,7 +24852,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "서울 중구청",
   "summary": "",
   "prize": "투썸플레이스 아메리카노 (1,000명)",
-  "winners": null,
+  "winners": 1000,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -26000,7 +25986,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "공식 이벤트",
   "summary": "",
   "prize": "커피 교환권 (450명) 외 1종",
-  "winners": null,
+  "winners": 450,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -26270,7 +26256,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "카카오",
   "summary": "",
   "prize": "맥도날드 치즈버거 세트 (2,000명)",
-  "winners": null,
+  "winners": 2000,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -26324,7 +26310,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "공식 이벤트",
   "summary": "",
   "prize": "네이버 포인트 100만원 (3명) 외 3종",
-  "winners": null,
+  "winners": 1000,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -26594,7 +26580,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "토스 안정식당",
   "summary": "",
   "prize": "랜덤 경품 (선착순 500명)",
-  "winners": null,
+  "winners": 500,
   "firstCome": true,
   "guaranteed": true,
   "participants": null,
@@ -26621,7 +26607,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "마이이벤트",
   "summary": "",
   "prize": "평소 눈여겨보셨던 야마자키 제품을 직접 경험해 보실 수 있는 특별한 기회, 지금 바로 참여해 보세요✨ 🎁 경품 원하는 야마자키 제품 1개 자유선택 (3명) 투썸플레이스 커피 쿠폰 10,000원권 (10명)",
-  "winners": null,
+  "winners": 10,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -26702,7 +26688,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "공식 이벤트",
   "summary": "",
   "prize": "커피 기프티콘 (400명)",
-  "winners": null,
+  "winners": 400,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -27080,7 +27066,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "KB PAY",
   "summary": "",
   "prize": "마켓컬리 상품권 3만원 (1,000명) 외 1종",
-  "winners": null,
+  "winners": 1000,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -28052,7 +28038,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "이벤트코리아",
   "summary": "",
   "prize": "",
-  "winners": null,
+  "winners": 3700,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -28970,7 +28956,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "EBS",
   "summary": "",
   "prize": "네이버 페이 5,000원 (400명)",
-  "winners": null,
+  "winners": 400,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -29024,7 +29010,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "한국어촌어항공단",
   "summary": "",
   "prize": "투썸 카페라떼 (400명)",
-  "winners": null,
+  "winners": 400,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -29753,7 +29739,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "공식 이벤트",
   "summary": "",
   "prize": "$RLUSD (선착순 12,500명)",
-  "winners": null,
+  "winners": 12500,
   "firstCome": true,
   "guaranteed": true,
   "participants": null,
@@ -29969,7 +29955,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "공식 이벤트",
   "summary": "",
   "prize": "순금 1돈 돌반지 (3명) 외 4종",
-  "winners": null,
+  "winners": 300,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -30023,7 +30009,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "공식 이벤트",
   "summary": "",
   "prize": "네이버 페이 5,000원 (1,000명)",
-  "winners": null,
+  "winners": 1000,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -30131,7 +30117,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   "displayHost": "경기도 온라인 여론조사",
   "summary": "",
   "prize": "편의점 상품권 3천원 (500명)",
-  "winners": null,
+  "winners": 500,
   "firstCome": false,
   "guaranteed": false,
   "participants": null,
@@ -30496,8 +30482,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   var doneMap = loadMap('localStorage', DONE_KEY);
   var sentMap = loadMap('sessionStorage', HIT_KEY);
 
-  /* ---------- 제보 기록 · 제보로 숨긴 이벤트 (내 브라우저에만) ---------- */
-  var HIDDEN_KEY = 'hanpun_hidden_ids';     // {id: {r:'마감'|'링크', ts:0}} — 제보로 숨긴 이벤트
+  /* ---------- 제보 기록 ---------- */
   var REPORTED_KEY = 'hanpun_report_ids';   // {id: {reason:'…', ts:0}} — 하루 안 중복 제보 방지
   var REPORT_COOLDOWN = 24 * 60 * 60 * 1000;
 
@@ -30523,10 +30508,7 @@ footer{border-top:1px solid var(--line); background:#fff}
     } catch (e) {}
   }
 
-  var hiddenMap = loadObj('localStorage', HIDDEN_KEY);
   var reportedMap = loadObj('localStorage', REPORTED_KEY);
-  var hiddenUndo = document.getElementById('hidden-undo');
-  var hiddenN = document.getElementById('hidden-n');
 
   function cardId(card) { return card.getAttribute('data-id') || ''; }
   function isDone(card) { var id = cardId(card); return !!(id && doneMap[id]); }
@@ -30581,9 +30563,6 @@ footer{border-top:1px solid var(--line); background:#fff}
 
   function matches(card, filter, term) {
     if (onlyUndone && isDone(card)) return false;
-    // 제보로 숨긴 이벤트는 '마감·발표확인' 탭을 빼고는 목록에서 뺀다.
-    var cid = cardId(card);
-    if (filter !== 'closed' && cid && hiddenMap[cid]) return false;
     // 빠른 필터: 정원 300명+ / 선착순·100%
     if (quickWide && (Number(card.getAttribute('data-winners')) || 0) < 300) return false;
     if (quickGuaranteed && card.getAttribute('data-guaranteed') !== '1') return false;
@@ -30667,7 +30646,6 @@ footer{border-top:1px solid var(--line); background:#fff}
       }
     }
     syncMore(matched, shown);
-    syncHidden();
     // '마감·발표확인' 탭을 골렀을 때만 상단에 안내 한 줄을 보여 준다.
     if (closedNote) closedNote.hidden = activeFilter !== 'closed';
     // 새로 보이게 된 카드의 🔥 숫자를 모아서 한 번에 조회한다.
@@ -30968,7 +30946,6 @@ footer{border-top:1px solid var(--line); background:#fff}
       if (cardId(cards[i]) === id) { target = cards[i]; break; }
     }
     if (!target) return false;
-    if (hiddenMap[id]) { delete hiddenMap[id]; saveObj('localStorage', HIDDEN_KEY, hiddenMap); }
     onlyUndone = false;
     if (onlyUndoneBtn) onlyUndoneBtn.setAttribute('aria-pressed', 'false');
     quickWide = false;
@@ -31199,7 +31176,7 @@ footer{border-top:1px solid var(--line); background:#fff}
     });
   }
 
-  function sendReport(card, btn, reason, hide) {
+  function sendReport(card, btn, reason) {
     var id = cardId(card);
     var key = card.getAttribute('data-heat-key');
     var seen = reportedMap[id];
@@ -31217,38 +31194,9 @@ footer{border-top:1px solid var(--line); background:#fff}
       reportedMap[id] = { reason: reason, ts: nowMs() };
       saveObj('localStorage', REPORTED_KEY, reportedMap);
       closeReport();
-      if (hide) {
-        hiddenMap[id] = { r: reason, ts: nowMs(), title: title };
-        saveObj('localStorage', HIDDEN_KEY, hiddenMap);
-        apply();
-        toast('제보 감사해요! 화면에서 바로 숨겼어요.');
-      } else {
-        toast('제보 감사해요! 확인하고 바로 고칠게요.');
-      }
+      toast('제보가 접수되었어요! 확인 후 바로 반영할게요.');
     }).catch(function () {
       toast('제보를 보내지 못했어요. 잠시 뒤 다시 시도해 주세요.');
-    });
-  }
-
-  function syncHidden() {
-    var n = 0;
-    for (var k in hiddenMap) {
-      if (Object.prototype.hasOwnProperty.call(hiddenMap, k)) n += 1;
-    }
-    if (hiddenN) hiddenN.textContent = String(n);
-    if (hiddenUndo) {
-      hiddenUndo.hidden = n === 0;
-      if (hiddenUndo.classList) hiddenUndo.classList.toggle('is-on', n > 0);
-    }
-  }
-
-  if (hiddenUndo) {
-    hiddenUndo.addEventListener('click', function () {
-      hiddenMap = {};
-      saveObj('localStorage', HIDDEN_KEY, hiddenMap);
-      resetPaging();
-      apply();
-      toast('숨긴 이벤트를 다시 보여 드려요.');
     });
   }
 
@@ -31256,7 +31204,7 @@ footer{border-top:1px solid var(--line); background:#fff}
     Array.prototype.slice.call(reportModal.querySelectorAll('.report-reason')).forEach(function (b) {
       b.addEventListener('click', function () {
         if (!reportTarget) return;
-        sendReport(reportTarget, reportBtn, b.getAttribute('data-reason') || '기타', b.getAttribute('data-hide') === '1');
+        sendReport(reportTarget, reportBtn, b.getAttribute('data-reason') || '기타');
       });
     });
     var reportX = document.getElementById('report-x');
