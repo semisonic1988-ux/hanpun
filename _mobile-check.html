@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>mobile check (임시)</title>
+<style>
+  html,body{margin:0;padding:0;background:#dfe3ea}
+  .phone{width:390px;margin:0 auto;background:#fff}
+  iframe{display:block;width:390px;height:844px;border:0;background:#fff}
+</style></head>
+<body>
+<div class="phone"><iframe id="frame" src="/" title="한푼줍줍 모바일 확인"></iframe></div>
+<script>
+  document.getElementById('frame').addEventListener('load', function () {
+    try {
+      var doc = this.contentDocument;
+      var chips = doc.querySelectorAll('.igstat');
+      var cards = doc.querySelectorAll('article.card');
+      var target = null;
+      for (var i = 0; i < cards.length; i += 1) {
+        if (cards[i].querySelector('.igstat') && !cards[i].classList.contains('is-hidden')) { target = cards[i]; break; }
+      }
+      if (target) { target.scrollIntoView({block: 'start'}); }
+    } catch (e) {}
+  });
+</script>
+</body></html>
