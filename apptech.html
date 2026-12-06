@@ -64,6 +64,7 @@ img{max-width:100%}
 .header-nav a[aria-current="page"]{background:var(--brand-soft); color:var(--brand); font-weight:700}
 .header-cta{flex-shrink:0; display:inline-flex; align-items:center; gap:6px; padding:8px 14px; border-radius:999px; background:#229ED9; color:#fff; font-size:12.5px; font-weight:700}
 .header-cta:hover{filter:brightness(1.05); text-decoration:none}
+.header-actions{flex-shrink:0; display:flex; align-items:center; gap:8px}
 .doc-wrap{max-width:860px; margin:24px auto 44px; padding:0 20px}
 .crumbs{font-size:12.5px; color:var(--muted); margin-bottom:10px}
 .crumbs a{color:var(--muted)}
@@ -132,7 +133,8 @@ footer{border-top:1px solid var(--line); background:#fff; margin-top:8px}
   .header-nav{margin-left:0; order:3; width:100%; overflow-x:auto; flex-wrap:nowrap; gap:0; scrollbar-width:none}
   .header-nav::-webkit-scrollbar{display:none}
   .header-nav a{white-space:nowrap; font-size:12px; padding:5px 7px}
-  .header-cta{margin-left:auto; padding:7px 11px; font-size:12px}
+  .header-cta{margin-left:0; padding:7px 11px; font-size:12px}
+  .header-actions{margin-left:auto; gap:6px}
   .doc-wrap{padding:0 14px; margin-top:16px}
   .doc-body{padding:20px 16px 24px; border-radius:16px}
   .toc ol{columns:1}
@@ -192,8 +194,9 @@ footer{border-top:1px solid var(--line); background:#fff; margin-top:8px}
 .at-tips{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:10px; margin:0; padding:0; list-style:none}
 .at-tips li{background:#fafbfd; border:1px solid var(--line); border-radius:12px; padding:12px 14px; font-size:12.8px; color:#3f4451; line-height:1.7}
 .at-tips b{display:block; color:var(--ink); font-size:13px; margin-bottom:3px}
-.at-report{display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:14px 0 0}
+.at-report{display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:14px 0 18px}
 .at-btn{display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:12px 20px; border-radius:12px; font-size:13.5px; font-weight:700; text-decoration:none}
+.at-btn:hover{text-decoration:none}
 .at-btn.primary{background:#4f46e5; color:#fff}
 .at-btn.primary:hover{background:#4338ca}
 .at-btn.ghost{background:#fff; border:1px solid var(--line-strong); color:#15171c}
@@ -229,10 +232,12 @@ footer{border-top:1px solid var(--line); background:#fff; margin-top:8px}
       <a href="guide.html">이용안내</a>
       <a href="privacy.html">개인정보처리방침</a>
     </nav>
-    <button class="push-btn" id="push-btn" type="button" aria-pressed="false" hidden data-push-toggle data-off="알림 받기" data-on="알림 켜짐">
-      <span class="push-btn-ico" aria-hidden="true">🔔</span><span class="push-btn-label">알림 받기</span>
-    </button>
-    <a class="header-cta" href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램 채널</a>
+    <div class="header-actions">
+      <button class="push-btn" id="push-btn" type="button" aria-pressed="false" hidden data-push-toggle data-off="알림 받기" data-on="알림 켜짐">
+        <span class="push-btn-ico" aria-hidden="true"><svg class="pbi pbi-bell" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M18 8.6a6 6 0 0 0-12 0c0 4.1-1.35 5.6-1.98 6.32a.6.6 0 0 0 .45 1h15.06a.6.6 0 0 0 .45-1C19.35 14.2 18 12.7 18 8.6Z"/><path d="M9.9 19.2a2.35 2.35 0 0 0 4.2 0"/></svg><svg class="pbi pbi-on" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" focusable="false"><path d="M12 2.4a6.2 6.2 0 0 0-6.2 6.2c0 4.1-1.3 5.5-1.95 6.25a.65.65 0 0 0 .49 1.07h15.32a.65.65 0 0 0 .49-1.07C19.5 14.1 18.2 12.7 18.2 8.6A6.2 6.2 0 0 0 12 2.4Z"/><path d="M9.85 18.85h4.3a2.35 2.35 0 0 1-4.3 0Z"/></svg><svg class="pbi pbi-off" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M18 8.6a6 6 0 0 0-12 0c0 4.1-1.35 5.6-1.98 6.32a.6.6 0 0 0 .45 1h15.06a.6.6 0 0 0 .45-1C19.35 14.2 18 12.7 18 8.6Z"/><path d="M9.9 19.2a2.35 2.35 0 0 0 4.2 0"/><path d="M3.9 3.9l16.2 16.2"/></svg></span><span class="push-btn-label">알림 받기</span>
+      </button>
+      <a class="header-cta" href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램 채널</a>
+    </div>
   </div>
 </header>
 <main class="doc-wrap">
@@ -529,7 +534,7 @@ footer{border-top:1px solid var(--line); background:#fff; margin-top:8px}
       <p class="sub">여기 없는 앱테크나 설문 사이트, 추천인 코드, 써 보고 좋았던 팁을 알려 주세요. 확인한 뒤 목록에 반영합니다.</p>
       <div class="at-report">
         <a class="at-btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdm0LTHBBk2RFPVAm0n3Fof33dsKor3CiCkNOQFZbUuLc3dVw/viewform" target="_blank" rel="noopener">제보하기 (구글 폼)</a>
-        <a class="at-btn ghost" href="mailto:contact@hanpun.xyz?subject=%ED%95%9C%ED%91%BC%EC%A3%BC%EC%A3%BD%20%EC%95%B1%ED%85%8C%ED%81%AC%20%EC%A0%9C%EB%B3%B4">메일로 보내기</a>
+        <a class="at-btn ghost" href="mailto:contact@hanpun.xyz?subject=%ED%95%9C%ED%91%BC%EC%A4%8D%EC%A4%8D%20%EC%95%B1%ED%85%8C%ED%81%AC%20%EC%A0%9C%EB%B3%B4">메일로 보내기</a>
       </div>
       <p class="at-formnote">폼에는 서비스 이름·카테고리·적립 방식·공식 링크와 함께 추천인 코드(선택)와 한 줄 팁(선택)을 적을 수 있습니다. 제보해 주신 추천인 코드는 카드에 '추천 코드'로 표시하며, 운영자에게 소정의 가입 혜택이 돌아갈 수 있습니다. 광고성·중복 제보나 확인되지 않는 정보는 반영하지 않을 수 있습니다. 정정·삭제 요청도 같은 폼이나 <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a>으로 보내 주세요.</p>
     </section>
@@ -590,6 +595,6 @@ footer{border-top:1px solid var(--line); background:#fff; margin-top:8px}
     <div class="foot-links"><a href="https://hanpun.xyz/">hanpun.xyz</a><a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램</a><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">오픈채팅방</a></div>
   </div>
 </footer>
-<script src="/pwa.js?v=2" defer></script>
+<script src="/pwa.js?v=3" defer></script>
 </body>
 </html>
