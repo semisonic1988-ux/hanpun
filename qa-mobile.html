@@ -13,6 +13,16 @@
 </style>
 </head>
 <body>
-<div class="wrap"><div class="phone"><iframe src="/" title="한푼줍줍 모바일 화면"></iframe></div></div>
+<div class="wrap"><div class="phone"><iframe id="f" src="/" title="한푼줍줍 모바일 화면"></iframe></div></div>
+<script>
+  /* ?y=1234 로 프레임 안 페이지를 그 위치까지 스크롤해 둔다(화면 확인용). */
+  (function () {
+    var f = document.getElementById('f');
+    var y = Number((location.search.match(/[?&]y=(\d+)/) || [])[1] || 0);
+    if (!y) return;
+    var go = function () { try { f.contentWindow.scrollTo(0, y); } catch (e) {} };
+    f.addEventListener('load', function () { setTimeout(go, 1200); setTimeout(go, 2400); });
+  })();
+</script>
 </body>
 </html>
