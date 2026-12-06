@@ -152,8 +152,8 @@ img{max-width:100%}
 .card-meta dd{margin:0; color:var(--ink-2); overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
 .card-meta dd.prize{font-weight:700; color:#111}
 .card-meta dd.competition{font-weight:700; color:#b45309}
-.card-foot{margin-top:auto; display:flex; align-items:center; gap:8px; padding-top:11px; border-top:1px solid var(--line)}
-.kind{font-size:11.5px; font-weight:700; padding:3px 8px; border-radius:7px; color:#4b5060; background:#f1f2f7}
+.card-foot{margin-top:auto; display:flex; align-items:center; gap:6px; padding-top:11px; border-top:1px solid var(--line)}
+.kind{flex:0 1 auto; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:11.5px; font-weight:700; padding:3px 8px; border-radius:7px; color:#4b5060; background:#f1f2f7}
 .kind.quiz{color:#7c3aed; background:#f2ecff}
 .kind.survey{color:#1d4ed8; background:#e8efff}
 .kind.vote{color:#0f766e; background:#e3f6f2}
@@ -161,10 +161,10 @@ img{max-width:100%}
 .kind.comment{color:#b45309; background:#fff3e0}
 .kind.contest{color:#9a3412; background:#ffedd5}
 .kind.experience{color:#0e7490; background:#e0f5fa}
-.deadline{margin-left:auto; font-size:12px; color:var(--muted)}
-.join{flex-shrink:0; padding:7px 13px; border-radius:9px; background:var(--ink); color:#fff; font-size:12.5px; font-weight:700; transition:background .15s}
+.deadline{flex:0 1 auto; min-width:0; white-space:nowrap; margin-left:auto; font-size:11.5px; color:var(--muted)}
+.join{flex-shrink:0; padding:7px 11px; border-radius:9px; background:var(--ink); color:#fff; font-size:12px; font-weight:700; transition:background .15s}
 .join:hover{background:var(--brand)}
-.share{flex:0 0 auto; padding:6px 10px; border:1px solid var(--line-strong); border-radius:9px; background:var(--surface); color:var(--ink-2); font:inherit; font-size:12px; font-weight:700; line-height:1.2; cursor:pointer; transition:border-color .15s, background .15s, color .15s}
+.share{flex:0 0 auto; padding:6px 9px; border:1px solid var(--line-strong); border-radius:9px; background:var(--surface); color:var(--ink-2); font:inherit; font-size:11.5px; font-weight:700; line-height:1.2; white-space:nowrap; cursor:pointer; transition:border-color .15s, background .15s, color .15s}
 .share:hover{border-color:#b9bed0; color:var(--ink); background:#f7f8fb}
 .share.is-copied{border-color:#b7e3dc; background:var(--ok-soft); color:var(--ok)}
 .share.is-copied::before{content:"✓ "}
@@ -400,7 +400,7 @@ footer{border-top:1px solid var(--line); background:#fff}
 <main id="top">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-box">
-      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-06 10:24 기준</span>
+      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-06 10:26 기준</span>
       <h1 id="hero-title">오늘 참여할 수 있는<br>경품·설문 이벤트를 한 번에</h1>
       <p>기관·기업 이벤트를 자동으로 모아 마감이 가까운 순서로 정리합니다. 참여 링크는 원문으로 바로 연결됩니다.</p>
       <div class="hero-stats">
@@ -10190,7 +10190,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       </div>
       <strong>한푼줍줍</strong> · 텔레그램 <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">@eventhanpun</a> · <a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a><br>
       정확한 참여 조건은 주최 측 원문을 확인해 주세요.<br>
-      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · 최종 업데이트 2026-12-06 10:24
+      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · 최종 업데이트 2026-12-06 10:26
       <p class="foot-notice">※ 이 사이트가 정리한 이벤트 목록·요약 데이터의 <b>무단 복제·재배포 및 유사 서비스·미러 사이트 구축은 금지</b>합니다. 개인 알림(메모·RSS·캘린더)과 AI 검색·요약에서 출처를 밝혀 참조하는 경우 외의 사용은 제한됩니다. 자세한 내용은 <a href="about.html#copyright">저작권과 이용 조건</a>을 보세요.</p>
       <div class="foot-extra">한푼줍줍 소개 글: <a href="https://dreamboat.kr/discover/hanpun-prize-event-public-survey-quiz-collection" target="_blank" rel="noopener">드림보트(Dreamboat) 앱·서비스 소개</a></div>
       <div class="visit-box" id="visit-box" aria-label="방문자 수">
