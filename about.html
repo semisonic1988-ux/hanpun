@@ -20,6 +20,13 @@
 <meta name="twitter:description" content="한푼줍줍은 공공기관과 기업이 여는 경품·설문·퀴즈 이벤트를 한 페이지에 모아 보여 주는 이벤트 모음 사이트입니다.">
 <meta name="twitter:image" content="https://hanpun.xyz/og-image.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%234f46e5'/%3E%3Cstop offset='1' stop-color='%237c3aed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='34' font-weight='800' fill='white' font-family='sans-serif'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#4f46e5">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="한푼줍줍">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="/icon-192.png">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6376109349543508" crossorigin="anonymous"></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6V70WCF1JD"></script>
@@ -150,6 +157,9 @@ footer{border-top:1px solid var(--line); background:#fff; margin-top:8px}
       <a href="guide.html">이용안내</a>
       <a href="privacy.html">개인정보처리방침</a>
     </nav>
+    <button class="push-btn" id="push-btn" type="button" aria-pressed="false" hidden>
+      <span class="push-btn-ico" aria-hidden="true">🔔</span><span class="push-btn-label">알림 받기</span>
+    </button>
     <a class="header-cta" href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램 채널</a>
   </div>
 </header>
@@ -280,5 +290,6 @@ footer{border-top:1px solid var(--line); background:#fff; margin-top:8px}
     <div class="foot-links"><a href="https://hanpun.xyz/">hanpun.xyz</a><a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램</a><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">오픈채팅방</a></div>
   </div>
 </footer>
+<script src="/pwa.js" defer></script>
 </body>
 </html>

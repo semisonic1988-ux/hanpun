@@ -1,0 +1,104 @@
+/* 한푼줍줍 서비스 워커 — 웹 푸시 수신·알림 클릭 처리
+ * 구독 등록은 pwa.js가 담당하고, 여기서는 알림 표시와 클릭 이동만 한다.
+ */
+'use strict';
+
+var VAPID_PUBLIC_KEY = 'BBjtupXRkMo7014_oN8rxHLUX-4PjJSxcZt7knbf__EeMyjXbQ8mRmX4TTjQ8Y_BOoYv82iUX-rP3kqyAxQDK5w';
+var SUBSCRIBE_URL = 'https://script.google.com/macros/s/AKfycbwY6ZZ6DudlbVZPjegatFCwNIx5cuHuqzb9409d5-bMTa8M2OjYQd7SGwA59H-F-2I/exec';
+
+self.addEventListener('install', function () {
+  self.skipWaiting();
+});
+
+self.addEventListener('activate', function (event) {
+  event.waitUntil(self.clients.claim());
+});
+
+function urlB64ToUint8Array(base64String) {
+  var padding = '='.repeat((4 - (base64String.length % 4)) % 4);
+  var base64 = (base64String + padding).replace(/-/g, '+').replace(/_/g, '/');
+  var raw = atob(base64);
+  var out = new Uint8Array(raw.length);
+  for (var i = 0; i < raw.length; ++i) out[i] = raw.charCodeAt(i);
+  return out;
+}
+
+self.addEventListener('push', function (event) {
+  var data = {};
+  try {
+    data = event.data ? event.data.json() : {};
+  } catch (e) {
+    try {
+      var text = event.data ? event.data.text() : '';
+      data = text ? { body: text } : {};
+    } catch (e2) {
+      data = {};
+    }
+  }
+  var title = data.title || '한푼줍줍';
+  var options = {
+    body: data.body || '새 이벤트가 올라왔어요.',
+    icon: data.icon || '/icon-192.png',
+    badge: data.badge || '/icon-192.png',
+    lang: 'ko',
+    data: { url: data.url || '/' }
+  };
+  if (data.tag) options.tag = data.tag;
+  event.waitUntil(self.registration.showNotification(title, options));
+});
+
+self.addEventListener('notificationclick', function (event) {
+  event.notification.close();
+  var target = (event.notification.data && event.notification.data.url) || '/';
+  try {
+    target = new URL(target, self.location.origin).href;
+  } catch (e) {
+    target = self.location.origin + '/';
+  }
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(function (list) {
+      for (var i = 0; i < list.length; i++) {
+        var client = list[i];
+        if ('focus' in client) {
+          try {
+            if (new URL(client.url).origin === self.location.origin) {
+              if ('navigate' in client) return client.navigate(target).then(function (c) { return c.focus(); });
+              return client.focus();
+            }
+          } catch (e) { /* ignore */ }
+        }
+      }
+      if (self.clients.openWindow) return self.clients.openWindow(target);
+      return undefined;
+    })
+  );
+});
+
+/* 푸시 서비스가 구독을 갱신/폐기하면 새 구독을 만들어 서버에 다시 알린다. */
+self.addEventListener('pushsubscriptionchange', function (event) {
+  event.waitUntil(
+    self.registration.pushManager
+      .subscribe({
+        userVisibleOnly: true,
+        applicationServerKey: urlB64ToUint8Array(VAPID_PUBLIC_KEY)
+      })
+      .then(function (sub) {
+        return fetch(SUBSCRIBE_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({
+            action: 'subscribe',
+            endpoint: sub.endpoint,
+            keys: {
+              p256dh: btoa(String.fromCharCode.apply(null, new Uint8Array(sub.getKey('p256dh'))))
+                .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''),
+              auth: btoa(String.fromCharCode.apply(null, new Uint8Array(sub.getKey('auth'))))
+                .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
+            },
+            ua: 'sw-resubscribe'
+          })
+        });
+      })
+      .catch(function () { /* 다음 방문에서 pwa.js가 다시 시도한다 */ })
+  );
+});
