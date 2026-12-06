@@ -9,17 +9,20 @@
 <body>
 <div class="phone"><iframe id="frame" src="/" title="한푼줍줍 모바일 확인"></iframe></div>
 <script>
-  document.getElementById('frame').addEventListener('load', function () {
+  var frame = document.getElementById('frame');
+  function go() {
     try {
-      var doc = this.contentDocument;
-      var chips = doc.querySelectorAll('.igstat');
-      var cards = doc.querySelectorAll('article.card');
-      var target = null;
-      for (var i = 0; i < cards.length; i += 1) {
-        if (cards[i].querySelector('.igstat') && !cards[i].classList.contains('is-hidden')) { target = cards[i]; break; }
-      }
-      if (target) { target.scrollIntoView({block: 'start'}); }
+      var win = frame.contentWindow, doc = frame.contentDocument;
+      var cards = Array.prototype.slice.call(doc.querySelectorAll('article.card'));
+      var withChip = cards.filter(function (c) {
+        return c.querySelector('.igstat') && !c.classList.contains('is-hidden');
+      });
+      var target = withChip.filter(function (c) { return c.textContent.indexOf('당첨') !== -1; })[0] || withChip[0];
+      if (!target) return;
+      var box = target.getBoundingClientRect();
+      win.scrollTo(0, Math.max(0, box.top + win.scrollY - 120));
     } catch (e) {}
-  });
+  }
+  frame.addEventListener('load', function () { setTimeout(go, 900); });
 </script>
 </body></html>
