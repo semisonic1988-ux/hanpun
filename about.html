@@ -92,6 +92,12 @@ img{max-width:100%}
 .faq>div:last-child{border-bottom:0; padding-bottom:0}
 .faq dt{font-weight:700; font-size:14px; margin-bottom:4px}
 .faq dd{margin:0; font-size:13.5px; color:var(--ink-2); line-height:1.75}
+.winner-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; margin:10px 0 12px}
+.winner-card{border:1px solid var(--line); border-radius:14px; padding:13px 15px; background:#fbfbfe}
+.winner-date{display:inline-block; padding:2px 8px; border-radius:999px; background:#e8f7f3; color:#0f766e; font-size:11px; font-weight:800}
+.winner-card h3{margin:8px 0 4px; font-size:14px}
+.winner-card .winner-prize{margin:0 0 4px; font-size:13.5px; font-weight:700; color:var(--ink)}
+.winner-card .winner-note{margin:0; font-size:12px; color:var(--muted)}
 .doc-cta{display:flex; flex-wrap:wrap; gap:10px; margin-top:20px}
 .btn{display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:11px 18px; border-radius:12px; font-size:13.5px; font-weight:700}
 .btn-primary{background:var(--ink); color:#fff}
@@ -168,6 +174,7 @@ footer{border-top:1px solid var(--line); background:#fff; margin-top:8px}
       <li><a href="#cards">확인할 수 있는 것</a></li>
       <li><a href="#how">찾는 방법</a></li>
       <li><a href="#principle">운영 원칙</a></li>
+      <li><a href="#winners">실제 당첨 인증</a></li>
       <li><a href="#copyright">저작권·이용 조건</a></li>
       <li><a href="#alarm">알림</a></li>
       <li><a href="#contact">문의</a></li>
@@ -221,6 +228,26 @@ footer{border-top:1px solid var(--line); background:#fff; margin-top:8px}
         <li><b>틀린 정보는 고칩니다.</b> 잘못된 정보나 이미 끝난 이벤트를 발견하시면 메일로 알려 주세요. 확인한 뒤 정정하거나 목록에서 내립니다. 주최 측에서 게재 중단을 요청하시는 경우에도 바로 내립니다.</li>
         <li><b>광고로 운영합니다.</b> 도메인과 운영 비용을 충당하기 위해 페이지 일부에 광고를 게재합니다. 광고 영역은 'AD' 표시로 이벤트 목록과 구분합니다.</li>
       </ol>
+    </section>
+
+    <section>
+      <h2 id="winners">실제 당첨 인증</h2>
+      <p>운영자가 직접 참여하고 확인한 이벤트만 추려 올립니다. 확인된 당첨 사례만 사실 그대로 적고, 과장하거나 만들어 낸 사례는 넣지 않습니다.</p>
+      <div class="winner-grid">
+        <article class="winner-card">
+          <span class="winner-date">2026.11.27</span>
+          <h3>전남광주교육뉴스 만족도 설문조사</h3>
+          <p class="winner-prize">배달의민족 상품권 2만 원권</p>
+          <p class="winner-note">당첨자 명단 게시물에서 확인</p>
+        </article>
+        <article class="winner-card">
+          <span class="winner-date">2026.11.25</span>
+          <h3>체험단 (디너의여왕)</h3>
+          <p class="winner-prize">외식 식사권 2건 동시 당첨</p>
+          <p class="winner-note">자유의지 혼술바 건대점 · 비밀(관악)</p>
+        </article>
+      </div>
+      <p>당첨 인증 캡처는 순차적으로 추가하고 있습니다. 새 당첨 소식은 <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램 채널</a>과 <a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a>에서도 전합니다.</p>
     </section>
 
     <section>
