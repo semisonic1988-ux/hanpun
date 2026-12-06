@@ -11,8 +11,8 @@
   var STATE_KEY = 'hanpun_push_state';   // {on:true, subId:'', ts:0}
   var PENDING_KEY = 'hanpun_push_pending'; // 서버 등록 실패 시 재시도용 JSON
 
-  var btn = document.getElementById('push-btn');
-  if (!btn) return;
+  var triggers = Array.prototype.slice.call(document.querySelectorAll('[data-push-toggle]'));
+  if (!triggers.length) return;
 
   var ua = navigator.userAgent || '';
   var isIOS = /iphone|ipad|ipod/i.test(ua) ||
@@ -21,22 +21,28 @@
     (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
   var supported = 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
 
-  var label = btn.querySelector('.push-btn-label');
-  var icon = btn.querySelector('.push-btn-ico');
   var busy = false;
 
   injectStyles();
 
   /* ---------------------------------------------------------------- 상태 표시 */
   function setState(on, denied) {
-    btn.hidden = false;
-    btn.classList.toggle('is-on', !!on);
-    btn.classList.toggle('is-denied', !!denied);
-    if (label) label.textContent = on ? '알림 켜짐' : (denied ? '알림 차단됨' : '알림 받기');
-    if (icon) icon.textContent = on ? '🔔' : (denied ? '🔕' : '🔔');
-    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-    btn.title = on ? '알림이 켜져 있어요. 다시 누르면 끌 수 있어요.'
-      : (denied ? '브라우저에서 알림이 차단되어 있어요.' : '새 이벤트 알림을 받아 보세요.');
+    triggers.forEach(function (btn) {
+      var label = btn.querySelector('.push-btn-label');
+      var icon = btn.querySelector('.push-btn-ico');
+      var offText = btn.getAttribute('data-off') || '알림 받기';
+      btn.hidden = false;
+      btn.classList.toggle('is-on', !!on);
+      btn.classList.toggle('is-denied', !!denied);
+      if (label) {
+        label.textContent = on ? (btn.getAttribute('data-on') || '알림 켜짐')
+          : (denied ? '알림 차단됨' : offText);
+      }
+      if (icon) icon.textContent = denied && !on ? '🔕' : '🔔';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.title = on ? '알림이 켜져 있어요. 다시 누르면 끌 수 있어요.'
+        : (denied ? '브라우저에서 알림이 차단되어 있어요.' : '새 이벤트 알림을 받아 보세요.');
+    });
   }
 
   function getLocal() {
@@ -270,12 +276,12 @@
     }
 
     busy = true;
-    btn.classList.add('is-busy');
+    setBusy(true);
 
     existingSubscription().then(function (sub) {
       if (sub && Notification.permission === 'granted') {
         busy = false;
-        btn.classList.remove('is-busy');
+        setBusy(false);
         modal({
           title: '알림이 켜져 있어요',
           html: '<p>새 이벤트가 올라오면 이 브라우저로 알려 드려요.</p>' +
@@ -291,7 +297,7 @@
       return Promise.resolve(perm).then(function (result) {
         if (result !== 'granted') {
           busy = false;
-          btn.classList.remove('is-busy');
+          setBusy(false);
           setState(false, result === 'denied');
           if (result === 'denied') guideDenied();
           else toast('알림을 허용해야 새 이벤트를 알려 드릴 수 있어요.');
@@ -303,20 +309,24 @@
           })
           .then(function () {
             busy = false;
-            btn.classList.remove('is-busy');
+            setBusy(false);
           });
       });
     }).catch(function () {
       busy = false;
-      btn.classList.remove('is-busy');
+      setBusy(false);
     });
   }
 
-  btn.addEventListener('click', onClick);
+  function setBusy(state) {
+    triggers.forEach(function (el) { el.classList.toggle('is-busy', !!state); });
+  }
+
+  triggers.forEach(function (el) { el.addEventListener('click', onClick); });
 
   /* ---------------------------------------------------------------- 초기화 */
   if (!supported && !isIOS) {
-    btn.hidden = true;
+    triggers.forEach(function (el) { el.hidden = true; });
     return;
   }
   if (!supported && isIOS) {
@@ -355,10 +365,20 @@
       + '.push-btn.is-on:hover{filter:brightness(1.05);background:linear-gradient(135deg,#4f46e5,#6d4bd8)}'
       + '.push-btn.is-denied{color:#767c8c;border-color:#e2e4ec;background:#f7f8fc}'
       + '.push-btn.is-busy{opacity:.7;cursor:progress}'
-      + '@media (max-width:720px){.push-btn{padding:8px 11px;font-size:12px;margin-left:auto}'
+      + '.push-btn-wide{display:flex;width:100%;justify-content:center;gap:7px;padding:11px 14px;border-radius:12px;'
+      + 'border-color:transparent;background:linear-gradient(135deg,#4f46e5,#6d4bd8);color:#fff;font-size:13px;'
+      + 'box-shadow:0 10px 20px -14px rgba(67,56,202,.9)}'
+      + '.push-btn-wide:hover{filter:brightness(1.06);background:linear-gradient(135deg,#4f46e5,#6d4bd8)}'
+      + '.push-btn-wide.is-on{background:#fff;border-color:#cfd0fb;color:#4f46e5;box-shadow:none}'
+      + '.push-btn-wide.is-on:hover{background:#f7f7ff}'
+      + '.push-btn-wide.is-denied{background:#f7f8fc;border-color:#e2e4ec;color:#767c8c;box-shadow:none}'
+      + '.push-btn-wide .push-btn-ico{font-size:15px}'
+      + '@media (max-width:720px){.push-btn{padding:9px 12px;font-size:12px;margin-left:auto;min-height:40px;min-width:40px;justify-content:center}'
       + ' .push-btn .push-btn-label{display:none}'
-      + ' .push-btn.is-on .push-btn-label{display:inline}}'
-      + '@media (max-width:380px){.push-btn .push-btn-label{display:none!important}}'
+      + ' .push-btn.is-on .push-btn-label{display:inline}'
+      + ' .push-btn-wide{margin-left:0;width:100%;padding:11px 14px}'
+      + ' .push-btn-wide .push-btn-label{display:inline}}'
+      + '@media (max-width:380px){.push-btn:not(.push-btn-wide) .push-btn-label{display:none!important}}'
       + '.push-toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,16px);z-index:1200;max-width:min(92vw,420px);'
       + 'padding:12px 18px;border-radius:14px;background:#15171c;color:#fff;font-size:13.5px;line-height:1.45;'
       + 'font-weight:600;letter-spacing:-0.01em;box-shadow:0 18px 40px -18px rgba(0,0,0,.6);opacity:0;'
