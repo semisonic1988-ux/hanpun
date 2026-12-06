@@ -15,13 +15,10 @@
 <body>
 <div class="wrap"><div class="phone"><iframe id="f" src="/" title="한푼줍줍 모바일 화면"></iframe></div></div>
 <script>
-  /* ?y=1234 로 프레임 안 페이지를 그 위치까지 스크롤해 둔다(화면 확인용). */
+  /* ?to=hot-top3|cards 처럼 앵커 id를 주면 그 위치에서 시작한다(화면 확인용). */
   (function () {
-    var f = document.getElementById('f');
-    var y = Number((location.search.match(/[?&]y=(\d+)/) || [])[1] || 0);
-    if (!y) return;
-    var go = function () { try { f.contentWindow.scrollTo(0, y); } catch (e) {} };
-    f.addEventListener('load', function () { setTimeout(go, 1200); setTimeout(go, 2400); });
+    var to = (location.search.match(/[?&]to=([a-zA-Z0-9_-]+)/) || [])[1];
+    if (to) document.getElementById('f').src = '/' + '#' + to;
   })();
 </script>
 </body>
