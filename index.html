@@ -329,18 +329,18 @@ footer{border-top:1px solid var(--line); background:#fff}
 .result-line .done-summary{display:none; color:var(--ok); font-weight:700}
 .result-line .done-summary.is-on{display:inline}
 
-/* ---------- 오늘의 3분 컷 ---------- */
+/* ---------- ⚡ 간단 참여 30초 컷 ---------- */
 .quick-picks{max-width:1200px; margin:18px auto 0; padding:0 20px}
 .quick-head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin:0 2px 8px}
 .quick-head h2{margin:0; font-size:15px; letter-spacing:-0.03em}
 .quick-head p{margin:0; font-size:12.5px; color:var(--muted)}
 .quick-head b{color:var(--brand)}
 .quick-list{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:8px}
-.quick-card{display:flex; align-items:center; gap:9px; height:100%; padding:9px 10px; border:1px solid #e6e2fb; border-radius:12px; background:linear-gradient(180deg,#fbfaff,#fff); color:inherit; transition:border-color .15s, box-shadow .15s, transform .15s}
+.quick-card{display:flex; align-items:center; gap:9px; height:100%; padding:11px 11px; border:1px solid #e6e2fb; border-radius:12px; background:linear-gradient(180deg,#fbfaff,#fff); color:inherit; transition:border-color .15s, box-shadow .15s, transform .15s}
 .quick-card:hover{border-color:#c9c0f5; box-shadow:0 4px 14px rgba(79,70,229,.10); transform:translateY(-1px)}
 .quick-card:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:2px}
 .quick-rank{flex:0 0 auto; width:19px; height:19px; border-radius:7px; background:#ede8ff; color:#5b4bd6; font-size:11px; font-weight:800; display:grid; place-items:center}
-.quick-text{flex:1 1 auto; min-width:0; display:flex; flex-direction:column; gap:1px; line-height:1.3}
+.quick-text{flex:1 1 auto; min-width:0; display:flex; flex-direction:column; gap:2px; line-height:1.35}
 .quick-host{font-size:10.5px; font-weight:700; color:#7c72b8; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
 .quick-name{font-size:12px; font-weight:700; color:var(--ink); letter-spacing:-0.02em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
 .quick-prize{font-size:11.5px; color:#1d4ed8; font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
@@ -382,11 +382,11 @@ footer{border-top:1px solid var(--line); background:#fff}
 .odds-all:hover{background:var(--ok-soft); border-color:#8fd6c8}
 .odds-all:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:2px}
 .odds-list{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:7px}
-.odds-card{display:flex; align-items:center; gap:8px; width:100%; height:100%; padding:8px 10px; border:1px solid #d5ece1; border-radius:11px; background:#fff; color:inherit; text-decoration:none; transition:border-color .15s, box-shadow .15s, transform .15s}
+.odds-card{display:flex; align-items:center; gap:8px; width:100%; height:100%; min-width:0; padding:10px 11px; border:1px solid #d5ece1; border-radius:11px; background:#fff; color:inherit; text-decoration:none; transition:border-color .15s, box-shadow .15s, transform .15s}
 .odds-card:hover{border-color:#9ed9c6; box-shadow:0 6px 16px -12px rgba(13,110,89,.6); transform:translateY(-1px)}
 .odds-card:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:2px}
 .odds-rank{flex:0 0 auto; width:26px; height:26px; border-radius:9px; display:grid; place-items:center; font-size:11px; font-weight:800; color:#fff; background:#0d9488; font-variant-numeric:tabular-nums}
-.odds-text{flex:1 1 auto; min-width:0; display:flex; flex-direction:column; gap:1px}
+.odds-text{flex:1 1 auto; min-width:0; display:flex; flex-direction:column; gap:2px; line-height:1.35}
 .odds-name{font-size:12px; font-weight:700; letter-spacing:-0.02em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; color:var(--ink)}
 .odds-prize{font-size:11px; font-weight:700; color:#1d4ed8; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
 .odds-count{font-size:10.5px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
@@ -541,15 +541,28 @@ body.ai-open{overflow:hidden}
   .report-sheet{width:100%; max-width:560px; border-radius:22px 22px 0 0; padding:10px 18px calc(16px + env(safe-area-inset-bottom)); animation:hp-sheet-up .28s cubic-bezier(.22,.9,.24,1)}
   .report-handle{display:block}
   .quick-picks{padding:0 14px; margin-top:14px}
-  .quick-list{display:flex; overflow-x:auto; scroll-snap-type:x mandatory; padding:2px 2px 6px; scrollbar-width:none}
+  .quick-list{display:flex; gap:10px; overflow-x:auto; scroll-snap-type:x mandatory; padding:2px 2px 8px; scroll-padding-left:2px; scrollbar-width:none}
   .quick-list::-webkit-scrollbar{display:none}
-  .quick-card{min-width:248px; scroll-snap-align:start}
+  /* 카드 한 장이 화면 안에 온전히 들어오게 — li가 폭을 정하고 카드는 100%로 채운다.
+     (예전엔 li가 내용 폭(max-content)으로 늘어나 카드·오른쪽 시간 배지가 뷰포트 밖으로 넘쳤다) */
+  .quick-list>li{flex:0 0 86%; max-width:calc(100vw - 56px); min-width:0}
+  .quick-card{width:100%; min-width:0; padding:13px 12px; gap:10px; scroll-snap-align:start}
+  .quick-text{gap:2px; line-height:1.4}
+  .quick-name{font-size:12.5px; line-height:1.4; white-space:normal; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+  .quick-prize{line-height:1.4; white-space:normal; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+  .quick-side{gap:3px}
   .odds-top{padding:0 14px; margin-top:14px}
   .odds-top-head p{flex:1 1 100%}
   .odds-all{margin-left:0}
-  .odds-list{display:flex; overflow-x:auto; scroll-snap-type:x mandatory; padding:2px 2px 6px; scrollbar-width:none}
+  .odds-list{display:flex; gap:9px; overflow-x:auto; scroll-snap-type:x mandatory; padding:2px 2px 8px; scroll-padding-left:2px; scrollbar-width:none}
   .odds-list::-webkit-scrollbar{display:none}
-  .odds-card{min-width:236px; scroll-snap-align:start}
+  .odds-list>li{flex:0 0 88%; max-width:calc(100vw - 72px); min-width:0}
+  .odds-card{width:100%; min-width:0; padding:13px 12px; gap:9px; scroll-snap-align:start}
+  .odds-text{gap:2px; line-height:1.4}
+  .odds-name{font-size:12.5px; line-height:1.4; white-space:normal; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+  .odds-prize{line-height:1.4; white-space:normal; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+  .odds-count{margin-top:1px}
+  .odds-side{gap:3px}
   .hero{margin-top:14px; padding:0 14px}
   .hero-box{padding:20px 18px; border-radius:18px}
   .hero p{font-size:13px}
@@ -751,7 +764,7 @@ body.ai-open{overflow:hidden}
 
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-box">
-      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-07 21:55 기준</span>
+      <span class="hero-kicker">● 실시간 업데이트 · 2026-12-07 22:06 기준</span>
       <h1 id="hero-title">오늘 참여할 수 있는<br>경품·설문 이벤트를 한 번에</h1>
       <p>기관·기업 이벤트를 자동으로 모아 마감이 가까운 순서로 정리합니다. 참여 링크는 원문으로 바로 연결됩니다.</p>
       <div class="hero-stats">
@@ -802,18 +815,18 @@ body.ai-open{overflow:hidden}
 
   <section class="quick-picks" aria-labelledby="quick-title">
     <div class="quick-head">
-      <h2 id="quick-title"><span class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M12 7.4V12l3 2"/></svg></span>오늘의 3분 컷</h2>
-      <p>1~3분이면 참여가 끝나는 알짜 <b>5건</b>부터 먼저 눌러 보세요.</p>
+      <h2 id="quick-title"><span class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M13.2 2.6 4.8 13.6h5.9L10.6 21.4l8.6-11.3h-6.1l.1-7.5Z"/></svg></span>간단 참여 30초 컷</h2>
+      <p>30초~1분이면 참여가 끝나는 초간단 <b>5건</b>부터 먼저 눌러 보세요.</p>
     </div>
     <ol class="quick-list">
-          <li><a class="quick-card" href="https://docs.google.com/forms/d/e/1FAIpQLSfOK3KCcOA4CrcqjstrrdHYOn8gr8D-jnPvUq9zc7ZPSPqm3g/viewform?utm_content=link_in_bio&amp;fbclid=PAZXh0bgNhZW0DMTAwAHBkb2YCc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGn5ao5ZFJYDMNVWQanKbgPc--rtLOk5oiSAECXMMl7lL7RPDEwtmcUZhEGng0_aem_Ji3cQR-8n_Lm1liQaLKyMQ" target="_blank" rel="noopener noreferrer" data-id="cac4d03ef0" data-heat-key="ev-cac4d03ef0-1a14a3c6" title="이호선의 쉼표 퀴즈(유튭구독)이벤트-네페1만100명">
+          <li><a class="quick-card" href="https://kbland.ap2.dfn.link/api/v1/click/7eRRe9SoxkySNahp2HxElg?abx_tracker_id=7eRRe9SoxkySNahp2HxElg" target="_blank" rel="noopener noreferrer" data-id="33493dddb9" data-heat-key="ev-33493dddb9-8b2c7e49" title="KB 부동산 행운 룰렛">
             <span class="quick-rank">1</span>
             <span class="quick-text">
-              <span class="quick-host">기타</span>
-              <span class="quick-name">이호선의 쉼표 퀴즈(유튭구독)이벤트-네페1만100명</span>
-              <span class="quick-prize">네페 10,000원 상당 100명</span>
+              <span class="quick-host">KB 부동산</span>
+              <span class="quick-name">KB 부동산 행운 룰렛</span>
+              <span class="quick-prize">교촌치킨 허니콤보 세트 (100명) · 메가커피 기프티콘 (1,000명) · 스타포인트 (꽝)</span>
             </span>
-            <span class="quick-side"><span class="quick-dday always">상시</span><span class="quick-min">2~3분</span></span>
+            <span class="quick-side"><span class="quick-dday normal">D-16</span><span class="quick-min">약 1분</span></span>
           </a></li>
           <li><a class="quick-card" href="https://m.fredit.co.kr/exhibition/fredit/event-fredit-main-detail?bbmId=1000015465" target="_blank" rel="noopener noreferrer" data-id="c3eeb27d6e" data-heat-key="ev-c3eeb27d6e-bc33feb2" title="hy프레딧 댓글쓰고 1000원 추첨100명">
             <span class="quick-rank">2</span>
@@ -824,32 +837,32 @@ body.ai-open{overflow:hidden}
             </span>
             <span class="quick-side"><span class="quick-dday always">상시</span><span class="quick-min">1분</span></span>
           </a></li>
-          <li><a class="quick-card" href="https://coupa.ng/crkIXG" target="_blank" rel="noopener noreferrer" data-id="225e690e95" data-heat-key="ev-225e690e95-9fab99ca" title="[사전신청] 쿠팡 와우카드 3주년 기념">
+          <li><a class="quick-card" href="https://www.instagram.com/p/DgoiEk6E_It" target="_blank" rel="noopener noreferrer" data-id="eventhouse:322119" data-heat-key="ev-eventhouse-322119-b4828349" title="[서울특별시 노원구] 새해 소망 댓글로 커피 교환권 받아가자">
             <span class="quick-rank">3</span>
             <span class="quick-text">
-              <span class="quick-host">사전신청</span>
-              <span class="quick-name">[사전신청] 쿠팡 와우카드 3주년 기념</span>
-              <span class="quick-prize">쿠팡캐시 1만원 (매주 1,000명)</span>
+              <span class="quick-host">서울특별시 노원구</span>
+              <span class="quick-name">[서울특별시 노원구] 새해 소망 댓글로 커피 교환권 받아가자</span>
+              <span class="quick-prize">5천원 상당 커피 교환권 (250명)</span>
             </span>
-            <span class="quick-side"><span class="quick-dday always">상시</span><span class="quick-min">1~3분</span></span>
+            <span class="quick-side"><span class="quick-dday normal">D-9</span><span class="quick-min">1분</span></span>
           </a></li>
-          <li><a class="quick-card" href="https://www.instagram.com/p/Dgd2bS2IxKT" target="_blank" rel="noopener noreferrer" data-id="eventhouse:322088" data-heat-key="ev-eventhouse-322088-d94a298d" title="[갤럭시아원] 앱 리뷰와 친구초대로 상품권 5만원 노리자">
+          <li><a class="quick-card" href="https://www.instagram.com/p/DgjE74lCFU8" target="_blank" rel="noopener noreferrer" data-id="eventhouse:322111" data-heat-key="ev-eventhouse-322111-4d20ee2b" title="[부산광역시교육청 션이] 션이 응원 댓글 남기고 문화상품권 챙기자">
             <span class="quick-rank">4</span>
             <span class="quick-text">
-              <span class="quick-host">갤럭시아원</span>
-              <span class="quick-name">[갤럭시아원] 앱 리뷰와 친구초대로 상품권 5만원 노리자</span>
-              <span class="quick-prize">5천원 외 3종 (194명)</span>
+              <span class="quick-host">부산광역시교육청 션이</span>
+              <span class="quick-name">[부산광역시교육청 션이] 션이 응원 댓글 남기고 문화상품권 챙기자</span>
+              <span class="quick-prize">모바일 문화상품권 5천원권 (100명)</span>
             </span>
-            <span class="quick-side"><span class="quick-dday normal">D-27</span><span class="quick-min">1~2분</span></span>
+            <span class="quick-side"><span class="quick-dday normal">D-13</span><span class="quick-min">1분</span></span>
           </a></li>
-          <li><a class="quick-card" href="https://nwon.wooribank.com/sml/apps/mmh/HMN/NWMMH00015/NWMMH00015_001M/?target=NWFAV00091_003M&amp;evntId=DE0300042&amp;__rhid=1a24eef532c-1-NWMMH00015_001M&amp;__scrnid=NWMMH00015_001M" target="_blank" rel="noopener noreferrer" data-id="4390ba66ad" data-heat-key="ev-4390ba66ad-61962689" title="우리은행 겨울 간식 자판기">
+          <li><a class="quick-card" href="https://makers.kakao.com/promotion/1964?f=pf_mc_261207&amp;t_ch=talk_chatroom_msg&amp;referer=talk_chatroom_msg" target="_blank" rel="noopener noreferrer" data-id="394dadf6f2" data-heat-key="ev-394dadf6f2-8e349960" title="댓글작성 춘식이 미니페이스 쿠션 추첨100명">
             <span class="quick-rank">5</span>
             <span class="quick-text">
-              <span class="quick-host">우리은행</span>
-              <span class="quick-name">우리은행 겨울 간식 자판기</span>
-              <span class="quick-prize">메가커피 아메리카노 (9,000명) · 신라면 (5,200명) · 배달의 민족 상품권 3,000원 (800명) · 코코호도 앙버터 호두과자 (600명) · 크리스피 도넛 글레이즈드 (300명) · BHC 뿌링클 치…</span>
+              <span class="quick-host">기타</span>
+              <span class="quick-name">댓글작성 춘식이 미니페이스 쿠션 추첨100명</span>
+              <span class="quick-prize">추첨 100명</span>
             </span>
-            <span class="quick-side"><span class="quick-dday normal">D-24</span><span class="quick-min">1~3분</span></span>
+            <span class="quick-side"><span class="quick-dday always">상시</span><span class="quick-min">1분</span></span>
           </a></li>
     </ol>
   </section>
@@ -1224,7 +1237,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-322093.html">[버터샵] 버터샵 13만 팔로워 응원하고 상품권 받자</a></h3>
         <p class="card-summary">버터샵 13만 팔로워 응원하고 상품권</p>
-        <p class="igstat" title="인스타그램 댓글 947개 · 당첨 13명 · 약 72.8:1 · 방금 전 집계" aria-label="인스타그램 댓글 947개 · 당첨 13명 · 약 72.8:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>947</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>13</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>72.8:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 947개 · 당첨 13명 · 약 72.8:1 · 1시간 전 집계" aria-label="인스타그램 댓글 947개 · 당첨 13명 · 약 72.8:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>947</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>13</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>72.8:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">10만원 외 2종 (13명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -1251,7 +1264,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-322097.html">[대구신세계] 개점 10주년 축하하고 신세계상품권 100만원 노리자</a></h3>
         <p class="card-summary">개점 10주년 축하하고 신세계상품권 100만원</p>
-        <p class="igstat" title="인스타그램 댓글 1,908개 · 당첨 21명 · 약 90.9:1 · 방금 전 집계" aria-label="인스타그램 댓글 1,908개 · 당첨 21명 · 약 90.9:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,908</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>21</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>90.9:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 1,908개 · 당첨 21명 · 약 90.9:1 · 1시간 전 집계" aria-label="인스타그램 댓글 1,908개 · 당첨 21명 · 약 90.9:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,908</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>21</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>90.9:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">100만원 외 2종 (21명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
@@ -1330,7 +1343,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-322087.html">[삼성금거래소] 크리스마스 소원 댓글로 순금 골드바 받자</a></h3>
         <p class="card-summary">크리스마스 소원 댓글로 순금 골드바</p>
-        <p class="igstat" title="인스타그램 댓글 731개 · 당첨 5명 · 약 146.2:1 · 방금 전 집계" aria-label="인스타그램 댓글 731개 · 당첨 5명 · 약 146.2:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>731</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>5</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>146.2:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 731개 · 당첨 5명 · 약 146.2:1 · 1시간 전 집계" aria-label="인스타그램 댓글 731개 · 당첨 5명 · 약 146.2:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>731</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>5</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>146.2:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">24K 순금 골드바 005g (5명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -1513,7 +1526,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-322095.html">[크라스탄 오르조&amp;비타돌체..] 오르조 함께 마실 친구 태그하고 랜덤박스 받자</a></h3>
         <p class="card-summary">오르조 함께 마실 친구 태그하고 랜덤박스</p>
-        <p class="igstat" title="인스타그램 댓글 373개 · 당첨 15명 · 약 24.9:1 · 방금 전 집계" aria-label="인스타그램 댓글 373개 · 당첨 15명 · 약 24.9:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>373</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>15</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>24.9:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 373개 · 당첨 15명 · 약 24.9:1 · 1시간 전 집계" aria-label="인스타그램 댓글 373개 · 당첨 15명 · 약 24.9:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>373</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>15</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>24.9:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">오르조 스페셜 랜덤박스 외 2종 (15명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
@@ -1592,7 +1605,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-322100.html">[푸디버디] 아이 칭찬 댓글로 이브자리 이불세트 받자</a></h3>
         <p class="card-summary">아이 칭찬 댓글로 이브자리 이불세트</p>
-        <p class="igstat" title="인스타그램 댓글 254개 · 당첨 10명 · 약 25.4:1 · 방금 전 집계" aria-label="인스타그램 댓글 254개 · 당첨 10명 · 약 25.4:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>254</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>10</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>25.4:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 254개 · 당첨 10명 · 약 25.4:1 · 1시간 전 집계" aria-label="인스타그램 댓글 254개 · 당첨 10명 · 약 25.4:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>254</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>10</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>25.4:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">이브자리 타이니주 차렵이불 세트+치킨너겟 2종 및 빨강라면 각 1박스+판디 산타 가정 방문 외 2종 (10명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -1723,7 +1736,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-322092.html">[S2B 학교장터] 학교장터 영상 OX 퀴즈 풀고 투썸세트 받자</a></h3>
         <p class="card-summary">학교장터 영상 OX 퀴즈 풀고 투썸세트</p>
-        <p class="igstat" title="인스타그램 댓글 340개 · 당첨 15명 · 약 22.7:1 · 방금 전 집계" aria-label="인스타그램 댓글 340개 · 당첨 15명 · 약 22.7:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>340</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>15</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>22.7:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 340개 · 당첨 15명 · 약 22.7:1 · 1시간 전 집계" aria-label="인스타그램 댓글 340개 · 당첨 15명 · 약 22.7:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>340</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>15</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>22.7:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">투썸플레이스 디저트커피세트 (15명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 퀴즈 정답</dd></div>
@@ -1802,7 +1815,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-322107.html">[프뢰벨] 아이에게 주고픈 상 댓글로 상품권 3만원 받자</a></h3>
         <p class="card-summary">아이에게 주고픈 상 댓글로 상품권 3만원</p>
-        <p class="igstat" title="인스타그램 댓글 683개 · 당첨 14명 · 약 48.8:1 · 방금 전 집계" aria-label="인스타그램 댓글 683개 · 당첨 14명 · 약 48.8:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>683</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>14</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>48.8:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 683개 · 당첨 14명 · 약 48.8:1 · 1시간 전 집계" aria-label="인스타그램 댓글 683개 · 당첨 14명 · 약 48.8:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>683</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>14</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>48.8:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">5천원권 (14명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -1907,7 +1920,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-322096.html">[던던 동대문점] 신규 입점 브랜드 맞히고 세븐일레븐 상품권 받자</a></h3>
         <p class="card-summary">신규 입점 브랜드 맞히고 세븐일레븐 상품권</p>
-        <p class="igstat" title="인스타그램 댓글 830개 · 당첨 30명 · 약 27.7:1 · 방금 전 집계" aria-label="인스타그램 댓글 830개 · 당첨 30명 · 약 27.7:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>830</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>30</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>27.7:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 830개 · 당첨 30명 · 약 27.7:1 · 1시간 전 집계" aria-label="인스타그램 댓글 830개 · 당첨 30명 · 약 27.7:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>830</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>30</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>27.7:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">세븐일레븐 모바일 상품권 1만원권 (30명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
@@ -1934,7 +1947,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-322098.html">[비발디파크] 연말 계획 댓글 남기고 순우유 케이크 받자</a></h3>
         <p class="card-summary">연말 계획 댓글 남기고 순우유 케이크</p>
-        <p class="igstat" title="인스타그램 댓글 1,582개 · 당첨 10명 · 약 158.2:1 · 방금 전 집계" aria-label="인스타그램 댓글 1,582개 · 당첨 10명 · 약 158.2:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,582</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>10</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>158.2:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 1,582개 · 당첨 10명 · 약 158.2:1 · 1시간 전 집계" aria-label="인스타그램 댓글 1,582개 · 당첨 10명 · 약 158.2:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,582</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>10</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>158.2:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">뚜레쥬르 케이크 속에 순우유 (10명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -2065,7 +2078,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-322101.html">[큐미르] 올해 고마웠던 친구 태그하고 투썸 세트 받자</a></h3>
         <p class="card-summary">올해 고마웠던 친구 태그하고 투썸 세트</p>
-        <p class="igstat" title="인스타그램 댓글 805개 · 당첨 20명 · 약 40.2:1 · 방금 전 집계" aria-label="인스타그램 댓글 805개 · 당첨 20명 · 약 40.2:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>805</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>20</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>40.2:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 805개 · 당첨 20명 · 약 40.2:1 · 1시간 전 집계" aria-label="인스타그램 댓글 805개 · 당첨 20명 · 약 40.2:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>805</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>20</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>40.2:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">투썸플레이스 떠먹는 스트로베리 초콜릿 생크림+아메리카노 R 2잔 (20명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
@@ -2534,7 +2547,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321992.html">[하나생명] 내게 필요한 보험 댓글로 다이소 상품권 받자</a></h3>
         <p class="card-summary">내게 필요한 보험 댓글로 다이소 상품권</p>
-        <p class="igstat" title="인스타그램 댓글 1,106개 · 당첨 15명 · 약 73.7:1 · 방금 전 집계" aria-label="인스타그램 댓글 1,106개 · 당첨 15명 · 약 73.7:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,106</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>15</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>73.7:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 1,106개 · 당첨 15명 · 약 73.7:1 · 1시간 전 집계" aria-label="인스타그램 댓글 1,106개 · 당첨 15명 · 약 73.7:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,106</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>15</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>73.7:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">다이소 모바일 금액권 1만원권 (15명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -2561,7 +2574,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321991.html">[하기스] 케이크 나눌 사람에게 댓글 남기고 케이크 받자</a></h3>
         <p class="card-summary">케이크 나눌 사람에게 댓글 남기고 케이크</p>
-        <p class="igstat" title="인스타그램 댓글 1,398개 · 당첨 15명 · 약 93.2:1 · 방금 전 집계" aria-label="인스타그램 댓글 1,398개 · 당첨 15명 · 약 93.2:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,398</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>15</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>93.2:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 1,398개 · 당첨 15명 · 약 93.2:1 · 1시간 전 집계" aria-label="인스타그램 댓글 1,398개 · 당첨 15명 · 약 93.2:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,398</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>15</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>93.2:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">투썸플레이스 스초생 R 외 1종 (15명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -2744,7 +2757,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321982.html">[키사] 갖고 싶은 부츠 번호 댓글로 키사 부츠 받자</a></h3>
         <p class="card-summary">갖고 싶은 부츠 번호 댓글로 키사 부츠</p>
-        <p class="igstat" title="인스타그램 댓글 1,111개 · 당첨 16명 · 약 69.4:1 · 방금 전 집계" aria-label="인스타그램 댓글 1,111개 · 당첨 16명 · 약 69.4:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,111</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>16</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>69.4:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 1,111개 · 당첨 16명 · 약 69.4:1 · 1시간 전 집계" aria-label="인스타그램 댓글 1,111개 · 당첨 16명 · 약 69.4:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,111</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>16</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>69.4:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">KISSA 부츠 외 2종 (16명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -2824,7 +2837,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321983.html">[EBS AI이솦] AI이솦 빈칸 퀴즈 맞히고 투썸케이크 받자</a></h3>
         <p class="card-summary">AI이솦 빈칸 퀴즈 맞히고 투썸케이크</p>
-        <p class="igstat" title="인스타그램 댓글 1,899개 · 당첨 14명 · 약 135.6:1 · 방금 전 집계" aria-label="인스타그램 댓글 1,899개 · 당첨 14명 · 약 135.6:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,899</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>14</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>135.6:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 1,899개 · 당첨 14명 · 약 135.6:1 · 1시간 전 집계" aria-label="인스타그램 댓글 1,899개 · 당첨 14명 · 약 135.6:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,899</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>14</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>135.6:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">투썸 스트로베리 초콜릿 생크림 케이크 외 2종 (14명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 퀴즈 정답</dd></div>
@@ -3059,7 +3072,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/hanpun-dgjbu1hkmb3.html">[한푼줍줍 오픈 기념] 구경만 해도 메가커피 25잔</a></h3>
         <p class="card-summary"></p>
-        <p class="igstat" title="인스타그램 댓글 269개 · 당첨 25명 · 약 10.8:1 · 방금 전 집계" aria-label="인스타그램 댓글 269개 · 당첨 25명 · 약 10.8:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>269</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>25</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>10.8:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 269개 · 당첨 25명 · 약 10.8:1 · 1시간 전 집계" aria-label="인스타그램 댓글 269개 · 당첨 25명 · 약 10.8:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>269</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>25</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>10.8:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">메가MGC커피 아메리카노(ICE) 25명</dd></div>
           <div><dt>참여</dt><dd>인스타그램 팔로우·좋아요·댓글</dd></div>
@@ -3287,7 +3300,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/noely-dghkkv8hjip.html">노엘리 팔로우 &amp; 댓글</a></h3>
         <p class="card-summary"></p>
-        <p class="igstat" title="인스타그램 댓글 365개 · 당첨 22명 · 약 16.6:1 · 방금 전 집계" aria-label="인스타그램 댓글 365개 · 당첨 22명 · 약 16.6:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>365</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>22</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>16.6:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 365개 · 당첨 22명 · 약 16.6:1 · 1시간 전 집계" aria-label="인스타그램 댓글 365개 · 당첨 22명 · 약 16.6:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>365</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>22</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>16.6:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">투웨이 하이넥 니트 집업 (2명) + 메가커피 아메리카노 (20명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 팔로우·좋아요·댓글</dd></div>
@@ -3626,7 +3639,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321970.html">[이금기] 올해 가장 맛있던 메뉴 댓글로 굴소스 받자</a></h3>
         <p class="card-summary">올해 가장 맛있던 메뉴 댓글로 굴소스</p>
-        <p class="igstat" title="인스타그램 댓글 1,033개 · 당첨 15명 · 약 68.9:1 · 방금 전 집계" aria-label="인스타그램 댓글 1,033개 · 당첨 15명 · 약 68.9:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,033</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>15</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>68.9:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 1,033개 · 당첨 15명 · 약 68.9:1 · 1시간 전 집계" aria-label="인스타그램 댓글 1,033개 · 당첨 15명 · 약 68.9:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,033</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>15</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>68.9:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">5천원 (15명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -3679,7 +3692,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321934.html">[삼척시] 2027년 새해 소망 댓글로 네이버페이 1만원 받자</a></h3>
         <p class="card-summary">2027년 새해 소망 댓글로 네이버페이 1만원</p>
-        <p class="igstat" title="인스타그램 댓글 1,619개 · 당첨 30명 · 약 54:1 · 방금 전 집계" aria-label="인스타그램 댓글 1,619개 · 당첨 30명 · 약 54:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,619</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>30</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>54:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 1,619개 · 당첨 30명 · 약 54:1 · 1시간 전 집계" aria-label="인스타그램 댓글 1,619개 · 당첨 30명 · 약 54:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,619</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>30</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>54:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">네이버페이 포인트 1만원권 (30명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -3940,7 +3953,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321933.html">[부천시] 부천 빙파니아 개장 퀴즈 풀고 케이크 받자</a></h3>
         <p class="card-summary">부천 빙파니아 개장 퀴즈 풀고 케이크</p>
-        <p class="igstat" title="인스타그램 댓글 1,004개 · 당첨 30명 · 약 33.5:1 · 방금 전 집계" aria-label="인스타그램 댓글 1,004개 · 당첨 30명 · 약 33.5:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,004</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>30</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>33.5:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 1,004개 · 당첨 30명 · 약 33.5:1 · 1시간 전 집계" aria-label="인스타그램 댓글 1,004개 · 당첨 30명 · 약 33.5:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,004</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>30</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>33.5:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">파리바게뜨 티라미수 조각케이크+아이스 아메리카노 (30명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 퀴즈 정답</dd></div>
@@ -4517,7 +4530,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321952.html">[한국산림복지진흥원] 복권기금 초성퀴즈 풀고 네이버페이 받자</a></h3>
         <p class="card-summary">복권기금 초성퀴즈 풀고 네이버페이</p>
-        <p class="igstat" title="인스타그램 댓글 4,235개 · 당첨 20명 · 약 211.8:1 · 방금 전 집계" aria-label="인스타그램 댓글 4,235개 · 당첨 20명 · 약 211.8:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>4,235</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>20</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>211.8:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 4,235개 · 당첨 20명 · 약 211.8:1 · 1시간 전 집계" aria-label="인스타그램 댓글 4,235개 · 당첨 20명 · 약 211.8:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>4,235</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>20</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>211.8:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">네이버페이 1만원권 (20명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 퀴즈 정답</dd></div>
@@ -5050,7 +5063,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321855.html">[바이유어] 파우더 필요성을 이모지로 표현하고 경품 받자</a></h3>
         <p class="card-summary">파우더 필요성을 이모지로 표현하고 경품</p>
-        <p class="igstat" title="인스타그램 댓글 352개 · 당첨 3명 · 약 117.3:1 · 방금 전 집계" aria-label="인스타그램 댓글 352개 · 당첨 3명 · 약 117.3:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>352</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>3</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>117.3:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 352개 · 당첨 3명 · 약 117.3:1 · 1시간 전 집계" aria-label="인스타그램 댓글 352개 · 당첨 3명 · 약 117.3:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>352</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>3</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>117.3:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">루스파우더 또는 글로우스틱 샤인 랜덤 1종 (3명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
@@ -5135,7 +5148,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321853.html">[동아제약] 연말 건강관리 고민 댓글로 건강식품 받자</a></h3>
         <p class="card-summary">연말 건강관리 고민 댓글로 건강식품</p>
-        <p class="igstat" title="인스타그램 댓글 461개 · 당첨 10명 · 약 46.1:1 · 방금 전 집계" aria-label="인스타그램 댓글 461개 · 당첨 10명 · 약 46.1:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>461</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>10</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>46.1:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 461개 · 당첨 10명 · 약 46.1:1 · 1시간 전 집계" aria-label="인스타그램 댓글 461개 · 당첨 10명 · 약 46.1:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>461</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>10</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>46.1:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">모닝케어 간솔루션 락토바이브 패밀리 아일로 듀얼 슬림컷 중 선택 (10명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -5611,7 +5624,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321818.html">[LG유플러스] 트리 이모지 연속댓글로 스초생 받자</a></h3>
         <p class="card-summary">트리 이모지 연속댓글로 스초생</p>
-        <p class="igstat" title="인스타그램 댓글 3,730개 · 당첨 35명 · 약 106.6:1 · 방금 전 집계" aria-label="인스타그램 댓글 3,730개 · 당첨 35명 · 약 106.6:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>3,730</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>35</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>106.6:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 3,730개 · 당첨 35명 · 약 106.6:1 · 1시간 전 집계" aria-label="인스타그램 댓글 3,730개 · 당첨 35명 · 약 106.6:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>3,730</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>35</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>106.6:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">투썸플레이스 크림탑 스초생 (5명) · 위니비니 젤리 어드벤트캘린더 (10명) · 메가MGC커피 딸기라떼 (20명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -5716,7 +5729,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321821.html">[사리풀빌라] 경주 댓글 쓰고 풀빌라 숙박권 노리자</a></h3>
         <p class="card-summary">경주 댓글 쓰고 풀빌라 숙박권</p>
-        <p class="igstat" title="인스타그램 댓글 1,305개 · 방금 전 집계" aria-label="인스타그램 댓글 1,305개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,305</b>개</span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 1,305개 · 1시간 전 집계" aria-label="인스타그램 댓글 1,305개 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,305</b>개</span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">랜덤기프티콘</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -5977,7 +5990,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321833.html">[교원그룹] 교원라이프 상품명 맞히고 투썸커피 받자</a></h3>
         <p class="card-summary">교원라이프 상품명 맞히고 투썸커피</p>
-        <p class="igstat" title="인스타그램 댓글 1,780개 · 당첨 70명 · 약 25.4:1 · 방금 전 집계" aria-label="인스타그램 댓글 1,780개 · 당첨 70명 · 약 25.4:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,780</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>70</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>25.4:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 1,780개 · 당첨 70명 · 약 25.4:1 · 1시간 전 집계" aria-label="인스타그램 댓글 1,780개 · 당첨 70명 · 약 25.4:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,780</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>70</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>25.4:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">이벤트 상품: 투썸플레이스 아메리카노 R (70명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
@@ -6542,7 +6555,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/myevent-6509082.html">내 얘기다! 싶은 이모지 댓글 달고 네이버 페이 받기</a></h3>
         <p class="card-summary"></p>
-        <p class="igstat" title="인스타그램 댓글 509개 · 당첨 20명 · 약 25.4:1 · 방금 전 집계" aria-label="인스타그램 댓글 509개 · 당첨 20명 · 약 25.4:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>509</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>20</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>25.4:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 509개 · 당첨 20명 · 약 25.4:1 · 1시간 전 집계" aria-label="인스타그램 댓글 509개 · 당첨 20명 · 약 25.4:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>509</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>20</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>25.4:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">네이버페이 포인트 5,000원 (20명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -6887,7 +6900,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321697.html">[사이버 유엔기념공원] 헌화 추모댓글 남기고 배라 3만원권 받자</a></h3>
         <p class="card-summary">헌화 추모댓글</p>
-        <p class="igstat" title="인스타그램 댓글 1,471개 · 방금 전 집계" aria-label="인스타그램 댓글 1,471개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,471</b>개</span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 1,471개 · 1시간 전 집계" aria-label="인스타그램 댓글 1,471개 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,471</b>개</span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">배라 3만원권</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -7337,7 +7350,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321711.html">[동양생명] 올해 이룬 목표 댓글로 스타벅스상품권 받자</a></h3>
         <p class="card-summary">올해 이룬 목표 댓글로 스타벅스상품권</p>
-        <p class="igstat" title="인스타그램 댓글 638개 · 당첨 10명 · 약 63.8:1 · 방금 전 집계" aria-label="인스타그램 댓글 638개 · 당첨 10명 · 약 63.8:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>638</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>10</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>63.8:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 638개 · 당첨 10명 · 약 63.8:1 · 1시간 전 집계" aria-label="인스타그램 댓글 638개 · 당첨 10명 · 약 63.8:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>638</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>10</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>63.8:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">: 스타벅스상품권1만원권 / 팔로우 확인된 참여자 +태그한친구(10명 (10명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -7468,7 +7481,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321717.html">[경상북도개발공사] 새해 보고 싶은 콘텐츠 추천하고 에어팟 받자</a></h3>
         <p class="card-summary">새해 보고 싶은 콘텐츠 추천하고 에어팟</p>
-        <p class="igstat" title="인스타그램 댓글 2,145개 · 당첨 141명 · 약 15.2:1 · 방금 전 집계" aria-label="인스타그램 댓글 2,145개 · 당첨 141명 · 약 15.2:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>2,145</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>141</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>15.2:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 2,145개 · 당첨 141명 · 약 15.2:1 · 1시간 전 집계" aria-label="인스타그램 댓글 2,145개 · 당첨 141명 · 약 15.2:1 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>2,145</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>141</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>15.2:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">에어팟5 ANC (1명) · 네이버페이 3만 원권 (40명) · GS25 편의점 1만 원권 (100명)</dd></div>
           <div><dt>참여</dt><dd>인스타그램에서 참여</dd></div>
@@ -8204,7 +8217,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321576.html">[서울특별시체육회] 자전거장 사행시 짓고 스타벅스 받자</a></h3>
         <p class="card-summary">자전거장 사행시 짓고 스타벅스</p>
-        <p class="igstat" title="인스타그램 댓글 289개 · 방금 전 집계" aria-label="인스타그램 댓글 289개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>289</b>개</span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 289개 · 1시간 전 집계" aria-label="인스타그램 댓글 289개 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>289</b>개</span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">스타벅스 아메리카노 기프티콘</dd></div>
           <div><dt>참여</dt><dd>인스타그램 퀴즈 정답</dd></div>
@@ -8257,7 +8270,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321605.html">[JB] 소비자중심경영 초성퀴즈 풀고 치킨 받자</a></h3>
         <p class="card-summary">소비자중심경영 초성퀴즈</p>
-        <p class="igstat" title="인스타그램 댓글 2,448개 · 방금 전 집계" aria-label="인스타그램 댓글 2,448개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>2,448</b>개</span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 2,448개 · 1시간 전 집계" aria-label="인스타그램 댓글 2,448개 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>2,448</b>개</span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">치킨</dd></div>
           <div><dt>참여</dt><dd>인스타그램 퀴즈 정답</dd></div>
@@ -9718,7 +9731,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/88179b6ece.html">한국의료분쟁조정중재원 릴레이 퀴즈쇼</a></h3>
         <p class="card-summary"></p>
-        <p class="igstat" title="인스타그램 댓글 7,580개 · 방금 전 집계" aria-label="인스타그램 댓글 7,580개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>7,580</b>개</span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 7,580개 · 1시간 전 집계" aria-label="인스타그램 댓글 7,580개 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>7,580</b>개</span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">메가커피 5,000원 상품권 (전원증정)</dd></div>
           <div><dt>참여</dt><dd>인스타그램 팔로우·댓글·퀴즈 정답</dd></div>
@@ -10785,7 +10798,7 @@ body.ai-open{overflow:hidden}
         </div>
         <h3 class="card-title"><a class="card-link" href="/e/eventhouse-321214.html">[대한민국 정부] 문화예술패스 활용팁 댓글로 문화상품권 받자</a></h3>
         <p class="card-summary">문화예술패스 활용팁 댓글로 문화</p>
-        <p class="igstat" title="인스타그램 댓글 993개 · 방금 전 집계" aria-label="인스타그램 댓글 993개 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>993</b>개</span><span class="igstat-when">12/7 20:56 기준</span></p>
+        <p class="igstat" title="인스타그램 댓글 993개 · 1시간 전 집계" aria-label="인스타그램 댓글 993개 · 1시간 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>993</b>개</span><span class="igstat-when">12/7 20:56 기준</span></p>
         <dl class="card-meta">
           <div><dt>경품</dt><dd class="prize">상품권</dd></div>
           <div><dt>참여</dt><dd>인스타그램 댓글</dd></div>
@@ -24838,7 +24851,7 @@ body.ai-open{overflow:hidden}
       <p class="foot-channels">알림 채널 · <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램 채널 @eventhanpun</a><span aria-hidden="true"> · </span><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a></p>
       <strong>한푼줍줍</strong><br>
       정확한 참여 조건은 주최 측 원문을 확인해 주세요.<br>
-      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · 최종 업데이트 2026-12-07 21:55
+      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · 최종 업데이트 2026-12-07 22:06
       <p class="foot-notice">※ 이 사이트가 정리한 이벤트 목록·요약 데이터의 <b>무단 복제·재배포 및 유사 서비스·미러 사이트 구축은 금지</b>합니다. 개인 알림(메모·RSS·캘린더)과 AI 검색·요약에서 출처를 밝혀 참조하는 경우 외의 사용은 제한됩니다. 자세한 내용은 <a href="about.html#copyright">저작권과 이용 조건</a>을 보세요.</p>
       <div class="foot-extra">AI 비서·에이전트용: <a href="agent.html">에이전트 안내</a> · <a href="llms.txt">llms.txt</a></div>
       <div class="foot-extra">한푼줍줍 소개 글: <a href="https://dreamboat.kr/discover/hanpun-prize-event-public-survey-quiz-collection" target="_blank" rel="noopener">드림보트(Dreamboat) 앱·서비스 소개</a></div>
@@ -24968,7 +24981,7 @@ body.ai-open{overflow:hidden}
 </script>
 
 <script>
-/* 오늘의 3분 컷 — 가로로 넘치는 화면(휴대폰)에서 3.8초마다 다음 카드로 부드럽게 넘어간다.
+/* 간단 참여 30초 컷 — 가로로 넘치는 화면(휴대폰)에서 3.8초마다 다음 카드로 부드럽게 넘어간다.
    마우스를 올리거나 손으로 넘기는 동안에는 멈추고, 손을 떼면 다시 돈다. */
 (function () {
   var list = document.querySelector('.quick-list');
@@ -48154,7 +48167,7 @@ body.ai-open{overflow:hidden}
   });
   syncDoneSummary();
 
-  // '오늘의 3분 컷' 칩을 누르면 원문으로 가면서 '참여하기'와 같은 카운터를 올린다.
+  // '간단 참여 30초 컷' 칩을 누르면 원문으로 가면서 '참여하기'와 같은 카운터를 올린다.
   Array.prototype.slice.call(document.querySelectorAll('.quick-card')).forEach(function (chip) {
     if (chip && chip.addEventListener) chip.addEventListener('click', function () { countHit(chip); });
   });
