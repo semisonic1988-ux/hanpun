@@ -6,13 +6,77 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 17:36:23 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:37:17 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>[강남라이프] 가로세로 낱말퀴즈 풀고 상품권 받자</title>
+      <link>https://gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_06.html</link>
+      <guid isPermaLink="false">hanpun:eventhouse:322102</guid>
+      <pubDate>Mon, 07 Dec 2026 18:36:38 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>가로세로 낱말퀴즈 풀고 상품권
+경품: 이마트 3만원권 (20명)
+참여: 퀴즈 정답
+주최: 강남라이프
+마감: 2026-12-20
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[2027 논산세계딸기산업엑스..] 다른 그림 찾고 딸기엑스포 입장권 받자</title>
+      <link>https://www.instagram.com/p/Dggh5vxElhX</link>
+      <guid isPermaLink="false">hanpun:eventhouse:322099</guid>
+      <pubDate>Mon, 07 Dec 2026 18:36:36 +0900</pubDate>
+      <category>SNS</category>
+      <description>다른 그림 찾고 딸기엑스포 입장권
+경품: 2027 논산세계딸기산업엑스포 성인 입장권 2매 외 1종 (60명)
+참여: 인스타그램에서 참여
+주최: 2027 논산세계딸기산업엑스포
+마감: 2026-12-20
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[크라스탄 오르조&amp;비타돌체..] 오르조 함께 마실 친구 태그하고 랜덤박스 받자</title>
+      <link>https://www.instagram.com/p/Dgea0B7n8kE</link>
+      <guid isPermaLink="false">hanpun:eventhouse:322095</guid>
+      <pubDate>Mon, 07 Dec 2026 18:36:34 +0900</pubDate>
+      <category>SNS</category>
+      <description>오르조 함께 마실 친구 태그하고 랜덤박스
+경품: 오르조 스페셜 랜덤박스 외 2종 (15명)
+참여: 인스타그램에서 참여
+주최: 크라스탄 오르조&amp;비타돌체
+마감: 2026-12-18
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[필터나라] 샤워기 기대평 댓글로 필론 샤워기 챙기자</title>
+      <link>https://www.instagram.com/p/DgY1zojCNfk</link>
+      <guid isPermaLink="false">hanpun:eventhouse:322086</guid>
+      <pubDate>Mon, 07 Dec 2026 18:36:30 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: FILON F3 프리미엄 샤워기+리필 필터 4세트
+참여: 인스타그램 댓글
+주최: 필터나라
+마감: 2026-12-14
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[건강보험심사평가원] 궁금한 비급여 진료비 댓글로 네이버페이 받자</title>
+      <link>https://www.instagram.com/p/DgovYKAj0WI</link>
+      <guid isPermaLink="false">hanpun:eventhouse:322122</guid>
+      <pubDate>Mon, 07 Dec 2026 18:36:28 +0900</pubDate>
+      <category>투표</category>
+      <description>궁금한 비급여 진료비 댓글로 네이버페이
+경품: 네이버페이 포인트 5천원 (100명)
+참여: 인스타그램 댓글·투표
+주최: 건강보험심사평가원
+마감: 2026-12-13
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[푸디버디] 아이 칭찬 댓글로 이브자리 이불세트 받자</title>
       <link>https://www.instagram.com/p/DgY01fBEo4u</link>
@@ -582,68 +646,6 @@
 참여: 인스타그램 댓글
 주최: 키사
 마감: 2026-12-07
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[신한투자증권] 나에게 필요한 절세 TIP 남기고 디저트 세트 받자</title>
-      <link>https://www.youtube.com/watch?v=1Ns943zRhPI</link>
-      <guid isPermaLink="false">hanpun:eventhouse:321981</guid>
-      <pubDate>Sun, 06 Dec 2026 16:06:32 +0900</pubDate>
-      <category>SNS</category>
-      <description>나에게 필요한 절세 TIP 남기고 디저트 세트
-경품: 투썸플레이스 디저트 세트 (10명)
-참여: 유튜브에서 참여
-주최: 신한투자증권
-마감: 2026-12-07
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[계림바스] 새해 포춘쿠키 고르고 배민 1만원 챙기자</title>
-      <link>https://www.instagram.com/p/DgY21EegTu7</link>
-      <guid isPermaLink="false">hanpun:eventhouse:321980</guid>
-      <pubDate>Sun, 06 Dec 2026 16:06:30 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: LS650SE 비데 외 2종 (26명)
-참여: 인스타그램에서 참여
-주최: 계림바스
-마감: 2026-12-07
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[EBS AI이솦] AI이솦 빈칸 퀴즈 맞히고 투썸케이크 받자</title>
-      <link>https://www.instagram.com/p/DghHiPKv9lx</link>
-      <guid isPermaLink="false">hanpun:eventhouse:321983</guid>
-      <pubDate>Sun, 06 Dec 2026 16:06:28 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>AI이솦 빈칸 퀴즈 맞히고 투썸케이크
-경품: 투썸 스트로베리 초콜릿 생크림 케이크 외 2종 (14명)
-참여: 인스타그램 퀴즈 정답
-주최: EBS AI이솦
-마감: 2026-12-07
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[종로구] 인스타그램 퀴즈 이벤트 추첨</title>
-      <link>https://www.instagram.com/jongnogu_official?dmpr=cmtwNzZ6aXF5Z2Mz</link>
-      <guid isPermaLink="false">hanpun:84eac1cf63</guid>
-      <pubDate>Sun, 06 Dec 2026 13:13:39 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 링크에서 확인
-참여: 인스타그램 퀴즈 정답
-주최: 종로구
-마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[부산환경공단] SNS 만족도 조사</title>
-      <link>https://docs.google.com/forms/d/e/1FAIpQLSdM8EjawjpTTzbOoucPScbBcX1c6E_eLGr7fcuuhzNUYfwYWA/viewform</link>
-      <guid isPermaLink="false">hanpun:09d23acc71</guid>
-      <pubDate>Sun, 06 Dec 2026 11:13:40 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 배달의민족 1만원권 (40명)
-참여: 설문 응답
-주최: 부산환경공단
-마감: 2026-12-10
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
