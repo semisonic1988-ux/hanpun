@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:50:24 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:28:53 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -78,7 +78,7 @@
     </item>
     <item>
       <title>[인천국제공항] 인천공항 ESG경영 아이디어 제출하고 상품권 받자</title>
-      <link>https://airport.kr/co_ko/663/subview.do</link>
+      <link>https://www.airport.kr/bbs/co_ko/95/139719/artclView.do</link>
       <guid isPermaLink="false">hanpun:eventhouse:322084</guid>
       <pubDate>Mon, 07 Dec 2026 08:19:24 +0900</pubDate>
       <category>폼제출</category>
