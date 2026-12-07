@@ -6,13 +6,58 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 20:56:06 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:03:23 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>코웨이 2026 가전대상 특집전 알림신청</title>
+      <link>https://www.coway.com/cowaylive/detail/38</link>
+      <guid isPermaLink="false">hanpun:5b3456d912</guid>
+      <pubDate>Mon, 07 Dec 2026 21:01:25 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 바나나 우유 (1,000명)
+참여: 링크에서 참여
+주최: 코웨이
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>이호선의 쉼표 퀴즈(유튭구독)이벤트-네페1만100명</title>
+      <link>https://docs.google.com/forms/d/e/1FAIpQLSfOK3KCcOA4CrcqjstrrdHYOn8gr8D-jnPvUq9zc7ZPSPqm3g/viewform?utm_content=link_in_bio&amp;fbclid=PAZXh0bgNhZW0DMTAwAHBkb2YCc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGn5ao5ZFJYDMNVWQanKbgPc--rtLOk5oiSAECXMMl7lL7RPDEwtmcUZhEGng0_aem_Ji3cQR-8n_Lm1liQaLKyMQ</link>
+      <guid isPermaLink="false">hanpun:cac4d03ef0</guid>
+      <pubDate>Mon, 07 Dec 2026 21:01:23 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 네페 10,000원 상당 100명
+참여: 구독·퀴즈 정답
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>댓글작성 춘식이 미니페이스 쿠션 추첨100명</title>
+      <link>https://makers.kakao.com/promotion/1964?f=pf_mc_261207&amp;t_ch=talk_chatroom_msg&amp;referer=talk_chatroom_msg</link>
+      <guid isPermaLink="false">hanpun:394dadf6f2</guid>
+      <pubDate>Mon, 07 Dec 2026 21:01:21 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: 추첨 100명
+참여: 댓글
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>KOPIS 이용자 만족도 조사</title>
+      <link>https://www.surveys.kr/2026/gokams/user.asp</link>
+      <guid isPermaLink="false">hanpun:daa58f57d3</guid>
+      <pubDate>Mon, 07 Dec 2026 21:01:20 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 모바일 상품권 5천원 (1,000명)
+참여: 설문 응답
+마감: 2026-12-15
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>hy프레딧 댓글쓰고 1000원 추첨100명</title>
       <link>https://m.fredit.co.kr/exhibition/fredit/event-fredit-main-detail?bbmId=1000015465</link>
@@ -587,56 +632,6 @@
 참여: 네이버 블로그에서 참여
 주최: 인천시사회서비스원
 마감: 2026-12-11
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[전남광주통합특별시 북구] 국회도서관 광주분관 유치 서명 커피</title>
-      <link>https://blog.naver.com/gjbukgu/224503743645</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322112</guid>
-      <pubDate>Mon, 07 Dec 2026 08:47:09 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 커피쿠폰 (200명)
-참여: 네이버 블로그에서 참여
-주최: 전남광주통합특별시 북구
-마감: 2026-12-25
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[인천관광공사] 인천관광 SNS 만족도 조사하고 메가커피 받자</title>
-      <link>https://www.instagram.com/p/Dgg50b_tQJg</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322110</guid>
-      <pubDate>Mon, 07 Dec 2026 08:47:07 +0900</pubDate>
-      <category>설문</category>
-      <description>인천관광 SNS 만족도 조사하고 메가커피
-경품: 메가MGC커피 HOT 아메리카노 (50명)
-참여: 인스타그램 설문 응답
-주최: 인천관광공사
-마감: 2026-12-20
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[부산광역시교육청 션이] 션이 응원 댓글 남기고 문화상품권 챙기자</title>
-      <link>https://www.instagram.com/p/DgjE74lCFU8</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322111</guid>
-      <pubDate>Mon, 07 Dec 2026 08:47:05 +0900</pubDate>
-      <category>댓글</category>
-      <description>경품: 모바일 문화상품권 5천원권 (100명)
-참여: 인스타그램 댓글
-주최: 부산광역시교육청 션이
-마감: 2026-12-20
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[한국과학기술정보연구원] 과학향기 유튜브 채널 구독하고 커피 받자</title>
-      <link>https://www.youtube.com/post/UgkxERlEFdTty5Ih6Gi_uBtc4MFRvAkZGlsn</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322113</guid>
-      <pubDate>Mon, 07 Dec 2026 08:47:03 +0900</pubDate>
-      <category>SNS</category>
-      <description>과학향기 유튜브 채널 구독하고 커피
-경품: 커피 기프티콘 (300명)
-참여: 유튜브 구독
-주최: 한국과학기술정보연구원
-마감: 2026-12-18
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>

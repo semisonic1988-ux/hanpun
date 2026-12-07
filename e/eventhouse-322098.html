@@ -375,7 +375,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       <a class="nav-item" href="/index.html#hot" data-nav="top">인기 TOP</a>
       <span class="nav-ink" id="nav-ink" aria-hidden="true"></span>
     </nav>
-    <span class="header-count">진행 중 <b>397</b></span>
+    <span class="header-count">진행 중 <b>401</b></span>
     <form class="header-search" action="/index.html" method="get" role="search">
       <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg></span>
       <label class="sr-only" for="q">이벤트 검색</label>
@@ -403,6 +403,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       <h1 class="ev-title">[비발디파크] 연말 계획 댓글 남기고 순우유 케이크 받자</h1>
       <p class="ev-sum">연말 계획 댓글 남기고 순우유 케이크</p>
       
+        <p class="igstat" title="인스타그램 댓글 1,582개 · 당첨 10명 · 약 158.2:1 · 방금 전 집계" aria-label="인스타그램 댓글 1,582개 · 당첨 10명 · 약 158.2:1 · 방금 전 집계"><span class="k-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20.4 15.2a2 2 0 0 1-2 2H8.6L4.6 21.2V6a2 2 0 0 1 2-2h11.8a2 2 0 0 1 2 2Z"/></svg></span><span class="igstat-n">댓글 <b>1,582</b>개<span class="igstat-dot" aria-hidden="true">·</span>당첨 <b>10</b>명<span class="igstat-dot" aria-hidden="true">·</span><span class="igstat-ratio">약 <b>158.2:1</b></span></span><span class="igstat-when">12/7 20:56 기준</span></p>
       <dl class="ev-meta">
           <div><dt>경품</dt><dd class="prize">뚜레쥬르 케이크 속에 순우유 (10명)</dd></div>
           <div><dt>당첨</dt><dd>10명</dd></div>
@@ -1026,28 +1027,36 @@ footer{border-top:1px solid var(--line); background:#fff}
       say(block, '지금은 저장이 안 돼요. 잠시 뒤 다시 눌러 주세요.');
       return;
     }
+    var cur = toNum(block.getAttribute(kind === 'ann' ? 'data-ann-count' : 'data-win-count'));
+    var annCur = toNum(block.getAttribute('data-ann-count'));
+    var annKey = block.getAttribute('data-ann-key') || '';
+    var autoAnn = (kind === 'win' && annKey && !state.ann);
     btn.setAttribute('aria-pressed', 'true');
+    paintCount(block, kind, cur + 1);
+    if (autoAnn) paintCount(block, 'ann', annCur + 1);
+    state[kind] = 1;
+    if (autoAnn) state.ann = 1;
+    mine[id] = state;
+    saveMine(mine);
+    paintMine(block);
+    say(block, kind === 'win' ? '당첨 인증을 남겼어요. 축하드려요!' : '발표 확인을 남겼어요. 다음 사람에게 도움이 돼요.');
     request('hit', key).then(function (data) {
       if (typeof data.value === 'number') paintCount(block, kind, data.value);
-      state[kind] = 1;
+      if (autoAnn) {
+        request('hit', annKey).then(function (annData) {
+          if (typeof annData.value === 'number') paintCount(block, 'ann', annData.value);
+        })['catch'](function () {});
+      }
+    })['catch'](function () {
+      paintCount(block, kind, cur);
+      delete state[kind];
+      if (autoAnn) {
+        paintCount(block, 'ann', annCur);
+        delete state.ann;
+      }
       mine[id] = state;
       saveMine(mine);
       paintMine(block);
-      if (kind === 'win') {
-        say(block, '당첨 인증을 남겼어요. 축하드려요!');
-        // 당첨됐다면 발표도 나온 것이므로, 발표 확인도 아직 안 남겼으면 함께 남긴다.
-        var annKey = block.getAttribute('data-ann-key') || '';
-        if (annKey && !state.ann && canFetch) {
-          request('hit', annKey).then(function (annData) {
-            if (typeof annData.value === 'number') paintCount(block, 'ann', annData.value);
-            state.ann = 1; mine[id] = state; saveMine(mine); paintMine(block);
-          })['catch'](function () {});
-        }
-      } else {
-        say(block, '발표 확인을 남겼어요. 다음 사람에게 도움이 돼요.');
-      }
-    })['catch'](function () {
-      btn.setAttribute('aria-pressed', 'false');
       say(block, '지금은 저장이 안 돼요. 잠시 뒤 다시 눌러 주세요.');
     });
   }
