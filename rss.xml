@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:28:53 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:35:25 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -564,18 +564,6 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>(사천해양경찰서)좀 더 안전한 내일을 위한 국민 설문조사</title>
-      <link>https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&amp;qustnr_id=f0ac9761e1b8441f8af85bec9a6eac04</link>
-      <guid isPermaLink="false">hanpun:sotong:f0ac9761e1b8441f8af85bec9a6eac04</guid>
-      <pubDate>Fri, 04 Dec 2026 17:30:12 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 링크에서 확인
-참여: 설문 응답
-주최: 해양경찰청 남해지방해양경찰청 사천해양경찰서 경비구조과
-마감: 2026-12-11
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
       <title>강화질 시루 카톡 친구 추가 이벤트(커피쿠폰 500명</title>
       <link>http://pf.kakao.com/_hIjwX/115472642</link>
       <guid isPermaLink="false">hanpun:88d6221eaa</guid>
@@ -635,6 +623,19 @@
 참여: 인스타그램에서 참여
 주최: 서천군
 마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[강릉시] 강릉시 유튜브 구독하고 배라 파인트 받자</title>
+      <link>https://www.instagram.com/p/Dgen0f7oB4p</link>
+      <guid isPermaLink="false">hanpun:eventhouse:321931</guid>
+      <pubDate>Fri, 04 Dec 2026 17:00:53 +0900</pubDate>
+      <category>SNS</category>
+      <description>강릉시 유튜브 구독하고 배라 파인트
+경품: 배스킨라빈스 파인트 (10명)
+참여: 인스타그램 구독
+주최: 강릉시
+마감: 2026-12-20
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
