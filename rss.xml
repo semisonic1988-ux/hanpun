@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 19:50:20 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:58:42 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -131,7 +131,7 @@
       <guid isPermaLink="false">hanpun:sotong:bdf8e937ee0a40eabb604046e39ccd28</guid>
       <pubDate>Mon, 07 Dec 2026 19:07:09 +0900</pubDate>
       <category>투표</category>
-      <description>경품: 모바일 쿠폰
+      <description>경품: 모바일 쿠폰 (20명)
 참여: 투표
 주최: 한국도로공사
 마감: 2026-12-13
@@ -182,7 +182,7 @@
       <guid isPermaLink="false">hanpun:eventhouse:322086</guid>
       <pubDate>Mon, 07 Dec 2026 18:36:30 +0900</pubDate>
       <category>댓글</category>
-      <description>경품: FILON F3 프리미엄 샤워기+리필 필터 4세트
+      <description>경품: FILON F3 프리미엄 샤워기+리필 필터 4세트 (1명)
 참여: 인스타그램 댓글
 주최: 필터나라
 마감: 2026-12-14
