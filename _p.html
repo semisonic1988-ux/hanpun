@@ -35,6 +35,7 @@ button{font:inherit;cursor:pointer}
 .logo{display:inline-flex; align-items:center; gap:7px; font-weight:800; font-size:16.5px; letter-spacing:-0.03em}
 .logo b{display:inline-grid; place-items:center; width:24px; height:24px; border-radius:8px; background:var(--ink); color:#fff; font-size:13px}
 .header-badge{margin-left:auto; font-size:11.5px; font-weight:700; color:var(--brand); background:var(--brand-soft); padding:4px 9px; border-radius:999px}
+.header-badge.sample{margin-left:6px; color:#8a6a45; background:#fff6ea}
 
 .wrap{max-width:520px; margin:0 auto; padding:18px 16px 0}
 .hero{background:linear-gradient(180deg,#f7f5ff,#fff); border:1px solid #e6e2fb; border-radius:20px; padding:20px 18px 18px; box-shadow:var(--shadow)}
@@ -125,6 +126,7 @@ button{font:inherit;cursor:pointer}
 <header class="site-header">
   <a class="logo" href="https://hanpun.xyz/"><b>₩</b>한푼줍줍</a>
   <span class="header-badge">프로토타입</span>
+  <span class="header-badge sample">샘플 데이터</span>
 </header>
 
 <main class="wrap">
@@ -179,15 +181,24 @@ button{font:inherit;cursor:pointer}
   var DONE_KEY = 'hanpun_done_ids';
   // data.json(같은 폴더)을 읽어 후보를 만들고, 없으면 아래 샘플로 동작한다.
   var SAMPLE = [
-    {id:'sample-1', displayTitle:'겨울 간식 자판기 응원하고 커피 받자', displayHost:'우리은행', prize:'메가커피 아메리카노',
-     method:'댓글', difficulty:'1~2분', endDate:'2026-12-31', daysLeft:24, kind:'댓글', easy:true, noSignup:true,
-     url:'https://hanpun.xyz/', summary:'자판기에서 받고 싶은 간식을 댓글로 남기면 추첨으로 증정'},
+    {id:'sample-1', displayTitle:'겨울 간식 자판기 응원하고 커피 받자', displayHost:'우리은행', prize:'메가커피 아메리카노 (9,000명)',
+     method:'설문', difficulty:'1~2분', endDate:'2026-12-31', daysLeft:24, kind:'설문', easy:true, noSignup:true,
+     url:'https://hanpun.xyz/', summary:'자판기에서 받고 싶은 간식을 남기면 추첨으로 증정'},
     {id:'sample-2', displayTitle:'비급여 진료비 퀴즈 풀고 네이버페이 받자', displayHost:'건강보험심사평가원', prize:'네이버페이 5천원 (100명)',
      method:'퀴즈', difficulty:'1~2분', endDate:'2026-12-13', daysLeft:6, kind:'퀴즈', easy:true, noSignup:true,
      url:'https://hanpun.xyz/', summary:'OX 퀴즈 정답을 고르면 응모 완료'},
     {id:'sample-3', displayTitle:'엘프 인증하고 상품권 3만원 받자', displayHost:'신세계V', prize:'신세계백화점 상품권 3만원권 (100명)',
      method:'설문', difficulty:'1~2분', endDate:'2026-12-24', daysLeft:17, kind:'설문', easy:true, noSignup:false,
-     url:'https://hanpun.xyz/', summary:'앱에서 엘프 인증 후 간단 설문에 답하면 응모'}
+     url:'https://hanpun.xyz/', summary:'앱에서 엘프 인증 후 간단 설문에 답하면 응모'},
+    {id:'sample-4', displayTitle:'연하우표 퀴즈 맞히고 기념품 받자', displayHost:'한국우표포털', prize:'연하우표 기념품 (200명)',
+     method:'퀴즈', difficulty:'1~2분', endDate:'2026-12-20', daysLeft:13, kind:'퀴즈', easy:true, noSignup:true,
+     url:'https://hanpun.xyz/', summary:'우표에 담긴 동물을 맞히면 응모 완료'},
+    {id:'sample-5', displayTitle:'뉴스포털 만족도 조사하고 네이버페이 받자', displayHost:'경기도', prize:'네이버페이 5천원 (400명)',
+     method:'설문', difficulty:'3~5분', endDate:'2026-12-18', daysLeft:11, kind:'설문', easy:false, noSignup:true,
+     url:'https://hanpun.xyz/', summary:'홈페이지 하단 만족도 조사에 답하면 응모'},
+    {id:'sample-6', displayTitle:'디지털 소통 온라인 조사 참여하고 커피 받자', displayHost:'문화체육관광부', prize:'커피 교환권 (450명) 외 1종',
+     method:'설문', difficulty:'1~3분', endDate:'2026-12-13', daysLeft:6, kind:'설문', easy:true, noSignup:true,
+     url:'https://hanpun.xyz/', summary:'구글폼 설문에 답하면 응모 완료'}
   ];
 
   var events = SAMPLE;
