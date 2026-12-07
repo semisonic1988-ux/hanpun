@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:46:21 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:04:44 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -228,7 +228,6 @@
       <description>노루페인트 2027 다이어리 &amp; 캘린더
 경품: 캘린더 세트 (100명)
 참여: 인스타그램에서 참여
-주최: 공식 이벤트
 마감: 2026-12-10
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -376,7 +375,6 @@
       <category>투표</category>
       <description>경품: 누룽지팝 미니 달콤한맛 2봉+매콤한맛 2봉 (10명)
 참여: 인스타그램 투표
-주최: 공식 이벤트
 마감: 2026-12-08
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -511,7 +509,6 @@
       <category>퀴즈</category>
       <description>경품: 투썸플레이스 커피 (80명)
 참여: 온라인 폼 퀴즈 정답
-주최: 공식 이벤트
 마감: 2026-12-08
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -535,7 +532,6 @@
       <category>설문</category>
       <description>경품: 네이버 페이 1만원 (550명)
 참여: 설문 응답
-주최: 공식 이벤트
 마감: 2026-12-13
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -560,7 +556,6 @@
       <category>기타</category>
       <description>경품: 모바일 문화상품권 5,000원 (선착순 4,000명)
 참여: 온라인 폼에서 참여
-주최: 공식 이벤트
 마감: 2026-12-10
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
