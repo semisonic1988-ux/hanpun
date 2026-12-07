@@ -152,6 +152,10 @@ img{max-width:100%}
 .header-nav .nav-item:hover{color:var(--ink); background:#f3f4f9; text-decoration:none}
 .header-nav .nav-item.is-active{color:#312e81; font-weight:800}
 .header-nav .nav-item:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:2px}
+/* '⭐ 내 활동' 배지 — 찜·참여·당첨 기록 수(없으면 숨김) */
+.nav-badge{display:inline-flex; align-items:center; justify-content:center; min-width:15px; height:15px; margin-left:3px; padding:0 4px; border-radius:999px; background:#eef0ff; color:#4f46e5; font-size:9.5px; font-weight:800; line-height:1; letter-spacing:0; font-variant-numeric:tabular-nums; vertical-align:1px}
+.nav-badge[hidden]{display:none}
+.header-nav .nav-item.is-active .nav-badge{background:#4f46e5; color:#fff}
 .nav-ink{position:absolute; left:0; bottom:-1px; height:2px; width:0; background:#4f46e5; border-radius:2px; transform:translateX(0); transition:transform .25s cubic-bezier(.4,0,.2,1), width .25s cubic-bezier(.4,0,.2,1); pointer-events:none; will-change:transform, width}
 .nav-ink.no-anim{transition:none}
 
@@ -184,15 +188,18 @@ footer{border-top:1px solid var(--line); background:#fff}
   .header-inner{padding:10px 14px 0; gap:10px; flex-wrap:wrap}
   .header-search{order:3; width:100%; margin-left:0}
   .header-actions{margin-left:auto; gap:6px}
-  .header-nav{order:4; width:100%; margin:4px 0 0; padding:8px 0 10px; border-top:1px solid var(--line); overflow-x:auto; scrollbar-width:none; gap:4px}
+  /* 다섯 탭(이벤트 · 마감·발표 · 앱테크·설문 · 인기 TOP · ⭐ 내 활동)이 390px에서도
+     한 줄에 들어가도록 간격·글자를 조금 줄인다. 그래도 넘치면 가로 스크롤로 넘긴다. */
+  .header-nav{order:4; width:100%; margin:4px 0 0; padding:8px 0 10px; border-top:1px solid var(--line); overflow-x:auto; scrollbar-width:none; gap:2px}
   .header-nav::-webkit-scrollbar{display:none}
-  .header-nav .nav-item{font-size:12.5px; padding:5px 8px 6px}
+  .header-nav .nav-item{font-size:12.5px; padding:5px 7px 6px}
   .nav-ink{bottom:0}
   .foot-inner{padding:18px 14px 32px}
 }
 @media (max-width:400px){
   .brand-sub{display:none}
-  .header-nav .nav-item{font-size:12px; padding:5px 7px 6px}
+  .header-nav .nav-item{font-size:12px; padding:5px 6px 6px}
+  .nav-badge{min-width:14px; height:14px; padding:0 3px; font-size:9px}
 }
 
 /* ---- 아이콘 + 글자 한 줄 정렬 (공통) ---- */
@@ -231,6 +238,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       <a class="nav-item" href="index.html#closed" data-nav="closed">마감·발표</a>
       <a class="nav-item" href="apptech.html" data-nav="apptech">앱테크·설문</a>
       <a class="nav-item" href="index.html#hot" data-nav="top">인기 TOP</a>
+      <a class="nav-item" href="index.html#mine" data-nav="mine">⭐ 내 활동<span class="nav-badge" id="nav-mine-n" hidden></span></a>
       <span class="nav-ink" id="nav-ink" aria-hidden="true"></span>
     </nav>
     <span class="header-count">진행 중 <b>402</b></span>
@@ -367,7 +375,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       <p class="foot-channels">알림 채널 · <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램 채널 @eventhanpun</a><span aria-hidden="true"> · </span><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a></p>
       <strong>한푼줍줍</strong><br>
       정확한 참여 조건은 주최 측 원문을 확인해 주세요.<br>
-      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · 최종 업데이트 2026-12-07 22:29
+      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · 최종 업데이트 2026-12-07 22:40
       <p class="foot-notice">※ 이 사이트가 정리한 이벤트 목록·요약 데이터의 <b>무단 복제·재배포 및 유사 서비스·미러 사이트 구축은 금지</b>합니다. 개인 알림(메모·RSS·캘린더)과 AI 검색·요약에서 출처를 밝혀 참조하는 경우 외의 사용은 제한됩니다. 자세한 내용은 <a href="about.html#copyright">저작권과 이용 조건</a>을 보세요.</p>
       <div class="foot-extra">AI 비서·에이전트용: <a href="agent.html">에이전트 안내</a> · <a href="llms.txt">llms.txt</a></div>
       <div class="foot-extra">한푼줍줍 소개 글: <a href="https://dreamboat.kr/discover/hanpun-prize-event-public-survey-quiz-collection" target="_blank" rel="noopener">드림보트(Dreamboat) 앱·서비스 소개</a></div>

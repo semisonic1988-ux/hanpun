@@ -137,7 +137,14 @@ img{max-width:100%}
 .ev-share{border:1px solid var(--line-strong); background:#fff; color:var(--ink-2)}
 .ev-share:hover{border-color:#b9bed0; color:var(--ink); background:#f7f8fb}
 .ev-share.is-copied{border-color:#b7e3dc; background:var(--ok-soft); color:var(--ok)}
-.ev-join:focus-visible,.ev-ai:focus-visible,.ev-share:focus-visible,.ev-back:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:2px}
+/* ⭐ 찜 — 목록 카드와 같은 localStorage('hanpun_favs')를 쓴다(2026-12-07) */
+.ev-fav{display:inline-flex; align-items:center; justify-content:center; gap:5px; padding:13px 15px; border:1px solid var(--line-strong); border-radius:12px; background:#fff; color:var(--ink-2); font:inherit; font-size:13px; font-weight:800; cursor:pointer; white-space:nowrap}
+.ev-fav svg{display:block; fill:none; stroke:currentColor}
+.ev-fav:hover{border-color:#e7c98a; color:#b45309; background:#fffbef}
+.ev-fav[aria-pressed="true"]{border-color:#f0d9a8; background:#fff8e6; color:#a2620b}
+.ev-fav[aria-pressed="true"] svg{fill:#f6c65b; stroke:#a2620b}
+.ev-fav:focus-visible{outline:3px solid rgba(245,158,11,.45); outline-offset:2px}
+.ev-join:focus-visible,.ev-ai:focus-visible,.ev-share:focus-visible,.ev-fav:focus-visible,.ev-back:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:2px}
 .ev-note{margin:12px 0 0; font-size:11.5px; line-height:1.65; color:var(--muted)}
 
 /* ---------- 원문에서 정리한 상세 (참여 방법·경품 목록·유의사항) ---------- */
@@ -226,7 +233,7 @@ body.ai-open{overflow:hidden}
   .ev-title{font-size:19px}
   .ev-meta{grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px 12px; padding:12px 13px}
   .ev-join{flex:1 1 100%}
-  .ev-ai,.ev-share{flex:1 1 0}
+  .ev-ai,.ev-share,.ev-fav{flex:1 1 0}
   .ev-rel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ev-sec{margin-top:14px; padding:14px 13px 12px}
   .ev-sec-src{margin-left:0}
@@ -263,6 +270,10 @@ body.ai-open{overflow:hidden}
 .header-nav .nav-item:hover{color:var(--ink); background:#f3f4f9; text-decoration:none}
 .header-nav .nav-item.is-active{color:#312e81; font-weight:800}
 .header-nav .nav-item:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:2px}
+/* '⭐ 내 활동' 배지 — 찜·참여·당첨 기록 수(없으면 숨김) */
+.nav-badge{display:inline-flex; align-items:center; justify-content:center; min-width:15px; height:15px; margin-left:3px; padding:0 4px; border-radius:999px; background:#eef0ff; color:#4f46e5; font-size:9.5px; font-weight:800; line-height:1; letter-spacing:0; font-variant-numeric:tabular-nums; vertical-align:1px}
+.nav-badge[hidden]{display:none}
+.header-nav .nav-item.is-active .nav-badge{background:#4f46e5; color:#fff}
 .nav-ink{position:absolute; left:0; bottom:-1px; height:2px; width:0; background:#4f46e5; border-radius:2px; transform:translateX(0); transition:transform .25s cubic-bezier(.4,0,.2,1), width .25s cubic-bezier(.4,0,.2,1); pointer-events:none; will-change:transform, width}
 .nav-ink.no-anim{transition:none}
 
@@ -295,15 +306,18 @@ footer{border-top:1px solid var(--line); background:#fff}
   .header-inner{padding:10px 14px 0; gap:10px; flex-wrap:wrap}
   .header-search{order:3; width:100%; margin-left:0}
   .header-actions{margin-left:auto; gap:6px}
-  .header-nav{order:4; width:100%; margin:4px 0 0; padding:8px 0 10px; border-top:1px solid var(--line); overflow-x:auto; scrollbar-width:none; gap:4px}
+  /* 다섯 탭(이벤트 · 마감·발표 · 앱테크·설문 · 인기 TOP · ⭐ 내 활동)이 390px에서도
+     한 줄에 들어가도록 간격·글자를 조금 줄인다. 그래도 넘치면 가로 스크롤로 넘긴다. */
+  .header-nav{order:4; width:100%; margin:4px 0 0; padding:8px 0 10px; border-top:1px solid var(--line); overflow-x:auto; scrollbar-width:none; gap:2px}
   .header-nav::-webkit-scrollbar{display:none}
-  .header-nav .nav-item{font-size:12.5px; padding:5px 8px 6px}
+  .header-nav .nav-item{font-size:12.5px; padding:5px 7px 6px}
   .nav-ink{bottom:0}
   .foot-inner{padding:18px 14px 32px}
 }
 @media (max-width:400px){
   .brand-sub{display:none}
-  .header-nav .nav-item{font-size:12px; padding:5px 7px 6px}
+  .header-nav .nav-item{font-size:12px; padding:5px 6px 6px}
+  .nav-badge{min-width:14px; height:14px; padding:0 3px; font-size:9px}
 }
 
 /* ---- 아이콘 + 글자 한 줄 정렬 (공통) ---- */
@@ -392,6 +406,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       <a class="nav-item" href="/index.html#closed" data-nav="closed">마감·발표</a>
       <a class="nav-item" href="/apptech.html" data-nav="apptech">앱테크·설문</a>
       <a class="nav-item" href="/index.html#hot" data-nav="top">인기 TOP</a>
+      <a class="nav-item" href="/index.html#mine" data-nav="mine">⭐ 내 활동<span class="nav-badge" id="nav-mine-n" hidden></span></a>
       <span class="nav-ink" id="nav-ink" aria-hidden="true"></span>
     </nav>
     <span class="header-count">진행 중 <b>402</b></span>
@@ -431,6 +446,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       <div class="ev-cta">
         <a class="ev-join" href="https://blog.naver.com/canonkoreabs/224483576959" target="_blank" rel="noopener noreferrer">원문·발표 확인 <span aria-hidden="true">→</span></a>
         
+        <button class="ev-fav" type="button" data-fav-id="eventhouse:321387" aria-pressed="false" aria-label="찜하기" title="⭐ 내 활동에 찜으로 모읍니다"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M12 3.8l2.55 5.17 5.7.83-4.13 4.02.98 5.68L12 16.82l-5.1 2.68.98-5.68L3.75 9.8l5.7-.83Z"/></svg><span>찜</span></button>
         <button class="ev-share" type="button" data-share="[한푼줍줍] [캐논코리아] 영상퀴즈 풀고 네이버페이 5천원 받자 · 네이버페이 5천원 (~11/30 마감) https://hanpun.xyz/e/eventhouse-321387.html" aria-label="이 이벤트 공유"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><circle cx="6.2" cy="12" r="2.2"/><circle cx="17.2" cy="6" r="2.2"/><circle cx="17.2" cy="18" r="2.2"/><path d="M8.2 11 15.2 7M8.2 13l7 4"/></svg><span>공유</span></button>
       </div>
         <div class="attest attest-page" data-att-id="eventhouse:321387" data-ann-key="an-eventhouse-321387-f9d4eb6e" data-win-key="wn-eventhouse-321387-f9d4eb6e" data-ann-count="0" data-win-count="0">
@@ -551,6 +567,56 @@ footer{border-top:1px solid var(--line); background:#fff}
   }
   var join = document.querySelector('.ev-join');
   if (join) join.addEventListener('click', countHit);
+
+  /* ---------- ⭐ 찜 — 목록 카드와 같은 localStorage('hanpun_favs') ---------- */
+  var FAV_KEY = 'hanpun_favs';
+  var DONE_KEY = 'hanpun_done_ids';
+  function readIds(key) {
+    try {
+      var arr = JSON.parse(localStorage.getItem(key) || '[]');
+      return Array.isArray(arr) ? arr : [];
+    } catch (e) { return []; }
+  }
+  function writeIds(key, arr) {
+    try { localStorage.setItem(key, JSON.stringify(arr)); } catch (e) {}
+  }
+  // 상단 메뉴 '⭐ 내 활동' 배지 — 찜·참여완료를 합친 이벤트 수(목록 페이지와 같은 규칙).
+  function updateMineBadge() {
+    var el = document.getElementById('nav-mine-n');
+    if (!el) return;
+    var seen = {};
+    var n = 0;
+    readIds(FAV_KEY).concat(readIds(DONE_KEY)).forEach(function (id) {
+      if (id && !seen[id]) { seen[id] = 1; n += 1; }
+    });
+    el.textContent = n ? String(n) : '';
+    if (n) { el.hidden = false; if (el.removeAttribute) el.removeAttribute('hidden'); }
+    else { el.hidden = true; if (el.setAttribute) el.setAttribute('hidden', 'hidden'); }
+  }
+  var favBtn = document.querySelector('.ev-fav');
+  if (favBtn) {
+    var favId = favBtn.getAttribute('data-fav-id') || eventId;
+    var syncFav = function () {
+      var on = readIds(FAV_KEY).indexOf(favId) !== -1;
+      favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      favBtn.setAttribute('aria-label', on ? '찜 해제' : '찜하기');
+      favBtn.setAttribute('title', on ? '찜 해제' : '찜하기');
+      var label = favBtn.querySelector('span');
+      if (label) label.textContent = on ? '찜함' : '찜';
+    };
+    favBtn.addEventListener('click', function (ev) {
+      if (ev && ev.preventDefault) ev.preventDefault();
+      var arr = readIds(FAV_KEY);
+      var at = arr.indexOf(favId);
+      if (at >= 0) arr.splice(at, 1); else arr.push(favId);
+      writeIds(FAV_KEY, arr);
+      syncFav();
+      updateMineBadge();
+      toast(at >= 0 ? '찜을 해제했어요.' : '⭐ 찜했어요. [내 활동]에서 모아 볼 수 있어요.');
+    });
+    syncFav();
+  }
+  updateMineBadge();
 
   /* ---------- 공유 ---------- */
   function legacyCopy(text) {
