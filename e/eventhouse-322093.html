@@ -341,7 +341,7 @@ footer{border-top:1px solid var(--line); background:#fff}
 .att-win[aria-pressed="true"]{border-color:#f3d9a6; background:#fff7e6; color:#a2620b}
 .att-win[aria-pressed="true"] .att-ico{color:#c47a08}
 .att-n{display:inline-flex; align-items:center; gap:3px; padding:3px 7px; border-radius:999px; background:#f1f2f7; color:#5b6172; font-size:11px; font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap}
-.att-n[hidden]{display:none}
+.att-n[hidden]{display:none !important}
 .att-n b{color:#312e81; font-weight:800}
 .att-msg{flex:1 1 100%; min-height:0; color:#6b7080; font-size:11px; line-height:1.4}
 .att-msg:empty{display:none}
@@ -961,9 +961,11 @@ footer{border-top:1px solid var(--line); background:#fff}
     if (n >= 1) {
       el.hidden = false;
       if (el.removeAttribute) el.removeAttribute('hidden');
+      if (el.style) el.style.display = '';
     } else {
       el.hidden = true;
       if (el.setAttribute) el.setAttribute('hidden', 'hidden');
+      if (el.style) el.style.display = 'none';
     }
   }
 
