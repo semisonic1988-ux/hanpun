@@ -140,6 +140,26 @@ img{max-width:100%}
 .ev-join:focus-visible,.ev-ai:focus-visible,.ev-share:focus-visible,.ev-back:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:2px}
 .ev-note{margin:12px 0 0; font-size:11.5px; line-height:1.65; color:var(--muted)}
 
+/* ---------- 원문에서 정리한 상세 (참여 방법·경품 목록·유의사항) ---------- */
+.ev-sec{margin:18px 0 0; padding:16px 16px 14px; border:1px solid var(--line); border-radius:14px; background:var(--surface-2)}
+.ev-sec h2{display:flex; align-items:center; flex-wrap:wrap; gap:6px; margin:0 0 11px; font-size:14px; font-weight:800; letter-spacing:-0.03em; color:var(--ink)}
+.ev-sec h2 .sec-ico{color:var(--brand)}
+.ev-sec-src{margin-left:auto; padding:2px 7px; border:1px solid var(--line); border-radius:6px; background:#fff; color:#9aa0ad; font-size:10.5px; font-weight:700; letter-spacing:-0.01em}
+.ev-steps{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:9px}
+.ev-steps li{display:flex; align-items:flex-start; gap:9px}
+.ev-step-n{flex:0 0 auto; display:inline-flex; align-items:center; justify-content:center; width:20px; height:20px; margin-top:1px; border-radius:999px; background:var(--brand); color:#fff; font-size:11px; font-weight:800; font-variant-numeric:tabular-nums}
+.ev-step-t{flex:1 1 auto; min-width:0; font-size:13.5px; line-height:1.6; color:var(--ink-2); word-break:keep-all; overflow-wrap:anywhere}
+.ev-prizes{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:6px}
+.ev-prizes li{display:flex; align-items:baseline; gap:8px; padding:7px 10px; border:1px solid var(--line); border-radius:9px; background:#fff}
+.ev-prize-name{flex:1 1 auto; min-width:0; font-size:13px; font-weight:700; color:var(--ink); word-break:keep-all; overflow-wrap:anywhere}
+.ev-prize-count{flex:0 0 auto; font-size:12px; font-weight:800; color:#b45309; font-variant-numeric:tabular-nums; white-space:nowrap}
+.ev-prize-total{margin:8px 0 0; font-size:11.5px; font-weight:700; color:var(--muted)}
+.ev-cautions{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:5px}
+.ev-cautions li{position:relative; padding-left:12px; font-size:12.5px; line-height:1.6; color:#5b6274; word-break:keep-all; overflow-wrap:anywhere}
+.ev-cautions li::before{content:""; position:absolute; left:2px; top:.62em; width:4px; height:4px; border-radius:999px; background:#c3c7d3}
+.ev-sec-caution{border-color:#f3e6c9; background:#fffdf7}
+.ev-sec-caution h2 .sec-ico{color:#b45309}
+
 /* 관련 이벤트 */
 .ev-rel{margin:22px 0 0}
 .ev-rel h2{display:flex; align-items:center; gap:6px; margin:0 0 9px; font-size:14.5px; letter-spacing:-0.03em}
@@ -208,6 +228,8 @@ body.ai-open{overflow:hidden}
   .ev-join{flex:1 1 100%}
   .ev-ai,.ev-share{flex:1 1 0}
   .ev-rel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ev-sec{margin-top:14px; padding:14px 13px 12px}
+  .ev-sec-src{margin-left:0}
 }
 @media (max-width:380px){
   .ev-rel-grid{grid-template-columns:1fr}
@@ -357,14 +379,20 @@ footer{border-top:1px solid var(--line); background:#fff}
           <div><dt>당첨</dt><dd>50명</dd></div>
           <div><dt>참여 방법</dt><dd>인스타그램 설문 응답</dd></div>
           <div><dt>난이도</dt><dd>3~5분</dd></div>
+          <div><dt>기간</dt><dd>12월 4일(금) ~ 12월 20일(일)</dd></div>
           <div><dt>마감</dt><dd class="due">12/20</dd></div>
+          <div><dt>발표</dt><dd class="announce">12/23</dd></div>
           <div><dt>등록</dt><dd>2026-12-07</dd></div></dl>
       <div class="ev-cta">
         <a class="ev-join" href="https://www.instagram.com/p/Dgg50b_tQJg" target="_blank" rel="noopener noreferrer">참여하기 <span aria-hidden="true">→</span></a>
         
         <button class="ev-share" type="button" data-share="[한푼줍줍] [인천관광공사] 인천관광 SNS 만족도 조사하고 메가커피 받자 · 메가MGC커피 HOT 아메리카노 (50명) (~12/20 마감) https://hanpun.xyz/e/eventhouse-322110.html" aria-label="이 이벤트 공유"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><circle cx="6.2" cy="12" r="2.2"/><circle cx="17.2" cy="6" r="2.2"/><circle cx="17.2" cy="18" r="2.2"/><path d="M8.2 11 15.2 7M8.2 13l7 4"/></svg><span>공유</span></button>
       </div>
-      <p class="ev-note">참여 조건·경품·마감은 언제나 주최 측 원문이 기준입니다. 한푼줍줍은 이벤트를 정리해 보여 줄 뿐, 응모를 대신하지 않습니다. 원문 포스터·이미지는 주최 측 페이지에서 확인해 주세요.</p>
+      <section class="ev-sec ev-sec-caution" aria-labelledby="ev-caution-h">
+        <h2 id="ev-caution-h"><span class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M12 3.4 5.4 6v5.1c0 3.6 2.6 6.9 6.6 8.5 4-1.6 6.6-4.9 6.6-8.5V6L12 3.4Z"/><path d="m9.2 11.9 2 2 3.8-3.9"/></svg></span>확인해 주세요</h2>
+        <ul class="ev-cautions"><li>QR 및 인천관광 프로필 링크를 통해 접속 가능합니다.</li></ul>
+      </section>
+      <p class="ev-note">인스타그램 원문 안내를 정리했습니다. 참여 조건·경품·마감은 언제나 주최 측 원문이 기준입니다. 한푼줍줍은 이벤트를 정리해 보여 줄 뿐, 응모를 대신하지 않습니다. 원문 포스터·이미지는 주최 측 페이지에서 확인해 주세요.</p>
     </article>
       <section class="ev-rel" aria-label="마감 임박한 다른 이벤트">
         <h2><span class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M12 7.4V12l3 2"/></svg></span>마감 임박한 다른 이벤트</h2>
