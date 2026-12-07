@@ -984,7 +984,7 @@ footer{border-top:1px solid var(--line); background:#fff}
 
   function request(kind, key) {
     var url = API + '?mode=' + kind + '&key=' + encodeURIComponent(key) + '&t=' + new Date().getTime();
-    return fetch(url, { cache: 'no-store', keepalive: true }).then(function (res) {
+    return fetch(url, { cache: 'no-store' }).then(function (res) {
       if (!res.ok) throw new Error('http ' + res.status);
       return res.json();
     }).then(function (data) {
