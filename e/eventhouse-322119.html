@@ -327,6 +327,36 @@ footer{border-top:1px solid var(--line); background:#fff}
 .qfilter{line-height:1.2}
 .view-toggle{line-height:1.2}
 
+/* ---------- 발표 확인 · 당첨 인증 (2026-12-07) ---------- */
+.attest{display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; margin:10px 0 0; padding:8px 10px; border:1px dashed var(--line-strong, #d6d9e3); border-radius:10px; background:var(--surface-2, #fafbfd)}
+.att-line{display:inline-flex; align-items:center; gap:6px; min-width:0}
+.att-btn{display:inline-flex; align-items:center; gap:5px; padding:5px 9px; border:1px solid var(--line-strong, #d6d9e3); border-radius:999px; background:#fff; color:var(--ink-2, #3f4451); font:inherit; font-size:11.5px; font-weight:700; letter-spacing:-0.01em; line-height:1.2; cursor:pointer; white-space:nowrap; transition:background .15s ease, border-color .15s ease, color .15s ease}
+.att-btn:hover{border-color:#b9bccb; background:#f5f6fb}
+.att-btn:focus-visible{outline:3px solid rgba(79,70,229,.4); outline-offset:1px}
+.att-ico{display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto; color:#8f93a3}
+.att-ico svg{display:block}
+.att-btn[aria-pressed="true"]{cursor:default}
+.att-ann[aria-pressed="true"]{border-color:#c7c2fb; background:#eef0ff; color:#4338ca}
+.att-ann[aria-pressed="true"] .att-ico{color:#4f46e5}
+.att-win[aria-pressed="true"]{border-color:#f3d9a6; background:#fff7e6; color:#a2620b}
+.att-win[aria-pressed="true"] .att-ico{color:#c47a08}
+.att-n{display:inline-flex; align-items:center; gap:3px; padding:3px 7px; border-radius:999px; background:#f1f2f7; color:#5b6172; font-size:11px; font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap}
+.att-n[hidden]{display:none}
+.att-n b{color:#312e81; font-weight:800}
+.att-msg{flex:1 1 100%; min-height:0; color:#6b7080; font-size:11px; line-height:1.4}
+.att-msg:empty{display:none}
+.attest-page{gap:8px 14px; margin-top:14px; padding:12px 14px; border-style:solid; border-radius:12px}
+.attest-page .att-btn{font-size:12.5px; padding:7px 12px}
+.attest-row{flex-wrap:nowrap; margin:0; padding:0; border:0; background:transparent; gap:6px}
+.attest-row .att-btn{font-size:10.5px; padding:3px 7px; gap:3px}
+.attest-row .att-ico svg{width:11px; height:11px}
+.attest-row .att-n{font-size:10px; padding:2px 6px}
+.attest-row .att-msg{position:absolute; left:-9999px}
+@media (max-width:420px){
+  .attest{gap:6px}
+  .att-btn{font-size:11px; padding:5px 8px}
+}
+
 </style>
 </head>
 <body id="top" data-event-id="eventhouse:322119" data-heat-key="ev-eventhouse-322119-b4828349" data-closed="0">
@@ -439,6 +469,7 @@ footer{border-top:1px solid var(--line); background:#fff}
     <div>
       <div class="foot-docs">
         <a href="/apptech.html">앱테크·설문</a>
+        <a class="arc-link" href="/archive.html">지난 이벤트</a>
         <a href="/about.html">사이트 소개</a>
         <a href="/guide.html">이용안내</a>
         <a href="/privacy.html">개인정보처리방침</a>
@@ -884,6 +915,195 @@ footer{border-top:1px solid var(--line); background:#fff}
     totalEl.textContent = num(values[0]);
     try { window.sessionStorage.setItem(SESSION_KEY, day); } catch (e) {}
   }).catch(fallback);
+})();
+</script><script>
+/* 발표 확인 · 당첨 인증 — 한푼줍줍 전용 카운터(Google Sheets)에 이벤트별 횟수만 쌓는다. */
+(function () {
+  var API = 'https://script.google.com/macros/s/AKfycbx1wd2I9elgmdZREEFL_XO1-Yo-TLj_4N114fOQhHSkkIrBt_YkOeffyUwV5M3NBnDd/exec';
+  var STORE = 'hanpun_attest_v1';
+  var BATCH = 45;          // 카운터 get은 한 번에 100키까지 → 블록 45개(90키)씩
+  var canFetch = !!(window.fetch && window.Promise);
+  if (!API) return;
+
+  function loadMine() {
+    try { return JSON.parse(localStorage.getItem(STORE) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function saveMine(map) {
+    try { localStorage.setItem(STORE, JSON.stringify(map)); } catch (e) {}
+  }
+  var mine = loadMine();
+
+  function toNum(value) {
+    var n = Number(value);
+    return (isFinite(n) && n > 0) ? Math.floor(n) : 0;
+  }
+  function blocks() {
+    if (!document.querySelectorAll) return [];
+    return Array.prototype.slice.call(document.querySelectorAll('.attest'));
+  }
+  function find(parent, cls) {
+    if (!parent) return null;
+    if (parent.querySelector) return parent.querySelector('.' + cls);
+    return null;
+  }
+  function countEl(block, kind) {
+    if (!block.querySelector) return null;
+    return block.querySelector('[data-att-n="' + kind + '"]');
+  }
+
+  function paintCount(block, kind, value) {
+    var n = toNum(value);
+    if (block.setAttribute) block.setAttribute(kind === 'ann' ? 'data-ann-count' : 'data-win-count', String(n));
+    var el = countEl(block, kind);
+    if (!el) return;
+    var b = find(el, 'b');
+    if (b && b.textContent !== undefined) b.textContent = String(n);
+    if (n >= 1) {
+      el.hidden = false;
+      if (el.removeAttribute) el.removeAttribute('hidden');
+    } else {
+      el.hidden = true;
+      if (el.setAttribute) el.setAttribute('hidden', 'hidden');
+    }
+  }
+
+  function paintMine(block) {
+    var id = block.getAttribute ? (block.getAttribute('data-att-id') || '') : '';
+    var state = mine[id] || {};
+    ['ann', 'win'].forEach(function (kind) {
+      var btn = block.querySelector ? block.querySelector('[data-attest-kind="' + kind + '"]') : null;
+      if (!btn) return;
+      btn.setAttribute('aria-pressed', state[kind] ? 'true' : 'false');
+    });
+  }
+
+  var msgTimers = {};
+  function say(block, text) {
+    var el = find(block, 'att-msg');
+    if (!el || el.textContent === undefined) return;
+    el.textContent = text;
+    var key = block.getAttribute ? (block.getAttribute('data-att-id') || '') : '';
+    if (msgTimers[key]) { try { clearTimeout(msgTimers[key]); } catch (e) {} }
+    msgTimers[key] = setTimeout(function () { el.textContent = ''; }, 3200);
+  }
+
+  function request(kind, key) {
+    var url = API + '?mode=' + kind + '&key=' + encodeURIComponent(key) + '&t=' + new Date().getTime();
+    return fetch(url, { cache: 'no-store', keepalive: true }).then(function (res) {
+      if (!res.ok) throw new Error('http ' + res.status);
+      return res.json();
+    }).then(function (data) {
+      if (!data || data.ok !== true) throw new Error('bad payload');
+      return data;
+    });
+  }
+
+  function getCounts(keys) {
+    var url = API + '?mode=get&keys=' + encodeURIComponent(keys.join(',')) + '&t=' + new Date().getTime();
+    return fetch(url, { cache: 'no-store' }).then(function (res) {
+      if (!res.ok) throw new Error('http ' + res.status);
+      return res.json();
+    }).then(function (data) {
+      if (!data || data.ok !== true) throw new Error('bad payload');
+      return data.counts || {};
+    });
+  }
+
+  function attest(block, btn) {
+    var kind = btn.getAttribute('data-attest-kind');
+    if (kind !== 'ann' && kind !== 'win') return;
+    var id = block.getAttribute('data-att-id') || '';
+    if (!id) return;
+    var state = mine[id] = mine[id] || {};
+    if (state[kind]) {
+      say(block, '이 기기에서는 이미 남기셨어요. 고맙습니다!');
+      return;
+    }
+    var key = block.getAttribute(kind === 'ann' ? 'data-ann-key' : 'data-win-key') || '';
+    if (!canFetch || !key) {
+      say(block, '지금은 저장이 안 돼요. 잠시 뒤 다시 눌러 주세요.');
+      return;
+    }
+    btn.setAttribute('aria-pressed', 'true');
+    request('hit', key).then(function (data) {
+      if (typeof data.value === 'number') paintCount(block, kind, data.value);
+      state[kind] = 1;
+      mine[id] = state;
+      saveMine(mine);
+      paintMine(block);
+      if (kind === 'win') {
+        say(block, '당첨 인증을 남겼어요. 축하드려요!');
+        // 당첨됐다면 발표도 나온 것이므로, 발표 확인도 아직 안 남겼으면 함께 남긴다.
+        var annKey = block.getAttribute('data-ann-key') || '';
+        if (annKey && !state.ann && canFetch) {
+          request('hit', annKey).then(function (annData) {
+            if (typeof annData.value === 'number') paintCount(block, 'ann', annData.value);
+            state.ann = 1; mine[id] = state; saveMine(mine); paintMine(block);
+          })['catch'](function () {});
+        }
+      } else {
+        say(block, '발표 확인을 남겼어요. 다음 사람에게 도움이 돼요.');
+      }
+    })['catch'](function () {
+      btn.setAttribute('aria-pressed', 'false');
+      say(block, '지금은 저장이 안 돼요. 잠시 뒤 다시 눌러 주세요.');
+    });
+  }
+
+  if (document.addEventListener) {
+    document.addEventListener('click', function (ev) {
+      var t = ev ? ev.target : null;
+      var btn = null;
+      while (t && t !== document) {
+        if (t.getAttribute && t.getAttribute('data-attest-kind')) { btn = t; break; }
+        t = t.parentNode;
+      }
+      if (!btn) return;
+      var block = btn.parentNode;
+      while (block && block !== document) {
+        if (block.getAttribute && block.getAttribute('data-att-id')) break;
+        block = block.parentNode;
+      }
+      if (!block || block === document) return;
+      if (ev && ev.preventDefault) ev.preventDefault();
+      attest(block, btn);
+    });
+  }
+
+  // 화면의 현재 값을 한 번 더 읽어 최신으로 맞춘다(빌드 값이 이미 있으니 실패해도 그대로).
+  function refresh() {
+    if (!canFetch) return;
+    var list = blocks();
+    if (!list.length) return;
+    var at = 0;
+    function step() {
+      var chunk = list.slice(at, at + BATCH);
+      if (!chunk.length) return;
+      at += chunk.length;
+      var keys = [];
+      chunk.forEach(function (b) {
+        var a = b.getAttribute ? b.getAttribute('data-ann-key') : '';
+        var w = b.getAttribute ? b.getAttribute('data-win-key') : '';
+        if (a && keys.indexOf(a) === -1) keys.push(a);
+        if (w && keys.indexOf(w) === -1) keys.push(w);
+      });
+      if (!keys.length) return;
+      getCounts(keys).then(function (counts) {
+        chunk.forEach(function (b) {
+          var a = b.getAttribute ? b.getAttribute('data-ann-key') : '';
+          var w = b.getAttribute ? b.getAttribute('data-win-key') : '';
+          if (a && typeof counts[a] === 'number') paintCount(b, 'ann', counts[a]);
+          if (w && typeof counts[w] === 'number') paintCount(b, 'win', counts[w]);
+        });
+      })['catch'](function () {}).then(function () {
+        setTimeout(step, 140);
+      });
+    }
+    setTimeout(step, 260);
+  }
+
+  blocks().forEach(paintMine);
+  refresh();
 })();
 </script>
 </body>
