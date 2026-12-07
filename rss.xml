@@ -6,13 +6,61 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:07:37 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:25:50 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>부산시보 2026년 12월호 이벤트- 숨은그림 찾기(G20 정상회의는 부산으로!)</title>
+      <link>https://www.busan.go.kr/minwon/eventresult/EVTView?srchIdx=1836&amp;prgcode=EVT_00000000001&amp;event_gubun=SITE</link>
+      <guid isPermaLink="false">hanpun:busan:1836</guid>
+      <pubDate>Mon, 07 Dec 2026 23:24:40 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 모바일 문화상품권 10,000원
+참여: 링크에서 참여
+주최: 부산광역시
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>안심in 앱 사용자 만족도 조사 이벤트 안내</title>
+      <link>https://www.incheon.go.kr/safe/SAFE060101/view?nttNo=2046390</link>
+      <guid isPermaLink="false">hanpun:pubsearch:krsafeSAFE060101viewnttNo2046390</guid>
+      <pubDate>Mon, 07 Dec 2026 23:24:38 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 커피쿠폰 10,000원 (100명)
+참여: 설문 응답
+주최: 인천광역시
+마감: 2026-12-16
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[본센터] 기쁨ON 대전육아 포털 이용 만족도 조사</title>
+      <link>https://daejeon.childcare.go.kr/ccef/community/notice/NoticeSl.jsp?flag=Sl&amp;BBSGB=47&amp;BID=220597</link>
+      <guid isPermaLink="false">hanpun:pubsearch:oticeSljspflagSlBBSGB47BID220597</guid>
+      <pubDate>Mon, 07 Dec 2026 23:24:36 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 모바일 기프티콘
+참여: 설문 응답
+주최: 대전육아종합지원센터
+마감: 2026-12-13
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>2026년 부산통계 이용자 만족도 조사</title>
+      <link>https://www.busan.go.kr/minwon/survey/view?qestnarNo=543&amp;srchSttus=</link>
+      <guid isPermaLink="false">hanpun:busan:543</guid>
+      <pubDate>Mon, 07 Dec 2026 23:24:34 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 소정의 홍보물품 (100명)
+참여: 설문 응답
+주최: 부산광역시
+마감: 2026-12-12
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>코웨이 사회공헌 세계 자원봉사자의 날 퀴즈</title>
       <link>https://www.instagram.com/p/DghWXtPkrwb/</link>
@@ -581,55 +629,6 @@
 참여: 인스타그램 설문 응답
 주최: 경기도공익활동지원센터
 마감: 2026-12-14
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>KB PAY 매주 열리는 산타의 선물보따리 이벤트 (1주차)</title>
-      <link>https://m.kbcard.com/z/e1002857</link>
-      <guid isPermaLink="false">hanpun:fd2410397d</guid>
-      <pubDate>Mon, 07 Dec 2026 14:37:52 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 올리브영 상품권 3만원 (500명)
-참여: 링크에서 참여
-주최: KB PAY
-마감: 2026-12-13
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>국가무형유산 상설공연 창작 콘텐츠 개발을 위한 대국민 아이디어 발굴대회 수상후보작 대국민 투표</title>
-      <link>https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&amp;qustnr_id=d2111f63bcc94f24b2f0547cdc2c3d30</link>
-      <guid isPermaLink="false">hanpun:sotong:d2111f63bcc94f24b2f0547cdc2c3d30</guid>
-      <pubDate>Mon, 07 Dec 2026 14:37:50 +0900</pubDate>
-      <category>투표</category>
-      <description>경품: 커피 기프티콘
-참여: 투표
-주최: 국가유산청 무형유산국 무형유산예능과
-마감: 2026-12-11
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2027년 국립국제교육원 핵심사업 선정을 위한 의견조사</title>
-      <link>https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&amp;qustnr_id=be2816f093ae4ab9800104886a10f48d</link>
-      <guid isPermaLink="false">hanpun:sotong:be2816f093ae4ab9800104886a10f48d</guid>
-      <pubDate>Mon, 07 Dec 2026 14:37:48 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 모바일 상품권 커피 (10명)
-참여: 설문 응답
-주최: 교육부 국립국제교육원 기획조정부
-마감: 2026-12-09
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[한국국제협력단] 코이카 웹진 독자 설문하고 GS25 상품권 받자</title>
-      <link>https://www.instagram.com/p/DgoJkwAEqwT</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322115</guid>
-      <pubDate>Mon, 07 Dec 2026 11:53:27 +0900</pubDate>
-      <category>설문</category>
-      <description>코이카 웹진 독자 설문하고 GS25 상품권
-경품: GS25 모바일 금액권 2만원 (50명)
-참여: 인스타그램 설문 응답
-주최: 한국국제협력단
-마감: 2026-12-11
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
