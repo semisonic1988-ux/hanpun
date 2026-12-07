@@ -6,13 +6,37 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:11:25 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:51:41 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>엘포 롯데백화점몰 오픈이벤트 열렸긴 한데 1000p 못받을 것 같아요🥺</title>
+      <link>https://naver.me/FiPwP2Pp?tc=shared_link</link>
+      <guid isPermaLink="false">hanpun:a534f2b1ef</guid>
+      <pubDate>Tue, 08 Dec 2026 00:50:43 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 엘포인트
+참여: 링크에서 참여
+주최: 엘포 롯데백화점몰
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>📻 질병관리청장 보이는 라디오〈승관 오네요 (On-Air)〉 새해 덕담</title>
+      <link>https://www.youtube.com/live/rwVW2w7QMDg?si=-hVdDXQsHFo-SvAW</link>
+      <guid isPermaLink="false">hanpun:eventskr:341</guid>
+      <pubDate>Tue, 08 Dec 2026 00:50:41 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 커피 쿠폰 (100명)
+참여: 유튜브 댓글
+주최: 디지털에볼루션
+마감: 2026-12-14
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>부산시보 2026년 12월호 이벤트- 숨은그림 찾기(G20 정상회의는 부산으로!)</title>
       <link>https://www.busan.go.kr/minwon/eventresult/EVTView?srchIdx=1836&amp;prgcode=EVT_00000000001&amp;event_gubun=SITE</link>
@@ -602,32 +626,6 @@
 경품: 투썸플레이스 떠먹는 스트로베리 초콜릿 생크림+아메리카노 R 2잔 (20명)
 참여: 인스타그램에서 참여
 주최: 큐미르
-마감: 2026-12-14
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[경기도일자리재단] 잡아바 기업서비스 가입하고 커피 받자</title>
-      <link>https://job.gg.go.kr/event/dtl.do?seq=152</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322116</guid>
-      <pubDate>Mon, 07 Dec 2026 14:37:57 +0900</pubDate>
-      <category>기타</category>
-      <description>잡아바 기업서비스 가입하고 커피
-경품: 아메리카노 기프티콘-전원
-참여: 링크에서 참여
-주최: 경기도일자리재단
-마감: 2026-12-15
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[경기도공익활동지원센터] 센터 사업 만족도 설문하고 디저트 받자</title>
-      <link>https://www.instagram.com/p/DgoUEbfhszy</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322117</guid>
-      <pubDate>Mon, 07 Dec 2026 14:37:55 +0900</pubDate>
-      <category>설문</category>
-      <description>센터 사업 만족도 설문하고 디저트
-경품: 디저트 모바일 교환권 (50명)
-참여: 인스타그램 설문 응답
-주최: 경기도공익활동지원센터
 마감: 2026-12-14
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
