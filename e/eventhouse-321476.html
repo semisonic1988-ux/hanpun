@@ -328,6 +328,12 @@ footer{border-top:1px solid var(--line); background:#fff}
 .view-toggle{line-height:1.2}
 
 /* ---------- 발표 확인 · 당첨 인증 (2026-12-07) ---------- */
+/* ---------- 📣 발표 났어요 · 당첨자 보기 (자동 감지, 2026-12-07) ---------- */
+.ann-auto{display:inline-flex; align-self:flex-start; align-items:center; gap:3px; margin:0 0 10px; padding:4px 10px; border:1px solid #b9d7c6; border-radius:8px; background:#eefaf2; color:#1c6b45; font-size:11.5px; font-weight:800; line-height:1.35; letter-spacing:-0.01em; text-decoration:none; word-break:keep-all}
+.ann-auto:hover{border-color:#8ec3a6; background:#e3f6eb; text-decoration:underline; text-underline-offset:2px}
+.ann-auto-row{margin:0; padding:2px 7px; font-size:10px; border-radius:6px}
+.ann-auto-page{margin:0 0 4px; padding:5px 12px; font-size:12.5px}
+
 .attest{display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; margin:10px 0 0; padding:8px 10px; border:1px dashed var(--line-strong, #d6d9e3); border-radius:10px; background:var(--surface-2, #fafbfd)}
 .att-line{display:inline-flex; align-items:center; gap:6px; min-width:0}
 .att-btn{display:inline-flex; align-items:center; gap:5px; padding:5px 9px; border:1px solid var(--line-strong, #d6d9e3); border-radius:999px; background:#fff; color:var(--ink-2, #3f4451); font:inherit; font-size:11.5px; font-weight:700; letter-spacing:-0.01em; line-height:1.2; cursor:pointer; white-space:nowrap; transition:background .15s ease, border-color .15s ease, color .15s ease}
@@ -343,6 +349,19 @@ footer{border-top:1px solid var(--line); background:#fff}
 .att-n{display:inline-flex; align-items:center; gap:3px; padding:3px 7px; border-radius:999px; background:#f1f2f7; color:#5b6172; font-size:11px; font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap}
 .att-n[hidden]{display:none !important}
 .att-n b{color:#312e81; font-weight:800}
+/* ---------- 🏆 당첨 도장 (내가 당첨 인증한 이벤트에만, 2026-12-07) ---------- */
+.att-win-stamp{display:inline-flex; align-items:center; gap:2px; padding:2px 7px; border:1.5px solid #e0a53a; border-radius:6px; background:#fff8e6; color:#a2620b; font-size:10.5px; font-weight:900; letter-spacing:-0.01em; line-height:1.25; white-space:nowrap; transform:rotate(-2deg); box-shadow:0 1px 0 rgba(162,98,11,.18)}
+.att-win-stamp[hidden]{display:none !important}
+.attest-row .att-win-stamp{font-size:9.5px; padding:1px 5px}
+.attest-page .att-win-stamp{font-size:12px; padding:3px 9px}
+/* 내 당첨 모아 보기 — '🏆 내 당첨 N건' 버튼과 필터 */
+.mywin-summary{display:inline-flex; align-items:center; gap:4px; padding:3px 9px; border:1px solid #f0d9a8; border-radius:999px; background:#fff8e6; color:#8a5207; font:inherit; font-size:11.5px; font-weight:800; line-height:1.3; cursor:pointer; white-space:nowrap}
+.mywin-summary[hidden]{display:none !important}
+.mywin-summary:hover{border-color:#e0a53a; background:#fff3d6}
+.mywin-summary[aria-pressed="true"]{background:#a2620b; border-color:#a2620b; color:#fff}
+.mywin-summary:focus-visible{outline:3px solid rgba(245,158,11,.45); outline-offset:2px}
+#cards .card.is-mywin{border-color:#e8c98a; box-shadow:0 0 0 2px rgba(226,162,58,.16)}
+#arc-list .arc-row.is-mywin{border-color:#e8c98a; background:#fffdf6}
 .att-msg{flex:1 1 100%; min-height:0; color:#6b7080; font-size:11px; line-height:1.4}
 .att-msg:empty{display:none}
 .attest-page{gap:8px 14px; margin-top:14px; padding:12px 14px; border-style:solid; border-radius:12px}
@@ -375,7 +394,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       <a class="nav-item" href="/index.html#hot" data-nav="top">인기 TOP</a>
       <span class="nav-ink" id="nav-ink" aria-hidden="true"></span>
     </nav>
-    <span class="header-count">진행 중 <b>401</b></span>
+    <span class="header-count">진행 중 <b>402</b></span>
     <form class="header-search" action="/index.html" method="get" role="search">
       <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg></span>
       <label class="sr-only" for="q">이벤트 검색</label>
@@ -907,6 +926,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   var API = 'https://script.google.com/macros/s/AKfycbx1wd2I9elgmdZREEFL_XO1-Yo-TLj_4N114fOQhHSkkIrBt_YkOeffyUwV5M3NBnDd/exec';
   var STORE = 'hanpun_attest_v1';
   var BATCH = 45;          // 카운터 get은 한 번에 100키까지 → 블록 45개(90키)씩
+  var MIN_BADGE = 3;       // 이 수 이상일 때만 숫자 배지 표시 (site_attest.ATTEST_MIN과 같아야 함)
   var canFetch = !!(window.fetch && window.Promise);
   if (!API) return;
 
@@ -943,7 +963,8 @@ footer{border-top:1px solid var(--line); background:#fff}
     if (!el) return;
     var b = find(el, 'b');
     if (b && b.textContent !== undefined) b.textContent = String(n);
-    if (n >= 1) {
+    // 3건 미만은 숫자를 보여 주지 않는다 — 1~2명은 오해만 사고, 눌린 버튼·🏆 도장으로 충분하다.
+    if (n >= MIN_BADGE) {
       el.hidden = false;
       if (el.removeAttribute) el.removeAttribute('hidden');
       if (el.style) el.style.display = '';
@@ -954,6 +975,25 @@ footer{border-top:1px solid var(--line); background:#fff}
     }
   }
 
+  // 이 블록이 들어 있는 카드/아카이브 줄 — 내 당첨 필터에 쓰는 클래스를 토글한다.
+  function ownerEl(block) {
+    var node = block ? block.parentNode : null;
+    while (node && node !== document) {
+      if (node.getAttribute) {
+        if (node.getAttribute('data-id') && node.classList &&
+            (node.classList.contains('card') || node.classList.contains('arc-row'))) return node;
+        if (node.classList && (node.classList.contains('card') || node.classList.contains('arc-row'))) return node;
+      }
+      node = node.parentNode;
+    }
+    return null;
+  }
+
+  function stampEl(block) {
+    if (!block.querySelector) return null;
+    return block.querySelector('[data-win-stamp]');
+  }
+
   function paintMine(block) {
     var id = block.getAttribute ? (block.getAttribute('data-att-id') || '') : '';
     var state = mine[id] || {};
@@ -962,6 +1002,71 @@ footer{border-top:1px solid var(--line); background:#fff}
       if (!btn) return;
       btn.setAttribute('aria-pressed', state[kind] ? 'true' : 'false');
     });
+    // 내가 당첨 인증한 이벤트에는 🏆 도장과 '내 당첨' 표시를 단다.
+    var stamp = stampEl(block);
+    if (stamp) {
+      if (state.win) {
+        stamp.hidden = false;
+        if (stamp.removeAttribute) stamp.removeAttribute('hidden');
+      } else {
+        stamp.hidden = true;
+        if (stamp.setAttribute) stamp.setAttribute('hidden', 'hidden');
+      }
+    }
+    var owner = ownerEl(block);
+    if (owner && owner.classList) {
+      if (state.win) owner.classList.add('is-mywin');
+      else owner.classList.remove('is-mywin');
+    }
+  }
+
+  // 상단 '🏆 내 당첨 N건' — 내가 당첨 인증한 이벤트 수. 0건이면 숨긴다.
+  function myWinCount() {
+    var n = 0;
+    blocks().forEach(function (b) {
+      var id = b.getAttribute ? (b.getAttribute('data-att-id') || '') : '';
+      if (id && mine[id] && mine[id].win) n += 1;
+    });
+    return n;
+  }
+
+  function updateMyWin() {
+    var el = (document.getElementById ? document.getElementById('mywin-toggle') : null);
+    if (!el) return;
+    var n = myWinCount();
+    el.textContent = n ? '🏆 내 당첨 ' + n + '건' : '';
+    el.hidden = n === 0;
+  }
+
+  // '🏆 내 당첨 N건'을 누르면 마감·발표확인 탭에서 내 당첨 카드로 데려간다.
+  function revealMyWins() {
+    var tab = (document.getElementById ? document.getElementById('tab-closed') : null);
+    if (tab && tab.getAttribute && tab.getAttribute('aria-selected') !== 'true' && tab.click) tab.click();
+    var more = (document.getElementById ? document.getElementById('more') : null);
+    var tries = 0;
+    function pickVisible() {
+      var list = (document.querySelectorAll ? document.querySelectorAll('.card.is-mywin, .arc-row.is-mywin') : []);
+      for (var i = 0; i < list.length; i += 1) {
+        if (!list[i].classList || !list[i].classList.contains('is-hidden')) return list[i];
+      }
+      return null;
+    }
+    function step() {
+      var first = pickVisible();
+      if (!first && tries < 6 && more && more.click && !more.hidden) {
+        tries += 1;
+        more.click();
+        setTimeout(step, 70);
+        return;
+      }
+      if (!first) return;
+      if (first.scrollIntoView) first.scrollIntoView({block: 'center'});
+      if (first.classList) {
+        first.classList.add('is-focus');
+        setTimeout(function () { first.classList.remove('is-focus'); }, 2600);
+      }
+    }
+    setTimeout(step, 80);
   }
 
   var msgTimers = {};
@@ -1023,7 +1128,8 @@ footer{border-top:1px solid var(--line); background:#fff}
     mine[id] = state;
     saveMine(mine);
     paintMine(block);
-    say(block, kind === 'win' ? '당첨 인증을 남겼어요. 축하드려요!' : '발표 확인을 남겼어요. 다음 사람에게 도움이 돼요.');
+    updateMyWin();
+    say(block, kind === 'win' ? '당첨 인증을 남겼어요. 축하드려요! 🏆 도장을 찍었어요.' : '발표 확인을 남겼어요. 다음 사람에게 도움이 돼요.');
     request('hit', key).then(function (data) {
       if (typeof data.value === 'number') paintCount(block, kind, data.value);
       if (autoAnn) {
@@ -1041,6 +1147,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       mine[id] = state;
       saveMine(mine);
       paintMine(block);
+      updateMyWin();
       say(block, '지금은 저장이 안 돼요. 잠시 뒤 다시 눌러 주세요.');
     });
   }
@@ -1048,6 +1155,16 @@ footer{border-top:1px solid var(--line); background:#fff}
   if (document.addEventListener) {
     document.addEventListener('click', function (ev) {
       var t = ev ? ev.target : null;
+      // '🏆 내 당첨 N건' — 누르면 내가 당첨 인증한 이벤트만 모아 본다(다시 누르면 해제).
+      var node = t;
+      while (node && node !== document) {
+        if (node.getAttribute && node.getAttribute('id') === 'mywin-toggle') {
+          if (ev && ev.preventDefault) ev.preventDefault();
+          revealMyWins();
+          return;
+        }
+        node = node.parentNode;
+      }
       var btn = null;
       while (t && t !== document) {
         if (t.getAttribute && t.getAttribute('data-attest-kind')) { btn = t; break; }
@@ -1098,6 +1215,7 @@ footer{border-top:1px solid var(--line); background:#fff}
   }
 
   blocks().forEach(paintMine);
+  updateMyWin();
   refresh();
 })();
 </script>
