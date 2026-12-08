@@ -911,6 +911,51 @@ footer{border-top:1px solid var(--line); background:#fff}
   });
   sync();
 })();
+
+/* ⭐ 내 활동 숫자 배지 — index.html뿐 아니라 앱테크·설문, 상세페이지, 안내 페이지에서도 같은 숫자를 띄운다. */
+(function () {
+  function readJson(key, fallback) {
+    try {
+      var raw = window.localStorage && window.localStorage.getItem(key);
+      return raw ? JSON.parse(raw) : fallback;
+    } catch (e) { return fallback; }
+  }
+  function syncMineBadge() {
+    var el = document.getElementById('nav-mine-n');
+    if (!el) return;
+    var seen = {};
+    var n = 0;
+    var favs = readJson('hanpun_favs', []);
+    if (Array.isArray(favs)) {
+      for (var i = 0; i < favs.length; i += 1) {
+        if (favs[i] && !seen[favs[i]]) { seen[favs[i]] = 1; n += 1; }
+      }
+    }
+    var done = readJson('hanpun_done_ids', []);
+    if (Array.isArray(done)) {
+      for (var j = 0; j < done.length; j += 1) {
+        if (done[j] && !seen[done[j]]) { seen[done[j]] = 1; n += 1; }
+      }
+    }
+    var att = readJson('hanpun_attest_v1', {});
+    if (att && typeof att === 'object') {
+      for (var k in att) {
+        if (Object.prototype.hasOwnProperty.call(att, k) && att[k] && att[k].win && !seen[k]) {
+          seen[k] = 1; n += 1;
+        }
+      }
+    }
+    el.textContent = n ? String(n) : '';
+    if (n) { el.hidden = false; if (el.removeAttribute) el.removeAttribute('hidden'); }
+    else { el.hidden = true; if (el.setAttribute) el.setAttribute('hidden', 'hidden'); }
+    if (window.HanpunNav && window.HanpunNav.place && window.HanpunNav.activeItem) {
+      window.HanpunNav.place(window.HanpunNav.activeItem(), false);
+    }
+  }
+  syncMineBadge();
+  window.addEventListener('pageshow', syncMineBadge);
+  window.addEventListener('storage', syncMineBadge);
+})();
 </script><script>
 /* 방문자 수: 무료 카운터(Abacus)로 오늘·전체 방문을 집계한다. 실패하면 배지 그림으로 대신 보여 준다. */
 (function () {
