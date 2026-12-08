@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:29:05 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:38:53 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -26,7 +26,7 @@
     </item>
     <item>
       <title>올원뱅크 연말 감사제</title>
-      <link>https://nhallonebank.nonghyup.com/service/html/abgateway.html?WEB=Y%26SRV_ID%3DABCUP1820R%26event_no%3D5451%26JNOW_CRT_SQNO%3D1487673</link>
+      <link>https://nhallonebank.nonghyup.com/service/html/abgateway.html?WEB=Y&amp;SRV_ID=ABCUP1820R&amp;event_no=5451&amp;JNOW_CRT_SQNO=1493064</link>
       <guid isPermaLink="false">hanpun:1ddd5cfe77</guid>
       <pubDate>Tue, 08 Dec 2026 12:20:29 +0900</pubDate>
       <category>기타</category>
