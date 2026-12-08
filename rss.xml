@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:37:32 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:03:30 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>하나증권 ISA 출시 사전알림 신청</title>
+      <link>https://m.hanaw.com:444/corebbs5/eventNIng/view/view.cmd?bbsSeq=727</link>
+      <guid isPermaLink="false">hanpun:2a34461fe4</guid>
+      <pubDate>Tue, 08 Dec 2026 21:02:24 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 네이버 페이 2,000원 (선착순 1만명)
+참여: 링크에서 참여
+주최: 하나증권
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>케이뱅크 26년 연말 선물</title>
       <link>https://m.kbanknow.com/banking/k/cZM5Y9h</link>
@@ -593,19 +605,6 @@
 참여: 인스타그램 댓글
 주최: 필터나라
 마감: 2026-12-14
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[건강보험심사평가원] 궁금한 비급여 진료비 댓글로 네이버페이 받자</title>
-      <link>https://www.instagram.com/p/DgovYKAj0WI</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322122</guid>
-      <pubDate>Mon, 07 Dec 2026 18:36:28 +0900</pubDate>
-      <category>투표</category>
-      <description>궁금한 비급여 진료비 댓글로 네이버페이
-경품: 네이버페이 포인트 5천원 (100명)
-참여: 인스타그램 댓글·투표
-주최: 건강보험심사평가원
-마감: 2026-12-13
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
