@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:26:50 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:45:39 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>맥심키트 추첨 500명 신청해보아요</title>
+      <link>https://docs.google.com/forms/d/e/1FAIpQLSdgKVN4hNVPRMfwU3PfE-6q7w6nuqOGMFMlJgYesVGfIPpq5w/viewform</link>
+      <guid isPermaLink="false">hanpun:b370c74736</guid>
+      <pubDate>Tue, 08 Dec 2026 15:44:23 +0900</pubDate>
+      <category>기타</category>
+      <description>맥심키트 신청해보아요
+경품: 추첨 500명
+참여: 링크에서 참여
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[국토안전관리원] 점검·진단 평가제도 개선을 위한 설문조사</title>
       <link>https://www.epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid?ideaRegNo=1AE-2612-0000381</link>
@@ -600,19 +612,6 @@
       <category>기타</category>
       <description>경품: 모바일 문화 상품권 5,000원 (선착순 600명)
 참여: 링크에서 참여
-마감: 2026-12-16
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[한국바이오안전성정보센..] GMO 소재와 유전자 편집 퀴즈 풀고 커피 받자</title>
-      <link>https://www.instagram.com/p/DggUCfBJXA5</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322106</guid>
-      <pubDate>Mon, 07 Dec 2026 16:06:18 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>GMO 소재와 유전자 편집 퀴즈 풀고 커피
-경품: 메가커피 아메리카노 (30명)
-참여: 인스타그램 퀴즈 정답
-주최: 한국바이오안전성정보센터
 마감: 2026-12-16
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
