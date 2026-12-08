@@ -6,13 +6,35 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:08:50 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:15:39 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>한전 KDN 챌린저스 콘텐츠 투표</title>
+      <link>https://www.youtube.com/@kepcokdn</link>
+      <guid isPermaLink="false">hanpun:b25839b0cd</guid>
+      <pubDate>Tue, 08 Dec 2026 17:14:24 +0900</pubDate>
+      <category>투표</category>
+      <description>경품: 커피 기프티콘 (700명)
+참여: 유튜브 구독·투표
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>요기요 500p설문 15초컷</title>
+      <link>https://ds.fdback.me/r/c97Fv6w1mMne49k</link>
+      <guid isPermaLink="false">hanpun:a8b6b97436</guid>
+      <pubDate>Tue, 08 Dec 2026 17:14:22 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 요기요 포인트 500원
+참여: 설문 응답
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>맥심키트 추첨 500명 신청해보아요</title>
       <link>https://docs.google.com/forms/d/e/1FAIpQLSdgKVN4hNVPRMfwU3PfE-6q7w6nuqOGMFMlJgYesVGfIPpq5w/viewform</link>
@@ -588,30 +610,6 @@
 경품: 네이버포인트 1만원권+캐릭터 키캡 (100명)
 참여: 링크에서 참여
 주최: EBS AI이솦
-마감: 2026-12-16
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[S2B 학교장터] 학교장터 영상 OX 퀴즈 풀고 투썸세트 받자</title>
-      <link>https://www.instagram.com/p/DggoqavumRp</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322092</guid>
-      <pubDate>Mon, 07 Dec 2026 16:06:24 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>학교장터 영상 OX 퀴즈 풀고 투썸세트
-경품: 투썸플레이스 디저트커피세트 (15명)
-참여: 인스타그램 퀴즈 정답
-주최: S2B 학교장터
-마감: 2026-12-17
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>선착순 전북사랑도민증 신규가입</title>
-      <link>https://lovecard.jb.go.kr/planweb/board/view.9is?dataUid=52df5b20a1e86a8201a24ddffbed4ae8&amp;page=1&amp;boardUid=52df5b209058f9e501910cd301787e0e&amp;contentUid=52df5b209058f9e50191114a8ea602d3&amp;searchType=&amp;keyword=&amp;categoryUid1=&amp;categoryUid2=&amp;cateogryUid3=</link>
-      <guid isPermaLink="false">hanpun:dba066209b</guid>
-      <pubDate>Mon, 07 Dec 2026 16:06:22 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 모바일 문화 상품권 5,000원 (선착순 600명)
-참여: 링크에서 참여
 마감: 2026-12-16
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
