@@ -6,13 +6,37 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:21:36 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:45:35 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>[국토안전관리원] 점검·진단 평가제도 개선을 위한 설문조사</title>
+      <link>https://www.epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid?ideaRegNo=1AE-2612-0000381</link>
+      <guid isPermaLink="false">hanpun:ideas:1AE-2612-0000381</guid>
+      <pubDate>Tue, 08 Dec 2026 13:44:27 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 응답 완료자 중 선착순 100명 모바일쿠폰(1만원 상당) 제공
+참여: 좋아요·댓글·공유
+주최: 국토안전관리원
+마감: 2026-12-18
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[EVENT] 일산병원과 함께 하는 밸런스 게임</title>
+      <link>https://blog.naver.com/hello_health/224508221280</link>
+      <guid isPermaLink="false">hanpun:eventskr:344</guid>
+      <pubDate>Tue, 08 Dec 2026 13:44:25 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 컴포즈커피 아메리카노 ICE (50명)
+참여: 네이버 블로그에서 참여
+주최: 국민건강보험 일산병
+마감: 2026-12-15
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>모티바 크리스마스 굿즈 선물</title>
       <link>https://pf.kakao.com/_xdxmvcxb</link>
@@ -590,32 +614,6 @@
 참여: 인스타그램 퀴즈 정답
 주최: 한국바이오안전성정보센터
 마감: 2026-12-16
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[프뢰벨] 아이에게 주고픈 상 댓글로 상품권 3만원 받자</title>
-      <link>https://www.instagram.com/p/DgbbqWXn4wC</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322107</guid>
-      <pubDate>Mon, 07 Dec 2026 16:06:16 +0900</pubDate>
-      <category>댓글</category>
-      <description>아이에게 주고픈 상 댓글로 상품권 3만원
-경품: 5천원권 (14명)
-참여: 인스타그램 댓글
-주최: 프뢰벨
-마감: 2026-12-16
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[구미시의회] 의회 슬로건 빈칸 맞히고 커피상품권 받자</title>
-      <link>https://www.instagram.com/p/DgoMuLKz0XK</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322121</guid>
-      <pubDate>Mon, 07 Dec 2026 16:06:14 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>의회 슬로건 빈칸 맞히고 커피상품권
-경품: 모바일 커피 상품권 1만원권 (100명)
-참여: 인스타그램 퀴즈 정답
-주최: 구미시의회
-마감: 2026-12-13
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
