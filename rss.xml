@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:15:24 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:19:22 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -37,7 +37,7 @@
     </item>
     <item>
       <title>카카오페이 복권 현금랜덤뽑기</title>
-      <link>https://kko.to/jp2611?invite_code=0SF85FR7158B1</link>
+      <link>https://kko.to/jp2611?invite_code=0SFAX85HF98Y1</link>
       <guid isPermaLink="false">hanpun:c163034d3a</guid>
       <pubDate>Tue, 08 Dec 2026 13:14:25 +0900</pubDate>
       <category>기타</category>
