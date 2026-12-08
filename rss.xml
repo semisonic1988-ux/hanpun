@@ -6,24 +6,13 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:22:09 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:29:05 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
-    <item>
-      <title>국무조정실 규제합리화 인스타/블로그 팔로우 이벤트-각 치킨100명</title>
-      <link>https://naver.me/5nhUcRW</link>
-      <guid isPermaLink="false">hanpun:58cd458bda</guid>
-      <pubDate>Tue, 08 Dec 2026 12:20:32 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 치킨 (100명)
-참여: 팔로우
-마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
     <item>
       <title>IBK D-day적금가입+출석미션 추첨1225명 + (이벤트링크2개)</title>
       <link>https://ionebank3.ibk.co.kr:443/ibs/jsp/com/comWeb2App.jsp?service_type=openmenu&amp;event_id=2026120302&amp;menuid=bnf_evt_010000_1&amp;prescreen=bnf_evt_010000_1</link>
@@ -57,18 +46,6 @@
 참여: 댓글
 주최: LG U+
 마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>제2회 국립소방연구원 사진 공모전 국민투표</title>
-      <link>https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&amp;qustnr_id=dbc5de9c5d8a4a70ad5b2f5b287efcde</link>
-      <guid isPermaLink="false">hanpun:sotong:dbc5de9c5d8a4a70ad5b2f5b287efcde</guid>
-      <pubDate>Tue, 08 Dec 2026 12:20:24 +0900</pubDate>
-      <category>투표</category>
-      <description>경품: 링크에서 확인
-참여: 공유·투표
-주최: 소방청 국립소방연구원 연구지원과
-마감: 2026-12-11
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
@@ -617,6 +594,31 @@
 참여: 링크에서 참여
 주최: 케어센스
 마감: 2026-12-16
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[서울특별시 노원구] 새해 소망 댓글로 커피 교환권 받아가자</title>
+      <link>https://www.instagram.com/p/DgoiEk6E_It</link>
+      <guid isPermaLink="false">hanpun:eventhouse:322119</guid>
+      <pubDate>Mon, 07 Dec 2026 15:41:12 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: 5천원 상당 커피 교환권 (250명)
+참여: 인스타그램 댓글
+주최: 서울특별시 노원구
+마감: 2026-12-16
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[던던 동대문점] 신규 입점 브랜드 맞히고 세븐일레븐 상품권 받자</title>
+      <link>https://www.instagram.com/p/DggrF5uJ912</link>
+      <guid isPermaLink="false">hanpun:eventhouse:322096</guid>
+      <pubDate>Mon, 07 Dec 2026 15:41:10 +0900</pubDate>
+      <category>SNS</category>
+      <description>신규 입점 브랜드 맞히고 세븐일레븐 상품권
+경품: 세븐일레븐 모바일 상품권 1만원권 (30명)
+참여: 인스타그램에서 참여
+주최: 던던 동대문점
+마감: 2026-12-14
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
