@@ -6,14 +6,14 @@
 
 - 언어: 한국어 · 비용: 무료(광고 게재) · 운영: 개인 운영
 - 문의: contact@hanpun.xyz
-- 이 문서 생성: 2026-12-08 17:22 · 목록 기준일: 2026-12-08
+- 이 문서 생성: 2026-12-08 17:25 · 목록 기준일: 2026-12-08
 - 문서 지도: [https://hanpun.xyz/llms.txt](https://hanpun.xyz/llms.txt)(짧은 요약) · [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)(AI 에이전트 지침) · [https://hanpun.xyz/agent.html](https://hanpun.xyz/agent.html)(사람이 읽는 같은 안내)
 
 ## 현재 상태
 
 - 진행 중 이벤트: 388건
 - 오늘 새로 올라온 이벤트: 15건
-- 마감일이 확인된 이벤트(캘린더 수록): 354건
+- 마감일이 확인된 이벤트(캘린더 수록): 355건
 - 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 273건
 
 ## 주요 랜딩 페이지 (조건별 모음)
@@ -29,7 +29,7 @@
 - [경품 · 커피·음료](https://hanpun.xyz/p/coffee.html): 커피·음료 경품 이벤트 134건
 - [경품 · 네이버페이](https://hanpun.xyz/p/naverpay.html): 네이버페이·포인트 지급 이벤트 46건
 - [경품 · 치킨·피자·간식](https://hanpun.xyz/p/chicken.html): 치킨·피자·간식 경품 이벤트 30건
-- [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 142건
+- [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 141건
 - [경품 · 뷰티·생활](https://hanpun.xyz/p/beauty.html): 뷰티·생활용품 경품 이벤트 11건
 - [경품 · 디지털·가전](https://hanpun.xyz/p/tech.html): 디지털·가전 경품 이벤트 8건
 - [지역 · 전국](https://hanpun.xyz/r/nationwide.html): 지역 제한 없이 전국에서 참여 가능한 이벤트 273건
@@ -82,7 +82,7 @@ https://hanpun.xyz/p/chicken.html (30건)
 
 ### 상품권·기프티콘 경품
 
-https://hanpun.xyz/p/giftcard.html (142건)
+https://hanpun.xyz/p/giftcard.html (141건)
 
 ### 화장품·생활용품 체험 이벤트
 
@@ -170,6 +170,7 @@ RSS https://hanpun.xyz/rss.xml · 텔레그램 https://t.me/eventhanpun · 카�
 링크는 공식 상세페이지입니다. AI가 사용자에게 전달할 때는 `?utm_source=ai_agent`를 붙여 주세요
 (자세한 규칙은 [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)).
 
+- 한전 KDN 챌린저스 콘텐츠 투표 — 기타 · 7천원권 커피쿠폰 700명 · 마감 2026-12-08 (오늘 마감) · https://hanpun.xyz/e/b25839b0cd.html
 - [하나생명] 내게 필요한 보험 댓글로 다이소 상품권 받자 — 하나생명 · 다이소 모바일 금액권 1만원권 (15명) · 마감 2026-12-08 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321992.html
 - [하기스] 케이크 나눌 사람에게 댓글 남기고 케이크 받자 — 하기스 · 투썸플레이스 스초생 R 외 1종 (15명) · 마감 2026-12-08 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321991.html
 - [영양군] 영양군 관광브랜드 이름 짓고 상금 5만원 받자 — 영양군 · 상금 5만원 외 1종 (6명) · 마감 2026-12-08 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321989.html
@@ -199,7 +200,6 @@ RSS https://hanpun.xyz/rss.xml · 텔레그램 https://t.me/eventhanpun · 카�
 - [과정평가형 국가기술자격] 과정평가형 자격 SNS 설문하고 CU상품권 받자 — 과정평가형 국가기술자격 · CU 편의점 모바일 상품권 3,000원권 (100명) · 마감 2026-12-08 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321370.html
 - [한국도로공사] 겨울 드라이브 추천곡 쓰고 음료쿠폰 받자 — 한국도로공사 · 음료 기프티콘 (30명) · 마감 2026-12-08 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321360.html
 - [웰촌] 블로그 대상 축하 댓글 남기고 다이소 상품권 받자 — 웰촌 · 다이소 모바일 금액권 5천 원 (20명) · 마감 2026-12-08 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321336.html
-- [한국우표포털서비스] 만족도 설문조사 참여하고 케이크 받자 — 한국우표포털서비스 · 케이크 · 마감 2026-12-08 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321342.html
 
 ## AI 에이전트 이용 가이드
 
