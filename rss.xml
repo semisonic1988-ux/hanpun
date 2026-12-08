@@ -6,13 +6,24 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:07:14 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:35:18 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>한국야쿠르트 &lt;메치니코프 신제품 공모전&gt; 최종 투표</title>
+      <link>https://www.instagram.com/p/DghICDpETWY/?bqrl=anZqcjFpd2w3cWox</link>
+      <guid isPermaLink="false">hanpun:4f22804c18</guid>
+      <pubDate>Tue, 08 Dec 2026 21:34:00 +0900</pubDate>
+      <category>투표</category>
+      <description>경품: 네이버페이 포인트 5,000원 (100명)
+참여: 인스타그램 투표
+마감: 2026-12-10
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>하나증권 ISA 출시 사전알림 신청</title>
       <link>https://m.hanaw.com:444/corebbs5/eventNIng/view/view.cmd?bbsSeq=727</link>
@@ -593,18 +604,6 @@
 참여: 인스타그램에서 참여
 주최: 크라스탄 오르조&amp;비타돌체
 마감: 2026-12-18
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[필터나라] 샤워기 기대평 댓글로 필론 샤워기 챙기자</title>
-      <link>https://www.instagram.com/p/DgY1zojCNfk</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322086</guid>
-      <pubDate>Mon, 07 Dec 2026 18:36:30 +0900</pubDate>
-      <category>댓글</category>
-      <description>경품: FILON F3 프리미엄 샤워기+리필 필터 4세트 (1명)
-참여: 인스타그램 댓글
-주최: 필터나라
-마감: 2026-12-14
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
