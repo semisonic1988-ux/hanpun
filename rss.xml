@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:45:39 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:00:51 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -19,10 +19,10 @@
       <guid isPermaLink="false">hanpun:b370c74736</guid>
       <pubDate>Tue, 08 Dec 2026 15:44:23 +0900</pubDate>
       <category>기타</category>
-      <description>맥심키트 신청해보아요
-경품: 추첨 500명
+      <description>경품: 맥심 해피 레시피 키트 (500~550명)
 참여: 링크에서 참여
-마감: 상시
+주최: (주)동서식품 맥심 해피 레시피
+마감: 2026-12-13
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
