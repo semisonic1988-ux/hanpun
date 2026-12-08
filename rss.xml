@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:45:17 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:16:50 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>2026년 한국장애인개발원 인지도 설문조사</title>
+      <link>https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&amp;qustnr_id=400fb39a8524488a83aa2ad32c2672dd</link>
+      <guid isPermaLink="false">hanpun:sotong:400fb39a8524488a83aa2ad32c2672dd</guid>
+      <pubDate>Tue, 08 Dec 2026 18:15:38 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 배달의민족 상품권 10,000원 (50명)
+참여: 설문 응답
+주최: 한국장애인개발원
+마감: 2026-12-14
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>스마트 양평톡톡 만족도 조사-네페1만300명</title>
       <link>http://pf.kakao.com/_KExntxd</link>
@@ -596,19 +608,6 @@
       <category>퀴즈</category>
       <description>경품: 편의점 상품권 5천원+AI이솦 NFC 키링 (100명)
 참여: 퀴즈 정답
-주최: EBS AI이솦
-마감: 2026-12-16
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[EBS AI이솦] AI이솦 가입하고 첫인상 남겨 네이버페이 받자</title>
-      <link>https://ebsai.co.kr/site/cstmrcnter/cstmrEventDetailView.do?bbsId=BBSID_9960&amp;bbscttSn=78559</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322090</guid>
-      <pubDate>Mon, 07 Dec 2026 17:35:39 +0900</pubDate>
-      <category>기타</category>
-      <description>AI이솦 가입하고 첫인상 남겨 네이버페이
-경품: 네이버포인트 1만원권+캐릭터 키캡 (100명)
-참여: 링크에서 참여
 주최: EBS AI이솦
 마감: 2026-12-16
 출처: 한푼줍줍 https://hanpun.xyz/</description>
