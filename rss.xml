@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:02:36 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:19:29 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>2026년 하반기 한국문학번역원 대표 웹사이트 이용자 만족도 조사</title>
+      <link>https://www.ltikorea.or.kr/kr/board/notice/boardView.do?bbsIdx=16057&amp;searchCondition=&amp;searchKeyword=</link>
+      <guid isPermaLink="false">hanpun:boards:6057searchConditionsearchKeyword</guid>
+      <pubDate>Thu, 10 Dec 2026 06:17:34 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 50명을 선정 하여 배달의 민족 상품권 (1만원 상당)
+참여: 설문 응답
+주최: 한국문학번역원
+마감: 2026-12-11
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>생생부천과 함께하는 시민참여 '부천페이' 퀴즈</title>
       <link>http://www.bucheon.go.kr/site/program/board/basicboard/view?menuid=148002001001&amp;boardtypeid=26736&amp;encid=JsWT5fAzn1Dd6zLGeZmnQQ==</link>
@@ -594,18 +606,6 @@
       <description>경품: 링크에서 확인
 참여: 링크에서 참여
 마감: 2026-12-20
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[서울시] 10대뉴스 투표하기 치킨50명, 커피300명 추첨</title>
-      <link>https://campaign.daum-kg.net/2026seoulnews/</link>
-      <guid isPermaLink="false">hanpun:ae5ae58deb</guid>
-      <pubDate>Tue, 08 Dec 2026 18:44:21 +0900</pubDate>
-      <category>투표</category>
-      <description>경품: 치킨 (50명)
-참여: 투표
-주최: 서울시
-마감: 2026-12-18
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
