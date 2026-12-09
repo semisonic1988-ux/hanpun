@@ -6,13 +6,74 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:20:04 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:47:09 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>아모레몰 푸쉬 쿠폰 (적립)</title>
+      <link>https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15433</link>
+      <guid isPermaLink="false">hanpun:5907a8822c</guid>
+      <pubDate>Wed, 09 Dec 2026 15:46:00 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 이벤트 상품 보기 · 뷰티포인트 광고성 정보 문자 수신 동의
+참여: 링크에서 참여
+주최: 아모레몰
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>선착순 한국투자증권 투자지원금 2만원</title>
+      <link>https://m.koreainvestment.com/mobile/service/musinsaEventApply.jsp</link>
+      <guid isPermaLink="false">hanpun:3314d62201</guid>
+      <pubDate>Wed, 09 Dec 2026 15:45:58 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 투자지원금 2만원 (선착순 2,000명)
+참여: 링크에서 참여
+주최: 한국투자증권
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>TIGER ETF 라이브세미나 오후5시 추첨300명 (27미국대표지수전망)</title>
+      <link>https://www.youtube.com/live/etZxQ9OG4ZU?si=HghqtwDhfaS4DJQE</link>
+      <guid isPermaLink="false">hanpun:e7a0963769</guid>
+      <pubDate>Wed, 09 Dec 2026 15:45:55 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 추첨 300명
+참여: 유튜브에서 참여
+주최: TIGER ETF 라이브세미나 오후5시
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[한국지능정보사회진흥원 ..] 바이브코딩 체험하고 아이폰 아이패드 받자</title>
+      <link>https://aitestbed.kr/orchestra-event</link>
+      <guid isPermaLink="false">hanpun:eventhouse:322347</guid>
+      <pubDate>Wed, 09 Dec 2026 15:45:53 +0900</pubDate>
+      <category>기타</category>
+      <description>바이브코딩 체험하고 아이폰 아이패드
+경품: 아이폰 18 PRO 256GB 외 3종 (103명)
+참여: 링크에서 참여
+주최: 한국지능정보사회진흥원 모두의 AI 실험실
+마감: 2026-12-23
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>에이닷 all 오픈 런 예약</title>
+      <link>https://my-adot.onelink.me/MAbS/openrunevent_share</link>
+      <guid isPermaLink="false">hanpun:0675d63b54</guid>
+      <pubDate>Wed, 09 Dec 2026 15:45:51 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 럭키 룰렛 참여권 (전원증정) · 배달의 민족 상품권 3천원 (15,302명)
+참여: 퀴즈 정답
+주최: 에이닷
+마감: 2026-12-14
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[정책소통K] 정책소통 우수사례 투표하고 갤럭시워치 타자</title>
       <link>https://www.instagram.com/p/DgtPc2lHnWC</link>
@@ -547,63 +608,6 @@
 참여: 설문 응답
 주최: 대전육아종합지원센터
 마감: 2026-12-13
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2026년 부산통계 이용자 만족도 조사</title>
-      <link>https://www.busan.go.kr/minwon/survey/view?qestnarNo=543&amp;srchSttus=</link>
-      <guid isPermaLink="false">hanpun:busan:543</guid>
-      <pubDate>Mon, 07 Dec 2026 23:24:34 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 소정의 홍보물품 (100명)
-참여: 설문 응답
-주최: 부산광역시
-마감: 2026-12-12
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>코웨이 사회공헌 세계 자원봉사자의 날 퀴즈</title>
-      <link>https://www.instagram.com/p/DghWXtPkrwb/</link>
-      <guid isPermaLink="false">hanpun:3f95f013b4</guid>
-      <pubDate>Mon, 07 Dec 2026 21:28:39 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 네이버페이 포인트 10,000원 (10명)
-참여: 인스타그램 퀴즈 정답
-마감: 2026-12-10
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>코웨이 2026 가전대상 특집전 알림신청</title>
-      <link>https://www.coway.com/cowaylive/detail/38</link>
-      <guid isPermaLink="false">hanpun:5b3456d912</guid>
-      <pubDate>Mon, 07 Dec 2026 21:01:25 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 바나나 우유 (1,000명)
-참여: 링크에서 참여
-주최: 코웨이
-마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>이호선의 쉼표 퀴즈(유튭구독)이벤트-네페1만100명</title>
-      <link>https://docs.google.com/forms/d/e/1FAIpQLSfOK3KCcOA4CrcqjstrrdHYOn8gr8D-jnPvUq9zc7ZPSPqm3g/viewform?utm_content=link_in_bio&amp;fbclid=PAZXh0bgNhZW0DMTAwAHBkb2YCc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGn5ao5ZFJYDMNVWQanKbgPc--rtLOk5oiSAECXMMl7lL7RPDEwtmcUZhEGng0_aem_Ji3cQR-8n_Lm1liQaLKyMQ</link>
-      <guid isPermaLink="false">hanpun:cac4d03ef0</guid>
-      <pubDate>Mon, 07 Dec 2026 21:01:23 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 네페 10,000원 상당 100명
-참여: 구독·퀴즈 정답
-마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>댓글작성 춘식이 미니페이스 쿠션 추첨100명</title>
-      <link>https://makers.kakao.com/promotion/1964?f=pf_mc_261207&amp;t_ch=talk_chatroom_msg&amp;referer=talk_chatroom_msg</link>
-      <guid isPermaLink="false">hanpun:394dadf6f2</guid>
-      <pubDate>Mon, 07 Dec 2026 21:01:21 +0900</pubDate>
-      <category>댓글</category>
-      <description>경품: 추첨 100명
-참여: 댓글
-마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
