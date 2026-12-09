@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 07:32:38 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:40:12 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -272,18 +272,6 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>아모레몰 푸쉬 쿠폰 (적립)</title>
-      <link>https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15433</link>
-      <guid isPermaLink="false">hanpun:5907a8822c</guid>
-      <pubDate>Wed, 09 Dec 2026 15:46:00 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 이벤트 상품 보기 · 뷰티포인트 광고성 정보 문자 수신 동의
-참여: 링크에서 참여
-주최: 아모레몰
-마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
       <title>선착순 한국투자증권 투자지원금 2만원</title>
       <link>https://m.koreainvestment.com/mobile/service/musinsaEventApply.jsp</link>
       <guid isPermaLink="false">hanpun:3314d62201</guid>
@@ -412,17 +400,6 @@
       <category>퀴즈</category>
       <description>경품: 커피쿠폰 (100명)
 참여: 유튜브 퀴즈 정답
-마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>드시모네 아이디 필요 퀴즈</title>
-      <link>https://www.desimone.co.kr/event/kimlab-quiz</link>
-      <guid isPermaLink="false">hanpun:fe84fee120</guid>
-      <pubDate>Wed, 09 Dec 2026 13:15:42 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 링크에서 확인
-참여: 퀴즈 정답
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -606,6 +583,30 @@
       <description>경품: 링크에서 확인
 참여: 링크에서 참여
 마감: 2026-12-20
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[서울시] 10대뉴스 투표하기 치킨50명, 커피300명 추첨</title>
+      <link>https://campaign.daum-kg.net/2026seoulnews/</link>
+      <guid isPermaLink="false">hanpun:ae5ae58deb</guid>
+      <pubDate>Tue, 08 Dec 2026 18:44:21 +0900</pubDate>
+      <category>투표</category>
+      <description>경품: 치킨 (50명)
+참여: 투표
+주최: 서울시
+마감: 2026-12-18
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>국민건강보험 일산병원 유튜브 소식 &amp; 댓글</title>
+      <link>https://youtube.com/post/UgkxAt7jUNLVcdHzUQaeFQjoa6dyUDjhQjo6?si=QWO8XjGEn_vAtMQB</link>
+      <guid isPermaLink="false">hanpun:eventskr:348</guid>
+      <pubDate>Tue, 08 Dec 2026 18:44:19 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: 배달의민족 모바일상품권 5천원권 (20명)
+참여: 유튜브 구독·좋아요·댓글
+주최: 플러스메이커스
+마감: 2026-12-11
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
