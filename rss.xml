@@ -6,13 +6,77 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:49:36 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:47:06 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>[대구시민공익활동지원센..] 사업 만족도 설문하고 모바일쿠폰 받자</title>
+      <link>https://www.instagram.com/p/DgrZNrZuAJX</link>
+      <guid isPermaLink="false">hanpun:eventhouse:322341</guid>
+      <pubDate>Wed, 09 Dec 2026 12:45:50 +0900</pubDate>
+      <category>설문</category>
+      <description>사업 만족도 설문하고 모바일쿠폰
+경품: 모바일 쿠폰 (50명)
+참여: 인스타그램 설문 응답
+주최: 대구시민공익활동지원센터
+마감: 2026-12-18
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[한국저작권위원회] 저작권 뉴스레터 신규 구독하고 BBQ 치킨 받자</title>
+      <link>https://www.instagram.com/p/DgtQC4cBfg3</link>
+      <guid isPermaLink="false">hanpun:eventhouse:322346</guid>
+      <pubDate>Wed, 09 Dec 2026 12:45:48 +0900</pubDate>
+      <category>SNS</category>
+      <description>저작권 뉴스레터 신규 구독하고 BBQ 치킨
+경품: 5천원 (150명)
+참여: 인스타그램 구독
+주최: 한국저작권위원회
+마감: 2026-12-15
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[카카오뱅크] 아이와의 행복한 순간 댓글로 그림액자 받자</title>
+      <link>https://www.instagram.com/p/Dgq4dWSh0JK</link>
+      <guid isPermaLink="false">hanpun:eventhouse:322349</guid>
+      <pubDate>Wed, 09 Dec 2026 12:45:46 +0900</pubDate>
+      <category>댓글</category>
+      <description>아이와의 행복한 순간 댓글로 그림액자
+경품: 재수 작가 맞춤 그림액자 외 1종 (35명)
+참여: 인스타그램 댓글
+주최: 카카오뱅크
+마감: 2026-12-13
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[청년안심주택] 희망 콘텐츠 댓글 쓰고 네이버페이 3만원 노리자</title>
+      <link>https://www.instagram.com/p/DgtLqv9z4v5</link>
+      <guid isPermaLink="false">hanpun:eventhouse:322342</guid>
+      <pubDate>Wed, 09 Dec 2026 12:45:44 +0900</pubDate>
+      <category>댓글</category>
+      <description>희망 콘텐츠 댓글 쓰고 네이버페이 3만원
+경품: 네이버페이 3만원 외 3종 (80명)
+참여: 인스타그램 댓글
+주최: 청년안심주택
+마감: 2026-12-13
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[제주인놀다] 만족도 설문하고 선착순 CU 5천원권 챙기자</title>
+      <link>https://docs.google.com/forms/d/e/1FAIpQLSdXz48J4HBQZbUNpLJ1dHNbINgZwnFom6JQKOofE43PF8rmOg/viewform</link>
+      <guid isPermaLink="false">hanpun:eventhouse:322348</guid>
+      <pubDate>Wed, 09 Dec 2026 12:45:42 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: CU 모바일 금액권 5천원 (선착순 400명)
+참여: 설문 응답
+주최: 제주인놀다
+마감: 2026-12-09
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>소플 앞으로 가장 기대되는 K-수출 유망 시장은?</title>
       <link>https://sople.me/linking?q=aHR0cHM6Ly9zb3BsZS5tZS9zdXJ2ZXkvMzU1MjYyP2JvYXJkVHlwZT1JU1NVRV9QSUNLX1ZPVEUmZ2FtZVNoYXJlS2V5PWI4ZWU4MDhjLTE2MDYtNGU%3D</link>
@@ -540,68 +604,6 @@
 참여: 인스타그램 댓글
 주최: 버터샵
 마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[대구신세계] 개점 10주년 축하하고 신세계상품권 100만원 노리자</title>
-      <link>https://www.instagram.com/p/DgghxmOH7Rg</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322097</guid>
-      <pubDate>Mon, 07 Dec 2026 19:35:08 +0900</pubDate>
-      <category>SNS</category>
-      <description>개점 10주년 축하하고 신세계상품권 100만원
-경품: 100만원 외 2종 (21명)
-참여: 인스타그램에서 참여
-주최: 대구신세계
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>NH 자산운용 산타 냠이 크리스마스 선물</title>
-      <link>https://blog.naver.com/PostView.naver?blogId=nh_amundi&amp;logNo=224503732330&amp;redirect=Dlog&amp;widgetTypeCall=true&amp;topReferer=https%3A%2F%2Fwww.youtube.com%2F&amp;trackingCode=external&amp;directAccess=false</link>
-      <guid isPermaLink="false">hanpun:efde2e1fbd</guid>
-      <pubDate>Mon, 07 Dec 2026 19:35:06 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 편의점 상품권 3,000원 (500명)
-참여: 네이버 블로그 구독·좋아요·댓글
-주최: NH 자산운용
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>메타플렉스 크리스마스 캠페인 이벤트 (Part 1)</title>
-      <link>https://www.youtube.com/watch?v=4GeAeavQpN4</link>
-      <guid isPermaLink="false">hanpun:3d3c3f3eec</guid>
-      <pubDate>Mon, 07 Dec 2026 19:35:04 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 🟡 $MPLX 30개 · 🟡 커피 기프티콘 · 🟡 치킨 기프티콘
-참여: 유튜브에서 참여
-마감: 2026-12-14
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[삼성금거래소] 크리스마스 소원 댓글로 순금 골드바 받자</title>
-      <link>https://www.instagram.com/p/DgGvnTOmG-3</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322087</guid>
-      <pubDate>Mon, 07 Dec 2026 19:07:19 +0900</pubDate>
-      <category>댓글</category>
-      <description>크리스마스 소원 댓글로 순금 골드바
-경품: 24K 순금 골드바 005g (5명)
-참여: 인스타그램 댓글
-주최: 삼성금거래소
-마감: 2026-12-25
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[신세계V] 신세계V 엘프 인증하고 상품권 3만원 받자</title>
-      <link>https://www.instagram.com/p/Dgg4YPrGFvG</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322085</guid>
-      <pubDate>Mon, 07 Dec 2026 19:07:17 +0900</pubDate>
-      <category>SNS</category>
-      <description>신세계V 엘프 인증하고 상품권 3만원
-경품: 신세계백화점 상품권 3만원권 (100명)
-참여: 인스타그램에서 참여
-주최: 신세계V
-마감: 2026-12-24
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
