@@ -6,13 +6,36 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:47:09 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:16:56 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>사이언스올] 새해 인사말 퀴즈 [소요시간 : 30초]</title>
+      <link>https://docs.google.com/forms/d/e/1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw/viewform</link>
+      <guid isPermaLink="false">hanpun:727254946e</guid>
+      <pubDate>Wed, 09 Dec 2026 16:15:34 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 투썸 케이크 (100명)
+참여: 퀴즈 정답
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>서울사료총서, 최애 도서 찾기</title>
+      <link>https://mediahub.seoul.go.kr/missions/2000325</link>
+      <guid isPermaLink="false">hanpun:seoul:2000325</guid>
+      <pubDate>Wed, 09 Dec 2026 16:15:32 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 링크에서 확인
+참여: 링크에서 참여
+주최: 서울시
+마감: 2026-12-14
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>아모레몰 푸쉬 쿠폰 (적립)</title>
       <link>https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15433</link>
@@ -584,30 +607,6 @@
 참여: 링크에서 참여
 주최: 부산광역시
 마감: 2026-12-24
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>안심in 앱 사용자 만족도 조사 이벤트 안내</title>
-      <link>https://www.incheon.go.kr/safe/SAFE060101/view?nttNo=2046390</link>
-      <guid isPermaLink="false">hanpun:pubsearch:krsafeSAFE060101viewnttNo2046390</guid>
-      <pubDate>Mon, 07 Dec 2026 23:24:38 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 커피쿠폰 10,000원 (100명)
-참여: 설문 응답
-주최: 인천광역시
-마감: 2026-12-16
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[본센터] 기쁨ON 대전육아 포털 이용 만족도 조사</title>
-      <link>https://daejeon.childcare.go.kr/ccef/community/notice/NoticeSl.jsp?flag=Sl&amp;BBSGB=47&amp;BID=220597</link>
-      <guid isPermaLink="false">hanpun:pubsearch:oticeSljspflagSlBBSGB47BID220597</guid>
-      <pubDate>Mon, 07 Dec 2026 23:24:36 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 모바일 기프티콘 (15명)
-참여: 설문 응답
-주최: 대전육아종합지원센터
-마감: 2026-12-13
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
