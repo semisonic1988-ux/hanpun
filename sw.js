@@ -44,6 +44,33 @@ self.addEventListener('push', function (event) {
     data: { url: data.url || '/' }
   };
   if (data.tag) options.tag = data.tag;
+  // ⭐ 저녁 '마감 임박' 알림(2026-12-10): data.closing = {'오늘': [이벤트id…], '내일': [이벤트id…]}.
+  // 찜한 이벤트가 끼어 있으면 '찜한 이벤트 N건 오늘 마감'으로 바꿔 보여 주고 ⭐ 내 활동 화면을 연다
+  // (찜 목록은 pwa.js가 Cache Storage에 복사해 둔다 — 서비스 워커는 localStorage를 못 읽는다).
+  if (data.closing && typeof data.closing === 'object') {
+    event.waitUntil(
+      caches.open('hanpun-state')
+        .then(function (cache) { return cache.match('/__hanpun_favs'); })
+        .then(function (res) { return res ? res.json() : []; })
+        .catch(function () { return []; })
+        .then(function (favs) {
+          favs = Array.isArray(favs) ? favs : [];
+          var days = ['오늘', '내일'];
+          for (var d = 0; d < days.length; d++) {
+            var ids = data.closing[days[d]] || [];
+            var hits = favs.filter(function (id) { return ids.indexOf(id) >= 0; });
+            if (hits.length) {
+              title = '⭐ 찜한 이벤트 ' + hits.length + '건 ' + days[d] + ' 마감';
+              options.body = '찜해 둔 이벤트가 ' + days[d] + ' 마감돼요 — 잊지 말고 참여하세요!';
+              options.data = { url: '/#mine' };
+              break;
+            }
+          }
+          return self.registration.showNotification(title, options);
+        })
+    );
+    return;
+  }
   event.waitUntil(self.registration.showNotification(title, options));
 });
 

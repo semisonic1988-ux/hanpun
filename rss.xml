@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:02:27 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:02:50 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -43,7 +43,7 @@
       <guid isPermaLink="false">hanpun:boards:894orkrmainmenu118modeviewno1537</guid>
       <pubDate>Wed, 09 Dec 2026 22:17:45 +0900</pubDate>
       <category>설문</category>
-      <description>경품: 추첨을 통해 15명 선정
+      <description>경품: 맘스터치 싸이버거 세트 (15명)
 참여: 설문 응답
 주최: 동학농민혁명기념재단
 마감: 2026-12-25
@@ -55,7 +55,7 @@
       <guid isPermaLink="false">hanpun:pubsearch:icenotice_viewaspxboard_seq20607</guid>
       <pubDate>Wed, 09 Dec 2026 22:17:43 +0900</pubDate>
       <category>기타</category>
-      <description>경품: 편의점 모바일 상품권 5,000원 증정
+      <description>경품: 편의점 모바일 상품권 5,000원
 참여: 링크에서 참여
 주최: 서울특별시 강북구 치매안심센터
 마감: 2026-12-12
@@ -67,7 +67,7 @@
       <guid isPermaLink="false">hanpun:boards:heongokrIC010101viewnttNo2046397</guid>
       <pubDate>Wed, 09 Dec 2026 22:17:39 +0900</pubDate>
       <category>기타</category>
-      <description>경품: 참여혜택: 무작위 추첨으로 총 100명 경품 지급
+      <description>경품: 경관기록: 『변화하는 인천의 도시모습(3차 화보집 한정판)』 · 인천섬 굿즈: 2027년 달력 (100명)
 참여: 링크에서 참여
 주최: 인천광역시
 마감: 2026-12-11
@@ -79,7 +79,7 @@
       <guid isPermaLink="false">hanpun:boards:heongokrIC010101viewnttNo2046396</guid>
       <pubDate>Wed, 09 Dec 2026 22:17:35 +0900</pubDate>
       <category>SNS</category>
-      <description>경품: 이벤트경품 : 올리브영 5천원권 (30명 추첨)
+      <description>경품: 올리브영 5천원권 (30명 추첨)
 참여: 링크에서 참여
 주최: 아동참여위원회
 마감: 2026-12-10
@@ -231,7 +231,6 @@
       <category>SNS</category>
       <description>경품: 추첨 300명
 참여: 유튜브에서 참여
-주최: TIGER ETF 라이브세미나 오후5시
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -350,7 +349,7 @@
       <guid isPermaLink="false">hanpun:fe84fee120</guid>
       <pubDate>Wed, 09 Dec 2026 13:15:42 +0900</pubDate>
       <category>퀴즈</category>
-      <description>경품: 첫 구매 할인, 추가 적립금, 경품 이벤트까지 공식몰만의 특별한 혜택을 만나보세요
+      <description>경품: 링크에서 확인
 참여: 퀴즈 정답
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
@@ -461,8 +460,7 @@
       <guid isPermaLink="false">hanpun:2e7ba330b8</guid>
       <pubDate>Wed, 09 Dec 2026 11:18:16 +0900</pubDate>
       <category>기타</category>
-      <description>적금 알림신청( )
-경품: 2338명 추첨
+      <description>경품: 추첨 2338명
 참여: 링크에서 참여
 주최: 하나은행
 마감: 상시
@@ -603,7 +601,7 @@
       <guid isPermaLink="false">hanpun:ideas:1AE-2612-0000381</guid>
       <pubDate>Tue, 08 Dec 2026 13:44:27 +0900</pubDate>
       <category>설문</category>
-      <description>경품: 응답 완료자 중 선착순 100명 모바일쿠폰(1만원 상당) 제공
+      <description>경품: 모바일쿠폰(1만원 상당) (선착순 100명)
 참여: 좋아요·댓글·공유
 주최: 국토안전관리원
 마감: 2026-12-18

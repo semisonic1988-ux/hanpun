@@ -27,6 +27,22 @@
     toast: '알림을 새 이벤트 즉시 알림으로 설정했어요.'
   };
 
+  /* ⭐ 찜 목록을 서비스 워커가 읽을 수 있는 곳(Cache Storage)에 복사한다(2026-12-10).
+   * 서비스 워커는 localStorage를 못 읽는다 — 저녁 '마감 임박' 알림에서 찜한 이벤트를 골라 알려 주려고. */
+  function syncFavs() {
+    if (!('caches' in window)) return;
+    var favs = '[]';
+    try { favs = localStorage.getItem('hanpun_favs') || '[]'; } catch (e) { return; }
+    caches.open('hanpun-state').then(function (cache) {
+      return cache.put('/__hanpun_favs', new Response(favs, { headers: { 'Content-Type': 'application/json' } }));
+    }).catch(function () { /* 저장 불가 환경 무시 */ });
+  }
+  syncFavs();
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('.fav-toggle, [data-fav]')) setTimeout(syncFavs, 60);
+  }, true);
+  document.addEventListener('visibilitychange', function () { if (document.hidden) syncFavs(); });
+
   var triggers = Array.prototype.slice.call(document.querySelectorAll('[data-push-toggle]'));
   if (!triggers.length) return;
 
