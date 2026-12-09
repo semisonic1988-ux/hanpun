@@ -6,14 +6,14 @@
 
 - 언어: 한국어 · 비용: 무료(광고 게재) · 운영: 개인 운영
 - 문의: contact@hanpun.xyz
-- 이 문서 생성: 2026-12-10 08:12 · 목록 기준일: 2026-12-10
+- 이 문서 생성: 2026-12-10 08:18 · 목록 기준일: 2026-12-10
 - 문서 지도: [https://hanpun.xyz/llms.txt](https://hanpun.xyz/llms.txt)(짧은 요약) · [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)(AI 에이전트 지침) · [https://hanpun.xyz/agent.html](https://hanpun.xyz/agent.html)(사람이 읽는 같은 안내)
 
 ## 현재 상태
 
-- 진행 중 이벤트: 362건
-- 오늘 새로 올라온 이벤트: 7건
-- 마감일이 확인된 이벤트(캘린더 수록): 316건
+- 진행 중 이벤트: 364건
+- 오늘 새로 올라온 이벤트: 9건
+- 마감일이 확인된 이벤트(캘린더 수록): 318건
 - 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 247건
 
 ## 주요 랜딩 페이지 (조건별 모음)
@@ -22,15 +22,15 @@
 목록을 뒤지지 않고도 조건에 맞는 이벤트를 찾을 수 있습니다.
 
 - [유형 · 퀴즈](https://hanpun.xyz/c/quiz.html): 퀴즈 이벤트 48건
-- [유형 · 설문](https://hanpun.xyz/c/survey.html): 설문 이벤트 91건
+- [유형 · 설문](https://hanpun.xyz/c/survey.html): 설문 이벤트 92건
 - [유형 · 투표](https://hanpun.xyz/c/vote.html): 투표 이벤트 16건
 - [유형 · 댓글·SNS](https://hanpun.xyz/c/comment.html): 댓글·SNS 이벤트 112건
 - [유형 · 선착순·즉석당첨](https://hanpun.xyz/c/instant.html): 선착순·100% 당첨 이벤트 26건
 - [경품 · 커피·음료](https://hanpun.xyz/p/coffee.html): 커피·음료 경품 이벤트 120건
-- [경품 · 네이버페이](https://hanpun.xyz/p/naverpay.html): 네이버페이·포인트 지급 이벤트 50건
+- [경품 · 네이버페이](https://hanpun.xyz/p/naverpay.html): 네이버페이·포인트 지급 이벤트 51건
 - [경품 · 치킨·피자·간식](https://hanpun.xyz/p/chicken.html): 치킨·피자·간식 경품 이벤트 28건
-- [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 140건
-- [경품 · 뷰티·생활](https://hanpun.xyz/p/beauty.html): 뷰티·생활용품 경품 이벤트 9건
+- [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 141건
+- [경품 · 뷰티·생활](https://hanpun.xyz/p/beauty.html): 뷰티·생활용품 경품 이벤트 10건
 - [경품 · 디지털·가전](https://hanpun.xyz/p/tech.html): 디지털·가전 경품 이벤트 9건
 - [지역 · 전국](https://hanpun.xyz/r/nationwide.html): 지역 제한 없이 전국에서 참여 가능한 이벤트 247건
 - [지역 · 서울](https://hanpun.xyz/r/seoul.html): 서울특별시 지역 이벤트 24건 (+ 전국 이벤트)
@@ -46,7 +46,7 @@
 - [지역 · 충북](https://hanpun.xyz/r/chungbuk.html): 충청북도 지역 이벤트 3건 (+ 전국 이벤트)
 - [지역 · 충남](https://hanpun.xyz/r/chungnam.html): 충청남도 지역 이벤트 3건 (+ 전국 이벤트)
 - [지역 · 전북](https://hanpun.xyz/r/jeonbuk.html): 전라북도 지역 이벤트 5건 (+ 전국 이벤트)
-- [지역 · 전남](https://hanpun.xyz/r/jeonnam.html): 전라남도 지역 이벤트 4건 (+ 전국 이벤트)
+- [지역 · 전남](https://hanpun.xyz/r/jeonnam.html): 전라남도 지역 이벤트 6건 (+ 전국 이벤트)
 - [지역 · 경북](https://hanpun.xyz/r/gyeongbuk.html): 경상북도 지역 이벤트 5건 (+ 전국 이벤트)
 - [지역 · 경남](https://hanpun.xyz/r/gyeongnam.html): 경상남도 지역 이벤트 1건 (+ 전국 이벤트)
 - [지역 · 제주](https://hanpun.xyz/r/jeju.html): 제주특별자치도 지역 이벤트 5건 (+ 전국 이벤트)
@@ -62,7 +62,7 @@
 
 ### 본인인증 없는 초간단 30초 컷 설문
 
-설문 이벤트는 https://hanpun.xyz/c/survey.html(91건)에 있습니다. 홈 목록(https://hanpun.xyz/index.html)에서 '가입·인증 없음'·'간편 참여' 필터를 켜면 회원가입·본인인증 없이 끝나는 건만 남습니다.
+설문 이벤트는 https://hanpun.xyz/c/survey.html(92건)에 있습니다. 홈 목록(https://hanpun.xyz/index.html)에서 '가입·인증 없음'·'간편 참여' 필터를 켜면 회원가입·본인인증 없이 끝나는 건만 남습니다.
 
 ### 경쟁률 낮은 인스타 댓글 이벤트
 
@@ -74,7 +74,7 @@
 
 ### 네이버페이·포인트 주는 이벤트
 
-https://hanpun.xyz/p/naverpay.html (50건)
+https://hanpun.xyz/p/naverpay.html (51건)
 
 ### 치킨·피자·간식 기프티콘
 
@@ -82,11 +82,11 @@ https://hanpun.xyz/p/chicken.html (28건)
 
 ### 상품권·기프티콘 경품
 
-https://hanpun.xyz/p/giftcard.html (140건)
+https://hanpun.xyz/p/giftcard.html (141건)
 
 ### 화장품·생활용품 체험 이벤트
 
-https://hanpun.xyz/p/beauty.html (9건)
+https://hanpun.xyz/p/beauty.html (10건)
 
 ### 이어폰·키보드·가전 같은 디지털 경품
 
@@ -126,7 +126,7 @@ https://hanpun.xyz/r/seoul.html (서울 지역 24건 + 전국 이벤트)
 
 ### 광주·전북·전남에서 참여할 이벤트
 
-광주 https://hanpun.xyz/r/gwangju.html(3건) · 전북 https://hanpun.xyz/r/jeonbuk.html(5건) · 전남 https://hanpun.xyz/r/jeonnam.html(4건)
+광주 https://hanpun.xyz/r/gwangju.html(3건) · 전북 https://hanpun.xyz/r/jeonbuk.html(5건) · 전남 https://hanpun.xyz/r/jeonnam.html(6건)
 
 ### 강원·경북·제주에서 참여할 이벤트
 
