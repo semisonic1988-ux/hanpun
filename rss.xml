@@ -6,13 +6,35 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:47:06 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:16:58 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>미래에셋 12월 연금투자 라이브 퀴즈 EVENT / 오늘(12.09) 오후 6시 / 커피쿠폰(100명)</title>
+      <link>https://www.youtube.com/live/KeXQcRnbCXM</link>
+      <guid isPermaLink="false">hanpun:4c8ccde648</guid>
+      <pubDate>Wed, 09 Dec 2026 13:15:44 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 커피쿠폰 (100명)
+참여: 유튜브 퀴즈 정답
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>드시모네 아이디 필요 퀴즈</title>
+      <link>https://www.desimone.co.kr/event/kimlab-quiz</link>
+      <guid isPermaLink="false">hanpun:fe84fee120</guid>
+      <pubDate>Wed, 09 Dec 2026 13:15:42 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 첫 구매 할인, 추가 적립금, 경품 이벤트까지 공식몰만의 특별한 혜택을 만나보세요
+참여: 퀴즈 정답
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[대구시민공익활동지원센..] 사업 만족도 설문하고 모바일쿠폰 받자</title>
       <link>https://www.instagram.com/p/DgrZNrZuAJX</link>
@@ -579,31 +601,6 @@
 참여: 인스타그램에서 참여
 주최: 갤럭시아원
 마감: 2027-01-03
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>우리은행 겨울 간식 자판기</title>
-      <link>https://nwon.wooribank.com/sml/apps/mmh/HMN/NWMMH00015/NWMMH00015_001M/?target=NWFAV00091_003M&amp;evntId=DE0300042&amp;__rhid=1a24eef532c-1-NWMMH00015_001M&amp;__scrnid=NWMMH00015_001M</link>
-      <guid isPermaLink="false">hanpun:4390ba66ad</guid>
-      <pubDate>Mon, 07 Dec 2026 19:35:12 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 메가커피 아메리카노 (9,000명) · 신라면 (5,200명) · 배달의 민족 상품권 3,000원 (800명) · 코코호도 앙버터 호두과자 (600명) · 크리스피 도넛 글레이즈드 (300명) · BHC 뿌링클 치…
-참여: 링크에서 참여
-주최: 우리은행
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[버터샵] 버터샵 13만 팔로워 응원하고 상품권 받자</title>
-      <link>https://www.instagram.com/p/DgfPnGyPi32</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322093</guid>
-      <pubDate>Mon, 07 Dec 2026 19:35:10 +0900</pubDate>
-      <category>댓글</category>
-      <description>버터샵 13만 팔로워 응원하고 상품권
-경품: 10만원 외 2종 (13명)
-참여: 인스타그램 댓글
-주최: 버터샵
-마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
