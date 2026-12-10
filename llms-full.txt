@@ -6,15 +6,15 @@
 
 - 언어: 한국어 · 비용: 무료(광고 게재) · 운영: 개인 운영
 - 문의: contact@hanpun.xyz
-- 이 문서 생성: 2026-12-11 08:48 · 목록 기준일: 2026-12-11
+- 이 문서 생성: 2026-12-11 08:54 · 목록 기준일: 2026-12-11
 - 문서 지도: [https://hanpun.xyz/llms.txt](https://hanpun.xyz/llms.txt)(짧은 요약) · [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)(AI 에이전트 지침) · [https://hanpun.xyz/agent.html](https://hanpun.xyz/agent.html)(사람이 읽는 같은 안내)
 
 ## 현재 상태
 
-- 진행 중 이벤트: 348건
+- 진행 중 이벤트: 347건
 - 오늘 새로 올라온 이벤트: 6건
 - 마감일이 확인된 이벤트(캘린더 수록): 287건
-- 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 238건
+- 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 237건
 
 ## 주요 랜딩 페이지 (조건별 모음)
 
@@ -23,7 +23,7 @@
 
 - [유형 · 퀴즈](https://hanpun.xyz/c/quiz.html): 퀴즈 이벤트 44건
 - [유형 · 설문](https://hanpun.xyz/c/survey.html): 설문 이벤트 89건
-- [유형 · 투표](https://hanpun.xyz/c/vote.html): 투표 이벤트 16건
+- [유형 · 투표](https://hanpun.xyz/c/vote.html): 투표 이벤트 15건
 - [유형 · 댓글·SNS](https://hanpun.xyz/c/comment.html): 댓글·SNS 이벤트 100건
 - [유형 · 선착순·즉석당첨](https://hanpun.xyz/c/instant.html): 선착순·100% 당첨 이벤트 28건
 - [경품 · 커피·음료](https://hanpun.xyz/p/coffee.html): 커피·음료 경품 이벤트 117건
@@ -32,7 +32,7 @@
 - [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 137건
 - [경품 · 뷰티·생활](https://hanpun.xyz/p/beauty.html): 뷰티·생활용품 경품 이벤트 9건
 - [경품 · 디지털·가전](https://hanpun.xyz/p/tech.html): 디지털·가전 경품 이벤트 7건
-- [지역 · 전국](https://hanpun.xyz/r/nationwide.html): 지역 제한 없이 전국에서 참여 가능한 이벤트 238건
+- [지역 · 전국](https://hanpun.xyz/r/nationwide.html): 지역 제한 없이 전국에서 참여 가능한 이벤트 237건
 - [지역 · 서울](https://hanpun.xyz/r/seoul.html): 서울특별시 지역 이벤트 23건 (+ 전국 이벤트)
 - [지역 · 부산](https://hanpun.xyz/r/busan.html): 부산광역시 지역 이벤트 10건 (+ 전국 이벤트)
 - [지역 · 대구](https://hanpun.xyz/r/daegu.html): 대구광역시 지역 이벤트 5건 (+ 전국 이벤트)
@@ -98,7 +98,7 @@ https://hanpun.xyz/p/tech.html (7건)
 
 ### 버튼 한 번 누르는 투표 이벤트
 
-https://hanpun.xyz/c/vote.html (16건)
+https://hanpun.xyz/c/vote.html (15건)
 
 ### 선착순·100% 당첨처럼 확실한 이벤트
 
@@ -106,7 +106,7 @@ https://hanpun.xyz/c/instant.html (28건). 선착순은 인원이 차면 조기 
 
 ### 지역 상관없이 전국에서 참여할 수 있는 이벤트
 
-https://hanpun.xyz/r/nationwide.html (238건)
+https://hanpun.xyz/r/nationwide.html (237건)
 
 ### 서울에서 참여할 이벤트
 

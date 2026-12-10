@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:48:42 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:55:08 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -25,12 +25,13 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>[배스킨라빈스] 2026 X-MAS 케이트 인기투표</title>
+      <title>[배스킨라빈스] 2026 X-MAS 케이크 인기투표</title>
       <link>https://abr.ge/kyz6x4f</link>
       <guid isPermaLink="false">hanpun:0eff5c85b0</guid>
       <pubDate>Fri, 11 Dec 2026 08:35:02 +0900</pubDate>
       <category>투표</category>
-      <description>경품: 50%쿠폰
+      <description>2026 X-MAS 케이트 인기투표
+경품: 50%쿠폰
 참여: 투표
 주최: 배스킨라빈스
 마감: 상시
@@ -81,19 +82,6 @@
       <description>경품: 주인공찾기 메가커피
 참여: 링크에서 참여
 주최: 신한
-마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>배라 X-MAS 케이크 인기투표 랜덤쿠폰</title>
-      <link>https://abr.ge/ugkfh2b</link>
-      <guid isPermaLink="false">hanpun:7ac3ecaea1</guid>
-      <pubDate>Thu, 10 Dec 2026 21:32:45 +0900</pubDate>
-      <category>투표</category>
-      <description>배라 X- 인기투표 랜덤쿠폰
-경품: MAS 케이크
-참여: 투표
-주최: 배스킨라빈스
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -612,6 +600,19 @@
 참여: 유튜브에서 참여
 주최: 미래에셋자산운용
 마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[한국지능정보사회진흥원 ..] 바이브코딩 체험하고 아이폰 아이패드 받자</title>
+      <link>https://aitestbed.kr/orchestra-event</link>
+      <guid isPermaLink="false">hanpun:eventhouse:322347</guid>
+      <pubDate>Wed, 09 Dec 2026 15:45:53 +0900</pubDate>
+      <category>기타</category>
+      <description>바이브코딩 체험하고 아이폰 아이패드
+경품: 아이폰 18 PRO 256GB 외 3종 (103명)
+참여: 링크에서 참여
+주최: 한국지능정보사회진흥원 모두의 AI 실험실
+마감: 2026-12-23
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>

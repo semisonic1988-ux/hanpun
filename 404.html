@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>페이지를 준비하고 있어요 · 한푼줍줍</title>
+<link rel="icon" href="/icon-192.png">
+<style>
+  /* GitHub Pages가 없는 주소에 보여 주는 페이지(2026-12-11).
+     새 이벤트 알림을 누른 순간 상세 페이지가 아직 빌드 중이면 GitHub 기본 404 대신 이 화면이 뜬다. */
+  :root{--ink:#12141d; --muted:#6b7280; --brand:#4f46e5}
+  *{box-sizing:border-box}
+  body{margin:0; min-height:100vh; display:grid; place-items:center; padding:24px;
+       font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+       color:var(--ink); background:#fbfbff}
+  .box{width:100%; max-width:380px; padding:28px 24px; border:1px solid #e6e8f2; border-radius:20px; background:#fff; text-align:center;
+       box-shadow:0 18px 40px -30px rgba(59,63,168,.5)}
+  .logo{display:inline-grid; place-items:center; width:48px; height:48px; border-radius:14px; background:linear-gradient(135deg,#6366f1,#7c3aed); color:#fff; font-weight:900; font-size:22px}
+  h1{margin:16px 0 8px; font-size:20px; letter-spacing:-0.03em}
+  p{margin:0; color:var(--muted); font-size:14px; line-height:1.6; word-break:keep-all}
+  .spin{width:22px; height:22px; margin:18px auto 0; border:3px solid #e0e7ff; border-top-color:var(--brand); border-radius:50%; animation:s 1s linear infinite}
+  @keyframes s{to{transform:rotate(360deg)}}
+  @media (prefers-reduced-motion: reduce){.spin{animation:none}}
+  .btn{display:block; margin-top:20px; padding:13px 16px; border-radius:14px; background:var(--ink); color:#fff; font-weight:800; font-size:15px; text-decoration:none}
+  .sub{margin-top:10px; font-size:12.5px}
+  [hidden]{display:none !important}
+</style>
+</head>
+<body>
+<main class="box">
+  <span class="logo" aria-hidden="true">₩</span>
+  <h1 id="h">방금 올라온 이벤트예요</h1>
+  <p id="m">상세 페이지를 만드는 중이에요. 잠시 뒤 자동으로 다시 열어 볼게요.</p>
+  <div class="spin" id="spin" aria-hidden="true"></div>
+  <a class="btn" href="/">이벤트 목록 보기</a>
+  <p class="sub" id="tries" aria-live="polite"></p>
+</main>
+<script>
+(function () {
+  var path = location.pathname;
+  var isEvent = /^\/e\/[^/]+\.html$/.test(path);
+  var h = document.getElementById('h'), m = document.getElementById('m'),
+      spin = document.getElementById('spin'), tries = document.getElementById('tries');
+  if (!isEvent) {
+    h.textContent = '페이지를 찾을 수 없어요';
+    m.textContent = '주소가 바뀌었거나 내려간 페이지예요. 진행 중인 이벤트는 목록에서 볼 수 있어요.';
+    spin.hidden = true;
+    return;
+  }
+  // 상세 페이지는 보통 1~3분, 늦으면 10분 안에 생긴다 — 20초마다 최대 30번(10분) 확인한다.
+  var n = 0, max = 30;
+  function check() {
+    n += 1;
+    fetch(path + '?t=' + Date.now(), { method: 'HEAD', cache: 'no-store' }).then(function (r) {
+      if (r.ok) { location.replace(path); return; }
+      next();
+    }).catch(next);
+  }
+  function next() {
+    if (n >= max) {
+      h.textContent = '아직 준비되지 않았어요';
+      m.textContent = '이벤트 목록에서 먼저 확인해 주세요. 상세 페이지는 곧 생겨요.';
+      spin.hidden = true;
+      tries.textContent = '';
+      return;
+    }
+    tries.textContent = '확인 ' + n + '번째 · 20초 뒤 다시 확인';
+    setTimeout(check, 20000);
+  }
+  check();
+})();
+</script>
+</body>
+</html>
