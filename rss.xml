@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:04:46 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:33:39 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>배라 X-MAS 케이크 인기투표 랜덤쿠폰</title>
+      <link>https://abr.ge/ugkfh2b</link>
+      <guid isPermaLink="false">hanpun:7ac3ecaea1</guid>
+      <pubDate>Thu, 10 Dec 2026 21:32:45 +0900</pubDate>
+      <category>투표</category>
+      <description>배라 X- 인기투표 랜덤쿠폰
+경품: MAS 케이크
+참여: 투표
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[경기도 자원] 봉사 만족도 조사-커피200명</title>
       <link>https://answer.moaform.com/answers/W7wo72?utm_content=link_in_bio&amp;fbclid=PAb21jcAWHXwpleHRuA2FlbQMxMDAAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAactRQBgH_yh1H85oD8mlzEmvXDa4oSrhUoWSnZRGIG_1JM0i9gsq5AH2yI-kg_aem_0Xf6kuHYS0H_1NBrAoGyNw</link>
@@ -588,18 +600,6 @@
 참여: 인스타그램 퀴즈 정답
 주최: 한국어촌어항공단
 마감: 2026-12-22
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[광주환경공단] SNS 이용 만족도 설문하고 커피쿠폰 받아가자</title>
-      <link>https://docs.google.com/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA/viewform</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322343</guid>
-      <pubDate>Wed, 09 Dec 2026 15:15:43 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 모바일 커피쿠폰 (40명)
-참여: 설문 응답
-주최: 광주환경공단
-마감: 2026-12-19
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
