@@ -6,13 +6,36 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:29:16 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:37:22 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>머니터링 퀴즈풀고 선물받기</title>
+      <link>https://www.moneytoring.ai/event/pixel-quiz/</link>
+      <guid isPermaLink="false">hanpun:79ee52a3e2</guid>
+      <pubDate>Fri, 11 Dec 2026 08:35:04 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 커피
+참여: 퀴즈 정답
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[배스킨라빈스] 2026 X-MAS 케이트 인기투표</title>
+      <link>https://abr.ge/kyz6x4f</link>
+      <guid isPermaLink="false">hanpun:0eff5c85b0</guid>
+      <pubDate>Fri, 11 Dec 2026 08:35:02 +0900</pubDate>
+      <category>투표</category>
+      <description>경품: 50%쿠폰
+참여: 투표
+주최: 배스킨라빈스
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>이니스프리 설문조사 참여하고 커피 기프티콘 받자!(선착 1,000명, 12/11~14)</title>
       <link>https://m.innisfree.com/kr/ko/ca/event/106998</link>
@@ -112,12 +135,12 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>[15,000원] 신한 모두의카드 체크 발급</title>
+      <title>신한 모두의카드 체크 발급</title>
       <link>https://pay.shinhancard.com/pay/PAYFM005N/PAYFM005J01.shc?screenId=EVENT%7C2015093_2239</link>
       <guid isPermaLink="false">hanpun:337f9e0f99</guid>
       <pubDate>Thu, 10 Dec 2026 19:33:49 +0900</pubDate>
       <category>기타</category>
-      <description>경품: 신한 SOL페이
+      <description>경품: 15,000원 혜택
 참여: 링크에서 참여
 주최: 신한카드
 마감: 상시
@@ -589,31 +612,6 @@
 참여: 유튜브에서 참여
 주최: 미래에셋자산운용
 마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[한국지능정보사회진흥원 ..] 바이브코딩 체험하고 아이폰 아이패드 받자</title>
-      <link>https://aitestbed.kr/orchestra-event</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322347</guid>
-      <pubDate>Wed, 09 Dec 2026 15:45:53 +0900</pubDate>
-      <category>기타</category>
-      <description>바이브코딩 체험하고 아이폰 아이패드
-경품: 아이폰 18 PRO 256GB 외 3종 (103명)
-참여: 링크에서 참여
-주최: 한국지능정보사회진흥원 모두의 AI 실험실
-마감: 2026-12-23
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>에이닷 all 오픈 런 예약</title>
-      <link>https://my-adot.onelink.me/MAbS/openrunevent_share</link>
-      <guid isPermaLink="false">hanpun:0675d63b54</guid>
-      <pubDate>Wed, 09 Dec 2026 15:45:51 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 럭키 룰렛 참여권 (전원증정) · 배달의민족 상품권 3천원 (15,302명)
-참여: 퀴즈 정답
-주최: 에이닷
-마감: 2026-12-14
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
