@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:04:22 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:15:47 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -31,7 +31,7 @@
       <guid isPermaLink="false">hanpun:pubsearch:_idx22board_idx1332752menu_idx54</guid>
       <pubDate>Fri, 11 Dec 2026 00:35:31 +0900</pubDate>
       <category>기타</category>
-      <description>경품: 투썸플레이스 아메리카노 기프티콘 (추첨을 통해 100명에게 지급)
+      <description>경품: 투썸플레이스 아메리카노 기프티콘 (100명)
 참여: 링크에서 참여
 주최: 한국원자력환경공단
 마감: 2026-12-18
@@ -309,7 +309,7 @@
       <guid isPermaLink="false">hanpun:boards:odeviewcntId12854categorypageIdx</guid>
       <pubDate>Thu, 10 Dec 2026 08:17:35 +0900</pubDate>
       <category>설문</category>
-      <description>경품: 총 200명 선정(다이소 상품권 5천원권 증정)
+      <description>경품: (다이소 상품권 5천원권 증정) (200명)
 참여: 설문 응답
 주최: 순천시
 마감: 2026-12-15
@@ -321,7 +321,7 @@
       <guid isPermaLink="false">hanpun:boards:6057searchConditionsearchKeyword</guid>
       <pubDate>Thu, 10 Dec 2026 06:17:34 +0900</pubDate>
       <category>설문</category>
-      <description>경품: 50명을 선정 하여 배달의 민족 상품권 (1만원 상당)
+      <description>경품: 배달의민족 상품권 (1만원 상당) (50명)
 참여: 설문 응답
 주최: 한국문학번역원
 마감: 2026-12-11
@@ -513,7 +513,7 @@
       <guid isPermaLink="false">hanpun:pubsearch:okrbuildBU070101viewnttNo2046398</guid>
       <pubDate>Wed, 09 Dec 2026 16:51:50 +0900</pubDate>
       <category>설문</category>
-      <description>경품: 100명에게 커피 쿠폰(5,000원 상당)
+      <description>경품: 커피 쿠폰(5,000원 상당) (100명)
 참여: 설문 응답
 주최: 도시
 마감: 2026-12-23
@@ -537,7 +537,7 @@
       <guid isPermaLink="false">hanpun:58754306ef</guid>
       <pubDate>Wed, 09 Dec 2026 16:45:34 +0900</pubDate>
       <category>SNS</category>
-      <description>경품: 배달의 민족 상품권 2만원 (50명) · 스타벅스 아메리카노 (1,000명)
+      <description>경품: 배달의민족 상품권 2만원 (50명) · 스타벅스 아메리카노 (1,000명)
 참여: 유튜브에서 참여
 주최: KB증권
 마감: 상시
@@ -610,7 +610,7 @@
       <guid isPermaLink="false">hanpun:0675d63b54</guid>
       <pubDate>Wed, 09 Dec 2026 15:45:51 +0900</pubDate>
       <category>기타</category>
-      <description>경품: 럭키 룰렛 참여권 (전원증정) · 배달의 민족 상품권 3천원 (15,302명)
+      <description>경품: 럭키 룰렛 참여권 (전원증정) · 배달의민족 상품권 3천원 (15,302명)
 참여: 퀴즈 정답
 주최: 에이닷
 마감: 2026-12-14

@@ -6,7 +6,7 @@
 
 - 언어: 한국어 · 비용: 무료(광고 게재) · 운영: 개인 운영
 - 문의: contact@hanpun.xyz
-- 이 문서 생성: 2026-12-11 08:02 · 목록 기준일: 2026-12-11
+- 이 문서 생성: 2026-12-11 08:14 · 목록 기준일: 2026-12-11
 - 문서 지도: [https://hanpun.xyz/llms.txt](https://hanpun.xyz/llms.txt)(짧은 요약) · [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)(AI 에이전트 지침) · [https://hanpun.xyz/agent.html](https://hanpun.xyz/agent.html)(사람이 읽는 같은 안내)
 
 ## 현재 상태
@@ -171,7 +171,7 @@ RSS https://hanpun.xyz/rss.xml · 텔레그램 https://t.me/eventhanpun · 카�
 (자세한 규칙은 [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)).
 
 - 해양수산과학기술진흥원 만족도 조사 — 해양수산과학기술진흥원 · 1만원 상당 커피 쿠폰 (200명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/63da5daaff.html
-- 2026년 하반기 한국문학번역원 대표 웹사이트 이용자 만족도 조사 — 한국문학번역원 · 50명을 선정 하여 배달의 민족 상품권 (1만원 상당) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/boards-6057searchconditionsearchkeyword.html
+- 2026년 하반기 한국문학번역원 대표 웹사이트 이용자 만족도 조사 — 한국문학번역원 · 배달의민족 상품권 (1만원 상당) (50명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/boards-6057searchconditionsearchkeyword.html
 - 「내 안에 인천」 이벤트 참여 안내 — 인천광역시 · 경관기록: 『변화하는 인천의 도시모습(3차 화보집 한정판)』 · 인천섬 굿즈: 2027년 달력 (100명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/boards-heongokric010101viewnttno2046397.html
 - 국민건강보험 일산병원 유튜브 소식 & 댓글 — 플러스메이커스 · 배달의민족 모바일상품권 5천원권 (20명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventskr-348.html
 - [아트모아] 아트모아 만족도 조사하고 투썸세트 받자 — 아트모아 · 투썸플레이스 떠먹는 아박+아메리카노 R 외 1종 (1,040명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-322120.html
