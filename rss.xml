@@ -6,13 +6,36 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:38:18 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:49:12 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>이니스프리 설문조사 참여하고 커피 기프티콘 받자!(선착 1,000명, 12/11~14)</title>
+      <link>https://m.innisfree.com/kr/ko/ca/event/106998</link>
+      <guid isPermaLink="false">hanpun:66025f72ee</guid>
+      <pubDate>Fri, 11 Dec 2026 00:48:28 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 커피 기프티콘 (1,000명)
+참여: 설문 응답
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[이니스프리] 설문조사 참여하고 커피 기프티콘 받기(선착 1000명)</title>
+      <link>https://www.innisfree.com/kr/ko/ca/event/106998</link>
+      <guid isPermaLink="false">hanpun:7c35d48948</guid>
+      <pubDate>Fri, 11 Dec 2026 00:48:25 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 커피 기프티콘 (1,000명)
+참여: 설문 응답
+주최: 이니스프리
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>한국원자력환경공단 &gt; 알림마당 &gt; 공지사항</title>
       <link>https://www.korad.or.kr/korad/board/view.do?manage_idx=22&amp;board_idx=1332752&amp;menu_idx=54</link>
@@ -589,30 +612,6 @@
 경품: 아이폰 18 PRO 256GB 외 3종 (103명)
 참여: 링크에서 참여
 주최: 한국지능정보사회진흥원 모두의 AI 실험실
-마감: 2026-12-23
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>에이닷 all 오픈 런 예약</title>
-      <link>https://my-adot.onelink.me/MAbS/openrunevent_share</link>
-      <guid isPermaLink="false">hanpun:0675d63b54</guid>
-      <pubDate>Wed, 09 Dec 2026 15:45:51 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 럭키 룰렛 참여권 (전원증정) · 배달의 민족 상품권 3천원 (15,302명)
-참여: 퀴즈 정답
-주최: 에이닷
-마감: 2026-12-14
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[정책소통K] 정책소통 우수사례 투표하고 갤럭시워치 타자</title>
-      <link>https://www.instagram.com/p/DgtPc2lHnWC</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322345</guid>
-      <pubDate>Wed, 09 Dec 2026 15:15:49 +0900</pubDate>
-      <category>투표</category>
-      <description>경품: 갤럭시 워치9 외 2종 (1,004명)
-참여: 인스타그램 투표
-주최: 정책소통K
 마감: 2026-12-23
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>

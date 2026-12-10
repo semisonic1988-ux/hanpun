@@ -6,15 +6,15 @@
 
 - 언어: 한국어 · 비용: 무료(광고 게재) · 운영: 개인 운영
 - 문의: contact@hanpun.xyz
-- 이 문서 생성: 2026-12-11 00:37 · 목록 기준일: 2026-12-11
+- 이 문서 생성: 2026-12-11 00:48 · 목록 기준일: 2026-12-11
 - 문서 지도: [https://hanpun.xyz/llms.txt](https://hanpun.xyz/llms.txt)(짧은 요약) · [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)(AI 에이전트 지침) · [https://hanpun.xyz/agent.html](https://hanpun.xyz/agent.html)(사람이 읽는 같은 안내)
 
 ## 현재 상태
 
-- 진행 중 이벤트: 346건
-- 오늘 새로 올라온 이벤트: 2건
+- 진행 중 이벤트: 348건
+- 오늘 새로 올라온 이벤트: 4건
 - 마감일이 확인된 이벤트(캘린더 수록): 288건
-- 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 236건
+- 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 238건
 
 ## 주요 랜딩 페이지 (조건별 모음)
 
@@ -22,17 +22,17 @@
 목록을 뒤지지 않고도 조건에 맞는 이벤트를 찾을 수 있습니다.
 
 - [유형 · 퀴즈](https://hanpun.xyz/c/quiz.html): 퀴즈 이벤트 43건
-- [유형 · 설문](https://hanpun.xyz/c/survey.html): 설문 이벤트 88건
+- [유형 · 설문](https://hanpun.xyz/c/survey.html): 설문 이벤트 90건
 - [유형 · 투표](https://hanpun.xyz/c/vote.html): 투표 이벤트 15건
 - [유형 · 댓글·SNS](https://hanpun.xyz/c/comment.html): 댓글·SNS 이벤트 100건
-- [유형 · 선착순·즉석당첨](https://hanpun.xyz/c/instant.html): 선착순·100% 당첨 이벤트 27건
-- [경품 · 커피·음료](https://hanpun.xyz/p/coffee.html): 커피·음료 경품 이벤트 115건
+- [유형 · 선착순·즉석당첨](https://hanpun.xyz/c/instant.html): 선착순·100% 당첨 이벤트 29건
+- [경품 · 커피·음료](https://hanpun.xyz/p/coffee.html): 커피·음료 경품 이벤트 117건
 - [경품 · 네이버페이](https://hanpun.xyz/p/naverpay.html): 네이버페이·포인트 지급 이벤트 50건
 - [경품 · 치킨·피자·간식](https://hanpun.xyz/p/chicken.html): 치킨·피자·간식 경품 이벤트 25건
-- [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 137건
+- [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 139건
 - [경품 · 뷰티·생활](https://hanpun.xyz/p/beauty.html): 뷰티·생활용품 경품 이벤트 9건
 - [경품 · 디지털·가전](https://hanpun.xyz/p/tech.html): 디지털·가전 경품 이벤트 7건
-- [지역 · 전국](https://hanpun.xyz/r/nationwide.html): 지역 제한 없이 전국에서 참여 가능한 이벤트 236건
+- [지역 · 전국](https://hanpun.xyz/r/nationwide.html): 지역 제한 없이 전국에서 참여 가능한 이벤트 238건
 - [지역 · 서울](https://hanpun.xyz/r/seoul.html): 서울특별시 지역 이벤트 23건 (+ 전국 이벤트)
 - [지역 · 부산](https://hanpun.xyz/r/busan.html): 부산광역시 지역 이벤트 10건 (+ 전국 이벤트)
 - [지역 · 대구](https://hanpun.xyz/r/daegu.html): 대구광역시 지역 이벤트 5건 (+ 전국 이벤트)
@@ -58,11 +58,11 @@
 
 ### 오늘 마감되는 무료 커피 이벤트 찾고 있어요
 
-커피·음료 경품만 모은 https://hanpun.xyz/p/coffee.html 이 마감 임박 순입니다(현재 115건). 선착순·100% 당첨만 보려면 https://hanpun.xyz/c/instant.html(27건)을 함께 보세요.
+커피·음료 경품만 모은 https://hanpun.xyz/p/coffee.html 이 마감 임박 순입니다(현재 117건). 선착순·100% 당첨만 보려면 https://hanpun.xyz/c/instant.html(29건)을 함께 보세요.
 
 ### 본인인증 없는 초간단 30초 컷 설문
 
-설문 이벤트는 https://hanpun.xyz/c/survey.html(88건)에 있습니다. 홈 목록(https://hanpun.xyz/index.html)에서 '가입·인증 없음'·'간편 참여' 필터를 켜면 회원가입·본인인증 없이 끝나는 건만 남습니다.
+설문 이벤트는 https://hanpun.xyz/c/survey.html(90건)에 있습니다. 홈 목록(https://hanpun.xyz/index.html)에서 '가입·인증 없음'·'간편 참여' 필터를 켜면 회원가입·본인인증 없이 끝나는 건만 남습니다.
 
 ### 경쟁률 낮은 인스타 댓글 이벤트
 
@@ -82,7 +82,7 @@ https://hanpun.xyz/p/chicken.html (25건)
 
 ### 상품권·기프티콘 경품
 
-https://hanpun.xyz/p/giftcard.html (137건)
+https://hanpun.xyz/p/giftcard.html (139건)
 
 ### 화장품·생활용품 체험 이벤트
 
@@ -102,11 +102,11 @@ https://hanpun.xyz/c/vote.html (15건)
 
 ### 선착순·100% 당첨처럼 확실한 이벤트
 
-https://hanpun.xyz/c/instant.html (27건). 선착순은 인원이 차면 조기 마감됩니다.
+https://hanpun.xyz/c/instant.html (29건). 선착순은 인원이 차면 조기 마감됩니다.
 
 ### 지역 상관없이 전국에서 참여할 수 있는 이벤트
 
-https://hanpun.xyz/r/nationwide.html (236건)
+https://hanpun.xyz/r/nationwide.html (238건)
 
 ### 서울에서 참여할 이벤트
 
