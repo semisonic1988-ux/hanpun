@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:08:49 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:22:28 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -34,6 +34,7 @@
       <description>배라 X- 인기투표 랜덤쿠폰
 경품: MAS 케이크
 참여: 투표
+주최: 배스킨라빈스
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -118,6 +119,7 @@
       <category>SNS</category>
       <description>경품: 네이버페이 5,000원 (10명)
 참여: 인스타그램에서 참여
+주최: 닥터에디션
 마감: 2026-12-15
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -141,6 +143,7 @@
       <category>퀴즈</category>
       <description>경품: 메가커피 기프티콘 (10명)
 참여: 좋아요·퀴즈 정답
+주최: 미드나잇
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -164,6 +167,7 @@
       <category>설문</category>
       <description>경품: 모바일 기프티콘 (300명)
 참여: 설문 응답
+주최: 사학연금공단
 마감: 2026-12-16
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -175,6 +179,7 @@
       <category>기타</category>
       <description>경품: 행운권 돌려 포인트받고 5천원되면 스벅으로 바꾸기
 참여: 링크에서 참여
+주최: 금융결제원
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -186,6 +191,7 @@
       <category>기타</category>
       <description>경품: 기프트카드 50,000원 (100명)
 참여: 링크에서 참여
+주최: 대한항공
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -245,6 +251,7 @@
       <category>기타</category>
       <description>경품: 굿딜 커피 100원
 참여: 링크에서 참여
+주최: 카카오페이
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -412,6 +419,7 @@
       <category>기타</category>
       <description>경품: 2단계 통과시 초코송이 기프티콘 · 3단계 통과시 메가커피 기프티콘 · 4단계 통과시 맥도날드 불고기 버거 세트
 참여: 링크에서 참여
+주최: 폴센트
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -423,6 +431,7 @@
       <category>퀴즈</category>
       <description>경품: 2천포인트 1,000원
 참여: 퀴즈 정답
+주최: 삼쩜삼
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -434,6 +443,7 @@
       <category>SNS</category>
       <description>경품: 편의점 상품권 2,000원 (선착순 500명)
 참여: 인스타그램에서 참여
+주최: 코드모스
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -445,6 +455,7 @@
       <category>퀴즈</category>
       <description>경품: cu 10,000원 상당 100명
 참여: 퀴즈 정답
+주최: 커리어넷
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -480,6 +491,7 @@
       <category>기타</category>
       <description>경품: 네이버페이 포인트
 참여: 링크에서 참여
+주최: SK텔레콤
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -503,6 +515,7 @@
       <category>퀴즈</category>
       <description>경품: 투썸 케이크 (100명)
 참여: 퀴즈 정답
+주최: 사이언스올
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -538,6 +551,7 @@
       <category>SNS</category>
       <description>경품: 추첨 300명
 참여: 유튜브에서 참여
+주최: 미래에셋자산운용
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -586,6 +600,7 @@
       <category>기타</category>
       <description>경품: 커피
 참여: 링크에서 참여
+주최: 이삭토스트
 마감: 2026-12-22
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
