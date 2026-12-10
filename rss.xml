@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:48:17 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:11:40 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>[신한] 행운의 주인공찾기(메가커피 랜덤즉당or응모권) + 날아라산타(응모권지급)/ 응모권으로 마신포뽑기</title>
+      <link>https://nssol.shinhan.com/link.html?pr_id=SP5001S0001F01</link>
+      <guid isPermaLink="false">hanpun:c96ee37432</guid>
+      <pubDate>Thu, 10 Dec 2026 22:08:53 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 주인공찾기 메가커피
+참여: 링크에서 참여
+주최: 신한
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>배라 X-MAS 케이크 인기투표 랜덤쿠폰</title>
       <link>https://abr.ge/ugkfh2b</link>
@@ -586,19 +598,6 @@
       <category>기타</category>
       <description>경품: 커피
 참여: 링크에서 참여
-마감: 2026-12-22
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[한국어촌어항공단] 수산부산물 영상퀴즈 풀고 커피 5천원 받자</title>
-      <link>https://www.instagram.com/p/DgromY4kUTk</link>
-      <guid isPermaLink="false">hanpun:eventhouse:322344</guid>
-      <pubDate>Wed, 09 Dec 2026 15:15:45 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>수산부산물 영상퀴즈 풀고 커피 5천원
-경품: 커피상품권 1만원 외 1종 (68명)
-참여: 인스타그램 퀴즈 정답
-주최: 한국어촌어항공단
 마감: 2026-12-22
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
