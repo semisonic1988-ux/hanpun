@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:03:53 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:35:01 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>[충북교육청] 새해 소원 팔로우 이벤트-bbq황올반70명</title>
+      <link>https://www.instagram.com/cb_edugram?lqvp=MXJyMWpjNG15Z2RlMQ==</link>
+      <guid isPermaLink="false">hanpun:b0e0e1a026</guid>
+      <pubDate>Thu, 10 Dec 2026 16:33:06 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: bbq황올반 70명
+참여: 인스타그램 팔로우
+주최: 충북교육청
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>Midnight 1주년 보너스 퀴즈</title>
       <link>https://x.com/Midnight_kor/status/2130827143382986945?a=6BgMc-zd2s9kMyWG3sM&amp;s=20</link>
@@ -592,18 +604,6 @@
 참여: 인스타그램 댓글
 주최: 청년안심주택
 마감: 2026-12-13
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>소플 앞으로 가장 기대되는 K-수출 유망 시장은?</title>
-      <link>https://sople.me/linking?q=aHR0cHM6Ly9zb3BsZS5tZS9zdXJ2ZXkvMzU1MjYyP2JvYXJkVHlwZT1JU1NVRV9QSUNLX1ZPVEUmZ2FtZVNoYXJlS2V5PWI4ZWU4MDhjLTE2MDYtNGU%3D</link>
-      <guid isPermaLink="false">hanpun:48697fb742</guid>
-      <pubDate>Wed, 09 Dec 2026 11:45:48 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 랜덤 네이버페이 (전원증정)
-참여: 설문 응답
-주최: 소플
-마감: 2026-12-23
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
