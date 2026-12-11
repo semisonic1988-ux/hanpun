@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:18:32 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:36:03 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>[리마] 문화체육관광부 2026 정부 디지털 소통 활동 온라인 평가 (추첨500명)</title>
+      <link>https://forms.gle/XoJ7o7KW8g9xLQ2Q7</link>
+      <guid isPermaLink="false">hanpun:e4ef8eb88a</guid>
+      <pubDate>Fri, 11 Dec 2026 13:33:12 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 온누리상품권 30,000원 (500명)
+참여: 온라인 폼에서 참여
+주최: 리마
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>센소다인 오리지날 플러스 치약 6개+젠틀칫솔 1개+증정포함 17,680원</title>
       <link>https://www.11st.co.kr/products/pa/8255226587</link>
@@ -598,18 +610,6 @@
 참여: 링크에서 참여
 주최: 인천광역시
 마감: 2026-12-11
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>폴센트 떨어지는 최저가 잡기</title>
-      <link>https://fallcent.com/g/C8ZMQK3W/</link>
-      <guid isPermaLink="false">hanpun:4951b89761</guid>
-      <pubDate>Wed, 09 Dec 2026 21:42:44 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 2단계 통과시 초코송이 기프티콘 · 3단계 통과시 메가커피 기프티콘 · 4단계 통과시 맥도날드 불고기 버거 세트
-참여: 링크에서 참여
-주최: 폴센트
-마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
