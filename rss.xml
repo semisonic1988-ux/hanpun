@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:36:03 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:13:16 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>[행복얼라이언스]행복두끼챌린지 카드 뒤집기 이벤트, 올리브영 모바일쿠폰!(~12/15)</title>
+      <link>https://www.instagram.com/p/DguDfq3NhQX/</link>
+      <guid isPermaLink="false">hanpun:eventskr:352</guid>
+      <pubDate>Fri, 11 Dec 2026 14:07:07 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 올리브영 모바일 쿠폰 5,000원권 (10명)
+참여: 인스타그램에서 참여
+주최: 스낵인터랙티브
+마감: 2026-12-15
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[리마] 문화체육관광부 2026 정부 디지털 소통 활동 온라인 평가 (추첨500명)</title>
       <link>https://forms.gle/XoJ7o7KW8g9xLQ2Q7</link>
@@ -22,17 +34,6 @@
       <description>경품: 온누리상품권 30,000원 (500명)
 참여: 온라인 폼에서 참여
 주최: 리마
-마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>센소다인 오리지날 플러스 치약 6개+젠틀칫솔 1개+증정포함 17,680원</title>
-      <link>https://www.11st.co.kr/products/pa/8255226587</link>
-      <guid isPermaLink="false">hanpun:732d561b8e</guid>
-      <pubDate>Fri, 11 Dec 2026 13:06:37 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 증정으로 멀티케어 치약 18g 1개 포함 (1명)
-참여: 링크에서 참여
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
