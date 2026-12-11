@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 16:26:30 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:40:43 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -175,7 +175,7 @@
       <guid isPermaLink="false">hanpun:97e48b3ae6</guid>
       <pubDate>Fri, 11 Dec 2026 09:39:38 +0900</pubDate>
       <category>투표</category>
-      <description>경품: 치토스 치킨 · 양념치킨 · 대상 치킨 외 2종 (100명)
+      <description>경품: 투표 1위 치킨 e쿠폰 (100명)
 참여: 인스타그램 팔로우·투표
 마감: 2026-12-20
 출처: 한푼줍줍 https://hanpun.xyz/</description>
