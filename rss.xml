@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:47:10 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:05:51 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>[송파구청] SNS 설문 조사(팔로우)-메가100명,문상100명</title>
+      <link>https://docs.google.com/forms/d/e/1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA/viewform</link>
+      <guid isPermaLink="false">hanpun:13de54c871</guid>
+      <pubDate>Fri, 11 Dec 2026 18:02:52 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 메가 100명
+참여: 팔로우·설문 응답
+주최: 송파구청
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[매일 12시] 자정 선착순 30명 회원가입시 커피 증정</title>
       <link>https://web.oh-frc.co.kr/event/3</link>
@@ -599,18 +611,6 @@
 참여: 설문 응답
 주최: 성동구
 마감: 2026-12-16
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>『2040년 목포 도시기본계획 수립 용역』 설문조사 새로운글</title>
-      <link>https://www.mokpo.go.kr/www/mokpo_news/notice?idx=550935&amp;mode=view</link>
-      <guid isPermaLink="false">hanpun:boards:okpo_newsnoticeidx550935modeview</guid>
-      <pubDate>Thu, 10 Dec 2026 04:17:36 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 모바일 목포사랑상품권
-참여: 설문 응답
-주최: 목포시
-마감: 2026-12-14
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
