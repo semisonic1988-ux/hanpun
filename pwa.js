@@ -12,6 +12,26 @@
   var SUBSCRIBE_URL = 'https://script.google.com/macros/s/AKfycbwY6ZZ6DudlbVZPjegatFCwNIx5cuHuqzb9409d5-bMTa8M2OjYQd7SGwA59H-F-2I/exec';
   var STATE_KEY = 'hanpun_push_state';   // {on:true, mode:'daily'|'realtime', subId:'', ts:0}
   var PENDING_KEY = 'hanpun_push_pending'; // 서버 등록 실패 시 재시도용 JSON
+  var KEYWORDS_KEY = 'hanpun_push_keywords'; // 관심 키워드(쉼표로 이은 문자열, 2026-12-11)
+
+  /* 관심 키워드: 새 글 제목·경품에 이 단어가 있으면 '하루 2번 요약' 구독자에게도 바로 알린다.
+   * 쉼표로 나눠 최대 5개, 한 단어 1~15자. 구독 정보와 함께 구독 시트에 저장된다(알림 보내는 데만 쓴다). */
+  function normalizeKeywords(text) {
+    var out = [];
+    String(text || '').split(/[,，]/).forEach(function (w) {
+      w = w.replace(/[<>"'&]/g, '').trim();
+      if (w && w.length <= 15 && out.indexOf(w) < 0 && out.length < 5) out.push(w);
+    });
+    return out.join(',');
+  }
+  function getKeywords() {
+    try { return normalizeKeywords(localStorage.getItem(KEYWORDS_KEY) || ''); } catch (e) { return ''; }
+  }
+  function rememberKeywords() {
+    var input = document.getElementById('push-kw');
+    if (!input) return;
+    try { localStorage.setItem(KEYWORDS_KEY, normalizeKeywords(input.value)); } catch (e) {}
+  }
 
   var MODE_DAILY = 'daily';
   var MODE_REALTIME = 'realtime';
@@ -33,13 +53,19 @@
     if (!('caches' in window)) return;
     var favs = '[]';
     try { favs = localStorage.getItem('hanpun_favs') || '[]'; } catch (e) { return; }
+    // 참여완료 id도 함께 — 아침 알림의 '참여한 이벤트 오늘 발표'에 쓴다(2026-12-11)
+    var done = '[]';
+    try { done = localStorage.getItem('hanpun_done_ids') || '[]'; } catch (e) { /* 무시 */ }
     caches.open('hanpun-state').then(function (cache) {
-      return cache.put('/__hanpun_favs', new Response(favs, { headers: { 'Content-Type': 'application/json' } }));
+      return Promise.all([
+        cache.put('/__hanpun_favs', new Response(favs, { headers: { 'Content-Type': 'application/json' } })),
+        cache.put('/__hanpun_done', new Response(done, { headers: { 'Content-Type': 'application/json' } }))
+      ]);
     }).catch(function () { /* 저장 불가 환경 무시 */ });
   }
   syncFavs();
   document.addEventListener('click', function (e) {
-    if (e.target && e.target.closest && e.target.closest('.fav-toggle, [data-fav]')) setTimeout(syncFavs, 60);
+    if (e.target && e.target.closest && e.target.closest('.fav-toggle, [data-fav], .done-toggle, [data-mact]')) setTimeout(syncFavs, 60);
   }, true);
   document.addEventListener('visibilitychange', function () { if (document.hidden) syncFavs(); });
 
@@ -235,13 +261,17 @@
       html: '<p class="push-lead">' + (subscribed
         ? '지금 <b>' + MODES[current].title + '</b>(으)로 켜져 있어요. 빈도를 바꾸거나 알림을 끌 수 있어요.'
         : '원하는 방식 하나만 고르면 돼요. 나중에 언제든 바꿀 수 있어요.')
-        + '</p>' + modeOptionsHtml(current),
+        + '</p>' + modeOptionsHtml(current)
+        + '<label class="push-kw"><b>관심 키워드 <small>(선택)</small></b>'
+        + '<span>새 이벤트 제목·경품에 이 단어가 있으면 빈도와 상관없이 바로 알려 드려요. 쉼표로 구분, 최대 5개.</span>'
+        + '<input id="push-kw" type="text" maxlength="80" autocomplete="off" placeholder="예: 스타벅스, 네이버페이" value="'
+        + getKeywords().replace(/,/g, ', ') + '"></label>',
       actions: subscribed ? [
         { text: '알림 끄기', danger: true, onClick: function () { unsubscribe(sub); } },
-        { text: '저장', primary: true, onClick: function () { applyMode(sub, picked.mode); } }
+        { text: '저장', primary: true, onClick: function () { rememberKeywords(); applyMode(sub, picked.mode); } }
       ] : [
         { text: '나중에' },
-        { text: '알림 켜기', primary: true, onClick: function () { requestAndSubscribe(picked.mode); } }
+        { text: '알림 켜기', primary: true, onClick: function () { rememberKeywords(); requestAndSubscribe(picked.mode); } }
       ],
       onMount: function (card) {
         wireModeButtons(card, picked, current);
@@ -325,7 +355,8 @@
       endpoint: sub.endpoint,
       keys: { p256dh: b64url(sub.getKey('p256dh')), auth: b64url(sub.getKey('auth')) },
       ua: ua.slice(0, 380),
-      mode: normalizeMode(mode)
+      mode: normalizeMode(mode),
+      keywords: getKeywords()
     };
     return post(payload)
       .then(function () {
@@ -534,6 +565,10 @@
       + '.push-modal-body .push-muted{font-size:12.5px;color:#767c8c}'
       + '.push-lead{margin:0 0 4px!important;color:#4b5160!important;font-size:13px!important;line-height:1.6!important}'
       + '.push-modes{display:flex;flex-direction:column;gap:8px;margin:12px 0 2px}'
+      + '.push-kw{display:flex;flex-direction:column;gap:4px;margin:14px 0 2px;font-size:13px}'
+      + '.push-kw span{color:#6b7080;font-size:12px;line-height:1.45}'
+      + '.push-kw small{color:#8a8fa0;font-weight:600}'
+      + '.push-kw input{height:40px;padding:0 12px;border:1px solid #d9dce6;border-radius:10px;font:inherit;font-size:14px}'
       + '.push-mode{display:flex;align-items:flex-start;gap:10px;width:100%;padding:12px 13px;border:1px solid #e5e7f0;'
       + 'border-radius:14px;background:#fff;text-align:left;font:inherit;cursor:pointer;'
       + 'transition:border-color .15s,background .15s,box-shadow .15s}'

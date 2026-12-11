@@ -71,6 +71,27 @@ self.addEventListener('push', function (event) {
     );
     return;
   }
+  // 🏆 아침 알림의 오늘 발표 목록(2026-12-11): data.announce = [이벤트id…].
+  // 참여완료로 표시한 이벤트가 끼어 있으면 '참여한 이벤트 N건 오늘 발표'로 바꿔 보여 준다.
+  if (Array.isArray(data.announce) && data.announce.length) {
+    event.waitUntil(
+      caches.open('hanpun-state')
+        .then(function (cache) { return cache.match('/__hanpun_done'); })
+        .then(function (res) { return res ? res.json() : []; })
+        .catch(function () { return []; })
+        .then(function (done) {
+          done = Array.isArray(done) ? done : [];
+          var hits = done.filter(function (id) { return data.announce.indexOf(id) >= 0; });
+          if (hits.length) {
+            title = '🏆 참여한 이벤트 ' + hits.length + '건 오늘 발표';
+            options.body = '당첨됐는지 확인해 보세요 — 내 활동에서 바로 볼 수 있어요.';
+            options.data = { url: '/#mine' };
+          }
+          return self.registration.showNotification(title, options);
+        })
+    );
+    return;
+  }
   event.waitUntil(self.registration.showNotification(title, options));
 });
 
