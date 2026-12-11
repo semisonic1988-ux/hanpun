@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 16:40:43 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:43:12 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -139,7 +139,7 @@
       <guid isPermaLink="false">hanpun:cc5d22b46e</guid>
       <pubDate>Fri, 11 Dec 2026 10:03:21 +0900</pubDate>
       <category>기타</category>
-      <description>경품: CONTENT-ELEMENT-3]]] 키움 DRX LOL 선수단 150명 추첨!
+      <description>경품: 키움 DRX LOL 선수단 150명 추첨!
 참여: 링크에서 참여
 주최: 키움증권
 마감: 상시
@@ -458,7 +458,7 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>카카페 굿딜) 커피 100원 선착순 쿠폰 오늘도 받아보기</title>
+      <title>[카카페 굿딜] 커피 100원 선착순 쿠폰 오늘도 받아보기</title>
       <link>https://link.kakaopay.com/__/eaKJTSD</link>
       <guid isPermaLink="false">hanpun:4da621adcd</guid>
       <pubDate>Thu, 10 Dec 2026 09:03:00 +0900</pubDate>
