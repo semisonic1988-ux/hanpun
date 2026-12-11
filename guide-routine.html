@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>마감 놓치지 않는 이벤트 관리 루틴 · 한푼줍줍</title>
+<meta name="description" content="하루 10분으로 이벤트 응모를 꾸준히 이어가는 방법 — 시간대별 루틴, 찜·캘린더·알림 활용법, 응모 기록표 만드는 법을 정리했습니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://hanpun.xyz/guide-routine.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="한푼줍줍">
+<meta property="og:title" content="마감 놓치지 않는 이벤트 관리 루틴 · 한푼줍줍">
+<meta property="og:description" content="하루 10분으로 이벤트 응모를 꾸준히 이어가는 방법 — 시간대별 루틴, 찜·캘린더·알림 활용법, 응모 기록표 만드는 법을 정리했습니다.">
+<meta property="og:url" content="https://hanpun.xyz/guide-routine.html">
+<meta property="og:image" content="https://hanpun.xyz/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="마감 놓치지 않는 이벤트 관리 루틴 · 한푼줍줍">
+<meta name="twitter:description" content="하루 10분으로 이벤트 응모를 꾸준히 이어가는 방법 — 시간대별 루틴, 찜·캘린더·알림 활용법, 응모 기록표 만드는 법을 정리했습니다.">
+<meta name="twitter:image" content="https://hanpun.xyz/og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%234f46e5'/%3E%3Cstop offset='1' stop-color='%237c3aed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='34' font-weight='800' fill='white' font-family='sans-serif'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#4f46e5">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="한푼줍줍">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6376109349543508" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6V70WCF1JD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("js", new Date());
+  gtag("config", "G-6V70WCF1JD");
+</script>
+<link rel="stylesheet" href="/assets/379b42688390.css" data-hp-inline>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="한푼줍줍 홈">
+      <span class="brand-mark" aria-hidden="true">₩</span>
+      <span>
+        <span class="brand-name">한푼줍줍</span>
+      </span>
+    </a>
+    <nav class="header-nav" id="nav" aria-label="주요 메뉴">
+      <a class="nav-item" href="index.html" data-nav="events">이벤트</a>
+      <a class="nav-item" href="index.html#closed" data-nav="closed">마감·발표</a>
+      <a class="nav-item" href="apptech.html" data-nav="apptech">앱테크·설문</a>
+      <a class="nav-item" href="index.html#hot" data-nav="top">인기 TOP</a>
+      <a class="nav-item" href="index.html#mine" data-nav="mine">⭐ 내 활동<span class="nav-badge" id="nav-mine-n" hidden></span></a>
+      <span class="nav-ink" id="nav-ink" aria-hidden="true"></span>
+    </nav>
+    <span class="header-count">진행 중 <b>359</b></span>
+    <form class="header-search" action="index.html" method="get" role="search">
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg></span>
+      <label class="sr-only" for="q">이벤트 검색</label>
+      <input id="q" type="search" name="q" placeholder="커피, 설문, 기관 이름으로 검색" autocomplete="off">
+      <button class="search-clear" id="q-clear" type="button" aria-label="검색어 지우기" title="검색어 지우기" hidden>×</button>
+    </form>
+    <div class="header-actions">
+      <button class="icon-btn" id="search-toggle" type="button" aria-label="검색" aria-expanded="false"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <button class="push-btn" id="push-btn" type="button" aria-pressed="false" hidden data-push-toggle data-off="알림 받기" data-on="알림 켜짐"><span class="push-btn-ico" aria-hidden="true"><svg class="pbi pbi-bell" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M18 8.6a6 6 0 0 0-12 0c0 4.1-1.35 5.6-1.98 6.32a.6.6 0 0 0 .45 1h15.06a.6.6 0 0 0 .45-1C19.35 14.2 18 12.7 18 8.6Z"/><path d="M9.9 19.2a2.35 2.35 0 0 0 4.2 0"/></svg><svg class="pbi pbi-on" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" focusable="false"><path d="M12 2.4a6.2 6.2 0 0 0-6.2 6.2c0 4.1-1.3 5.5-1.95 6.25a.65.65 0 0 0 .49 1.07h15.32a.65.65 0 0 0 .49-1.07C19.5 14.1 18.2 12.7 18.2 8.6A6.2 6.2 0 0 0 12 2.4Z"/><path d="M9.85 18.85h4.3a2.35 2.35 0 0 1-4.3 0Z"/></svg><svg class="pbi pbi-off" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M18 8.6a6 6 0 0 0-12 0c0 4.1-1.35 5.6-1.98 6.32a.6.6 0 0 0 .45 1h15.06a.6.6 0 0 0 .45-1C19.35 14.2 18 12.7 18 8.6Z"/><path d="M9.9 19.2a2.35 2.35 0 0 0 4.2 0"/><path d="M3.9 3.9l16.2 16.2"/></svg></span><span class="push-btn-label">알림 받기</span></button>
+      <button class="icon-btn" id="menu-toggle" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu-sheet"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>메뉴</button>
+    </div>
+  </div>
+</header>
+<nav class="tabbar" aria-label="빠른 메뉴">
+  <a href="index.html#events" data-tab="events"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/></svg>이벤트</a>
+  <a href="index.html#urgent" data-tab="urgent"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>마감 임박</a>
+  <a href="index.html#region" data-tab="region"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>우리 동네</a>
+  <a href="index.html#calendar" data-tab="calendar"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg>발표일</a>
+  <a href="index.html#mine" data-tab="mine"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.8 2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.6-5 2.6.9-5.6-4-3.9 5.6-.8z"/></svg>내 활동<span class="nav-badge" id="tab-mine-n" hidden></span></a>
+</nav>
+<div class="menu-sheet" id="menu-sheet" role="dialog" aria-modal="true" aria-label="전체 메뉴" hidden>
+  <div class="menu-panel">
+    <div class="menu-handle" aria-hidden="true"></div>
+    <ul class="menu-grid">
+      <li><a href="index.html#events">이벤트 전체</a></li>
+      <li><a href="index.html#closed">마감·발표</a></li>
+      <li><a href="apptech.html">앱테크·설문</a></li>
+      <li><a href="index.html#hot">인기 TOP</a></li>
+      <li><a href="archive.html">지난 이벤트</a></li>
+      <li><a href="index.html#mine">⭐ 내 활동</a></li>
+      <li><a href="weekly.html">이번 주 추천</a></li>
+      <li><a href="guides.html">이벤트 가이드</a></li>
+      <li><a href="guide.html#tips">이용 팁</a></li>
+      <li><a href="guide.html#faq">자주 묻는 질문</a></li>
+      <li><a href="calendar.ics">마감 캘린더 받기</a></li>
+      <li><a href="about.html">사이트 소개</a></li>
+      <li><a href="contact.html">문의하기</a></li>
+      <li><a href="terms.html">이용약관</a></li>
+      <li><a href="privacy.html">개인정보처리방침</a></li>
+    </ul>
+    <p class="menu-sub">알림 채널 · <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램</a><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅</a><a href="rss.xml">RSS</a></p>
+  </div>
+</div>
+<main class="doc-wrap" id="top">
+  <nav class="crumbs" aria-label="현재 위치"><a href="index.html">한푼줍줍</a> › <a href="guides.html">이벤트 가이드</a> › 이벤트 관리 루틴</nav>
+  <div class="doc-hero">
+    <h1>마감 놓치지 않는 이벤트 관리 루틴</h1>
+    <p class="doc-lead">이벤트는 한 번에 몰아서 하기보다 짧게 매일 하는 편이 마감도 덜 놓치고 덜 지칩니다. 하루 10분 루틴을 소개합니다.</p>
+    <p class="doc-meta">한푼줍줍 가이드 · 2026년 12월 작성</p>
+  </div>
+  <nav class="toc" aria-label="목차">
+    <b>목차</b>
+    <ol>
+      <li><a href="#daily">하루 10분 루틴</a></li>
+      <li><a href="#tools">도구 활용</a></li>
+      <li><a href="#sheet">응모 기록표</a></li>
+      <li><a href="#limit">지치지 않는 법</a></li>
+      <li><a href="#next">다른 가이드</a></li>
+    </ol>
+  </nav>
+  <article class="doc-body">
+    <section>
+      <h2 id="daily">하루 10분 루틴</h2>
+      <table>
+        <thead><tr><th scope="col">시간</th><th scope="col">할 일</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">아침 3분</th><td>'마감 임박' 탭에서 오늘·내일 마감인 이벤트만 처리합니다. 오늘 마감은 저녁으로 미루지 않습니다.</td></tr>
+          <tr><th scope="row">점심 4분</th><td>새로 올라온 이벤트를 훑어보고, 바로 할 수 있는 1분짜리는 그 자리에서 응모합니다. 시간이 걸리는 것은 찜해 둡니다.</td></tr>
+          <tr><th scope="row">저녁 3분</th><td>찜해 둔 이벤트 중 설문·공모전처럼 집중이 필요한 것을 하나 처리하고, 오늘 응모한 것을 기록합니다.</td></tr>
+        </tbody>
+      </table>
+      <p>주말에는 체험단이나 공모전처럼 준비가 필요한 이벤트를 몰아서 처리합니다.</p>
+    </section>
+
+    <section>
+      <h2 id="tools">도구 활용</h2>
+      <ul>
+        <li><b>찜</b> — 상세 페이지나 카드의 별 버튼을 누르면 '내 활동'에 모입니다. 브라우저에만 저장되니 기기를 바꾸면 다시 찜해야 합니다.</li>
+        <li><b>참여 완료 표시</b> — 응모한 카드에 표시해 두고 '미참여만 보기'를 켜면 아직 안 한 이벤트만 남습니다.</li>
+        <li><b>마감 캘린더</b> — <a href="calendar.ics">calendar.ics</a>를 휴대폰 캘린더에 추가하면 마감일이 일정으로 뜹니다.</li>
+        <li><b>알림</b> — 텔레그램 채널이나 브라우저 알림을 켜 두면 새 이벤트를 놓치지 않습니다. 알림이 너무 많으면 아침 요약만 받는 것도 방법입니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 id="sheet">응모 기록표</h2>
+      <p>메모 앱이나 스프레드시트에 아래 다섯 칸만 만들어도 충분합니다.</p>
+      <table>
+        <thead><tr><th scope="col">칸</th><th scope="col">적는 내용</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">응모일</th><td>12/11</td></tr>
+          <tr><th scope="row">이벤트</th><td>주최와 이벤트 이름</td></tr>
+          <tr><th scope="row">경품</th><td>커피 쿠폰, 상품권 1만 원 등</td></tr>
+          <tr><th scope="row">발표일</th><td>공지된 발표일(없으면 '미정')</td></tr>
+          <tr><th scope="row">결과</th><td>당첨·미당첨·경품 수령 여부</td></tr>
+        </tbody>
+      </table>
+      <p>기록이 쌓이면 어떤 기관이 당첨 인원이 넉넉한지, 어떤 유형이 나와 잘 맞는지 보입니다. 모르는 당첨 연락이 왔을 때 응모한 적이 있는지 바로 확인할 수 있어 사칭 피해도 줄어듭니다.</p>
+    </section>
+
+    <section>
+      <h2 id="limit">지치지 않는 법</h2>
+      <ul>
+        <li>하루 응모 개수를 정해 둡니다. 5~10건이면 충분합니다.</li>
+        <li>개인정보를 많이 요구하는 이벤트는 경품이 커도 건너뛰는 기준을 세워 둡니다.</li>
+        <li>당첨은 운이 크게 작용합니다. 몇 주 당첨이 없어도 꾸준히 하면 소소한 쿠폰이 하나둘 쌓입니다.</li>
+      </ul>
+    </section>
+
+    <section class="guide-next">
+      <h2 id="next">다른 가이드</h2>
+      <ul><li><a href="guide-first-event.html">공공기관 설문·퀴즈 이벤트, 처음 참여하는 법</a></li><li><a href="guide-scam.html">이벤트 당첨 사칭·피싱 구별법</a></li><li><a href="guide-prize-tax.html">경품 당첨 후 받는 법과 제세공과금 정리</a></li><li><a href="guide-instagram.html">인스타그램 댓글 이벤트 참여 요령과 주의점</a></li><li><a href="guide-choose.html">어떤 이벤트에 응모할까 — 혜택 고르는 법</a></li><li><a href="guide-quiz.html">퀴즈 이벤트 정답, 이렇게 찾으세요</a></li><li><a href="guide-survey.html">설문 이벤트, 추첨에서 빠지지 않는 응답법</a></li><li><a href="guide-local.html">우리 동네 지자체 이벤트 찾는 법</a></li><li><a href="guide-experience.html">체험단·서포터즈 신청 요령</a></li><li><a href="guide-contest.html">공모전 처음 도전하기 — 슬로건·사진·영상</a></li><li><a href="guide-coupon.html">모바일 쿠폰, 버리지 않고 다 쓰는 법</a></li><li><a href="guide-privacy.html">이벤트 응모할 때 개인정보 지키는 법</a></li></ul>
+      <p>진행 중인 이벤트는 <a href="index.html">한푼줍줍 목록</a>에서 마감이 가까운 순서로 볼 수 있습니다.</p>
+    </section>
+  </article>
+  <div class="doc-cta">
+    <a class="btn btn-primary" href="index.html">진행 중인 이벤트 보기</a>
+    <a class="btn btn-tg" href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램 @eventhanpun</a>
+    <a class="btn btn-kakao" href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a>
+  </div>
+</main>
+<footer>
+  <div class="foot-inner">
+    <div>
+      <div class="foot-docs">
+        <a href="apptech.html">앱테크·설문</a>
+        <a class="arc-link" href="archive.html">지난 이벤트</a>
+        <a href="about.html">사이트 소개</a>
+        <a href="guide.html">이용안내</a>
+        <a href="weekly.html">이번 주 추천</a>
+        <a href="guides.html">이벤트 가이드</a>
+        <a href="terms.html">이용약관</a>
+        <a href="privacy.html">개인정보처리방침</a>
+        <a href="contact.html">문의하기</a>
+        <a href="calendar.ics">마감 캘린더</a>
+        <a href="rss.xml">RSS</a>
+      </div>
+      <p class="foot-channels">알림 채널 · <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램 채널 @eventhanpun</a><span aria-hidden="true"> · </span><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a></p>
+      <strong>한푼줍줍</strong><br>
+      정확한 참여 조건은 주최 측 원문을 확인해 주세요.<br>
+      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · 최종 업데이트 2026-12-11 13:11
+      <p class="foot-notice">※ 이 사이트가 정리한 이벤트 목록·요약 데이터의 <b>무단 복제·재배포 및 유사 서비스·미러 사이트 구축은 금지</b>합니다. 개인 알림(메모·RSS·캘린더)과 AI 검색·요약에서 출처를 밝혀 참조하는 경우 외의 사용은 제한됩니다. 자세한 내용은 <a href="about.html#copyright">저작권과 이용 조건</a>을 보세요.</p>
+      <div class="foot-extra">AI 비서·에이전트용: <a href="agent.html">에이전트 안내</a> · <a href="llms.txt">llms.txt</a> · <a href="llms-full.txt">llms-full.txt</a> · <a href="agent.md">agent.md</a></div>
+      <div class="foot-extra">한푼줍줍 소개 글: <a href="https://dreamboat.kr/discover/hanpun-prize-event-public-survey-quiz-collection" target="_blank" rel="noopener">드림보트(Dreamboat) 앱·서비스 소개</a></div>
+      <div class="visit-box" id="visit-box" aria-label="방문자 수">
+        <span>오늘 방문 <b id="visit-today">–</b></span>
+        <span class="visit-sep" aria-hidden="true"></span>
+        <span>전체 방문 <b id="visit-total">–</b></span>
+      </div>
+    </div>
+    <div class="foot-links"><a href="#top">맨 위로</a><a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램</a><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">오픈채팅방</a><span>© 2026</span></div>
+  </div>
+</footer>
+<script src="/assets/45c09f0dd62a.js" data-hp-inline></script>
+<script src="/assets/9d0b924e053e.js" data-hp-inline></script>
+<script src="/pwa.js?v=4" defer></script>
+</body>
+</html>

@@ -36,6 +36,91 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://hanpun.xyz/terms.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/contact.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/weekly.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/guides.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/guide-first-event.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/guide-scam.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/guide-prize-tax.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/guide-instagram.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/guide-routine.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/guide-choose.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/guide-quiz.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/guide-survey.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/guide-local.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/guide-experience.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/guide-contest.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/guide-coupon.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/guide-privacy.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://hanpun.xyz/rss.xml</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.6</priority>
@@ -214,6 +299,11 @@
     <loc>https://hanpun.xyz/agent.md</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/e/732d561b8e.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://hanpun.xyz/e/aa72b877aa.html</loc>
