@@ -471,6 +471,61 @@
 
   triggers.forEach(function (el) { el.addEventListener('click', onClick); });
 
+  /* 🔔 찜·참여완료를 누른 순간 알림을 권한다(2026-12-12) — 다시 올 이유를 만든다.
+   * 첫 화면을 가리는 팝업이 아니라 화면 아래 작은 줄. 알림이 이미 켜져 있거나 차단됐거나,
+   * 7일 안에 한 번 권했으면 띄우지 않는다. '알림 받기'는 기존 알림 설정 창을 연다. */
+  var OFFER_KEY = 'hanpun_push_offer_at';
+  function annLabel(btn) {
+    var card = btn.closest ? btn.closest('.card') : null;
+    var raw = card ? (card.getAttribute('data-ann') || '') : '';
+    if (!card) {
+      var dd = document.querySelector('.ev-meta dd.announce, dd.announce');
+      raw = dd ? (dd.textContent || '').trim() : '';
+    }
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(raw);
+    return m ? (+m[2]) + '/' + (+m[3]) : raw.slice(0, 12);
+  }
+  function offerPush(btn, isDone) {
+    if (getLocal().on) return;
+    if (supported && Notification.permission === 'denied') return;
+    if (!supported && !isIOS) return;
+    try {
+      var last = +(localStorage.getItem(OFFER_KEY) || 0);
+      if (Date.now() - last < 7 * 86400000) return;
+      localStorage.setItem(OFFER_KEY, String(Date.now()));
+    } catch (e) { return; }
+    var ann = annLabel(btn);
+    var text = ann
+      ? '🏆 발표일(' + ann + ') 아침에 "당첨 확인하세요" 알려 드릴까요?'
+      : (isDone ? '🏆 발표가 나면 아침에 알려 드릴까요?' : '⏰ 찜한 이벤트가 마감되기 전날 저녁에 알려 드릴까요?');
+    var bar = document.getElementById('push-offer');
+    if (bar && bar.parentNode) bar.parentNode.removeChild(bar);
+    bar = document.createElement('div');
+    bar.id = 'push-offer';
+    bar.className = 'push-offer';
+    bar.setAttribute('role', 'status');
+    bar.innerHTML = '<span></span><button type="button" class="po-yes">알림 받기</button><button type="button" class="po-no" aria-label="닫기">괜찮아요</button>';
+    bar.querySelector('span').textContent = text;
+    bar.querySelector('.po-yes').addEventListener('click', function () {
+      if (bar.parentNode) bar.parentNode.removeChild(bar);
+      onClick();
+    });
+    bar.querySelector('.po-no').addEventListener('click', function () {
+      if (bar.parentNode) bar.parentNode.removeChild(bar);
+    });
+    document.body.appendChild(bar);
+    setTimeout(function () { if (bar.parentNode) bar.parentNode.removeChild(bar); }, 15000);
+  }
+  document.addEventListener('click', function (e) {
+    var btn = e.target && e.target.closest ? e.target.closest('.fav-toggle, .ev-fav, .done-toggle, [data-mact]') : null;
+    if (!btn) return;
+    setTimeout(function () {
+      // 켜는 쪽으로 누른 경우만(해제할 때는 권하지 않는다)
+      if (btn.getAttribute('aria-pressed') !== 'true') return;
+      offerPush(btn, /done/.test(btn.className) || btn.getAttribute('data-mact') === 'done');
+    }, 120);
+  }, true);  // 찜 버튼이 전파를 막으므로 캡처 단계에서 듣는다
+
   /* ---------------------------------------------------------------- 초기화 */
   if (!supported && !isIOS) {
     triggers.forEach(function (el) { el.hidden = true; });
@@ -565,6 +620,12 @@
       + '.push-modal-body .push-muted{font-size:12.5px;color:#767c8c}'
       + '.push-lead{margin:0 0 4px!important;color:#4b5160!important;font-size:13px!important;line-height:1.6!important}'
       + '.push-modes{display:flex;flex-direction:column;gap:8px;margin:12px 0 2px}'
+      + '.push-offer{position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:8px;'
+      + 'width:min(560px,calc(100% - 24px));padding:10px 12px;border-radius:14px;background:#1f2233;color:#fff;font-size:13px;font-weight:700;line-height:1.4;box-shadow:0 8px 24px rgba(20,20,40,.25)}'
+      + '.push-offer span{flex:1 1 auto;min-width:0}'
+      + '.push-offer button{flex:0 0 auto;border:0;border-radius:9px;font:inherit;font-size:12.5px;font-weight:800;cursor:pointer;padding:7px 10px}'
+      + '.push-offer .po-yes{background:#fff;color:#1f2233}'
+      + '.push-offer .po-no{background:transparent;color:#c9ccda;padding:7px 4px}'
       + '.push-kw{display:flex;flex-direction:column;gap:4px;margin:14px 0 2px;font-size:13px}'
       + '.push-kw span{color:#6b7080;font-size:12px;line-height:1.45}'
       + '.push-kw small{color:#8a8fa0;font-weight:600}'

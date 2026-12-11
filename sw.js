@@ -76,14 +76,20 @@ self.addEventListener('push', function (event) {
   if (Array.isArray(data.announce) && data.announce.length) {
     event.waitUntil(
       caches.open('hanpun-state')
-        .then(function (cache) { return cache.match('/__hanpun_done'); })
-        .then(function (res) { return res ? res.json() : []; })
-        .catch(function () { return []; })
-        .then(function (done) {
-          done = Array.isArray(done) ? done : [];
-          var hits = done.filter(function (id) { return data.announce.indexOf(id) >= 0; });
+        .then(function (cache) {
+          // 참여완료 + 찜(2026-12-12) — 둘 중 하나라도 표시한 이벤트
+          return Promise.all([cache.match('/__hanpun_done'), cache.match('/__hanpun_favs')]);
+        })
+        .then(function (res) {
+          return Promise.all(res.map(function (r) { return r ? r.json().catch(function () { return []; }) : []; }));
+        })
+        .catch(function () { return [[], []]; })
+        .then(function (lists) {
+          var mine = [];
+          lists.forEach(function (l) { (Array.isArray(l) ? l : []).forEach(function (id) { if (mine.indexOf(id) < 0) mine.push(id); }); });
+          var hits = mine.filter(function (id) { return data.announce.indexOf(id) >= 0; });
           if (hits.length) {
-            title = '🏆 참여한 이벤트 ' + hits.length + '건 오늘 발표';
+            title = '🏆 내 이벤트 ' + hits.length + '건 오늘 발표';
             options.body = '당첨됐는지 확인해 보세요 — 내 활동에서 바로 볼 수 있어요.';
             options.data = { url: '/#mine' };
           }
