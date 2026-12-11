@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:18:07 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:21:59 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -15,14 +15,14 @@
     </image>
     <item>
       <title>경기도 온라인 여론조사 패널 8만 명 돌파…연말 신규 패널 가입 이벤트 진행</title>
-      <link>https://gnews.gg.go.kr/news/news_detail.do?number=202612111310547297C048&amp;s_code=C400</link>
+      <link>https://survey.gg.go.kr</link>
       <guid isPermaLink="false">hanpun:pubsearch:202612111310547297C048s_codeC400</guid>
       <pubDate>Sat, 12 Dec 2026 00:21:01 +0900</pubDate>
       <category>기타</category>
-      <description>경품: 최대 6만 원 페이백..경기도 ‘통큰 세일’ 개막
+      <description>경품: 모바일 상품권 (1,000명)
 참여: 링크에서 참여
 주최: 경기도
-마감: 2026-12-28
+마감: 2026-12-20
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
