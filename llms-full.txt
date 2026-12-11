@@ -6,47 +6,47 @@
 
 - 언어: 한국어 · 비용: 무료(광고 게재) · 운영: 개인 운영
 - 문의: contact@hanpun.xyz
-- 이 문서 생성: 2026-12-11 23:32 · 목록 기준일: 2026-12-11
+- 이 문서 생성: 2026-12-12 00:02 · 목록 기준일: 2026-12-12
 - 문서 지도: [https://hanpun.xyz/llms.txt](https://hanpun.xyz/llms.txt)(짧은 요약) · [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)(AI 에이전트 지침) · [https://hanpun.xyz/agent.html](https://hanpun.xyz/agent.html)(사람이 읽는 같은 안내)
 
 ## 현재 상태
 
-- 진행 중 이벤트: 376건
-- 오늘 새로 올라온 이벤트: 36건
-- 마감일이 확인된 이벤트(캘린더 수록): 315건
-- 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 264건
+- 진행 중 이벤트: 348건
+- 오늘 새로 올라온 이벤트: 0건
+- 마감일이 확인된 이벤트(캘린더 수록): 287건
+- 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 246건
 
 ## 주요 랜딩 페이지 (조건별 모음)
 
 유형·경품·지역으로 나눈 전용 페이지입니다. 사용자의 상황에 맞는 페이지를 먼저 보여 주면
 목록을 뒤지지 않고도 조건에 맞는 이벤트를 찾을 수 있습니다.
 
-- [유형 · 퀴즈](https://hanpun.xyz/c/quiz.html): 퀴즈 이벤트 45건
-- [유형 · 설문](https://hanpun.xyz/c/survey.html): 설문 이벤트 93건
-- [유형 · 투표](https://hanpun.xyz/c/vote.html): 투표 이벤트 16건
-- [유형 · 댓글·SNS](https://hanpun.xyz/c/comment.html): 댓글·SNS 이벤트 106건
+- [유형 · 퀴즈](https://hanpun.xyz/c/quiz.html): 퀴즈 이벤트 40건
+- [유형 · 설문](https://hanpun.xyz/c/survey.html): 설문 이벤트 83건
+- [유형 · 투표](https://hanpun.xyz/c/vote.html): 투표 이벤트 15건
+- [유형 · 댓글·SNS](https://hanpun.xyz/c/comment.html): 댓글·SNS 이벤트 97건
 - [유형 · 선착순·즉석당첨](https://hanpun.xyz/c/instant.html): 선착순·100% 당첨 이벤트 36건
-- [경품 · 커피·음료](https://hanpun.xyz/p/coffee.html): 커피·음료 경품 이벤트 124건
-- [경품 · 네이버페이](https://hanpun.xyz/p/naverpay.html): 네이버페이·포인트 지급 이벤트 50건
-- [경품 · 치킨·피자·간식](https://hanpun.xyz/p/chicken.html): 치킨·피자·간식 경품 이벤트 27건
-- [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 145건
+- [경품 · 커피·음료](https://hanpun.xyz/p/coffee.html): 커피·음료 경품 이벤트 112건
+- [경품 · 네이버페이](https://hanpun.xyz/p/naverpay.html): 네이버페이·포인트 지급 이벤트 47건
+- [경품 · 치킨·피자·간식](https://hanpun.xyz/p/chicken.html): 치킨·피자·간식 경품 이벤트 26건
+- [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 130건
 - [경품 · 뷰티·생활](https://hanpun.xyz/p/beauty.html): 뷰티·생활용품 경품 이벤트 10건
 - [경품 · 디지털·가전](https://hanpun.xyz/p/tech.html): 디지털·가전 경품 이벤트 9건
-- [지역 · 전국](https://hanpun.xyz/r/nationwide.html): 지역 제한 없이 전국에서 참여 가능한 이벤트 264건
+- [지역 · 전국](https://hanpun.xyz/r/nationwide.html): 지역 제한 없이 전국에서 참여 가능한 이벤트 246건
 - [지역 · 서울](https://hanpun.xyz/r/seoul.html): 서울특별시 지역 이벤트 24건 (+ 전국 이벤트)
 - [지역 · 부산](https://hanpun.xyz/r/busan.html): 부산광역시 지역 이벤트 10건 (+ 전국 이벤트)
 - [지역 · 대구](https://hanpun.xyz/r/daegu.html): 대구광역시 지역 이벤트 5건 (+ 전국 이벤트)
-- [지역 · 인천](https://hanpun.xyz/r/incheon.html): 인천광역시 지역 이벤트 14건 (+ 전국 이벤트)
+- [지역 · 인천](https://hanpun.xyz/r/incheon.html): 인천광역시 지역 이벤트 9건 (+ 전국 이벤트)
 - [지역 · 광주](https://hanpun.xyz/r/gwangju.html): 광주광역시 지역 이벤트 3건 (+ 전국 이벤트)
-- [지역 · 대전](https://hanpun.xyz/r/daejeon.html): 대전광역시 지역 이벤트 4건 (+ 전국 이벤트)
-- [지역 · 울산](https://hanpun.xyz/r/ulsan.html): 울산광역시 지역 이벤트 7건 (+ 전국 이벤트)
+- [지역 · 대전](https://hanpun.xyz/r/daejeon.html): 대전광역시 지역 이벤트 2건 (+ 전국 이벤트)
+- [지역 · 울산](https://hanpun.xyz/r/ulsan.html): 울산광역시 지역 이벤트 5건 (+ 전국 이벤트)
 - [지역 · 세종](https://hanpun.xyz/r/sejong.html): 세종특별자치시 지역 이벤트 2건 (+ 전국 이벤트)
 - [지역 · 경기](https://hanpun.xyz/r/gyeonggi.html): 경기도 지역 이벤트 13건 (+ 전국 이벤트)
 - [지역 · 강원](https://hanpun.xyz/r/gangwon.html): 강원특별자치도 지역 이벤트 3건 (+ 전국 이벤트)
 - [지역 · 충북](https://hanpun.xyz/r/chungbuk.html): 충청북도 지역 이벤트 4건 (+ 전국 이벤트)
 - [지역 · 충남](https://hanpun.xyz/r/chungnam.html): 충청남도 지역 이벤트 4건 (+ 전국 이벤트)
 - [지역 · 전북](https://hanpun.xyz/r/jeonbuk.html): 전라북도 지역 이벤트 4건 (+ 전국 이벤트)
-- [지역 · 전남](https://hanpun.xyz/r/jeonnam.html): 전라남도 지역 이벤트 6건 (+ 전국 이벤트)
+- [지역 · 전남](https://hanpun.xyz/r/jeonnam.html): 전라남도 지역 이벤트 5건 (+ 전국 이벤트)
 - [지역 · 경북](https://hanpun.xyz/r/gyeongbuk.html): 경상북도 지역 이벤트 4건 (+ 전국 이벤트)
 - [지역 · 경남](https://hanpun.xyz/r/gyeongnam.html): 경상남도 지역 이벤트 0건 (+ 전국 이벤트)
 - [지역 · 제주](https://hanpun.xyz/r/jeju.html): 제주특별자치도 지역 이벤트 5건 (+ 전국 이벤트)
@@ -58,15 +58,15 @@
 
 ### 오늘 마감되는 무료 커피 이벤트 찾고 있어요
 
-커피·음료 경품만 모은 https://hanpun.xyz/p/coffee.html 이 마감 임박 순입니다(현재 124건). 선착순·100% 당첨만 보려면 https://hanpun.xyz/c/instant.html(36건)을 함께 보세요.
+커피·음료 경품만 모은 https://hanpun.xyz/p/coffee.html 이 마감 임박 순입니다(현재 112건). 선착순·100% 당첨만 보려면 https://hanpun.xyz/c/instant.html(36건)을 함께 보세요.
 
 ### 본인인증 없는 초간단 30초 컷 설문
 
-설문 이벤트는 https://hanpun.xyz/c/survey.html(93건)에 있습니다. 홈 목록(https://hanpun.xyz/index.html)에서 '가입·인증 없음'·'간편 참여' 필터를 켜면 회원가입·본인인증 없이 끝나는 건만 남습니다.
+설문 이벤트는 https://hanpun.xyz/c/survey.html(83건)에 있습니다. 홈 목록(https://hanpun.xyz/index.html)에서 '가입·인증 없음'·'간편 참여' 필터를 켜면 회원가입·본인인증 없이 끝나는 건만 남습니다.
 
 ### 경쟁률 낮은 인스타 댓글 이벤트
 
-댓글·SNS 이벤트는 https://hanpun.xyz/c/comment.html(106건)에 모아 두었습니다. 카드마다 확인된 댓글 수·응모자 수가 표시되니 숫자가 적은 건부터 고르면 됩니다.
+댓글·SNS 이벤트는 https://hanpun.xyz/c/comment.html(97건)에 모아 두었습니다. 카드마다 확인된 댓글 수·응모자 수가 표시되니 숫자가 적은 건부터 고르면 됩니다.
 
 ### 직장인·대학생·주부가 할 만한 앱테크·설문
 
@@ -74,15 +74,15 @@
 
 ### 네이버페이·포인트 주는 이벤트
 
-https://hanpun.xyz/p/naverpay.html (50건)
+https://hanpun.xyz/p/naverpay.html (47건)
 
 ### 치킨·피자·간식 기프티콘
 
-https://hanpun.xyz/p/chicken.html (27건)
+https://hanpun.xyz/p/chicken.html (26건)
 
 ### 상품권·기프티콘 경품
 
-https://hanpun.xyz/p/giftcard.html (145건)
+https://hanpun.xyz/p/giftcard.html (130건)
 
 ### 화장품·생활용품 체험 이벤트
 
@@ -94,11 +94,11 @@ https://hanpun.xyz/p/tech.html (9건)
 
 ### 퀴즈 정답 알려줘
 
-퀴즈 이벤트는 https://hanpun.xyz/c/quiz.html(45건)에 있습니다. 원문에 정답이 적힌 건은 카드의 '💡 정답·참여 팁 보기'에 정리되어 있지만, 정답은 주최 측 공지가 기준이므로 참여 전 원문을 확인해야 합니다.
+퀴즈 이벤트는 https://hanpun.xyz/c/quiz.html(40건)에 있습니다. 원문에 정답이 적힌 건은 카드의 '💡 정답·참여 팁 보기'에 정리되어 있지만, 정답은 주최 측 공지가 기준이므로 참여 전 원문을 확인해야 합니다.
 
 ### 버튼 한 번 누르는 투표 이벤트
 
-https://hanpun.xyz/c/vote.html (16건)
+https://hanpun.xyz/c/vote.html (15건)
 
 ### 선착순·100% 당첨처럼 확실한 이벤트
 
@@ -106,7 +106,7 @@ https://hanpun.xyz/c/instant.html (36건). 선착순은 인원이 차면 조기 
 
 ### 지역 상관없이 전국에서 참여할 수 있는 이벤트
 
-https://hanpun.xyz/r/nationwide.html (264건)
+https://hanpun.xyz/r/nationwide.html (246건)
 
 ### 서울에서 참여할 이벤트
 
@@ -114,19 +114,19 @@ https://hanpun.xyz/r/seoul.html (서울 지역 24건 + 전국 이벤트)
 
 ### 경기·인천에서 참여할 이벤트
 
-경기 https://hanpun.xyz/r/gyeonggi.html(13건) · 인천 https://hanpun.xyz/r/incheon.html(14건)
+경기 https://hanpun.xyz/r/gyeonggi.html(13건) · 인천 https://hanpun.xyz/r/incheon.html(9건)
 
 ### 부산·대구·울산·경남에서 참여할 이벤트
 
-부산 https://hanpun.xyz/r/busan.html(10건) · 대구 https://hanpun.xyz/r/daegu.html(5건) · 울산 https://hanpun.xyz/r/ulsan.html(7건) · 경남 https://hanpun.xyz/r/gyeongnam.html(0건)
+부산 https://hanpun.xyz/r/busan.html(10건) · 대구 https://hanpun.xyz/r/daegu.html(5건) · 울산 https://hanpun.xyz/r/ulsan.html(5건) · 경남 https://hanpun.xyz/r/gyeongnam.html(0건)
 
 ### 대전·세종·충북·충남에서 참여할 이벤트
 
-대전 https://hanpun.xyz/r/daejeon.html(4건) · 세종 https://hanpun.xyz/r/sejong.html(2건) · 충북 https://hanpun.xyz/r/chungbuk.html(4건) · 충남 https://hanpun.xyz/r/chungnam.html(4건)
+대전 https://hanpun.xyz/r/daejeon.html(2건) · 세종 https://hanpun.xyz/r/sejong.html(2건) · 충북 https://hanpun.xyz/r/chungbuk.html(4건) · 충남 https://hanpun.xyz/r/chungnam.html(4건)
 
 ### 광주·전북·전남에서 참여할 이벤트
 
-광주 https://hanpun.xyz/r/gwangju.html(3건) · 전북 https://hanpun.xyz/r/jeonbuk.html(4건) · 전남 https://hanpun.xyz/r/jeonnam.html(6건)
+광주 https://hanpun.xyz/r/gwangju.html(3건) · 전북 https://hanpun.xyz/r/jeonbuk.html(4건) · 전남 https://hanpun.xyz/r/jeonnam.html(5건)
 
 ### 강원·경북·제주에서 참여할 이벤트
 
@@ -170,36 +170,36 @@ RSS https://hanpun.xyz/rss.xml · 텔레그램 https://t.me/eventhanpun · 카�
 링크는 공식 상세페이지입니다. AI가 사용자에게 전달할 때는 `?utm_source=ai_agent`를 붙여 주세요
 (자세한 규칙은 [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)).
 
-- 해양수산과학기술진흥원 만족도 조사 — 해양수산과학기술진흥원 · 1만원 상당 커피 쿠폰 (200명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/63da5daaff.html
-- 2026년 하반기 한국문학번역원 대표 웹사이트 이용자 만족도 조사 — 한국문학번역원 · 배달의민족 상품권 (1만원 상당) (50명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/boards-6057searchconditionsearchkeyword.html
-- 「내 안에 인천」 이벤트 참여 안내 — 인천광역시 · 경관기록: 『변화하는 인천의 도시모습(3차 화보집 한정판)』 · 인천섬 굿즈: 2027년 달력 (100명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/boards-heongokric010101viewnttno2046397.html
-- 국민건강보험 일산병원 유튜브 소식 & 댓글 — 플러스메이커스 · 배달의민족 모바일상품권 5천원권 (20명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventskr-348.html
-- [아트모아] 아트모아 만족도 조사하고 투썸세트 받자 — 아트모아 · 투썸플레이스 떠먹는 아박+아메리카노 R 외 1종 (1,040명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-322120.html
-- 국가무형유산 상설공연 창작 콘텐츠 개발을 위한 대국민 아이디어 발굴대회 수상후보작 대국민 투표 — 국가유산청 무형유산국 무형유산예능과 · 커피 기프티콘 · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/sotong-d2111f63bcc94f24b2f0547cdc2c3d30.html
-- [한국국제협력단] 코이카 웹진 독자 설문하고 GS25 상품권 받자 — 한국국제협력단 · GS25 모바일 금액권 2만원 (50명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-322115.html
-- [인천시사회서비스원] 사회서비스원 원장 이름 맞히고 커피 받자 — 인천시사회서비스원 · 메가MGC커피 5천원권 (10명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-322114.html
-- [독도재단] 독도 SNS 만족도 조사하고 메가커피 받자 — 독도재단 · 메가MGC커피 모바일 금액권 1만원 (45명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321976.html
-- [한국해외인프라도시개발..] KIND SNS 만족도 조사하고 네이버페이 받자 — 한국해외인프라도시개발지원공사 · 네이버 페이 5,000원 (100명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321973.html
-- [한국장학재단] 유튜브 구독 인증하고 올리브영 상품권 받자 — 한국장학재단 · 올리브영 1만원권 (50명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321942.html
-- [중구청] 유튜브 구독자 2차 퀴즈 EVENT / 12.11 마감 / 네이버페이·커피·쿠팡캐시 2만원(75명) — 중구청 · 마감 네이버페이 (75명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/5670bdb93b.html
-- [세이브더칠드런] 아이들에게 바라는 새해 댓글로 커피 받자 — 세이브더칠드런 · 커피 기프티콘 (30명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321940.html
-- [울산광역시 북구] 북구 주민 건강요구도 설문하고 커피 받자 — 울산광역시 북구 · 커피 기프티콘 (30명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321949.html
-- [사학연금 매거진] 사학연금 매거진 팔로우하고 요거젤라또 받자 — 사학연금 매거진 · 메가커피 요거젤라또 초코베리믹스 (200명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321869.html
-- [인천광역시 계양구] SNS 만족도 설문하고 티라미수 케이크 받자 — 인천광역시 계양구 · 파리바게뜨 티라미수 케이크 (30명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321812.html
-- [대전광역시 유성구] 유성구 홍보영상 응원댓글로 케이크 받자 — 대전광역시 유성구 · 케이크 · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321844.html
-- [재정경제부] 재정경제부 정책 MVP 선정하고 상품권 받자 — 재정경제부 · 2만원 상당 상품권 (100명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321704.html
-- [서경방송] 우리집 맞춤상품 고르고 신세계상품권 타자 — 서경방송 · 신세계상품권 5천원권 (50명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321718.html
-- [Sh수협은행] 10글자 축하댓글로 버거세트 챙기자 — Sh수협은행 · 맥도날드 더블 쿼터파운더 치즈세트 (100명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321567.html
-- [울산항만공사] 암모니아 퀴즈 풀고 네이버페이 받자 — 울산항만공사 · 네이버페이 5만 원 (1명) · 배달의민족 3만 원 (5명) · 스타벅스 1만 원 (40명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321584.html
-- [인천항만공사] 인천항 SNS 소통수준 설문하고 커피 받자 — 인천항만공사 · 커피 기프티콘 (400명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321592.html
-- [한국농어촌공사] 비전 빈칸퀴즈 풀고 5천원 쿠폰 받자 — 한국농어촌공사 · 5천원 상당 기프티콘 (50명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321504.html
-- [완도군] 완도군 SNS 만족도 설문하고 손질 전복 받자 — 완도군 · 손질 전복 · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321459.html
-- [러브온탑] 러브온탑 영상 퀴즈 맞히고 달콤세트 받자 — 러브온탑 · 달콤 충전 세트 (100명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321491.html
-- 2026 인천항 소통수준 검사 — 인천항만공사 · 커피 기프티콘 (400명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/f3c242d19f.html
-- 경영가치 퀴즈 이벤트(CU편의점 금액권 증정) — 기타 · CU편의점 금액권 · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/sotong-4ccb0c5e9c71444a9fc5193319adb439.html
-- [대전광역시 대덕구] 친구 가족에게 연말 덕담하고 배달상품권 받자 — 대전광역시 대덕구 · 배달상품권 1만원 상당 (150명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321487.html
-- 2026년 한마음 치매극복 걷기 행사 '겨울산책' 참여안내 — 서울특별시 강북구 치매안심센터 · 편의점 모바일 상품권 5,000원 (100명) · 마감 2026-12-12 (D-1) · https://hanpun.xyz/e/pubsearch-icenotice-viewaspxboard-seq20607.html
-- 2026년 부산통계 이용자 만족도 조사 — 부산광역시 · 소정의 홍보물품 (100명) · 마감 2026-12-12 (D-1) · https://hanpun.xyz/e/busan-543.html
+- 2026년 한마음 치매극복 걷기 행사 '겨울산책' 참여안내 — 서울특별시 강북구 치매안심센터 · 편의점 모바일 상품권 5,000원 (100명) · 마감 2026-12-12 (오늘 마감) · https://hanpun.xyz/e/pubsearch-icenotice-viewaspxboard-seq20607.html
+- 2026년 부산통계 이용자 만족도 조사 — 부산광역시 · 소정의 홍보물품 (100명) · 마감 2026-12-12 (오늘 마감) · https://hanpun.xyz/e/busan-543.html
+- [소비자24] 소비자24 만족도 조사 참여하고 커피 받자 — 소비자24 · 투썸플레이스 기프티콘 (100명) · 마감 2026-12-12 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321836.html
+- 먹고사니 오픈 기념, 일요일 간식비 — 먹고사니 · 경품 CU 5천 원권 (4명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/myevent-74113784.html
+- [사이언스올] 2026 사이언스올 새해 인사말 어드벤트 EVENT — 사이언스올 · 아메리카노R 기프티콘 (100명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/myevent-019373.html
+- 2026년 KODDI 통계 뉴스레터 독자 의견조사 안내 (경품제공/12.13.까지) — 한국장애인개발원 · 모바일 상품권(1만원 상당) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/boards-6amp3bbrdtype3dnot26amp3bpage3d1.html
+- 대구시 금주의 퀴즈 제382회 (정답자 10명 추첨) — 대구광역시 · 모바일 상품권 5천원 상당 (10명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/daeguquiz-382.html
+- [사이언스올] 새해 인사말 퀴즈 [소요시간 : 30초] — 사이언스올 · 투썸 케이크 (100명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/727254946e.html
+- [카카오뱅크] 아이와의 행복한 순간 댓글로 그림액자 받자 — 카카오뱅크 · 재수 작가 맞춤 그림액자 외 1종 (35명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-322349.html
+- [청년안심주택] 희망 콘텐츠 댓글 쓰고 네이버페이 3만원 노리자 — 청년안심주택 · 네이버페이 3만원 외 3종 (80명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-322342.html
+- 맥심키트 추첨 500명 신청해보아요 — (주)동서식품 맥심 해피 레시피 · 맥심 해피 레시피 키트 (500~550명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/b370c74736.html
+- 국회방송 연말 감사 구독+댓글 이벤트-스벅150명치킨130명 — 국회방송 · 에어팟 5 (5명) · BBQ 치킨 (130명) · 스타벅스 (150명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/d032a91e48.html
+- [본센터] 기쁨ON 대전육아 포털 이용 만족도 조사 — 대전육아종합지원센터 · 모바일 기프티콘 (15명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/pubsearch-oticesljspflagslbbsgb47bid220597.html
+- 2026년 고속도로혁신대상 국민심사 — 한국도로공사 · 모바일 쿠폰 (20명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/sotong-bdf8e937ee0a40eabb604046e39ccd28.html
+- [건강보험심사평가원] 궁금한 비급여 진료비 댓글로 네이버페이 받자 — 건강보험심사평가원 · 네이버페이 포인트 5천원 (100명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-322122.html
+- [구미시의회] 의회 슬로건 빈칸 맞히고 커피상품권 받자 — 구미시의회 · 모바일 커피 상품권 1만원권 (100명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-322121.html
+- [비발디파크] 연말 계획 댓글 남기고 순우유 케이크 받자 — 비발디파크 · 뚜레쥬르 케이크 속에 순우유 (10명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-322098.html
+- KB PAY 매주 열리는 산타의 선물보따리 이벤트 (1주차) — KB PAY · 올리브영 상품권 3만원 (500명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/fd2410397d.html
+- [세종특별자치시] 세종시 SNS 설문하고 신세계 5만원 노리자 — 세종특별자치시 · 5만원권 외 2종 (125명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-322082.html
+- [범죄예방365] 범죄예방 SNS 설문하고 배민 3천원 받자 — 범죄예방365 · 배달의민족 상품권 3천원 (100명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-322081.html
+- [국민권익위원회] KTX 유아동반칸 의견내고 상품권 받자 — 국민권익위원회 · 모바일온누리상품권 10,000원 (20명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-322080.html
+- [구미시] 예스구미 디자인 투표하고 먹깨비 상품권 받자 — 구미시 · 먹깨비 5,000원권 (400명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-322083.html
+- [세븐일레븐] 세븐일레븐 점포 사진 찍고 상금 100만원 도전 — 세븐일레븐 · 3만원 (4명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-321972.html
+- [서울미래인재재단] 올해의 추억과 새해 기대 댓글로 선물 받자 — 서울미래인재재단 · GS25 5천원권 (30명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-321971.html
+- [국민체력100] 새해 건강 목표 댓글로 올리브영 1만원 받자 — 국민체력100 · 올리브영 모바일상품권 1만원 (10명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-321975.html
+- 2026 국무총리실 SNS 만족도 조사 — 국무조정실 · 네이버 페이 1만원 (550명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/a62bed1781.html
+- [한국화학연구원] 희망 콘텐츠 설문하고 올리브영 상품권 받자 — 한국화학연구원 · 올리브영 10,000원권 (30명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-321938.html
+- [평창군] 겨울 평창 별명 짓고 네이버페이 5천원 받자 — 평창군 · 네이버페이 포인트 5천원 (200명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-321967.html
+- [법제처] 법제처 십자말풀이 풀고 GS25 상품권 받자 — 법제처 · GS25 모바일상품권 5천원권 (20명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-321965.html
+- [국무조정실 국무총리비서..] 만족도 조사하고 네이버페이 받자 — 국무조정실 국무총리비서실 · 네이버페이 포인트 1만원권 (550명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-321963.html
 
 ## AI 에이전트 이용 가이드
 

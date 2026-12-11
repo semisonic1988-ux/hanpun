@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:34:26 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:05:44 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -543,18 +543,6 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>해양수산과학기술진흥원 만족도 조사</title>
-      <link>https://form.naver.com/response/KW7mvLRJEp2</link>
-      <guid isPermaLink="false">hanpun:63da5daaff</guid>
-      <pubDate>Thu, 10 Dec 2026 15:32:45 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 1만원 상당 커피 쿠폰 (200명)
-참여: 온라인 폼 설문 응답·퀴즈 정답
-주최: 해양수산과학기술진흥원
-마감: 2026-12-11
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
       <title>사학연금 홍보성과측정 종합 설문조사-투썸아아300명</title>
       <link>https://docs.google.com/forms/u/0/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/formResponse</link>
       <guid isPermaLink="false">hanpun:e1495a269f</guid>
@@ -612,6 +600,18 @@
 참여: 퀴즈 정답
 주최: 한국에너지정보문화재단
 마감: 2026-12-17
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>새수영이벤트③ 2026 나를 웃게 한 순간들</title>
+      <link>https://www.suyeong.go.kr/dong/board/view.suyeong?boardId=BBS_0000001&amp;menuCd=DOM_000000103001001000&amp;paging=ok&amp;startPage=1&amp;dataSid=381728</link>
+      <guid isPermaLink="false">hanpun:boards:0pagingokstartPage1dataSid381728</guid>
+      <pubDate>Thu, 10 Dec 2026 10:18:46 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 당첨 : 40명 추첨, 2만원 상당 모바일상품권
+참여: 링크에서 참여
+주최: 수영구
+마감: 2026-12-15
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>

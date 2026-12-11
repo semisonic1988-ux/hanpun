@@ -14,6 +14,7 @@
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
   var input = document.getElementById('q');
   var sort = document.getElementById('sort');
+  var regionSel = document.getElementById('region');
   var resultCount = document.getElementById('result-count');
   var resultTotal = document.getElementById('result-total');
   var empty = document.getElementById('empty');
@@ -28,6 +29,11 @@
   var pageLimit = PAGE_SIZE;
   var activeFilter = 'all';
   var onlyUndone = false;
+  // '미참여만 보기'는 다음 방문에도 이어진다(2026-12-11)
+  try { onlyUndone = localStorage.getItem('hanpun_only_undone') === '1'; } catch (e) {}
+  if (onlyUndone && onlyUndoneBtn) onlyUndoneBtn.setAttribute('aria-pressed', 'true');
+  var showHidden = false;
+  var hiddenToggle = document.getElementById('hidden-toggle');
   var hasTimer = (typeof setTimeout === 'function');
   var canFetch = (typeof fetch === 'function' && typeof Promise === 'function');
 
@@ -81,6 +87,8 @@
 
   var doneMap = loadMap('localStorage', DONE_KEY);
   var sentMap = loadMap('sessionStorage', HIT_KEY);
+  var HIDE_KEY = 'hanpun_skip_ids';   // 관심 없음으로 숨긴 이벤트 id (예전 제보 숨김 키와 따로 둔다 — 옛 값이 되살아나지 않게)
+  var hiddenMap = loadMap('localStorage', HIDE_KEY);
 
   /* ---------- 제보 기록 ---------- */
   var REPORTED_KEY = 'hanpun_report_ids';   // {id: {reason:'…', ts:0}} — 하루 안 중복 제보 방지
@@ -112,6 +120,26 @@
 
   function cardId(card) { return card.getAttribute('data-id') || ''; }
   function isDone(card) { var id = cardId(card); return !!(id && doneMap[id]); }
+  function isHiddenCard(card) { var id = cardId(card); return !!(id && hiddenMap[id]); }
+  function syncHidden() {
+    var n = 0;
+    for (var i = 0; i < cards.length; i += 1) {
+      var on = isHiddenCard(cards[i]);
+      if (on) n += 1;
+      cards[i].classList.toggle('is-muted', on && showHidden);
+      var hb = cards[i].querySelector('.hide-toggle');
+      if (hb) {
+        hb.setAttribute('aria-pressed', on ? 'true' : 'false');
+        hb.setAttribute('aria-label', on ? '숨김 해제' : '관심 없음 — 목록에서 숨기기');
+        hb.setAttribute('title', on ? '숨김 해제' : '관심 없음(목록에서 숨기기)');
+      }
+    }
+    if (!n) showHidden = false;
+    if (hiddenToggle) {
+      hiddenToggle.hidden = !n;
+      hiddenToggle.textContent = showHidden ? '숨긴 글 다시 감추기' : '숨긴 글 ' + n + '건 보기';
+    }
+  }
 
   // '참여 완료'로 표시한 카드의 건수.
   function doneCount() {
@@ -190,6 +218,7 @@
 
   function matches(card, filter, term) {
     if (onlyUndone && isDone(card)) return false;
+    if (!showHidden && isHiddenCard(card)) return false;
     // 빠른 필터: 정원 300명+ / 선착순·100%
     if (quickWide && (Number(card.getAttribute('data-winners')) || 0) < 300) return false;
     if (quickGuaranteed && card.getAttribute('data-guaranteed') !== '1') return false;
@@ -204,6 +233,8 @@
     }
     var text = card.getAttribute('data-text') || '';
     if (term && text.indexOf(term) === -1) return false;
+    // 🗺️ 지역 고르기(2026-12-10): 그 시·도 이벤트만. 마감 탭·달력에도 똑같이 적용된다.
+    if (regionSel && regionSel.value && card.getAttribute('data-region') !== regionSel.value) return false;
     // 마감된 이벤트는 '마감·발표확인' 탭을 골렀을 때만 보인다
     // ('전체'·'마감 임박'·'설문·퀴즈' 등 다른 탭에는 절대 섞이지 않는다).
     var closed = isClosedCard(card);
@@ -359,6 +390,16 @@
     onlyUndoneBtn.addEventListener('click', function () {
       onlyUndone = !onlyUndone;
       onlyUndoneBtn.setAttribute('aria-pressed', onlyUndone ? 'true' : 'false');
+      try { localStorage.setItem('hanpun_only_undone', onlyUndone ? '1' : '0'); } catch (e) {}
+      resetPaging();
+      apply();
+    });
+  }
+
+  if (hiddenToggle) {
+    hiddenToggle.addEventListener('click', function () {
+      showHidden = !showHidden;
+      syncHidden();
       resetPaging();
       apply();
     });
@@ -369,6 +410,23 @@
       pageLimit += PAGE_SIZE;
       apply();
     });
+    // 스크롤 자동 불러오기(2026-12-10): '더 보기'가 화면 가까이 오면 다음 30건을 알아서 붙인다.
+    // 버튼은 남겨 둔다(관찰 기능이 없는 브라우저·키보드 사용자용).
+    if ('IntersectionObserver' in window && moreWrap) {
+      var autoBusy = false;
+      var autoMore = function () {
+        if (autoBusy || moreBtn.hidden || moreBtn.hasAttribute('hidden')) return;
+        if (moreWrap.getBoundingClientRect().top > window.innerHeight + 600) return;
+        autoBusy = true;
+        pageLimit += PAGE_SIZE;
+        apply();
+        // 붙인 뒤에도 아직 화면 가까이면(관찰 상태가 바뀌지 않아 다시 안 불린다) 한 번 더 확인한다.
+        setTimeout(function () { autoBusy = false; autoMore(); }, 300);
+      };
+      new IntersectionObserver(function (entries) {
+        if (entries[0].isIntersecting) autoMore();
+      }, { rootMargin: '0px 0px 600px 0px' }).observe(moreWrap);
+    }
   }
 
   input.addEventListener('input', function () {
@@ -377,6 +435,15 @@
     apply();
   });
   sort.addEventListener('change', function () { sortCards(); resetPaging(); apply(); });
+  if (regionSel) regionSel.addEventListener('change', function () {
+    try { localStorage.setItem('hanpun_region', regionSel.value); } catch (e) {}
+    resetPaging(); apply();
+  });
+  // 지난번에 고른 지역을 기억한다(내 동네만 보는 사람이 매번 다시 고르지 않게).
+  try {
+    var savedRegion = localStorage.getItem('hanpun_region') || '';
+    if (regionSel && savedRegion && regionSel.querySelector('option[value="' + savedRegion + '"]')) regionSel.value = savedRegion;
+  } catch (e) {}
 
   /* ---------- 필터 초기화 — 조건이 하나라도 기본값과 다를 때만 보인다 ---------- */
   var resetBtn = document.getElementById('filter-reset');
@@ -388,6 +455,7 @@
     if (quickWide || quickGuaranteed || quickNoSignup || quickEasy || quickAnnounced) return true;
     if (calMode || calDate) return true;
     if (sort && sort.value !== 'due') return true;
+    if (regionSel && regionSel.value) return true;
     return false;
   }
 
@@ -420,6 +488,7 @@
     if (fEasy) fEasy.setAttribute('aria-pressed', 'false');
     if (fAnnounced) fAnnounced.setAttribute('aria-pressed', 'false');
     if (sort) { sort.value = 'due'; sortCards(); }
+    if (regionSel) { regionSel.value = ''; try { localStorage.removeItem('hanpun_region'); } catch (e) {} }
     syncPrizeChips();
     resetPaging();
     apply();
@@ -879,7 +948,7 @@
   }
 
   /* ---------- 마감·발표 달력 뷰 (2026-12-07) ---------- */
-  var CAL_TODAY = "2026-12-08";
+  var CAL_TODAY = "2026-12-12";
   var calMode = false;
   var calMonth = CAL_TODAY.slice(0, 7);
   var calDate = '';
@@ -1645,6 +1714,44 @@
     if (!minePanel) return;
     var by = mineById();
     var wins = mineWins();
+    /* 📊 연간 리포트 — 참여완료로 처음 본 날을 따로 적어 둔다(hanpun_done_at, 이 브라우저에만).
+       목록 데이터는 최근 이벤트만 담으므로, 건수는 저장소의 id 전체로 센다. */
+    function mineReport(doneMap, wins, by) {
+      var box = document.getElementById('myact-report');
+      if (!box) return;
+      var today = new Date();
+      var ymd = today.getFullYear() + '-' + ('0' + (today.getMonth() + 1)).slice(-2) + '-' + ('0' + today.getDate()).slice(-2);
+      var year = String(today.getFullYear());
+      var at = {};
+      try { at = JSON.parse(localStorage.getItem('hanpun_done_at') || '{}') || {}; } catch (e) { at = {}; }
+      var changed = false;
+      var ids = {};
+      for (var k in doneMap) if (Object.prototype.hasOwnProperty.call(doneMap, k) && doneMap[k]) ids[k] = 1;
+      for (var w in wins) if (Object.prototype.hasOwnProperty.call(wins, w) && wins[w]) ids[w] = 1;
+      var joined = 0, won = 0, oddsSum = 0, oddsN = 0, winnersSum = 0;
+      for (var id in ids) {
+        if (!at[id]) { at[id] = ymd; changed = true; }
+        if (String(at[id]).slice(0, 4) !== year) continue;
+        joined += 1;
+        if (wins[id]) won += 1;
+        var row = by[id];
+        if (row && row.o) { oddsSum += row.o; oddsN += 1; }
+        if (row && row.w) winnersSum += row.w;
+      }
+      if (changed) { try { localStorage.setItem('hanpun_done_at', JSON.stringify(at)); } catch (e) {} }
+      if (!joined) { box.hidden = true; box.setAttribute('hidden', 'hidden'); return; }
+      box.hidden = false; box.removeAttribute('hidden');
+      var h = document.getElementById('mrep-h');
+      if (h) h.textContent = '📊 ' + year + '년 내 기록';
+      var big = document.getElementById('mrep-big');
+      if (big) big.innerHTML = '<b>' + joined + '건</b> 참여하고 <b>' + won + '건</b> 당첨' + (won ? '! 🎉' : '');
+      var bits = [];
+      if (won) bits.push('당첨률 ' + (Math.round(won / joined * 1000) / 10) + '%');
+      if (oddsN) bits.push('참여한 이벤트 평균 경쟁률 약 ' + (Math.round(oddsSum / oddsN * 10) / 10) + ':1');
+      if (!won && joined >= 5) bits.push('경쟁률 낮은 꿀통 TOP부터 노려 보세요');
+      var sub = document.getElementById('mrep-sub');
+      if (sub) sub.textContent = bits.join(' · ') || '참여완료를 누를수록 기록이 쌓여요.';
+    }
     var favRows = [], doneRows = [], winRows = [], annRows = [];
     for (var i = 0; i < MINE_DATA.length; i += 1) {
       var e = MINE_DATA[i];
@@ -1677,6 +1784,7 @@
     mineText(document.getElementById('mstat-fav'), favRows.length);
     mineText(document.getElementById('mstat-done'), doneRows.length);
     mineText(document.getElementById('mstat-win'), winRows.length);
+    mineReport(doneMap, wins, by);
 
     mineHidden(document.getElementById('fav-empty'), favRows.length > 0);
     mineHidden(document.getElementById('ann-empty'), annRows.length > 0);
@@ -1757,6 +1865,8 @@
     if (!minePanel || !browseWrap) return;
     mineView = !!on;
     minePanel.hidden = !mineView;
+    // 📱 아래 고정 메뉴의 밝힘도 같이 옮긴다(2026-12-10).
+    if (window.HanpunTabbar) window.HanpunTabbar(mineView ? 'mine' : 'events');
     if (mineView) {
       if (minePanel.removeAttribute) minePanel.removeAttribute('hidden');
     } else if (minePanel.setAttribute) {
@@ -1834,6 +1944,40 @@
   });
   renderMine();
 
+  /* 🏆 발표 확인 알림 줄(2026-12-11) — 참여완료로 표시한 이벤트가 최근 3일 안에 발표됐으면
+     목록 위에 한 줄로 알려 준다(팝업 아님). 당첨 인증을 남긴 건은 빼고, 닫으면 그날은 다시 안 뜬다. */
+  (function annBar() {
+    if (!grid || !grid.parentNode) return;
+    var by = mineById();
+    var now = new Date();
+    function ymd(d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+    var today = ymd(now);
+    var from = ymd(new Date(now.getTime() - 2 * 86400000));
+    try { if (localStorage.getItem('hanpun_annbar_closed') === today) return; } catch (e) {}
+    var wins = mineWins();
+    var hits = [];
+    for (var id in doneMap) {
+      if (!Object.prototype.hasOwnProperty.call(doneMap, id) || !doneMap[id]) continue;
+      var e = by[id];
+      if (!e || !e.a || e.a < from || e.a > today) continue;
+      if (wins[id]) continue;
+      hits.push(e);
+    }
+    if (!hits.length) return;
+    var bar = document.createElement('div');
+    bar.className = 'ann-bar';
+    bar.setAttribute('role', 'status');
+    var first = hits[0].t.length > 22 ? hits[0].t.slice(0, 21) + '…' : hits[0].t;
+    var label = hits.length > 1 ? '‘' + first + '’ 외 ' + (hits.length - 1) + '건' : '‘' + first + '’';
+    bar.innerHTML = '<span>🏆 참여한 ' + label.replace(/</g, '&lt;') + ' 발표가 났어요</span>' +
+      '<a href="#mine">당첨 확인하기</a><button type="button" aria-label="오늘은 그만 보기">✕</button>';
+    bar.querySelector('button').addEventListener('click', function () {
+      bar.parentNode.removeChild(bar);
+      try { localStorage.setItem('hanpun_annbar_closed', today); } catch (e) {}
+    });
+    grid.parentNode.insertBefore(bar, grid);
+  })();
+
 
   /* ---------- 카드별 연결 ---------- */
   cards.forEach(function (card) {
@@ -1848,6 +1992,18 @@
         syncDone(card);
         syncDoneSummary();
         renderMine();   // 내 활동 패널이 열려 있으면 바로 반영
+        apply();
+      });
+    }
+    var hideBtn = card.querySelector('.hide-toggle');
+    if (hideBtn) {
+      hideBtn.addEventListener('click', function (ev) {
+        if (ev && ev.preventDefault) ev.preventDefault();
+        var id = cardId(card);
+        if (!id) return;
+        if (hiddenMap[id]) delete hiddenMap[id]; else hiddenMap[id] = true;
+        saveMap('localStorage', HIDE_KEY, hiddenMap);
+        syncHidden();
         apply();
       });
     }
@@ -1886,6 +2042,7 @@
     syncDone(card);
   });
   syncDoneSummary();
+  syncHidden();
 
   // '간단 참여 30초 컷' 칩을 누르면 원문으로 가면서 '참여하기'와 같은 카운터를 올린다.
   Array.prototype.slice.call(document.querySelectorAll('.quick-card')).forEach(function (chip) {
