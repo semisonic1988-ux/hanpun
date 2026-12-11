@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:09:14 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:18:07 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -55,7 +55,7 @@
       <guid isPermaLink="false">hanpun:myevent:09361989</guid>
       <pubDate>Fri, 11 Dec 2026 20:33:15 +0900</pubDate>
       <category>SNS</category>
-      <description>경품: 신세계 상품권 50,000원 (53명)
+      <description>경품: 신세계 상품권 5만 원권 (3명) · GS25 모바일 상품권 5천 원권 (50명)
 참여: 팔로우
 주최: 다유(DAYU)
 마감: 2026-12-27
