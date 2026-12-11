@@ -485,13 +485,23 @@
     var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(raw);
     return m ? (+m[2]) + '/' + (+m[3]) : raw.slice(0, 12);
   }
+  // 주소에 ?pushdebug 를 붙이면 권유 줄이 안 뜬 이유를 화면 아래에 보여 준다(휴대폰 점검용)
+  var DEBUG = /pushdebug/.test(location.search + location.hash);
+  function skipOffer(reason) {
+    if (!DEBUG) return;
+    var box = document.createElement('div');
+    box.className = 'push-offer';
+    box.textContent = '[알림 권유 안 뜸] ' + reason;
+    document.body.appendChild(box);
+    setTimeout(function () { if (box.parentNode) box.parentNode.removeChild(box); }, 6000);
+  }
   function offerPush(btn, isDone) {
-    if (getLocal().on) return;
-    if (supported && Notification.permission === 'denied') return;
-    if (!supported && !isIOS) return;
+    if (getLocal().on) return skipOffer('이 브라우저에서 알림이 이미 켜져 있음');
+    if (supported && Notification.permission === 'denied') return skipOffer('알림 권한이 차단됨');
+    if (!supported && !isIOS) return skipOffer('이 브라우저는 웹 알림 미지원');
     try {
       var last = +(localStorage.getItem(OFFER_KEY) || 0);
-      if (Date.now() - last < 7 * 86400000) return;
+      if (!DEBUG && Date.now() - last < 7 * 86400000) return skipOffer('7일 안에 이미 한 번 권함');
       localStorage.setItem(OFFER_KEY, String(Date.now()));
     } catch (e) { return; }
     var ann = annLabel(btn);
@@ -521,7 +531,7 @@
     if (!btn) return;
     setTimeout(function () {
       // 켜는 쪽으로 누른 경우만(해제할 때는 권하지 않는다)
-      if (btn.getAttribute('aria-pressed') !== 'true') return;
+      if (btn.getAttribute('aria-pressed') !== 'true') return skipOffer('찜/완료를 끄는 쪽으로 누름 (aria-pressed=' + btn.getAttribute('aria-pressed') + ')');
       offerPush(btn, /done/.test(btn.className) || btn.getAttribute('data-mact') === 'done');
     }, 120);
   }, true);  // 찜 버튼이 전파를 막으므로 캡처 단계에서 듣는다
