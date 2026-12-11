@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 04:04:23 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:25:30 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>미추홀구 청년 거주실태 및 청년정책 수요 설문조사</title>
+      <link>https://youth.incheon.go.kr/bbs/bbsMsgDetail.do?msg_seq=536&amp;bcd=notice</link>
+      <guid isPermaLink="false">hanpun:boards:bsMsgDetaildomsg_seq536bcdnotice</guid>
+      <pubDate>Sat, 12 Dec 2026 04:20:28 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 재직청년 복지포인트
+참여: 설문 응답
+주최: 미추홀구
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[포천시보건소] 2026 건강생활실천 걷기·달리기 챌린지 안내</title>
       <link>https://efms.kbu.ac.kr/kor/CMS/Board/Board.do?mCode=MN069&amp;mode=view&amp;mgr_seq=38&amp;board_seq=238051</link>
@@ -599,18 +611,6 @@
       <description>경품: bbq황올반 70명
 참여: 인스타그램 팔로우
 주최: 충북교육청
-마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>Midnight 1주년 보너스 퀴즈</title>
-      <link>https://x.com/Midnight_kor/status/2130827143382986945?a=6BgMc-zd2s9kMyWG3sM&amp;s=20</link>
-      <guid isPermaLink="false">hanpun:48d0c9cc66</guid>
-      <pubDate>Thu, 10 Dec 2026 15:32:48 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 메가커피 기프티콘 (10명)
-참여: 좋아요·퀴즈 정답
-주최: 미드나잇
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
