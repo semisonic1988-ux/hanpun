@@ -6,14 +6,14 @@
 
 - 언어: 한국어 · 비용: 무료(광고 게재) · 운영: 개인 운영
 - 문의: contact@hanpun.xyz
-- 이 문서 생성: 2026-12-11 21:03 · 목록 기준일: 2026-12-11
+- 이 문서 생성: 2026-12-11 21:31 · 목록 기준일: 2026-12-11
 - 문서 지도: [https://hanpun.xyz/llms.txt](https://hanpun.xyz/llms.txt)(짧은 요약) · [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)(AI 에이전트 지침) · [https://hanpun.xyz/agent.html](https://hanpun.xyz/agent.html)(사람이 읽는 같은 안내)
 
 ## 현재 상태
 
 - 진행 중 이벤트: 376건
 - 오늘 새로 올라온 이벤트: 36건
-- 마감일이 확인된 이벤트(캘린더 수록): 307건
+- 마감일이 확인된 이벤트(캘린더 수록): 315건
 - 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 264건
 
 ## 주요 랜딩 페이지 (조건별 모음)
@@ -198,7 +198,7 @@ RSS https://hanpun.xyz/rss.xml · 텔레그램 https://t.me/eventhanpun · 카�
 - 2026 인천항 소통수준 검사 — 인천항만공사 · 커피 기프티콘 (400명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/f3c242d19f.html
 - 경영가치 퀴즈 이벤트(CU편의점 금액권 증정) — 기타 · CU편의점 금액권 · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/sotong-4ccb0c5e9c71444a9fc5193319adb439.html
 - [대전광역시 대덕구] 친구 가족에게 연말 덕담하고 배달상품권 받자 — 대전광역시 대덕구 · 배달상품권 1만원 상당 (150명) · 마감 2026-12-11 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321487.html
-- 2026년 한마음 치매극복 걷기 행사 '겨울산책' 참여안내 — 서울특별시 강북구 치매안심센터 · 편의점 모바일 상품권 5,000원 · 마감 2026-12-12 (D-1) · https://hanpun.xyz/e/pubsearch-icenotice-viewaspxboard-seq20607.html
+- 2026년 한마음 치매극복 걷기 행사 '겨울산책' 참여안내 — 서울특별시 강북구 치매안심센터 · 편의점 모바일 상품권 5,000원 (100명) · 마감 2026-12-12 (D-1) · https://hanpun.xyz/e/pubsearch-icenotice-viewaspxboard-seq20607.html
 - 2026년 부산통계 이용자 만족도 조사 — 부산광역시 · 소정의 홍보물품 (100명) · 마감 2026-12-12 (D-1) · https://hanpun.xyz/e/busan-543.html
 
 ## AI 에이전트 이용 가이드
