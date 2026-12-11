@@ -6,13 +6,37 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:36:02 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:05:46 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>금융인증서 이벤트 또올라왔어요</title>
+      <link>https://game.yeskey.or.kr/</link>
+      <guid isPermaLink="false">hanpun:aa72b877aa</guid>
+      <pubDate>Fri, 11 Dec 2026 12:02:59 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 스크래치쿠폰
+참여: 링크에서 참여
+주최: 금융결제원
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>프리미엄 방문세차 카라멜 무료 세차권</title>
+      <link>https://www.instagram.com/p/DgwF-mwjXmz/</link>
+      <guid isPermaLink="false">hanpun:eventskr:351</guid>
+      <pubDate>Fri, 11 Dec 2026 12:02:54 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 1등 : 카라멜 세차 (외부+내부) 1회권 (1명) · 2등 : GS칼텍스 주유 쿠폰 5천원 (3명) · 3등 : 메가MGC커피 아메리카노 HOT (10명)
+참여: 인스타그램에서 참여
+주최: 카라멜
+마감: 2026-12-16
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>국가통합데이터플랫폼(원-윈도우) 홈페이지 만족도 설문조사</title>
       <link>https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&amp;qustnr_id=ccebaa36cd5f4636a2c7e82a4d7f9714</link>
@@ -585,30 +609,6 @@
       <description>경품: 2천포인트 1,000원
 참여: 퀴즈 정답
 주최: 삼쩜삼
-마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>코드모스 선착순 500명 편의점 상품권 2000원</title>
-      <link>https://www.instagram.com/p/Dgt-hqhkYSr/?img_index=2&amp;gwpx=enBnN3ltNHV0enVz</link>
-      <guid isPermaLink="false">hanpun:93b90b67c7</guid>
-      <pubDate>Wed, 09 Dec 2026 21:42:31 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 편의점 상품권 2,000원 (선착순 500명)
-참여: 인스타그램에서 참여
-주최: 코드모스
-마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>커리어넷 보안 퀴즈-cu1만100명</title>
-      <link>https://www.career.go.kr/cloud/w/event/view?seq=120</link>
-      <guid isPermaLink="false">hanpun:49a19a7caf</guid>
-      <pubDate>Wed, 09 Dec 2026 21:42:14 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: cu 10,000원 상당 100명
-참여: 퀴즈 정답
-주최: 커리어넷
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
