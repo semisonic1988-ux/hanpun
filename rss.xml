@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:41:19 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:08:06 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>[남원] IC 명칭변경 간단 설문-메가100명,다이소5천은55명</title>
+      <link>https://docs.google.com/forms/u/0/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/formResponse</link>
+      <guid isPermaLink="false">hanpun:bea228757f</guid>
+      <pubDate>Fri, 11 Dec 2026 15:03:40 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 다이소 모바일 금액권 5천원권 (55명) · 메가커피 HOT 아메리카노 교환권 (100명)
+참여: 설문 응답
+주최: 남원
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[행복얼라이언스]행복두끼챌린지 카드 뒤집기 이벤트, 올리브영 모바일쿠폰!(~12/15)</title>
       <link>https://www.instagram.com/p/DguDfq3NhQX/</link>
@@ -599,18 +611,6 @@
 참여: 링크에서 참여
 주최: 서울특별시 강북구 치매안심센터
 마감: 2026-12-12
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>「내 안에 인천」 이벤트 참여 안내</title>
-      <link>https://www.incheon.go.kr/IC010101/view?nttNo=2046397</link>
-      <guid isPermaLink="false">hanpun:boards:heongokrIC010101viewnttNo2046397</guid>
-      <pubDate>Wed, 09 Dec 2026 22:17:39 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 경관기록: 『변화하는 인천의 도시모습(3차 화보집 한정판)』 · 인천섬 굿즈: 2027년 달력 (100명)
-참여: 링크에서 참여
-주최: 인천광역시
-마감: 2026-12-11
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
