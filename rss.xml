@@ -6,13 +6,36 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 16:45:30 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:05:30 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>한국여성경제인협회 S.H.E.O 감상노트</title>
+      <link>https://naver.me/58qKKccV</link>
+      <guid isPermaLink="false">hanpun:eventskr:353</guid>
+      <pubDate>Fri, 11 Dec 2026 17:03:02 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 네이버페이 5000원 상품권(20명)
+참여: 댓글
+주최: 한국여성경제인협회
+마감: 2026-12-17
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>커버링 신규 회원가입</title>
+      <link>https://link.covering.app/zo6yvab</link>
+      <guid isPermaLink="false">hanpun:5b6e9d558a</guid>
+      <pubDate>Fri, 11 Dec 2026 17:02:55 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 네이버 페이 1만원 (선착순)
+참여: 링크에서 참여
+마감: 2026-12-16
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[남원] IC 명칭변경 간단 설문-메가100명,다이소5천은55명</title>
       <link>https://docs.google.com/forms/u/0/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/formResponse</link>
@@ -587,30 +610,6 @@
 참여: 설문 응답
 주최: 한국문화예술교육진흥원 만족도
 마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2026년 소식지『녹두꽃』 만족도 조사 이벤트 안내</title>
-      <link>https://1894.or.kr/main/?menu=118&amp;mode=view&amp;no=1537</link>
-      <guid isPermaLink="false">hanpun:boards:894orkrmainmenu118modeviewno1537</guid>
-      <pubDate>Wed, 09 Dec 2026 22:17:45 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 맘스터치 싸이버거 세트 (15명)
-참여: 설문 응답
-주최: 동학농민혁명기념재단
-마감: 2026-12-25
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2026년 한마음 치매극복 걷기 행사 '겨울산책' 참여안내</title>
-      <link>https://gangbuk.nid.or.kr/notice/notice_view.aspx?board_seq=20607</link>
-      <guid isPermaLink="false">hanpun:pubsearch:icenotice_viewaspxboard_seq20607</guid>
-      <pubDate>Wed, 09 Dec 2026 22:17:43 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 편의점 모바일 상품권 5,000원
-참여: 링크에서 참여
-주최: 서울특별시 강북구 치매안심센터
-마감: 2026-12-12
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
