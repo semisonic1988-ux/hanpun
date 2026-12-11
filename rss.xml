@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:34:18 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:50:56 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -176,7 +176,7 @@
       <guid isPermaLink="false">hanpun:5b67c6478d</guid>
       <pubDate>Fri, 11 Dec 2026 10:32:38 +0900</pubDate>
       <category>기타</category>
-      <description>경품: 선착 10,000원 상당
+      <description>경품: 선착순 혜택 (1만명)
 참여: 링크에서 참여
 주최: 페이북 수협은행
 마감: 상시
@@ -224,7 +224,7 @@
       <guid isPermaLink="false">hanpun:a65f582237</guid>
       <pubDate>Fri, 11 Dec 2026 10:03:11 +0900</pubDate>
       <category>기타</category>
-      <description>경품: 선착순 10,000원 상당
+      <description>경품: 네이버페이 1,000원 (선착순 1만명)
 참여: 링크에서 참여
 주최: 키움증권
 마감: 2026-12-31
