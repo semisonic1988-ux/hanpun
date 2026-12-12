@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 21:06:19 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:26:15 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -21,7 +21,7 @@
       <category>설문</category>
       <description>경품: 치킨 쿠폰 (5명)
 참여: 유튜브 설문 응답
-마감: 상시
+마감: 2026-12-20
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
@@ -463,7 +463,7 @@
       <description>경품: 선착순 혜택 (1만명)
 참여: 링크에서 참여
 주최: 페이북 수협은행
-마감: 상시
+마감: 2027-01-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
