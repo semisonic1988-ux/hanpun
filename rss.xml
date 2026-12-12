@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 10:41:39 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:53:35 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -298,7 +298,7 @@
       <pubDate>Fri, 11 Dec 2026 17:02:55 +0900</pubDate>
       <category>기타</category>
       <description>경품: 네이버 페이 1만원 (선착순)
-참여: 링크에서 참여
+참여: 구독·댓글
 마감: 2026-12-16
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
