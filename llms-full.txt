@@ -6,14 +6,14 @@
 
 - 언어: 한국어 · 비용: 무료(광고 게재) · 운영: 개인 운영
 - 문의: contact@hanpun.xyz
-- 이 문서 생성: 2026-12-12 12:02 · 목록 기준일: 2026-12-12
+- 이 문서 생성: 2026-12-12 12:23 · 목록 기준일: 2026-12-12
 - 문서 지도: [https://hanpun.xyz/llms.txt](https://hanpun.xyz/llms.txt)(짧은 요약) · [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)(AI 에이전트 지침) · [https://hanpun.xyz/agent.html](https://hanpun.xyz/agent.html)(사람이 읽는 같은 안내)
 
 ## 현재 상태
 
-- 진행 중 이벤트: 358건
-- 오늘 새로 올라온 이벤트: 10건
-- 마감일이 확인된 이벤트(캘린더 수록): 296건
+- 진행 중 이벤트: 359건
+- 오늘 새로 올라온 이벤트: 11건
+- 마감일이 확인된 이벤트(캘린더 수록): 297건
 - 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 248건
 
 ## 주요 랜딩 페이지 (조건별 모음)
@@ -28,7 +28,7 @@
 - [유형 · 선착순·즉석당첨](https://hanpun.xyz/c/instant.html): 선착순·100% 당첨 이벤트 36건
 - [경품 · 커피·음료](https://hanpun.xyz/p/coffee.html): 커피·음료 경품 이벤트 114건
 - [경품 · 네이버페이](https://hanpun.xyz/p/naverpay.html): 네이버페이·포인트 지급 이벤트 50건
-- [경품 · 치킨·피자·간식](https://hanpun.xyz/p/chicken.html): 치킨·피자·간식 경품 이벤트 26건
+- [경품 · 치킨·피자·간식](https://hanpun.xyz/p/chicken.html): 치킨·피자·간식 경품 이벤트 27건
 - [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 135건
 - [경품 · 뷰티·생활](https://hanpun.xyz/p/beauty.html): 뷰티·생활용품 경품 이벤트 10건
 - [경품 · 디지털·가전](https://hanpun.xyz/p/tech.html): 디지털·가전 경품 이벤트 9건
@@ -45,7 +45,7 @@
 - [지역 · 강원](https://hanpun.xyz/r/gangwon.html): 강원특별자치도 지역 이벤트 4건 (+ 전국 이벤트)
 - [지역 · 충북](https://hanpun.xyz/r/chungbuk.html): 충청북도 지역 이벤트 4건 (+ 전국 이벤트)
 - [지역 · 충남](https://hanpun.xyz/r/chungnam.html): 충청남도 지역 이벤트 4건 (+ 전국 이벤트)
-- [지역 · 전북](https://hanpun.xyz/r/jeonbuk.html): 전라북도 지역 이벤트 4건 (+ 전국 이벤트)
+- [지역 · 전북](https://hanpun.xyz/r/jeonbuk.html): 전라북도 지역 이벤트 5건 (+ 전국 이벤트)
 - [지역 · 전남](https://hanpun.xyz/r/jeonnam.html): 전라남도 지역 이벤트 6건 (+ 전국 이벤트)
 - [지역 · 경북](https://hanpun.xyz/r/gyeongbuk.html): 경상북도 지역 이벤트 4건 (+ 전국 이벤트)
 - [지역 · 경남](https://hanpun.xyz/r/gyeongnam.html): 경상남도 지역 이벤트 0건 (+ 전국 이벤트)
@@ -78,7 +78,7 @@ https://hanpun.xyz/p/naverpay.html (50건)
 
 ### 치킨·피자·간식 기프티콘
 
-https://hanpun.xyz/p/chicken.html (26건)
+https://hanpun.xyz/p/chicken.html (27건)
 
 ### 상품권·기프티콘 경품
 
@@ -126,7 +126,7 @@ https://hanpun.xyz/r/seoul.html (서울 지역 26건 + 전국 이벤트)
 
 ### 광주·전북·전남에서 참여할 이벤트
 
-광주 https://hanpun.xyz/r/gwangju.html(3건) · 전북 https://hanpun.xyz/r/jeonbuk.html(4건) · 전남 https://hanpun.xyz/r/jeonnam.html(6건)
+광주 https://hanpun.xyz/r/gwangju.html(3건) · 전북 https://hanpun.xyz/r/jeonbuk.html(5건) · 전남 https://hanpun.xyz/r/jeonnam.html(6건)
 
 ### 강원·경북·제주에서 참여할 이벤트
 
@@ -173,6 +173,7 @@ RSS https://hanpun.xyz/rss.xml · 텔레그램 https://t.me/eventhanpun · 카�
 - 2026년 한마음 치매극복 걷기 행사 '겨울산책' 참여안내 — 서울특별시 강북구 치매안심센터 · 편의점 모바일 상품권 5,000원 (100명) · 마감 2026-12-12 (오늘 마감) · https://hanpun.xyz/e/pubsearch-icenotice-viewaspxboard-seq20607.html
 - 2026년 부산통계 이용자 만족도 조사 — 부산광역시 · 소정의 홍보물품 (100명) · 마감 2026-12-12 (오늘 마감) · https://hanpun.xyz/e/busan-543.html
 - [소비자24] 소비자24 만족도 조사 참여하고 커피 받자 — 소비자24 · 투썸플레이스 기프티콘 (100명) · 마감 2026-12-12 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321836.html
+- ] 2026 전북여행 연말 감사 이벤트 - 전북특별자치도 관광마케팅종합지원센터 — 전북특별자치도 관광마케팅종합지원센터 · 맥도날드 맥크리스피 디럭스 버거 세트 · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/pubsearch-736989661bmodeviewcode1796862101.html
 - 오산시가족센터 '12월 단기 아이돌봄 서비스' 이용 — 오산시 가족센터 · 최대 100명에게 5,000원 상당의 모바일 커피 금액권 · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/boards-seq272363rows10conditionkeyword.html
 - 먹고사니 오픈 기념, 일요일 간식비 — 먹고사니 · 경품 CU 5천 원권 (4명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/myevent-74113784.html
 - [사이언스올] 2026 사이언스올 새해 인사말 어드벤트 EVENT — 사이언스올 · 아메리카노R 기프티콘 (100명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/myevent-019373.html
@@ -199,7 +200,6 @@ RSS https://hanpun.xyz/rss.xml · 텔레그램 https://t.me/eventhanpun · 카�
 - 2026 국무총리실 SNS 만족도 조사 — 국무조정실 · 네이버 페이 1만원 (550명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/a62bed1781.html
 - [한국화학연구원] 희망 콘텐츠 설문하고 올리브영 상품권 받자 — 한국화학연구원 · 올리브영 10,000원권 (30명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-321938.html
 - [평창군] 겨울 평창 별명 짓고 네이버페이 5천원 받자 — 평창군 · 네이버페이 포인트 5천원 (200명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-321967.html
-- [법제처] 법제처 십자말풀이 풀고 GS25 상품권 받자 — 법제처 · GS25 모바일상품권 5천원권 (20명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-321965.html
 
 ## AI 에이전트 이용 가이드
 
