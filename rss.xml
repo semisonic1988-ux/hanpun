@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 11:32:55 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:40:57 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>케이뱅크 미니달력 응모 (인스타)</title>
+      <link>https://www.instagram.com/p/DgzG4VgIPgN</link>
+      <guid isPermaLink="false">hanpun:5bcbc2b2a1</guid>
+      <pubDate>Sat, 12 Dec 2026 11:37:20 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 2027 케이뱅크 캘린더 키트 (30명)
+참여: 인스타그램에서 참여
+주최: 케이뱅크
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>전기전자제품 사전예방규정 제도 개선 및 순환이용 활성화 방안 마련 설문조사 협조</title>
       <link>https://www.mokpo.go.kr/www/mokpo_news/other_agency?idx=550813&amp;mode=view</link>
@@ -600,18 +612,6 @@
 참여: 온라인 폼 설문 응답
 주최: 한국주택금융공사 만족도
 마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2026 포켓CU 어워즈 댓글</title>
-      <link>https://www.pocketcu.co.kr/deepLink/checkAppInstall?viewType=1&amp;viewUrl=%2Fevent%2FeventView%2F9005261111747</link>
-      <guid isPermaLink="false">hanpun:d5c9a5d3f2</guid>
-      <pubDate>Thu, 10 Dec 2026 18:03:18 +0900</pubDate>
-      <category>댓글</category>
-      <description>경품: 5만 포인트 (5명) · 1만 포인트 (100명) · 빙그레 바나나우유 (1,000명)
-참여: 댓글
-주최: 포켓 CU
-마감: 2026-12-25
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>

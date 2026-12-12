@@ -6,15 +6,15 @@
 
 - 언어: 한국어 · 비용: 무료(광고 게재) · 운영: 개인 운영
 - 문의: contact@hanpun.xyz
-- 이 문서 생성: 2026-12-12 11:30 · 목록 기준일: 2026-12-12
+- 이 문서 생성: 2026-12-12 11:37 · 목록 기준일: 2026-12-12
 - 문서 지도: [https://hanpun.xyz/llms.txt](https://hanpun.xyz/llms.txt)(짧은 요약) · [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)(AI 에이전트 지침) · [https://hanpun.xyz/agent.html](https://hanpun.xyz/agent.html)(사람이 읽는 같은 안내)
 
 ## 현재 상태
 
-- 진행 중 이벤트: 357건
-- 오늘 새로 올라온 이벤트: 9건
+- 진행 중 이벤트: 358건
+- 오늘 새로 올라온 이벤트: 10건
 - 마감일이 확인된 이벤트(캘린더 수록): 296건
-- 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 247건
+- 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 248건
 
 ## 주요 랜딩 페이지 (조건별 모음)
 
@@ -24,7 +24,7 @@
 - [유형 · 퀴즈](https://hanpun.xyz/c/quiz.html): 퀴즈 이벤트 41건
 - [유형 · 설문](https://hanpun.xyz/c/survey.html): 설문 이벤트 86건
 - [유형 · 투표](https://hanpun.xyz/c/vote.html): 투표 이벤트 15건
-- [유형 · 댓글·SNS](https://hanpun.xyz/c/comment.html): 댓글·SNS 이벤트 97건
+- [유형 · 댓글·SNS](https://hanpun.xyz/c/comment.html): 댓글·SNS 이벤트 98건
 - [유형 · 선착순·즉석당첨](https://hanpun.xyz/c/instant.html): 선착순·100% 당첨 이벤트 36건
 - [경품 · 커피·음료](https://hanpun.xyz/p/coffee.html): 커피·음료 경품 이벤트 114건
 - [경품 · 네이버페이](https://hanpun.xyz/p/naverpay.html): 네이버페이·포인트 지급 이벤트 50건
@@ -32,7 +32,7 @@
 - [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 135건
 - [경품 · 뷰티·생활](https://hanpun.xyz/p/beauty.html): 뷰티·생활용품 경품 이벤트 10건
 - [경품 · 디지털·가전](https://hanpun.xyz/p/tech.html): 디지털·가전 경품 이벤트 9건
-- [지역 · 전국](https://hanpun.xyz/r/nationwide.html): 지역 제한 없이 전국에서 참여 가능한 이벤트 247건
+- [지역 · 전국](https://hanpun.xyz/r/nationwide.html): 지역 제한 없이 전국에서 참여 가능한 이벤트 248건
 - [지역 · 서울](https://hanpun.xyz/r/seoul.html): 서울특별시 지역 이벤트 26건 (+ 전국 이벤트)
 - [지역 · 부산](https://hanpun.xyz/r/busan.html): 부산광역시 지역 이벤트 10건 (+ 전국 이벤트)
 - [지역 · 대구](https://hanpun.xyz/r/daegu.html): 대구광역시 지역 이벤트 5건 (+ 전국 이벤트)
@@ -66,7 +66,7 @@
 
 ### 경쟁률 낮은 인스타 댓글 이벤트
 
-댓글·SNS 이벤트는 https://hanpun.xyz/c/comment.html(97건)에 모아 두었습니다. 카드마다 확인된 댓글 수·응모자 수가 표시되니 숫자가 적은 건부터 고르면 됩니다.
+댓글·SNS 이벤트는 https://hanpun.xyz/c/comment.html(98건)에 모아 두었습니다. 카드마다 확인된 댓글 수·응모자 수가 표시되니 숫자가 적은 건부터 고르면 됩니다.
 
 ### 직장인·대학생·주부가 할 만한 앱테크·설문
 
@@ -106,7 +106,7 @@ https://hanpun.xyz/c/instant.html (36건). 선착순은 인원이 차면 조기 
 
 ### 지역 상관없이 전국에서 참여할 수 있는 이벤트
 
-https://hanpun.xyz/r/nationwide.html (247건)
+https://hanpun.xyz/r/nationwide.html (248건)
 
 ### 서울에서 참여할 이벤트
 
