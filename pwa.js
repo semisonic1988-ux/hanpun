@@ -31,6 +31,15 @@
     var input = document.getElementById('push-kw');
     if (!input) return;
     try { localStorage.setItem(KEYWORDS_KEY, normalizeKeywords(input.value)); } catch (e) {}
+    var urgent = document.getElementById('push-urgent');
+    if (urgent) { try { localStorage.setItem(URGENT_KEY, urgent.checked ? '1' : '0'); } catch (e) {} }
+  }
+
+  /* ⏰ 급한 선착순 즉시 알림(2026-12-13): 인원이 적거나 여는 시각이 정해진 선착순은 '하루 2번 요약'이어도
+   * 바로 알린다(밤 10시~아침 8시 제외, 하루 3번까지). 기본은 켬, 끄면 '0'. */
+  var URGENT_KEY = 'hanpun_push_urgent';
+  function getUrgent() {
+    try { return localStorage.getItem(URGENT_KEY) !== '0'; } catch (e) { return true; }
   }
 
   var MODE_DAILY = 'daily';
@@ -265,7 +274,10 @@
         + '<label class="push-kw"><b>관심 키워드 <small>(선택)</small></b>'
         + '<span>새 이벤트 제목·경품에 이 단어가 있으면 빈도와 상관없이 바로 알려 드려요. 쉼표로 구분, 최대 5개.</span>'
         + '<input id="push-kw" type="text" maxlength="80" autocomplete="off" placeholder="예: 스타벅스, 네이버페이" value="'
-        + getKeywords().replace(/,/g, ', ') + '"></label>',
+        + getKeywords().replace(/,/g, ', ') + '"></label>'
+        + '<label class="push-urgent"><input id="push-urgent" type="checkbox"' + (getUrgent() ? ' checked' : '') + '>'
+        + '<span><b>⏰ 급한 선착순은 바로 받기</b>'
+        + '<small>인원이 적어 금방 끝나는 선착순은 하루 2번 요약이어도 바로 알려 드려요. 밤 10시~아침 8시는 빼고, 하루 3번까지만.</small></span></label>',
       actions: subscribed ? [
         { text: '알림 끄기', danger: true, onClick: function () { unsubscribe(sub); } },
         { text: '저장', primary: true, onClick: function () { rememberKeywords(); applyMode(sub, picked.mode); } }
@@ -356,7 +368,8 @@
       keys: { p256dh: b64url(sub.getKey('p256dh')), auth: b64url(sub.getKey('auth')) },
       ua: ua.slice(0, 380),
       mode: normalizeMode(mode),
-      keywords: getKeywords()
+      keywords: getKeywords(),
+      urgent: getUrgent() ? '1' : '0'
     };
     return post(payload)
       .then(function () {
@@ -637,6 +650,10 @@
       + '.push-offer .po-yes{background:#fff;color:#1f2233}'
       + '.push-offer .po-no{background:transparent;color:#c9ccda;padding:7px 4px}'
       + '.push-kw{display:flex;flex-direction:column;gap:4px;margin:14px 0 2px;font-size:13px}'
+      + '.push-urgent{display:flex;gap:10px;align-items:flex-start;margin:12px 0 2px;font-size:13px;cursor:pointer}'
+      + '.push-urgent input{width:20px;height:20px;margin:1px 0 0;flex:none;accent-color:#4f46e5}'
+      + '.push-urgent span{display:flex;flex-direction:column;gap:3px}'
+      + '.push-urgent small{color:#6b7080;font-size:12px;line-height:1.45;font-weight:400}'
       + '.push-kw span{color:#6b7080;font-size:12px;line-height:1.45}'
       + '.push-kw small{color:#8a8fa0;font-weight:600}'
       + '.push-kw input{height:40px;padding:0 12px;border:1px solid #d9dce6;border-radius:10px;font:inherit;font-size:14px}'
