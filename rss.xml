@@ -6,13 +6,24 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 20:35:02 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:06:19 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>2026 대한체육회TV 채널 만족도 조사(~20일)</title>
+      <link>https://www.youtube.com/@KSOCTV/posts</link>
+      <guid isPermaLink="false">hanpun:aeb5910e07</guid>
+      <pubDate>Sat, 12 Dec 2026 21:03:04 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 치킨 쿠폰 (5명)
+참여: 유튜브 설문 응답
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>CU 생초코딸기모찌 댓글</title>
       <link>https://www.instagram.com/p/DguRam2B0n1/</link>
@@ -595,18 +606,6 @@
       <description>경품: 주인공찾기 메가커피
 참여: 링크에서 참여
 주최: 신한
-마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[경기도 자원] 봉사 만족도 조사-커피200명</title>
-      <link>https://answer.moaform.com/answers/W7wo72?utm_content=link_in_bio&amp;fbclid=PAb21jcAWHXwpleHRuA2FlbQMxMDAAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAactRQBgH_yh1H85oD8mlzEmvXDa4oSrhUoWSnZRGIG_1JM0i9gsq5AH2yI-kg_aem_0Xf6kuHYS0H_1NBrAoGyNw</link>
-      <guid isPermaLink="false">hanpun:1c92e9f831</guid>
-      <pubDate>Thu, 10 Dec 2026 20:03:32 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 커피 (200명)
-참여: 온라인 폼 설문 응답
-주최: 경기도 자원
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
