@@ -4,7 +4,7 @@
 
 - 언어: 한국어 · 비용: 무료(광고 게재) · 운영: 개인 운영
 - 문의: contact@hanpun.xyz
-- 갱신: 목록 자동 갱신, 이 문서는 2026-12-12 22:03 생성
+- 갱신: 목록 자동 갱신, 이 문서는 2026-12-12 22:40 생성
 
 ## 주요 페이지
 
@@ -26,7 +26,8 @@
 
 유형·경품·지역으로 나눈 정적 페이지입니다. 각 페이지는 고유한 제목·설명과 구조화 데이터(JSON-LD)를 갖고 있습니다.
 
-- 유형별: https://hanpun.xyz/c/quiz.html · https://hanpun.xyz/c/survey.html · https://hanpun.xyz/c/vote.html · https://hanpun.xyz/c/comment.html · https://hanpun.xyz/c/instant.html
+- 유형별: https://hanpun.xyz/c/quiz.html · https://hanpun.xyz/c/survey.html · https://hanpun.xyz/c/vote.html · https://hanpun.xyz/c/comment.html · https://hanpun.xyz/c/instant.html · https://hanpun.xyz/c/quick.html
+- 주최별: https://hanpun.xyz/h/finance.html · https://hanpun.xyz/h/public.html · https://hanpun.xyz/h/school.html
 - 경품별: https://hanpun.xyz/p/coffee.html · https://hanpun.xyz/p/naverpay.html · https://hanpun.xyz/p/chicken.html · https://hanpun.xyz/p/giftcard.html · https://hanpun.xyz/p/beauty.html · https://hanpun.xyz/p/tech.html
 - 지역별: https://hanpun.xyz/r/nationwide.html(전국) · https://hanpun.xyz/r/seoul.html · https://hanpun.xyz/r/busan.html · https://hanpun.xyz/r/daegu.html · https://hanpun.xyz/r/incheon.html · https://hanpun.xyz/r/gwangju.html · https://hanpun.xyz/r/daejeon.html · https://hanpun.xyz/r/ulsan.html · https://hanpun.xyz/r/sejong.html · https://hanpun.xyz/r/gyeonggi.html · https://hanpun.xyz/r/gangwon.html · https://hanpun.xyz/r/chungbuk.html · https://hanpun.xyz/r/chungnam.html · https://hanpun.xyz/r/jeonbuk.html · https://hanpun.xyz/r/jeonnam.html · https://hanpun.xyz/r/gyeongbuk.html · https://hanpun.xyz/r/gyeongnam.html · https://hanpun.xyz/r/jeju.html
 

@@ -261,6 +261,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://hanpun.xyz/c/quick.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://hanpun.xyz/p/coffee.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
@@ -289,6 +294,21 @@
     <loc>https://hanpun.xyz/p/tech.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/h/finance.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/h/public.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/h/school.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://hanpun.xyz/llms-full.txt</loc>
