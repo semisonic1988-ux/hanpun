@@ -6,7 +6,7 @@
 
 - 언어: 한국어 · 비용: 무료(광고 게재) · 운영: 개인 운영
 - 문의: contact@hanpun.xyz
-- 이 문서 생성: 2026-12-12 21:33 · 목록 기준일: 2026-12-12
+- 이 문서 생성: 2026-12-12 21:44 · 목록 기준일: 2026-12-12
 - 문서 지도: [https://hanpun.xyz/llms.txt](https://hanpun.xyz/llms.txt)(짧은 요약) · [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)(AI 에이전트 지침) · [https://hanpun.xyz/agent.html](https://hanpun.xyz/agent.html)(사람이 읽는 같은 안내)
 
 ## 현재 상태
@@ -183,7 +183,7 @@ RSS https://hanpun.xyz/rss.xml · 텔레그램 https://t.me/eventhanpun · 카�
 - [카카오뱅크] 아이와의 행복한 순간 댓글로 그림액자 받자 — 카카오뱅크 · 재수 작가 맞춤 그림액자 외 1종 (35명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-322349.html
 - [청년안심주택] 희망 콘텐츠 댓글 쓰고 네이버페이 3만원 노리자 — 청년안심주택 · 네이버페이 3만원 외 3종 (80명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-322342.html
 - 맥심키트 추첨 500명 신청해보아요 — (주)동서식품 맥심 해피 레시피 · 맥심 해피 레시피 키트 (500~550명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/b370c74736.html
-- 국회방송 연말 감사 구독+댓글 이벤트-스벅150명치킨130명 — 국회방송 · 에어팟 5 (5명) · BBQ 치킨 (130명) · 스타벅스 (150명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/d032a91e48.html
+- 국회방송 연말 감사 구독+댓글 — 국회방송 · 에어팟 5 (5명) · BBQ 치킨 (130명) · 스타벅스 (150명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/d032a91e48.html
 - [본센터] 기쁨ON 대전육아 포털 이용 만족도 조사 — 대전육아종합지원센터 · 모바일 기프티콘 (15명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/pubsearch-oticesljspflagslbbsgb47bid220597.html
 - 2026년 고속도로혁신대상 국민심사 — 한국도로공사 · 모바일 쿠폰 (20명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/sotong-bdf8e937ee0a40eabb604046e39ccd28.html
 - [건강보험심사평가원] 궁금한 비급여 진료비 댓글로 네이버페이 받자 — 건강보험심사평가원 · 네이버페이 포인트 5천원 (100명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/eventhouse-322122.html
