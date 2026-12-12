@@ -6,13 +6,24 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 13 Dec 2026 02:08:55 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 02:21:26 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>C-투어버스 노선은? 퀴즈 이벤트 안내</title>
+      <link>https://tour.chungbuk.go.kr/www/selectBbsNttView.do?key=93&amp;bbsNo=6&amp;nttNo=23945</link>
+      <guid isPermaLink="false">hanpun:pubsearch:bsNttViewdokey93bbsNo6nttNo23945</guid>
+      <pubDate>Sun, 13 Dec 2026 02:17:51 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 경품 네이버페이 상품권 1만 원권 (60명)
+참여: 퀴즈 정답
+마감: 2026-12-20
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>2026 대한체육회TV 채널 만족도 조사(~20일)</title>
       <link>https://www.youtube.com/@KSOCTV/posts</link>
@@ -595,18 +606,6 @@
 참여: 링크에서 참여
 주최: 국립경국대학교
 마감: 2026-12-14
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[신한] 행운의 주인공찾기(메가커피 랜덤즉당or응모권) + 날아라산타(응모권지급)/ 응모권으로 마신포뽑기</title>
-      <link>https://nssol.shinhan.com/link.html?pr_id=SP5001S0001F01</link>
-      <guid isPermaLink="false">hanpun:c96ee37432</guid>
-      <pubDate>Thu, 10 Dec 2026 22:08:53 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 주인공찾기 메가커피
-참여: 링크에서 참여
-주최: 신한
-마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
