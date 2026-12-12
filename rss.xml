@@ -6,13 +6,24 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 13:34:37 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:05:56 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>매일유업 매일두유 고단백 댓글</title>
+      <link>https://www.instagram.com/reel/Dguh0tjz9hF/</link>
+      <guid isPermaLink="false">hanpun:3b00168391</guid>
+      <pubDate>Sat, 12 Dec 2026 14:02:46 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: 매일두유 고단백 플레인 1Box (190 ml × 24입) / (10명)
+참여: 인스타그램 댓글
+마감: 2026-12-15
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>꿈마루 이벤트 3개</title>
       <link>https://www.dreammaru.or.kr/home/kor/M669236449/board.do?</link>
@@ -598,18 +609,6 @@
 경품: 투썸 아메리카노
 참여: 링크에서 참여
 주최: st 신규 친구추가시
-마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[한국해양수산개발원] 설문조사-투썸1만100명</title>
-      <link>https://answer.moaform.com/answers/Me4BGa</link>
-      <guid isPermaLink="false">hanpun:261e3c0862</guid>
-      <pubDate>Thu, 10 Dec 2026 19:33:52 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 투썸 10,000원 상당 100명
-참여: 온라인 폼 설문 응답
-주최: 한국해양수산개발원
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
