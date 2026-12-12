@@ -6,7 +6,7 @@
 
 - 언어: 한국어 · 비용: 무료(광고 게재) · 운영: 개인 운영
 - 문의: contact@hanpun.xyz
-- 이 문서 생성: 2026-12-12 12:34 · 목록 기준일: 2026-12-12
+- 이 문서 생성: 2026-12-12 12:47 · 목록 기준일: 2026-12-12
 - 문서 지도: [https://hanpun.xyz/llms.txt](https://hanpun.xyz/llms.txt)(짧은 요약) · [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)(AI 에이전트 지침) · [https://hanpun.xyz/agent.html](https://hanpun.xyz/agent.html)(사람이 읽는 같은 안내)
 
 ## 현재 상태
@@ -173,7 +173,7 @@ RSS https://hanpun.xyz/rss.xml · 텔레그램 https://t.me/eventhanpun · 카�
 - 2026년 한마음 치매극복 걷기 행사 '겨울산책' 참여안내 — 서울특별시 강북구 치매안심센터 · 편의점 모바일 상품권 5,000원 (100명) · 마감 2026-12-12 (오늘 마감) · https://hanpun.xyz/e/pubsearch-icenotice-viewaspxboard-seq20607.html
 - 2026년 부산통계 이용자 만족도 조사 — 부산광역시 · 소정의 홍보물품 (100명) · 마감 2026-12-12 (오늘 마감) · https://hanpun.xyz/e/busan-543.html
 - [소비자24] 소비자24 만족도 조사 참여하고 커피 받자 — 소비자24 · 투썸플레이스 기프티콘 (100명) · 마감 2026-12-12 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321836.html
-- ] 2026 전북여행 연말 감사 이벤트 - 전북특별자치도 관광마케팅종합지원센터 — 전북특별자치도 관광마케팅종합지원센터 · 맥도날드 맥크리스피 디럭스 버거 세트 (80명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/pubsearch-736989661bmodeviewcode1796862101.html
+- 2026 전북여행 연말 감사 — 전북특별자치도 관광마케팅종합지원센터 · 맥도날드 맥크리스피 디럭스 버거 세트 (80명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/pubsearch-736989661bmodeviewcode1796862101.html
 - 오산시가족센터 '12월 단기 아이돌봄 서비스' 이용 — 오산시 가족센터 · 최대 100명에게 5,000원 상당의 모바일 커피 금액권 · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/boards-seq272363rows10conditionkeyword.html
 - 먹고사니 오픈 기념, 일요일 간식비 — 먹고사니 · 경품 CU 5천 원권 (4명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/myevent-74113784.html
 - [사이언스올] 2026 사이언스올 새해 인사말 어드벤트 EVENT — 사이언스올 · 아메리카노R 기프티콘 (100명) · 마감 2026-12-13 (D-1) · https://hanpun.xyz/e/myevent-019373.html
