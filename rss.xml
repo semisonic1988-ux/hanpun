@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:37:05 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:09:39 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>대구시 금주의 퀴즈 제383회 (정답자 10명 추첨)</title>
+      <link>https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=383</link>
+      <guid isPermaLink="false">hanpun:daeguquiz:383</guid>
+      <pubDate>Mon, 14 Dec 2026 08:04:04 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 모바일 상품권 5천원 상당 (10명)
+참여: 퀴즈 정답
+주최: 대구광역시
+마감: 2026-12-20
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[광주관광공사] 2026 비짓전남광주 SNS 만족도 조사</title>
       <link>https://www.instagram.com/p/DgrV5RMvCHd/</link>
@@ -590,18 +602,6 @@
 참여: 링크에서 참여
 주최: 국립경국대학교
 마감: 2026-12-14
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[신한] 행운의 주인공찾기(메가커피 랜덤즉당or응모권) + 날아라산타(응모권지급)/ 응모권으로 마신포뽑기</title>
-      <link>https://nssol.shinhan.com/link.html?pr_id=SP5001S0001F01</link>
-      <guid isPermaLink="false">hanpun:c96ee37432</guid>
-      <pubDate>Thu, 10 Dec 2026 22:08:53 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 주인공찾기 메가커피
-참여: 링크에서 참여
-주최: 신한
-마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
