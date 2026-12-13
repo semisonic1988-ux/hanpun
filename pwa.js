@@ -277,7 +277,9 @@
         + getKeywords().replace(/,/g, ', ') + '"></label>'
         + '<label class="push-urgent"><input id="push-urgent" type="checkbox"' + (getUrgent() ? ' checked' : '') + '>'
         + '<span><b>⏰ 급한 선착순은 바로 받기</b>'
-        + '<small>인원이 적어 금방 끝나는 선착순은 하루 2번 요약이어도 바로 알려 드려요. 밤 10시~아침 8시는 빼고, 하루 3번까지만.</small></span></label>',
+        + '<small>인원이 적어 금방 끝나는 선착순은 하루 2번 요약이어도 바로 알려 드려요. 밤 10시~아침 8시는 빼고, 하루 3번까지만.</small></span></label>'
+        // 시험 알림용 '알림 번호'(구독 주소 끝 12글자). 홈 화면 앱은 주소창이 없어 여기서 보여 준다(2026-12-13).
+        + (subscribed ? '<p class="push-code">알림 번호 <b>' + sub.endpoint.slice(-12).replace(/[<>&"]/g, '') + '</b></p>' : ''),
       actions: subscribed ? [
         { text: '알림 끄기', danger: true, onClick: function () { unsubscribe(sub); } },
         { text: '저장', primary: true, onClick: function () { rememberKeywords(); applyMode(sub, picked.mode); } }
@@ -686,6 +688,8 @@
       + '.push-urgent input{width:20px;height:20px;margin:1px 0 0;flex:none;accent-color:#4f46e5}'
       + '.push-urgent span{display:flex;flex-direction:column;gap:3px}'
       + '.push-urgent small{color:#6b7080;font-size:12px;line-height:1.45;font-weight:400}'
+      + '.push-code{margin:12px 0 0;font-size:11.5px;color:#8a8fa0;text-align:center}'
+      + '.push-code b{font-family:ui-monospace,monospace;letter-spacing:.04em;user-select:all;-webkit-user-select:all}'
       + '.push-kw span{color:#6b7080;font-size:12px;line-height:1.45}'
       + '.push-kw small{color:#8a8fa0;font-weight:600}'
       + '.push-kw input{height:40px;padding:0 12px;border:1px solid #d9dce6;border-radius:10px;font:inherit;font-size:14px}'
