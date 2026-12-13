@@ -279,7 +279,8 @@
         + '<span><b>⏰ 급한 선착순은 바로 받기</b>'
         + '<small>인원이 적어 금방 끝나는 선착순은 하루 2번 요약이어도 바로 알려 드려요. 밤 10시~아침 8시는 빼고, 하루 3번까지만.</small></span></label>'
         // 시험 알림용 '알림 번호'(구독 주소 끝 12글자). 홈 화면 앱은 주소창이 없어 여기서 보여 준다(2026-12-13).
-        + (subscribed ? '<p class="push-code">알림 번호 <b>' + sub.endpoint.slice(-12).replace(/[<>&"]/g, '') + '</b></p>' : ''),
+        // 평소엔 숨기고, 창 제목을 5번 연달아 누르면 보인다(운영자 점검용).
+        + (subscribed ? '<p class="push-code" hidden>알림 번호 <b>' + sub.endpoint.slice(-12).replace(/[<>&"]/g, '') + '</b></p>' : ''),
       actions: subscribed ? [
         { text: '알림 끄기', danger: true, onClick: function () { unsubscribe(sub); } },
         { text: '저장', primary: true, onClick: function () { rememberKeywords(); applyMode(sub, picked.mode); } }
@@ -289,6 +290,17 @@
       ],
       onMount: function (card) {
         wireModeButtons(card, picked, current);
+        var code = card.querySelector('.push-code');
+        var title = card.querySelector('.push-modal-title');
+        if (code && title) {
+          var taps = 0, tapTimer = 0;
+          title.addEventListener('click', function () {
+            taps += 1;
+            clearTimeout(tapTimer);
+            tapTimer = setTimeout(function () { taps = 0; }, 1500);
+            if (taps >= 5) code.hidden = false;
+          });
+        }
       }
     });
   }
