@@ -6,25 +6,13 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 13 Dec 2026 14:35:01 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 14:42:32 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
-    <item>
-      <title>2026-2학기 전공 만족도 및 전공능력자가진단 설문 조사 실시 안내</title>
-      <link>https://www.sejong.ac.kr/kor/intro/notice3.do?mode=view&amp;articleNo=897670</link>
-      <guid isPermaLink="false">hanpun:pubsearch:notice3domodeviewarticleNo897670</guid>
-      <pubDate>Sun, 13 Dec 2026 14:20:20 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 소정 기프티콘
-참여: 설문 응답
-주최: 세종대학교
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
     <item>
       <title>환경보건 온라인 교육 수료</title>
       <link>https://www.keep.go.kr/edu/user/info/bbs/1015/1892</link>
@@ -159,18 +147,6 @@
 참여: 설문 응답
 주최: 목포시
 마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[도서관] 도서관 '아침독서' 온라인 퀴즈 안내(4차)</title>
-      <link>https://www.kangwon.ac.kr/ko/bbs/504/detail.do?pstSn=11748&amp;pageItm=10&amp;searchOrderSort=0&amp;searchGbn=0</link>
-      <guid isPermaLink="false">hanpun:boards:eItm10searchOrderSort0searchGbn0</guid>
-      <pubDate>Sat, 12 Dec 2026 08:21:40 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 모바일 상품권 지급(3만원권) (20명)
-참여: 설문 응답·퀴즈 정답
-주최: 도서관
-마감: 2026-12-21
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
@@ -603,6 +579,30 @@
       <description>경품: 투표 1위 치킨 e쿠폰 (100명)
 참여: 인스타그램 팔로우·투표
 마감: 2026-12-20
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>머니터링 퀴즈풀고 선물받기</title>
+      <link>https://www.moneytoring.ai/event/pixel-quiz/</link>
+      <guid isPermaLink="false">hanpun:79ee52a3e2</guid>
+      <pubDate>Fri, 11 Dec 2026 08:35:04 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 커피
+참여: 퀴즈 정답
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[배스킨라빈스] 2026 X-MAS 케이크 인기투표</title>
+      <link>https://abr.ge/kyz6x4f</link>
+      <guid isPermaLink="false">hanpun:0eff5c85b0</guid>
+      <pubDate>Fri, 11 Dec 2026 08:35:02 +0900</pubDate>
+      <category>투표</category>
+      <description>2026 X-MAS 케이트 인기투표
+경품: 50%쿠폰
+참여: 투표
+주최: 배스킨라빈스
+마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
