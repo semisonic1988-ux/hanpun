@@ -6,13 +6,24 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:07:56 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:33:49 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>잡월드 누리집(홈페이지) 이용 만족도 조사 안내 ▶ 30분께 올리브영 상품권 증정 (~12/20)</title>
+      <link>https://www.koreajobworld.or.kr/boardView.do?bid=1&amp;mid=42&amp;idx=56310&amp;portalMenuNo=</link>
+      <guid isPermaLink="false">hanpun:pubsearch:wdobid1mid42idx56310portalMenuNo</guid>
+      <pubDate>Sun, 13 Dec 2026 10:25:10 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 경품지급 : 30분을 선정하여 모바일상품권(올리브영 2만원권) (30명)
+참여: 설문 응답
+마감: 2026-12-20
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>부산항 10대 성과 국민투표</title>
       <link>https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform</link>
@@ -593,18 +604,6 @@
 참여: 투표
 주최: 배스킨라빈스
 마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>이니스프리 설문조사 참여하고 커피 기프티콘 받자!(선착 1,000명, 12/11~14)</title>
-      <link>https://m.innisfree.com/kr/ko/ca/event/106998</link>
-      <guid isPermaLink="false">hanpun:66025f72ee</guid>
-      <pubDate>Fri, 11 Dec 2026 00:48:28 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 커피 기프티콘 (1,000명)
-참여: 설문 응답
-주최: 이니스프리
-마감: 2026-12-14
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
