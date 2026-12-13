@@ -500,15 +500,37 @@
   }
   // 주소에 ?pushdebug 를 붙이면 권유 줄이 안 뜬 이유를 화면 아래에 보여 준다(휴대폰 점검용)
   var DEBUG = /pushdebug/.test(location.search + location.hash);
-  // 시험 알림용(2026-12-13): ?pushdebug 화면 위에 이 기기의 '내 알림 번호'(구독 주소 끝 12글자)를 보여 준다.
-  if (DEBUG && supported) {
-    existingSubscription().then(function (sub) {
-      var box = document.createElement('div');
-      box.className = 'push-offer';
-      box.style.top = '12px'; box.style.bottom = 'auto';
-      box.textContent = sub ? '내 알림 번호: ' + sub.endpoint.slice(-12) : '이 기기는 알림이 꺼져 있어요';
-      document.body.appendChild(box);
+  // 시험 알림용(2026-12-13): ?pushdebug 화면 맨 위에 이 기기의 '내 알림 번호'(구독 주소 끝 12글자)를 보여 준다.
+  // 스타일 주입·서비스 워커 준비와 상관없이 늘 뜨도록 인라인 스타일로 그리고, 4초 안에 답이 없으면 그렇다고 적는다.
+  function showDebugCode() {
+    var box = document.createElement('div');
+    box.setAttribute('role', 'status');
+    box.style.cssText = 'position:fixed;left:8px;right:8px;top:calc(8px + env(safe-area-inset-top,0px));z-index:2147483647;'
+      + 'padding:12px 14px;border-radius:12px;background:#111827;color:#fff;font:600 15px/1.5 system-ui,sans-serif;'
+      + 'text-align:center;user-select:all;-webkit-user-select:all;box-shadow:0 10px 30px rgba(0,0,0,.35)';
+    box.textContent = '알림 번호 확인 중…';
+    document.body.appendChild(box);
+    function say(text) { box.textContent = text; }
+    if (!supported) {
+      say(isIOS ? '이 화면에서는 알림을 쓸 수 없어요. 홈 화면에 추가한 한푼줍줍 앱에서 이 주소를 열어 주세요.'
+                : '이 브라우저는 웹 알림을 지원하지 않아요.');
+      return;
+    }
+    var done = false;
+    setTimeout(function () { if (!done) say('알림 정보를 4초 안에 못 읽었어요. 새로고침해 주세요.'); }, 4000);
+    navigator.serviceWorker.getRegistration('/').then(function (reg) {
+      return reg ? reg.pushManager.getSubscription() : null;
+    }).then(function (sub) {
+      done = true;
+      say(sub ? '내 알림 번호: ' + sub.endpoint.slice(-12) : '이 기기는 알림이 꺼져 있어요. 알림을 켠 뒤 다시 열어 주세요.');
+    }).catch(function (err) {
+      done = true;
+      say('알림 정보를 못 읽었어요: ' + (err && err.message || err));
     });
+  }
+  if (DEBUG) {
+    if (document.body) showDebugCode();
+    else document.addEventListener('DOMContentLoaded', showDebugCode);
   }
   function skipOffer(reason) {
     if (!DEBUG) return;
