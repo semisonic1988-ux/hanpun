@@ -500,6 +500,16 @@
   }
   // 주소에 ?pushdebug 를 붙이면 권유 줄이 안 뜬 이유를 화면 아래에 보여 준다(휴대폰 점검용)
   var DEBUG = /pushdebug/.test(location.search + location.hash);
+  // 시험 알림용(2026-12-13): ?pushdebug 화면 위에 이 기기의 '내 알림 번호'(구독 주소 끝 12글자)를 보여 준다.
+  if (DEBUG && supported) {
+    existingSubscription().then(function (sub) {
+      var box = document.createElement('div');
+      box.className = 'push-offer';
+      box.style.top = '12px'; box.style.bottom = 'auto';
+      box.textContent = sub ? '내 알림 번호: ' + sub.endpoint.slice(-12) : '이 기기는 알림이 꺼져 있어요';
+      document.body.appendChild(box);
+    });
+  }
   function skipOffer(reason) {
     if (!DEBUG) return;
     var box = document.createElement('div');
