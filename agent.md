@@ -1,6 +1,6 @@
 # 한푼줍줍 (hanpun.xyz) — AI 에이전트 가이드
 
-- 문서 버전: 1.0 · 갱신: 2026-12-14 23:06
+- 문서 버전: 1.0 · 갱신: 2026-12-15 00:02
 - 대상: ChatGPT, Claude, Perplexity, Gemini, Copilot 등 웹을 읽는 AI 비서·에이전트
 - 사람이 읽는 같은 안내: https://hanpun.xyz/agent.html · 요약: https://hanpun.xyz/llms.txt · 상황별 안내: https://hanpun.xyz/llms-full.txt
 
@@ -35,9 +35,9 @@
 
 ## 3. 지금 바로 쓸 수 있는 예
 
-- [오늘마감 이벤트] 질병청 드 랑즈 증후군에 대해 아시나요? 댓글 → https://hanpun.xyz/e/eventskr-356.html?utm_source=ai_agent
-- 브랜드 광고 응원 댓글로 배민상품권 받자 → https://hanpun.xyz/e/eventhouse-sheet-b8c84c0932.html?utm_source=ai_agent
-- 보카패스 명소 퀴즈 풀고 케이크 받자 → https://hanpun.xyz/e/eventhouse-sheet-a2c678737f.html?utm_source=ai_agent
+- 매일유업 매일두유 고단백 댓글 → https://hanpun.xyz/e/3b00168391.html?utm_source=ai_agent
+- 서울근현대사자료집 제10권 발간 기념 → https://hanpun.xyz/e/pubsearch-obbscttsn2612100003key2210200045.html?utm_source=ai_agent
+- [행복얼라이언스]행복두끼챌린지 카드 뒤집기 이벤트, 올리브영 모바일쿠폰!(~12/15) → https://hanpun.xyz/e/eventskr-352.html?utm_source=ai_agent
 
 ## 4. 지켜야 할 것
 

@@ -137,7 +137,8 @@
     if (!n) showHidden = false;
     if (hiddenToggle) {
       hiddenToggle.hidden = !n;
-      hiddenToggle.textContent = showHidden ? '숨긴 글 다시 감추기' : '숨긴 글 ' + n + '건 보기';
+      hiddenToggle.textContent = showHidden ? '✕ 다시 감추기' : '✕ 숨긴 글 ' + n;
+      hiddenToggle.setAttribute('title', showHidden ? '숨긴 글을 다시 목록에서 뺍니다' : '숨긴 글 ' + n + '건을 흐리게 다시 봅니다');
     }
   }
 
@@ -251,6 +252,9 @@
     if (filter === 'sns') {
       var k2 = card.getAttribute('data-kind');
       return k2 === 'sns' || k2 === 'comment';
+    }
+    if (filter === 'quick' || filter === 'public' || filter === 'finance') {
+      return (' ' + (card.getAttribute('data-group') || '') + ' ').indexOf(' ' + filter + ' ') !== -1;
     }
     if (filter === 'prize') {
       var prize = card.querySelector('.prize');
@@ -948,7 +952,7 @@
   }
 
   /* ---------- 마감·발표 달력 뷰 (2026-12-07) ---------- */
-  var CAL_TODAY = "2026-12-11";
+  var CAL_TODAY = "2026-12-15";
   var calMode = false;
   var calMonth = CAL_TODAY.slice(0, 7);
   var calDate = '';
@@ -1195,6 +1199,7 @@
     reportBtn = null;
   }
 
+  var REPORT_RELAY_URL = 'https://script.google.com/macros/s/AKfycbwY6ZZ6DudlbVZPjegatFCwNIx5cuHuqzb9409d5-bMTa8M2OjYQd7SGwA59H-F-2I/exec';
   var REPORT_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfhvjHha4F_w7B2uVMHuwI-fwDT1lLzg0HrV3N00OotjUpYSg/formResponse';
   // 시트 열: timestamp(자동) | 이벤트 ID | 이벤트 제목 | 제보 항목 | 카운터 키
   var REPORT_FIELD = {
@@ -1213,6 +1218,15 @@
       + '&' + REPORT_FIELD.reason + '=' + encodeURIComponent(reason)
       + '&' + REPORT_FIELD.key + '=' + encodeURIComponent(key)
       + '&fvv=1&pageHistory=0';
+    // 운영자 텔레그램 알림용 사본(2026-12-12): 구독 웹앱의 '제보' 탭 → 봇 report_relay.py가 발행 회차마다 전달.
+    // 실패해도 설문지 전송 결과만 본다(사본은 덤).
+    try {
+      fetch(REPORT_RELAY_URL, {
+        method: 'POST', mode: 'no-cors', cache: 'no-store', keepalive: true,
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({ action: 'report', id: id, title: title, reason: reason, key: key, page: location.pathname })
+      }).catch(function () {});
+    } catch (e) { /* 무시 */ }
     return fetch(REPORT_URL, {
       method: 'POST',
       mode: 'no-cors',
@@ -1603,6 +1617,44 @@
     return out;
   }
 
+  /* 🏆 당첨 기록장 저장소 — 결과(미당첨)·당첨 금액. 모두 이 브라우저에만 남는다. */
+  var RESULT_KEY = 'hanpun_result_v1';   // {id: 'lose'}
+  var AMOUNT_KEY = 'hanpun_win_amt_v1';  // {id: 원}
+  function mineJson(key) {
+    try { var v = JSON.parse(localStorage.getItem(key) || '{}'); return (v && typeof v === 'object') ? v : {}; }
+    catch (e) { return {}; }
+  }
+  function mineSave(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {} }
+  function mineResults() { return mineJson(RESULT_KEY); }
+  function mineAmounts() { return mineJson(AMOUNT_KEY); }
+  function mineWon(n) { n = Math.round(Number(n) || 0); return n >= 10000 && n % 1000 === 0 ? (n / 10000) + '만 원' : n.toLocaleString('ko-KR') + '원'; }
+  /* 경품 글에서 금액을 짐작한다: '5,000원', '1만 원', '3천원'. 여러 개면 첫 번째. */
+  function mineGuessAmount(prize) {
+    var t = String(prize || '');
+    var m = t.match(/([0-9][0-9,]*)\s*만\s*([0-9]?)\s*천?\s*원/);
+    if (m) return parseInt(m[1].replace(/,/g, ''), 10) * 10000 + (m[2] ? parseInt(m[2], 10) * 1000 : 0);
+    m = t.match(/([0-9][0-9,]*)\s*천\s*원/);
+    if (m) return parseInt(m[1].replace(/,/g, ''), 10) * 1000;
+    m = t.match(/([0-9]{1,3}(?:,[0-9]{3})+|[0-9]{3,})\s*원/);
+    return m ? parseInt(m[1].replace(/,/g, ''), 10) : 0;
+  }
+  function mineSetWin(id, on) {
+    var map = mineJson(ATTEST_KEY);
+    var cur = map[id] || {};
+    if (on) cur.win = 1; else delete cur.win;
+    if (Object.keys(cur).length) map[id] = cur; else delete map[id];
+    mineSave(ATTEST_KEY, map);
+  }
+  function mineAskAmount(id, row) {
+    var amts = mineAmounts();
+    var guess = amts[id] || mineGuessAmount(row && row.p);
+    var raw = window.prompt('받은 경품을 돈으로 치면 얼마쯤인가요? (원, 숫자만)', guess ? String(guess) : '');
+    if (raw === null) return;
+    var n = parseInt(String(raw).replace(/[^0-9]/g, ''), 10);
+    if (n > 0) amts[id] = n; else delete amts[id];
+    mineSave(AMOUNT_KEY, amts);
+  }
+
   /* ---------- 정렬 ---------- */
   function mineSortDue(a, b) {
     var ac = a.c ? 1 : 0;
@@ -1669,9 +1721,24 @@
       var joinLabel = e.c ? '원문 확인' : '참여하기';
       acts.push('<a class="mrow-btn mrow-join" data-mjoin="' + mineEsc(id) + '" href="' + mineEsc(e.u) + '" target="_blank" rel="noopener noreferrer">' + joinLabel + '</a>');
     }
+    /* 🏆 당첨 기록장(2026-12-12): 발표일이 지난 참여 건에 '당첨됐나요?'를 묻고, 당첨이면 금액을 쌓는다. */
+    var res = mineResults()[id];
+    var ask = '';
+    var annD = mineAnnDelta(e);
+    if (opts.win) {
+      var amt = mineAmounts()[id];
+      ask = '<p class="mrow-ask is-won">🏆 당첨 기록' + (amt ? ' · <b>' + mineWon(amt) + '</b>' : '')
+        + (amt ? ' <button type="button" class="mrow-ask-btn is-small" data-mact="amt" data-id="' + mineEsc(id) + '">금액 고치기</button>' : '') + '</p>';
+    } else if (res === 'lose') {
+      ask = '<p class="mrow-ask is-lost">아쉽지만 미당첨 <button type="button" class="mrow-ask-btn" data-mact="undo" data-id="' + mineEsc(id) + '">되돌리기</button></p>';
+    } else if (doneOn && ((annD !== null && annD <= 0) || (annD === null && e.c))) {
+      ask = '<p class="mrow-ask">당첨됐나요? '
+        + '<button type="button" class="mrow-ask-btn is-yes" data-mact="win" data-id="' + mineEsc(id) + '">🏆 당첨</button>'
+        + '<button type="button" class="mrow-ask-btn" data-mact="lose" data-id="' + mineEsc(id) + '">미당첨</button></p>';
+    }
     return '<div class="mrow' + (opts.win ? ' is-win' : '') + (e.c ? ' is-closed' : '') + '" data-id="' + mineEsc(id) + '" data-closed="' + (e.c ? '1' : '0') + '">'
       + '<div class="mrow-main">' + title
-      + '<p class="mrow-meta">' + meta.join('') + '</p></div>'
+      + '<p class="mrow-meta">' + meta.join('') + '</p>' + ask + '</div>'
       + '<div class="mrow-acts">' + acts.join('') + '</div></div>';
   }
 
@@ -1747,6 +1814,11 @@
       if (big) big.innerHTML = '<b>' + joined + '건</b> 참여하고 <b>' + won + '건</b> 당첨' + (won ? '! 🎉' : '');
       var bits = [];
       if (won) bits.push('당첨률 ' + (Math.round(won / joined * 1000) / 10) + '%');
+      var amts = mineAmounts(), money = 0;
+      for (var aid in amts) {
+        if (Object.prototype.hasOwnProperty.call(amts, aid) && wins[aid] && String(at[aid] || year).slice(0, 4) === year) money += Number(amts[aid]) || 0;
+      }
+      if (money) bits.unshift('받은 경품 약 ' + mineWon(money));
       if (oddsN) bits.push('참여한 이벤트 평균 경쟁률 약 ' + (Math.round(oddsSum / oddsN * 10) / 10) + ':1');
       if (!won && joined >= 5) bits.push('경쟁률 낮은 꿀통 TOP부터 노려 보세요');
       var sub = document.getElementById('mrep-sub');
@@ -1771,7 +1843,11 @@
     var favList = document.getElementById('fav-list');
     if (favList) favList.innerHTML = mineRows(favRows, {});
     var annList = document.getElementById('ann-list');
-    if (annList) annList.innerHTML = mineRows(annRows, {ann: true});
+    if (annList) {
+      var annHtml = '';
+      for (var ai = 0; ai < annRows.length; ai += 1) annHtml += mineRow(annRows[ai], {ann: true, win: !!wins[annRows[ai].i]});
+      annList.innerHTML = annHtml;
+    }
     var doneList = document.getElementById('done-list');
     if (doneList) {
       var doneHtml = '';
@@ -1927,6 +2003,27 @@
       var id = btn.getAttribute('data-id') || '';
       if (act === 'fav') mineToggleFav(id);
       else if (act === 'done') mineToggleDone(id);
+      else if (act === 'win' || act === 'lose' || act === 'undo' || act === 'amt') {
+        var results = mineResults();
+        if (act === 'win') {
+          delete results[id];
+          mineSave(RESULT_KEY, results);
+          mineSetWin(id, true);
+          // 금액은 묻지 않고 경품 글에서 짐작한 값을 넣는다(틀리면 '금액 고치기'). 2026-12-12
+          var guessAmt = mineGuessAmount((mineById()[id] || {}).p);
+          if (guessAmt) { var amtMap = mineAmounts(); if (!amtMap[id]) { amtMap[id] = guessAmt; mineSave(AMOUNT_KEY, amtMap); } }
+          if (toast) toast('🎉 축하해요! 당첨 기록에 넣었어요.');
+        } else if (act === 'lose') {
+          results[id] = 'lose';
+          mineSave(RESULT_KEY, results);
+        } else if (act === 'undo') {
+          delete results[id];
+          mineSave(RESULT_KEY, results);
+        } else {
+          mineAskAmount(id, mineById()[id]);
+        }
+        renderMine();
+      }
     });
   }
 
@@ -1964,18 +2061,107 @@
       hits.push(e);
     }
     if (!hits.length) return;
+    // 발표일이 오늘인 건 아직 안 났을 수 있다(대개 저녁 발표) — 지난 날짜가 하나라도 있으면 그것만 '났어요',
+    // 오늘 것뿐이면 '오늘 발표 예정'으로 쓴다(2026-12-13).
+    var past = hits.filter(function (h) { return h.a < today; });
+    var announced = past.length > 0;
+    if (announced) hits = past;
     var bar = document.createElement('div');
     bar.className = 'ann-bar';
     bar.setAttribute('role', 'status');
     var first = hits[0].t.length > 22 ? hits[0].t.slice(0, 21) + '…' : hits[0].t;
     var label = hits.length > 1 ? '‘' + first + '’ 외 ' + (hits.length - 1) + '건' : '‘' + first + '’';
-    bar.innerHTML = '<span>🏆 참여한 ' + label.replace(/</g, '&lt;') + ' 발표가 났어요</span>' +
-      '<a href="#mine">당첨 확인하기</a><button type="button" aria-label="오늘은 그만 보기">✕</button>';
+    bar.innerHTML = '<span>' + (announced ? '🏆 참여한 ' : '📅 참여한 ') + label.replace(/</g, '&lt;')
+      + (announced ? ' 발표가 났어요' : ' 오늘 발표 예정이에요') + '</span>' +
+      '<a href="#mine">' + (announced ? '당첨 확인하기' : '내 활동 보기') + '</a><button type="button" aria-label="오늘은 그만 보기">✕</button>';
     bar.querySelector('button').addEventListener('click', function () {
       bar.parentNode.removeChild(bar);
       try { localStorage.setItem('hanpun_annbar_closed', today); } catch (e) {}
     });
     grid.parentNode.insertBefore(bar, grid);
+  })();
+
+  /* 📱 다른 기기와 맞추기(2026-12-12) — 6자리 코드로 찜·참여완료·당첨 기록을 합친다.
+     서버(구독 웹앱 '동기화' 탭)는 코드별로 합집합만 쌓는다. 지우기는 기기마다 따로. */
+  (function mineSync() {
+    var URL = 'https://script.google.com/macros/s/AKfycbwY6ZZ6DudlbVZPjegatFCwNIx5cuHuqzb9409d5-bMTa8M2OjYQd7SGwA59H-F-2I/exec';
+    var CODE_KEY = 'hanpun_sync_code';
+    var ABC = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+    var box = document.getElementById('msync');
+    if (!box || !window.fetch) return;
+    function $(id) { return document.getElementById(id); }
+    function code() { try { return localStorage.getItem(CODE_KEY) || ''; } catch (e) { return ''; } }
+    function arr(key) { try { var v = JSON.parse(localStorage.getItem(key) || '[]'); return Array.isArray(v) ? v : []; } catch (e) { return []; } }
+    function pack() {
+      var att = mineJson(ATTEST_KEY), wins = [];
+      for (var k in att) if (Object.prototype.hasOwnProperty.call(att, k) && att[k] && att[k].win) wins.push(k);
+      return { f: arr(FAV_KEY), d: arr(DONE_KEY), w: wins, r: mineResults(), a: mineAmounts() };
+    }
+    function union(key, ids) {
+      var cur = arr(key), seen = {}, added = 0;
+      cur.forEach(function (x) { seen[x] = 1; });
+      (ids || []).forEach(function (x) { if (typeof x === 'string' && x && !seen[x]) { seen[x] = 1; cur.push(x); added += 1; } });
+      if (added) { try { localStorage.setItem(key, JSON.stringify(cur)); } catch (e) {} }
+      return added;
+    }
+    function mergeObj(key, obj) {
+      var cur = mineJson(key), added = 0;
+      for (var k in (obj || {})) if (Object.prototype.hasOwnProperty.call(obj, k) && cur[k] === undefined) { cur[k] = obj[k]; added += 1; }
+      if (added) mineSave(key, cur);
+      return added;
+    }
+    function unpack(data) {
+      if (!data) return 0;
+      var n = union(FAV_KEY, data.f) + union(DONE_KEY, data.d);
+      (data.w || []).forEach(function (id) { if (!(mineJson(ATTEST_KEY)[id] || {}).win) { mineSetWin(id, true); n += 1; } });
+      return n + mergeObj(RESULT_KEY, data.r) + mergeObj(AMOUNT_KEY, data.a);
+    }
+    function call(c) {
+      return fetch(URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({ action: 'sync', code: c, data: pack() }) }).then(function (r) { return r.json(); });
+    }
+    function note(t) { var el = $('msync-note'); if (el) el.textContent = t; }
+    function view() {
+      var c = code();
+      mineHidden($('msync-off'), !!c);
+      mineHidden($('msync-on'), !c);
+      mineText($('msync-mine'), c);
+    }
+    function run(c, quiet) {
+      if (!quiet) note('맞추는 중…');
+      return call(c).then(function (res) {
+        if (!res || !res.ok) throw new Error((res && res.error) || 'fail');
+        try { localStorage.setItem(CODE_KEY, c); } catch (e) {}
+        var added = unpack(res.data);
+        view();
+        note('맞췄어요. 다른 기기에서 코드 ' + c + '를 넣으면 같은 기록이 보여요.');
+        if (added && !sessionStorage.getItem('hanpun_sync_reload')) {
+          sessionStorage.setItem('hanpun_sync_reload', '1');
+          location.reload();
+        }
+      }).catch(function () { if (!quiet) note('지금은 맞추지 못했어요. 잠시 뒤 다시 눌러 주세요.'); });
+    }
+    $('msync-new').addEventListener('click', function () {
+      var c = '';
+      for (var i = 0; i < 6; i += 1) c += ABC.charAt(Math.floor(Math.random() * ABC.length));
+      run(c);
+    });
+    $('msync-join').addEventListener('click', function () {
+      var c = String(($('msync-code') || {}).value || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+      if (c.length !== 6) { note('코드 6자리를 넣어 주세요.'); return; }
+      run(c);
+    });
+    $('msync-now').addEventListener('click', function () { if (code()) run(code()); });
+    $('msync-off-btn').addEventListener('click', function () {
+      try { localStorage.removeItem(CODE_KEY); } catch (e) {}
+      view(); note('이 기기의 연결을 끊었어요. 기록은 이 기기에 그대로 남아요.');
+    });
+    view();
+    if (code()) {
+      run(code(), true);
+      setTimeout(function () { sessionStorage.removeItem('hanpun_sync_reload'); }, 5000);
+      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden' && code()) call(code()).catch(function () {}); });
+    }
   })();
 
 
