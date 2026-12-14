@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:55:59 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:21:24 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>[의정부문화관광재단] 인스타그램 팔로우</title>
+      <link>https://www.instagram.com/reel/Dg19xUJgVZS/</link>
+      <guid isPermaLink="false">hanpun:f64fe0bc97</guid>
+      <pubDate>Mon, 14 Dec 2026 23:06:10 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 따뜻한 커피 (40명)
+참여: 인스타그램 팔로우
+주최: 의정부문화관광재단
+마감: 2026-12-22
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>동명대학교 대학혁신지원사업단 「12월 소원 이벤트」 참여 안내</title>
       <link>https://iphak.tu.ac.kr/hairdesign/sub05_04.do?mode=view&amp;articleNo=431365&amp;article.offset=0&amp;articleLimit=10</link>
@@ -611,17 +623,6 @@
 참여: 인스타그램 설문 응답
 주최: 광주관광공사
 마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>환경보건 온라인 교육 수료</title>
-      <link>https://www.keep.go.kr/edu/user/info/bbs/1015/1892</link>
-      <guid isPermaLink="false">hanpun:pubsearch:wwkeepgokreduuserinfobbs10151892</guid>
-      <pubDate>Sun, 13 Dec 2026 14:20:17 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 1만원 상당 모바일 기프티콘(1인 1회 한정, 선착순 200인)
-참여: 링크에서 참여
-마감: 2026-12-14
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
