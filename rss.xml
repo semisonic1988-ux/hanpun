@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:33:19 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:55:59 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -62,7 +62,7 @@
     </item>
     <item>
       <title>모니모 연말 간식 뽑기</title>
-      <link>https://static.monimo.com/fcm/resource/etc/monimo/benefit/random/share-random.html?evnId=MM26115192_001_0001</link>
+      <link>https://static.monimo.com/fcm/resource/etc/monimo/benefit/random/share-random.html?evnId=MM26115192_001_0001&amp;frndCd=OOOQD4I</link>
       <guid isPermaLink="false">hanpun:3ddc2a3ee8</guid>
       <pubDate>Mon, 14 Dec 2026 17:29:27 +0900</pubDate>
       <category>기타</category>
@@ -108,7 +108,7 @@
     </item>
     <item>
       <title>KT M 모바일 크리스마스 선물</title>
-      <link>https://www.instagram.com/p/Dg6OSUrjTfc/?img_index=1&amp;bqrl=NWdwdHdzYmJ5dTdr</link>
+      <link>https://www.instagram.com/p/Dg6OSUrjTfc/</link>
       <guid isPermaLink="false">hanpun:c53b110bb7</guid>
       <pubDate>Mon, 14 Dec 2026 12:05:27 +0900</pubDate>
       <category>SNS</category>

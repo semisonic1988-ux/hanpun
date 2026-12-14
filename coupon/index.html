@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>할인·쿠폰 모음(베타) · 한푼줍줍</title>
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="/icon-192.png">
+<style>
+:root{--ink:#15171c;--ink-2:#3f4451;--muted:#6b7080;--line:#e6e8ef;--line-strong:#d9dce6;--bg:#f6f7fb;--surface:#fff;--surface-2:#f1f2f7;--brand:#4f46e5;--brand-2:#7c3aed;--brand-soft:#eef0ff;--radius:16px;--shadow:0 2px 10px rgba(20,20,40,.05)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",system-ui,sans-serif;letter-spacing:-.01em}
+a{color:var(--brand)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cp-wrap{max-width:960px;margin:0 auto;padding:16px 16px 40px}
+.cp-crumbs{font-size:12.5px;color:var(--muted);margin:0 0 6px}
+.cp-crumbs a{color:var(--muted)}
+.cp-beta{font-size:11px;font-weight:800;color:#fff;background:var(--brand);border-radius:999px;padding:2px 8px;vertical-align:3px;margin-left:6px}
+.cp-wrap h1{font-size:22px;margin:2px 0 2px;letter-spacing:-.03em}
+.cp-lead{margin:0 0 12px;color:var(--muted);font-size:13.5px}
+.cp-stats{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 12px;box-shadow:var(--shadow);font-size:13px;color:var(--muted)}
+.cp-stats strong{color:var(--ink);font-size:15px}
+.cp-stats .cp-note{font-size:11.5px;font-weight:700;color:#b45309;background:#fff7ed;border-radius:8px;padding:4px 8px;white-space:nowrap}
+.cp-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;background:var(--surface-2);padding:5px;border-radius:14px;margin:0 0 10px}
+.cp-tabs button{border:0;background:transparent;color:var(--muted);font:inherit;font-size:14px;font-weight:800;padding:9px 6px;border-radius:10px;cursor:pointer}
+.cp-tabs button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.cp-search{width:100%;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:14px;outline:none;margin:0 0 8px}
+.cp-search:focus{border-color:var(--brand)}
+.cp-chips{display:flex;gap:7px;overflow-x:auto;padding:0 0 4px;margin:0 0 6px;scrollbar-width:none}
+.cp-chips::-webkit-scrollbar{display:none}
+.cp-chip{flex:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.cp-chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cp-chip .n{margin-left:4px;font-weight:600;opacity:.6}
+.cp-elig{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}
+.cp-elig button{border:1px solid var(--line);background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:700;padding:6px 10px;border-radius:8px;cursor:pointer}
+.cp-elig button[aria-pressed="true"]{background:var(--surface);color:var(--ink);border-color:var(--ink)}
+.cp-list{display:grid;gap:12px;grid-template-columns:1fr;padding:0;margin:0;list-style:none}
+@media (min-width:680px){.cp-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cp-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px;min-width:0}
+.cp-card.used{opacity:.6}
+.cp-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.cp-svc{font-size:13px;font-weight:800;color:var(--muted);min-width:0}
+.cp-check{font-size:11px;font-weight:800;padding:3px 7px;border-radius:6px;background:#e7f6ee;color:#0e7a45;white-space:nowrap}
+.cp-check.need{background:#fff7ed;color:#b45309}
+.cp-check.stale{background:#fef2f2;color:#b91c1c}
+.cp-card h2{font-size:19px;font-weight:800;letter-spacing:-.04em;margin:0;line-height:1.35}
+.cp-tags{display:flex;gap:6px;flex-wrap:wrap}
+.cp-tag{font-size:11.5px;font-weight:700;border-radius:6px;padding:3px 8px;background:var(--surface-2);color:var(--muted)}
+.cp-tag.first{background:#fff1ee;color:#c93b2b;font-weight:800}
+.cp-tag.member{background:#eef4ff;color:#1d5fd6;font-weight:800}
+.cp-tag.ends{background:#fff8e6;color:#9a6700}
+.cp-rule{font-size:13px;color:var(--ink-2);background:var(--surface-2);border-radius:10px;padding:9px 11px;line-height:1.55;margin:0}
+.cp-rule b{color:var(--ink)}
+.cp-div{border-top:1px dashed var(--line-strong)}
+.cp-code{display:flex;align-items:center;gap:8px}
+.cp-box{flex:1;min-width:0;font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:13.5px;font-weight:700;padding:9px 11px;border-radius:10px;background:var(--bg);border:1px solid var(--line);color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cp-box.how{font-family:inherit;font-weight:700;color:var(--ink-2)}
+.cp-btn{border:0;border-radius:10px;padding:9px 13px;font:inherit;font-size:13px;font-weight:800;cursor:pointer;white-space:nowrap;text-decoration:none;background:var(--ink);color:#fff}
+.cp-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto}
+.cp-mini{display:flex;gap:6px}
+.cp-mini button{background:transparent;border:1px solid var(--line);color:var(--muted);font:inherit;font-size:12px;font-weight:700;padding:5px 9px;border-radius:8px;cursor:pointer}
+.cp-mini button.on{background:#e7f6ee;color:#0e7a45;border-color:transparent}
+.cp-src{font-size:12.5px;font-weight:700;color:#1d5fd6;text-decoration:none}
+.cp-reasons{display:flex;flex-wrap:wrap;gap:6px}
+.cp-reasons button{border:1px solid var(--line-strong);background:#fff;border-radius:999px;padding:7px 11px;font:inherit;font-size:12.5px;font-weight:700;color:var(--ink-2);cursor:pointer}
+.cp-empty{display:none;text-align:center;padding:34px 16px;color:var(--muted);font-size:14px;background:var(--surface);border:1px dashed var(--line);border-radius:16px}
+.cp-toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:999px;padding:10px 16px;font-size:13px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw;z-index:80}
+.cp-toast.show{opacity:1}
+.cp-endnote{color:var(--muted);font-size:12px;margin:22px 0 0}
+
+/* ---------- 공통 헤더 (index.html · 안내 페이지) ---------- */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.site-header{position:sticky; top:0; z-index:50; background:rgba(255,255,255,.86); backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
+.header-inner{max-width:1200px; margin:0 auto; padding:12px 20px; display:flex; align-items:center; gap:16px}
+.brand{display:flex; align-items:center; gap:10px; flex-shrink:0; color:var(--ink); text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand-mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:17px;font-weight:800;box-shadow:0 6px 14px -6px rgba(79,70,229,.7)}
+.brand-name{font-size:17px;font-weight:800;letter-spacing:-0.03em}
+.brand-sub{display:block;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:-0.01em}
+.header-count{flex-shrink:0; font-size:12px; font-weight:600; color:var(--ink-2); background:#f1f2f7; border-radius:999px; padding:6px 11px; white-space:nowrap}
+.header-count b{color:var(--brand); font-weight:800}
+.header-search{display:block; margin:0 0 0 auto; position:relative; width:min(320px,38vw)}
+.header-search input{-webkit-appearance:none; appearance:none; width:100%; padding:9px 14px 9px 38px; border:1px solid var(--line-strong); border-radius:999px; background:var(--surface); font:inherit; font-size:16px; color:var(--ink); outline:none; transition:border-color .15s, box-shadow .15s}
+.header-search input::placeholder{color:#9aa0ad}
+.header-search input:focus{border-color:var(--brand); box-shadow:0 0 0 4px rgba(79,70,229,.12)}
+.header-search .icon{position:absolute; left:13px; top:50%; transform:translateY(-50%); color:#9aa0ad; display:flex}
+.header-search input::-webkit-search-cancel-button,.header-search input::-webkit-search-decoration{-webkit-appearance:none; appearance:none; display:none}
+.header-search.is-filled input{padding-right:40px}
+.header-search .search-clear{position:absolute; right:7px; top:50%; transform:translateY(-50%); display:none; place-items:center; width:24px; height:24px; padding:0; border:0; border-radius:50%; background:#eef0f6; color:#5b6172; font:inherit; font-size:14px; font-weight:700; line-height:1; cursor:pointer}
+.header-search .search-clear:hover{background:#e2e5ee; color:var(--ink)}
+.header-search .search-clear:not([hidden]){display:grid}
+.header-search .search-clear:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:1px}
+.header-actions{flex-shrink:0; display:flex; align-items:center; gap:8px}
+.header-nav{position:relative; display:flex; align-items:center; gap:2px; padding:0 2px; margin-left:2px}
+.header-nav .nav-item{appearance:none; border:0; background:none; font:inherit; font-size:13px; font-weight:600; letter-spacing:-0.02em; color:var(--ink-2); padding:8px 10px 10px; border-radius:8px; cursor:pointer; white-space:nowrap; text-decoration:none; transition:color .15s ease, background .15s ease}
+.header-nav .nav-item:hover{color:var(--ink); background:#f3f4f9; text-decoration:none}
+.header-nav .nav-item.is-active{color:#312e81; font-weight:800}
+.header-nav .nav-item:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:2px}
+/* '⭐ 내 활동' 배지 — 찜·참여·당첨 기록 수(없으면 숨김) */
+.nav-badge{display:inline-flex; align-items:center; justify-content:center; min-width:15px; height:15px; margin-left:3px; padding:0 4px; border-radius:999px; background:#eef0ff; color:#4f46e5; font-size:9.5px; font-weight:800; line-height:1; letter-spacing:0; font-variant-numeric:tabular-nums; vertical-align:1px}
+.nav-badge[hidden]{display:none}
+.header-nav .nav-item.is-active .nav-badge{background:#4f46e5; color:#fff}
+.nav-ink{position:absolute; left:0; bottom:-1px; height:2px; width:0; background:#4f46e5; border-radius:2px; transform:translateX(0); transition:transform .25s cubic-bezier(.4,0,.2,1), width .25s cubic-bezier(.4,0,.2,1); pointer-events:none; will-change:transform, width}
+.nav-ink.no-anim{transition:none}
+
+/* ---------- 공통 푸터 ---------- */
+footer{border-top:1px solid var(--line); background:#fff}
+.foot-inner{max-width:1200px; margin:0 auto; padding:22px 20px 40px; display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between; font-size:11.5px; color:var(--muted); line-height:1.7}
+.foot-inner strong{color:var(--ink-2)}
+.foot-inner a{color:inherit; text-decoration:none}
+.foot-channels{margin:0 0 6px; font-size:11.5px; color:var(--muted)}
+.foot-channels a{color:var(--ink-2); font-weight:600; text-decoration:underline; text-underline-offset:2px; text-decoration-color:#d3d6e0}
+.foot-channels a:hover{color:var(--brand)}
+.foot-links{display:flex; gap:14px; flex-wrap:wrap}
+.foot-docs{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:8px; font-size:12px}
+.foot-docs a{color:var(--ink-2); font-weight:600}
+.foot-docs a:hover{color:var(--brand)}
+.foot-extra{margin-top:8px}
+.foot-extra a{color:var(--ink-2); font-weight:600; text-decoration:underline; text-underline-offset:2px}
+.foot-extra a:hover{color:var(--brand)}
+.foot-notice{margin:9px 0 0; max-width:78ch; padding:8px 11px; border:1px solid var(--line); border-radius:9px; background:var(--surface-2); color:#6b7280; font-size:11px; line-height:1.65; letter-spacing:-0.005em}
+.visit-box{display:flex; align-items:center; gap:9px; margin-top:9px; min-height:20px; font-size:11.5px; color:var(--muted)}
+.visit-box b{color:var(--ink-2); font-weight:800; font-size:12.5px; font-variant-numeric:tabular-nums}
+.visit-box .visit-sep{width:1px; height:11px; background:var(--line-strong)}
+.visit-box img{height:20px; width:auto; display:block}
+.visit-box.is-failed{display:none}
+
+/* ---------- 📱 휴대폰 메뉴(2026-12-10): 위는 한 줄(로고·검색·알림·메뉴), 자주 쓰는 곳은 아래 고정 메뉴로 ---------- */
+.icon-btn{display:none; appearance:none; align-items:center; justify-content:center; gap:5px; height:36px; min-width:36px; padding:0 9px; border:1px solid var(--line-strong); border-radius:999px; background:var(--surface); color:var(--ink-2); font:inherit; font-size:12.5px; font-weight:700; cursor:pointer}
+.icon-btn:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:2px}
+.icon-btn[aria-expanded="true"]{border-color:var(--brand); color:var(--brand); background:#f5f5ff}
+.tabbar{display:none}
+.menu-sheet{position:fixed; inset:0; z-index:80; display:flex; align-items:flex-end; justify-content:center; background:rgba(17,19,30,.42)}
+.menu-sheet[hidden]{display:none}
+.menu-panel{width:100%; max-width:560px; background:#fff; border-radius:20px 20px 0 0; padding:8px 16px calc(18px + env(safe-area-inset-bottom)); animation:hp-sheet-up .26s cubic-bezier(.22,.9,.24,1)}
+.menu-handle{width:38px; height:4px; border-radius:4px; background:#d9dce6; margin:4px auto 12px}
+.menu-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:0; padding:0; list-style:none}
+.menu-grid a{display:flex; align-items:center; min-height:46px; padding:0 14px; border:1px solid var(--line); border-radius:12px; color:var(--ink); font-size:14px; font-weight:700; text-decoration:none; background:var(--surface-2)}
+.menu-grid a:active{background:#eef0f7}
+.menu-sub{margin:14px 2px 0; font-size:12px; color:var(--muted)}
+.menu-group{grid-column:1 / -1; margin:8px 2px 0; font-size:12px; font-weight:800; color:var(--muted); letter-spacing:-.01em}
+.menu-group span{margin-left:4px; font-size:10.5px; color:#fff; background:#4f46e5; border-radius:999px; padding:1px 6px; vertical-align:1px}
+.menu-sub a{color:var(--ink-2); font-weight:700; margin-right:12px}
+@keyframes hp-sheet-up{from{transform:translateY(100%)}to{transform:none}}
+@media (max-width:720px){
+  .header-inner{padding:10px 14px; flex-wrap:nowrap}
+  .header-nav{display:none}
+  .header-search{display:none}
+  .site-header.search-open .header-inner{flex-wrap:wrap}
+  .site-header.search-open .header-search,.site-header .header-search.is-filled{display:block; order:3; width:100%; margin:0}
+  .icon-btn{display:inline-flex}
+  .header-actions .push-btn{width:36px; height:36px; padding:0 !important; justify-content:center}
+  .header-actions .push-btn .push-btn-label{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+  /* 하단 메뉴는 화면 아래에서 띄운 둥근 막대(2026-12-13, 유튜브식 플로팅) —
+     홈 화면 앱(아이폰)에서 아래 막대 자리에 글자가 걸리던 것을 피한다. */
+  body{padding-bottom:calc(88px + env(safe-area-inset-bottom))}
+  .tabbar{display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); position:fixed; left:12px; right:12px; bottom:calc(10px + env(safe-area-inset-bottom)); z-index:60; max-width:520px; margin:0 auto; background:rgba(255,255,255,.94); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border:1px solid rgba(17,24,39,.08); border-radius:26px; box-shadow:0 10px 28px -8px rgba(17,24,39,.22), 0 2px 6px rgba(17,24,39,.06); padding:5px}
+  .tabbar a{position:relative; display:flex; flex-direction:column; align-items:center; gap:2px; padding:6px 0 5px; border-radius:20px; color:#7a8092; font-size:10.5px; font-weight:700; letter-spacing:-0.02em; text-decoration:none}
+  .tabbar a.is-on{color:var(--brand); background:#eef0ff}
+  .tabbar svg{display:block}
+  .tabbar .nav-badge{position:absolute; top:1px; left:calc(50% + 6px); margin:0}
+  .hp-toast{bottom:calc(92px + env(safe-area-inset-bottom)) !important}
+  /* 아래로 읽을 땐 위·아래 메뉴를 숨기고, 조금이라도 올리면 다시 보인다(2026-12-12, 유튜브식) */
+  .site-header,.tabbar{transition:transform .24s cubic-bezier(.4,0,.2,1); will-change:transform}
+  html.hp-chrome-hide .site-header{transform:translateY(-105%)}
+  html.hp-chrome-hide .tabbar{transform:translateY(calc(100% + 16px + env(safe-area-inset-bottom)))}
+}
+@media (max-width:720px) and (prefers-reduced-motion:reduce){
+  .site-header,.tabbar{transition:none}
+}
+@media (max-width:860px){
+  .header-count{display:none}
+}
+@media (max-width:720px){
+  .header-inner{padding:10px 14px; gap:8px; flex-wrap:nowrap}
+  .header-search{order:3; width:100%; margin-left:0}
+  .header-actions{margin-left:auto; gap:6px}
+  /* 다섯 탭(이벤트 · 마감·발표 · 앱테크·설문 · 인기 TOP · ⭐ 내 활동)이 390px에서도
+     한 줄에 들어가도록 간격·글자를 조금 줄인다. 그래도 넘치면 가로 스크롤로 넘긴다. */
+  .header-nav{order:4; width:100%; margin:4px 0 0; padding:8px 0 10px; border-top:1px solid var(--line); overflow-x:auto; scrollbar-width:none; gap:2px}
+  .header-nav::-webkit-scrollbar{display:none}
+  .header-nav .nav-item{font-size:12.5px; padding:5px 7px 6px}
+  .nav-ink{bottom:0}
+  .foot-inner{padding:18px 14px 32px}
+}
+@media (max-width:400px){
+  .brand-sub{display:none}
+  .header-nav .nav-item{font-size:12px; padding:5px 6px 6px}
+  .nav-badge{min-width:14px; height:14px; padding:0 3px; font-size:9px}
+}
+
+/* ---- 아이콘 + 글자 한 줄 정렬 (공통) ---- */
+.sec-ico,.k-ico,.pc-ico,.rr-ico,.done-ico,.vt-ico{display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto; vertical-align:middle; line-height:1}
+.sec-ico svg,.k-ico svg,.pc-ico svg,.rr-ico svg,.done-ico svg,.vt-ico svg,.tip-sum svg,.heat svg,.push-btn-ico svg{display:block; flex:0 0 auto}
+.sec-ico{margin-right:6px; color:var(--brand)}
+.k-ico{margin-right:4px}
+.pc-ico{margin-right:1px; opacity:.85}
+.pchip[aria-pressed="true"] .pc-ico{opacity:1}
+.hot-top-head .sec-ico{color:#c2410c}
+.tip-sum .k-ico{color:#5b4bd6; margin-right:2px}
+.heat .k-ico{color:#c2410c; margin-right:2px}
+/* 아이콘이 들어간 뱃지·제목·토글은 플렉스로 가운데 정렬하고 gap으로 띄운다 */
+.kind{display:inline-flex; align-items:center; gap:4px; line-height:1.15}
+.kind .k-ico{margin-right:0}
+.quick-head h2,.hot-top-head h2{display:inline-flex; align-items:center; gap:6px}
+.quick-head h2 .sec-ico,.hot-top-head h2 .sec-ico{margin-right:0}
+.tip-toggle>summary{gap:2px; line-height:1.2}
+.heat{gap:3px; line-height:1.25}
+/* 아이콘+글자 줄은 줄높이를 글자에 맞춰 줄여, 글자 잉크 중심과 아이콘 중심을 맞춘다 */
+.qfilter{line-height:1.2}
+.view-toggle{line-height:1.2}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/index.html" aria-label="한푼줍줍 홈">
+      <span class="brand-mark" aria-hidden="true">₩</span>
+      <span>
+        <span class="brand-name">한푼줍줍</span>
+      </span>
+    </a>
+    <nav class="header-nav" id="nav" aria-label="주요 메뉴">
+      <a class="nav-item" href="/index.html" data-nav="events">이벤트</a>
+      <a class="nav-item" href="/index.html#closed" data-nav="closed">마감·발표</a>
+      <a class="nav-item" href="/apptech.html" data-nav="apptech">앱테크·설문</a>
+      <a class="nav-item is-active" href="/coupon/?from=nav" data-nav="coupon" aria-current="page">쿠폰 베타</a>
+      <a class="nav-item" href="/index.html#hot" data-nav="top">인기 TOP</a>
+      <a class="nav-item" href="/index.html#mine" data-nav="mine">⭐ 내 활동<span class="nav-badge" id="nav-mine-n" hidden></span></a>
+      <span class="nav-ink" id="nav-ink" aria-hidden="true"></span>
+    </nav>
+    <span class="header-count">진행 중 <b>339</b></span>
+    <form class="header-search" action="/index.html" method="get" role="search">
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg></span>
+      <label class="sr-only" for="q">이벤트 검색</label>
+      <input id="q" type="search" name="q" placeholder="커피, 설문, 기관 이름으로 검색" autocomplete="off">
+      <button class="search-clear" id="q-clear" type="button" aria-label="검색어 지우기" title="검색어 지우기" hidden>×</button>
+    </form>
+    <div class="header-actions">
+      <button class="icon-btn" id="search-toggle" type="button" aria-label="검색" aria-expanded="false"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <button class="push-btn" id="push-btn" type="button" aria-pressed="false" hidden data-push-toggle data-off="알림 받기" data-on="알림 켜짐"><span class="push-btn-ico" aria-hidden="true"><svg class="pbi pbi-bell" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M18 8.6a6 6 0 0 0-12 0c0 4.1-1.35 5.6-1.98 6.32a.6.6 0 0 0 .45 1h15.06a.6.6 0 0 0 .45-1C19.35 14.2 18 12.7 18 8.6Z"/><path d="M9.9 19.2a2.35 2.35 0 0 0 4.2 0"/></svg><svg class="pbi pbi-on" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" focusable="false"><path d="M12 2.4a6.2 6.2 0 0 0-6.2 6.2c0 4.1-1.3 5.5-1.95 6.25a.65.65 0 0 0 .49 1.07h15.32a.65.65 0 0 0 .49-1.07C19.5 14.1 18.2 12.7 18.2 8.6A6.2 6.2 0 0 0 12 2.4Z"/><path d="M9.85 18.85h4.3a2.35 2.35 0 0 1-4.3 0Z"/></svg><svg class="pbi pbi-off" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M18 8.6a6 6 0 0 0-12 0c0 4.1-1.35 5.6-1.98 6.32a.6.6 0 0 0 .45 1h15.06a.6.6 0 0 0 .45-1C19.35 14.2 18 12.7 18 8.6Z"/><path d="M9.9 19.2a2.35 2.35 0 0 0 4.2 0"/><path d="M3.9 3.9l16.2 16.2"/></svg></span><span class="push-btn-label">알림 받기</span></button>
+      <button class="icon-btn" id="menu-toggle" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu-sheet"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>메뉴</button>
+    </div>
+  </div>
+</header>
+<nav class="tabbar" aria-label="빠른 메뉴">
+  <a href="/index.html#events" data-tab="events"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/></svg>이벤트</a>
+  <a href="/index.html#urgent" data-tab="urgent"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>마감 임박</a>
+  <a href="/index.html#quick" data-tab="quick"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.2 2.6 4.8 13.6h5.9L10.6 21.4l8.6-11.3h-6.1l.1-7.5Z"/></svg>1분 컷</a>
+  <a href="/index.html#calendar" data-tab="calendar"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg>발표일</a>
+  <a href="/index.html#mine" data-tab="mine"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.8 2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.6-5 2.6.9-5.6-4-3.9 5.6-.8z"/></svg>내 활동<span class="nav-badge" id="tab-mine-n" hidden></span></a>
+</nav>
+<div class="menu-sheet" id="menu-sheet" role="dialog" aria-modal="true" aria-label="전체 메뉴" hidden>
+  <div class="menu-panel">
+    <div class="menu-handle" aria-hidden="true"></div>
+    <ul class="menu-grid">
+      <li><a href="/index.html#events">이벤트 전체</a></li>
+      <li><a href="/index.html#closed">마감·발표</a></li>
+      <li><a href="/apptech.html">앱테크·설문</a></li>
+      <li><a href="/index.html#hot">인기 TOP</a></li>
+      <li><a href="/archive.html">지난 이벤트</a></li>
+      <li><a href="/index.html#mine">⭐ 내 활동</a></li>
+      <li><a href="/weekly.html">이번 주 추천</a></li>
+      <li class="menu-group">할인·쿠폰 <span>베타</span></li>
+      <li><a href="/coupon/?from=side&amp;g=travel">✈️ 여행 쿠폰</a></li>
+      <li><a href="/coupon/?from=side&amp;g=daily">🛵 일상 쿠폰 (택시·배달)</a></li>
+      <li class="menu-group">가이드</li>
+      <li><a href="/guides.html">이벤트 가이드</a></li>
+      <li><a href="/guide.html#tips">이용 팁</a></li>
+      <li><a href="/guide.html#faq">자주 묻는 질문</a></li>
+      <li><a href="/calendar.ics">마감 캘린더 받기</a></li>
+      <li><a href="/about.html">사이트 소개</a></li>
+      <li><a href="/contact.html">문의하기</a></li>
+      <li><a href="/terms.html">이용약관</a></li>
+      <li><a href="/privacy.html">개인정보처리방침</a></li>
+    </ul>
+    <p class="menu-sub">알림 채널 · <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램</a><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅</a><a href="/rss.xml">RSS</a></p>
+  </div>
+</div>
+<main class="cp-wrap" id="top">
+  <p class="cp-crumbs"><a href="/index.html">한푼줍줍</a> › 할인·쿠폰</p>
+  <h1>할인·쿠폰 모음<span class="cp-beta">베타</span></h1>
+  <p class="cp-lead">타기 전·주문 전·출국 전 1분 컷. 받기 전에 대상 조건부터 확인하세요.</p>
+  <div class="cp-stats"><span>지금 쓸 수 있는 혜택 <strong id="cp-count">0건</strong></span><span class="cp-note">추천·초대 코드 없음</span></div>
+  <div class="cp-tabs" role="group" aria-label="큰 분류" id="cp-tabs"></div>
+  <label class="sr-only" for="cp-q">쿠폰 검색</label>
+  <input type="search" class="cp-search" id="cp-q" placeholder="브랜드·혜택 검색 (예: 스타벅스, 우버, 돈키호테)" autocomplete="off">
+  <div class="cp-chips" role="group" aria-label="상황" id="cp-kinds"></div>
+  <div class="cp-elig" role="group" aria-label="대상 조건" id="cp-elig">
+    <button type="button" data-k="target" data-v="all" aria-pressed="true">조건 전체</button>
+    <button type="button" data-k="target" data-v="first" aria-pressed="false">🆕 첫 이용 전용만</button>
+    <button type="button" data-k="target" data-v="member" aria-pressed="false">🙋 기존 회원 가능만</button>
+  </div>
+  <ul class="cp-list" id="cp-list"></ul>
+  <p class="cp-empty" id="cp-empty">조건에 맞는 쿠폰이 아직 없어요. 다른 상황이나 조건을 눌러 보세요.</p>
+  <p class="cp-endnote">쿠폰 정보는 각 회사 공식 안내를 따릅니다. 혜택은 예고 없이 바뀌거나 끝날 수 있어요. <b>‘확인 필요’</b>는 아직 직접 확인하지 못한 쿠폰이에요. 확인한 지 7일이 지나면 ‘다시 확인 필요’로 바뀌고, 끝나는 날이 지나면 목록에서 빠져요. 한푼줍줍은 추천 코드나 초대 링크를 쓰지 않아요.</p>
+</main>
+<div class="cp-toast" id="cp-toast" role="status" aria-live="polite"></div>
+<footer>
+  <div class="foot-inner">
+    <div>
+      <div class="foot-docs">
+        <a href="/apptech.html">앱테크·설문</a>
+        <a class="arc-link" href="/archive.html">지난 이벤트</a>
+        <a href="/about.html">사이트 소개</a>
+        <a href="/guide.html">이용안내</a>
+        <a href="/weekly.html">이번 주 추천</a>
+        <a href="/guides.html">이벤트 가이드</a>
+        <a href="/terms.html">이용약관</a>
+        <a href="/privacy.html">개인정보처리방침</a>
+        <a href="/contact.html">문의하기</a>
+        <a href="/calendar.ics">마감 캘린더</a>
+        <a href="/rss.xml">RSS</a>
+      </div>
+      <p class="foot-channels">알림 채널 · <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램 채널 @eventhanpun</a><span aria-hidden="true"> · </span><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a></p>
+      <strong>한푼줍줍</strong><br>
+      정확한 참여 조건은 주최 측 원문을 확인해 주세요.<br>
+      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · 최종 업데이트 2026-12-14 22:54
+      <p class="foot-notice">※ 이 사이트가 정리한 이벤트 목록·요약 데이터의 <b>무단 복제·재배포 및 유사 서비스·미러 사이트 구축은 금지</b>합니다. 개인 알림(메모·RSS·캘린더)과 AI 검색·요약에서 출처를 밝혀 참조하는 경우 외의 사용은 제한됩니다. 자세한 내용은 <a href="/about.html#copyright">저작권과 이용 조건</a>을 보세요.</p>
+      <div class="foot-extra">AI 비서·에이전트용: <a href="/agent.html">에이전트 안내</a> · <a href="/llms.txt">llms.txt</a> · <a href="/llms-full.txt">llms-full.txt</a> · <a href="/agent.md">agent.md</a></div>
+      <div class="foot-extra">한푼줍줍 소개 글: <a href="https://dreamboat.kr/discover/hanpun-prize-event-public-survey-quiz-collection" target="_blank" rel="noopener">드림보트(Dreamboat) 앱·서비스 소개</a></div>
+      <div class="visit-box" id="visit-box" aria-label="방문자 수">
+        <span>오늘 방문 <b id="visit-today">–</b></span>
+        <span class="visit-sep" aria-hidden="true"></span>
+        <span>전체 방문 <b id="visit-total">–</b></span>
+      </div>
+    </div>
+    <div class="foot-links"><a href="#top">맨 위로</a><a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램</a><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">오픈채팅방</a><span>© 2026</span></div>
+  </div>
+</footer>
+<script>
+/* 방문자 수: 무료 카운터(Abacus)로 오늘·전체 방문을 집계한다. 실패하면 배지 그림으로 대신 보여 준다. */
+(function () {
+  var todayEl = document.getElementById('visit-today');
+  var totalEl = document.getElementById('visit-total');
+  var wrap = document.getElementById('visit-box');
+  if (!todayEl || !totalEl || !wrap || !window.fetch || !window.Promise) return;
+  var API = 'https://abacus.jasoncameron.dev';
+  var NS = 'hanpun.xyz';
+  var SESSION_KEY = 'hanpun-visit-counted';
+
+  function dayKey() {
+    try {
+      return new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit'})
+        .format(new Date()).replace(/-/g, '');
+    } catch (e) {
+      var d = new Date(Date.now() + 9 * 3600 * 1000);
+      return d.getUTCFullYear() + ('0' + (d.getUTCMonth() + 1)).slice(-2) + ('0' + d.getUTCDate()).slice(-2);
+    }
+  }
+
+  function call(mode, key) {
+    return fetch(API + '/' + mode + '/' + NS + '/' + key, {cache: 'no-store'})
+      .then(function (res) {
+        if (!res.ok) throw new Error('counter ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        if (!data || typeof data.value !== 'number') throw new Error('counter value');
+        return data.value;
+      });
+  }
+
+  function num(value) {
+    try { return Number(value).toLocaleString('ko-KR'); } catch (e) { return String(value); }
+  }
+
+  function fallback() {
+    wrap.innerHTML = '';
+    var img = document.createElement('img');
+    img.src = API + '/get/' + NS + '/visits/shield?style=flat&text=' + encodeURIComponent('방문') + '&bgcolor=4f46e5';
+    img.alt = '전체 방문자 수';
+    img.loading = 'lazy';
+    img.onerror = function () { wrap.className = 'visit-box is-failed'; };
+    wrap.appendChild(img);
+  }
+
+  var day = dayKey();
+  var counted = false;
+  try { counted = window.sessionStorage.getItem(SESSION_KEY) === day; } catch (e) {}
+  var mode = counted ? 'get' : 'hit';
+
+  Promise.all([
+    call(mode, 'visits').catch(function () { return call('hit', 'visits'); }),
+    call(mode, 'daily-' + day).catch(function () { return call('hit', 'daily-' + day); })
+  ]).then(function (values) {
+    todayEl.textContent = num(values[1]);
+    totalEl.textContent = num(values[0]);
+    try { window.sessionStorage.setItem(SESSION_KEY, day); } catch (e) {}
+  }).catch(fallback);
+})();
+</script>
+<script>
+/* 상단 메뉴 밑줄 슬라이드 인디케이터 — index.html과 안내 페이지가 같은 코드를 쓴다.
+   index.html은 window.HanpunNav.setActive()로 탭·섹션에 맞춰 밑줄을 옮긴다. */
+(function () {
+  var nav = document.getElementById('nav');
+  var ink = document.getElementById('nav-ink');
+  if (!nav || !ink) return;
+  var items = Array.prototype.slice.call(nav.querySelectorAll('.nav-item'));
+
+  function activeItem() {
+    return nav.querySelector('.nav-item.is-active');
+  }
+  function place(el, animate) {
+    if (!el) {
+      ink.style.width = '0px';
+      return;
+    }
+    var nr = nav.getBoundingClientRect();
+    var er = el.getBoundingClientRect();
+    var x = er.left - nr.left + nav.scrollLeft;
+    if (!animate) ink.classList.add('no-anim');
+    ink.style.width = er.width + 'px';
+    ink.style.transform = 'translateX(' + x + 'px)';
+    if (!animate) {
+      void ink.offsetWidth;   // 리플로우로 애니메이션 없이 위치를 바로 잡는다
+      if (window.requestAnimationFrame) {
+        window.requestAnimationFrame(function () { ink.classList.remove('no-anim'); });
+      } else {
+        ink.classList.remove('no-anim');
+      }
+    }
+  }
+  function setActive(el, animate) {
+    items.forEach(function (it) {
+      var on = it === el;
+      it.classList.toggle('is-active', on);
+      if (on) it.setAttribute('aria-current', 'page');
+      else it.removeAttribute('aria-current');
+    });
+    place(el, animate);
+  }
+
+  place(activeItem(), false);
+  window.addEventListener('resize', function () { place(activeItem(), false); });
+  window.addEventListener('orientationchange', function () { place(activeItem(), false); });
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(function () { place(activeItem(), false); });
+  }
+  setTimeout(function () { place(activeItem(), false); }, 300);
+
+  window.HanpunNav = {
+    nav: nav, items: items, activeItem: activeItem, place: place, setActive: setActive
+  };
+})();
+
+/* 검색창 지우기(×) — 글자가 있을 때만 보이고, 누르면 검색어만 비운 뒤 목록을 다시 그린다.
+   index.html은 input 이벤트로 필터를 다시 적용하고, 안내 페이지는 입력값만 비운다. */
+(function () {
+  var input = document.getElementById('q');
+  var clear = document.getElementById('q-clear');
+  if (!input || !clear) return;
+  var wrap = clear.parentNode;
+
+  function sync() {
+    var filled = !!(input.value || '').length;
+    clear.hidden = !filled;
+    if (wrap && wrap.classList) wrap.classList.toggle('is-filled', filled);
+  }
+
+  input.addEventListener('input', sync);
+  input.addEventListener('change', sync);
+  clear.addEventListener('click', function (ev) {
+    if (ev && ev.preventDefault) ev.preventDefault();
+    input.value = '';
+    sync();
+    var evt;
+    try {
+      evt = new Event('input', { bubbles: true });
+    } catch (e) {
+      evt = document.createEvent('Event');
+      evt.initEvent('input', true, true);
+    }
+    input.dispatchEvent(evt);
+    if (input.focus) {
+      try { input.focus(); } catch (e) {}
+    }
+  });
+  sync();
+})();
+
+/* 📱 휴대폰 메뉴(2026-12-10) — 검색 펼치기 · 전체 메뉴 판 · 아래 고정 메뉴 */
+(function () {
+  var header = document.querySelector('.site-header');
+  var sBtn = document.getElementById('search-toggle');
+  var input = document.getElementById('q');
+  if (header && sBtn) sBtn.addEventListener('click', function () {
+    var open = !header.classList.contains('search-open');
+    header.classList.toggle('search-open', open);
+    sBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open && input) { try { input.focus(); } catch (e) {} }
+  });
+  var mBtn = document.getElementById('menu-toggle');
+  var sheet = document.getElementById('menu-sheet');
+  function setSheet(open) {
+    if (!sheet || !mBtn) return;
+    sheet.hidden = !open;
+    if (open) sheet.removeAttribute('hidden'); else sheet.setAttribute('hidden', 'hidden');
+    mBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+  if (mBtn) mBtn.addEventListener('click', function () { setSheet(sheet && sheet.hidden); });
+  if (sheet) sheet.addEventListener('click', function (ev) {
+    if (ev.target === sheet || (ev.target.closest && ev.target.closest('a'))) setSheet(false);
+  });
+  document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') setSheet(false); });
+  // 아래 메뉴: 홈에서는 페이지를 다시 열지 않고 바로 그 화면으로 간다(window.HanpunGo).
+  var bar = document.querySelector('.tabbar');
+  if (bar) bar.addEventListener('click', function (ev) {
+    var a = ev.target.closest ? ev.target.closest('a[data-tab]') : null;
+    if (!a || typeof window.HanpunGo !== 'function') return;
+    ev.preventDefault();
+    window.HanpunGo(a.getAttribute('data-tab'));
+  });
+  // 휴대폰: 아래로 스크롤하면 위·아래 메뉴를 숨기고 위로 올리면 보인다(2026-12-12).
+  // 맨 위·맨 아래, 검색창·메뉴·입력 중에는 늘 보인다. 8px 미만 떨림은 무시한다.
+  (function () {
+    var root = document.documentElement;
+    var mq = window.matchMedia ? window.matchMedia('(max-width:720px)') : null;
+    var lastY = window.pageYOffset || 0;
+    var ticking = false;
+    // 메뉴를 눌러 자동으로 스크롤되는 1.2초 동안은 숨기지 않는다(2026-12-13).
+    var holdUntil = 0;
+    function show() { root.classList.remove('hp-chrome-hide'); }
+    function hold() { holdUntil = Date.now() + 1200; show(); }
+    document.addEventListener('click', function (ev) {
+      if (ev.target.closest && ev.target.closest('.tabbar, .menu-sheet, .header-nav')) hold();
+    }, true);
+    window.addEventListener('hashchange', hold);
+    // 다른 페이지에서 메뉴로 넘어와 #위치로 바로 내려가는 첫 스크롤도 숨김으로 치지 않는다.
+    if (location.hash) hold();
+    // 글자를 치는 중일 때만 메뉴를 붙잡는다. 아이폰은 지역 고르기(select)를 닫아도 초점이 남아 있어
+    // 예전처럼 SELECT까지 세면 그 뒤로 메뉴가 영영 안 숨는다(2026-12-13).
+    function typing() {
+      var el = document.activeElement;
+      if (!el) return false;
+      if (el.tagName === 'TEXTAREA') return true;
+      return el.tagName === 'INPUT' && /^(text|search|email|tel|url|number|)$/i.test(el.type || '');
+    }
+    function update() {
+      ticking = false;
+      var y = window.pageYOffset || 0;
+      var dy = y - lastY;
+      if (Date.now() < holdUntil) { show(); lastY = y; return; }
+      if (!mq || !mq.matches) { show(); lastY = y; return; }
+      var bottom = y + window.innerHeight >= document.documentElement.scrollHeight - 4;
+      var busy = (header && header.classList.contains('search-open')) || (sheet && !sheet.hidden) ||
+        typing();
+      if (y < 60 || busy || bottom) { show(); lastY = y; return; }
+      if (Math.abs(dy) < 8) return;
+      if (dy > 0) root.classList.add('hp-chrome-hide'); else show();
+      lastY = y;
+    }
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+    }, { passive: true });
+    window.HanpunShowChrome = show;
+    window.HanpunHoldChrome = hold;
+  })();
+  window.HanpunTabbar = function (key) {
+    if (!bar) return;
+    Array.prototype.forEach.call(bar.querySelectorAll('a[data-tab]'), function (a) {
+      var on = a.getAttribute('data-tab') === key;
+      a.classList.toggle('is-on', on);
+      if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+  };
+})();
+
+/* ⭐ 내 활동 숫자 배지 — index.html뿐 아니라 앱테크·설문, 상세페이지, 안내 페이지에서도 같은 숫자를 띄운다. */
+(function () {
+  function readJson(key, fallback) {
+    try {
+      var raw = window.localStorage && window.localStorage.getItem(key);
+      return raw ? JSON.parse(raw) : fallback;
+    } catch (e) { return fallback; }
+  }
+  function syncMineBadge() {
+    var el = document.getElementById('nav-mine-n') || document.getElementById('tab-mine-n');
+    if (!el) return;
+    var seen = {};
+    var n = 0;
+    var favs = readJson('hanpun_favs', []);
+    if (Array.isArray(favs)) {
+      for (var i = 0; i < favs.length; i += 1) {
+        if (favs[i] && !seen[favs[i]]) { seen[favs[i]] = 1; n += 1; }
+      }
+    }
+    var done = readJson('hanpun_done_ids', []);
+    if (Array.isArray(done)) {
+      for (var j = 0; j < done.length; j += 1) {
+        if (done[j] && !seen[done[j]]) { seen[done[j]] = 1; n += 1; }
+      }
+    }
+    var att = readJson('hanpun_attest_v1', {});
+    if (att && typeof att === 'object') {
+      for (var k in att) {
+        if (Object.prototype.hasOwnProperty.call(att, k) && att[k] && att[k].win && !seen[k]) {
+          seen[k] = 1; n += 1;
+        }
+      }
+    }
+    [el, document.getElementById('tab-mine-n')].forEach(function (b) {
+      if (!b) return;
+      b.textContent = n ? String(n) : '';
+      if (n) { b.hidden = false; b.removeAttribute('hidden'); }
+      else { b.hidden = true; b.setAttribute('hidden', 'hidden'); }
+    });
+    if (window.HanpunNav && window.HanpunNav.place && window.HanpunNav.activeItem) {
+      window.HanpunNav.place(window.HanpunNav.activeItem(), false);
+    }
+  }
+  syncMineBadge();
+  window.addEventListener('pageshow', syncMineBadge);
+  window.addEventListener('storage', syncMineBadge);
+})();
+</script>
+<script>
+(function () {
+  var D = {"groups": [["daily", "🏠 일상"], ["travel", "✈️ 여행"]], "kinds": [["taxi", "🚕 택시·이동"], ["delivery", "🍔 배달·카페"], ["conv", "🏪 편의점·카드"], ["shop", "🛍️ 쇼핑·패션"], ["culture", "🎬 영화·구독"], ["stay", "🏨 숙소·항공"], ["sim", "📶 유심·면세"]], "regions": [["kr", "국내"], ["jp", "일본"], ["sea", "동남아"], ["global", "해외 공통"]], "coupons": [{"id": "uber-kr", "group": "daily", "kind": "taxi", "region": "kr", "name": "🚕 우버 택시 (한국)", "benefit": "첫 탑승 최대 1만 원 할인 (5천 원×2회)", "in_app": false, "target": "first", "checked": "2026-12-14", "ends": "2026-12-31", "cond": "우버·우티 첫 탑승 계정", "how": "앱 › 계정 › 지갑 › 프로모션 코드", "cautions": ["자동결제 필수", "기본요금도 적용", "다른 쿠폰과 중복 불가"], "link": "https://www.uber.com/kr/ko/blog/airport-promo-rules/", "code": "KRUBER26", "rule": "**국내외 우티·우버(차량 호출·음식 배달)를 쓴 적 없는 계정만 가능.** 앱 › 계정 › 지갑 › 프로모션 코드 추가에 넣고 자동결제로 호출하세요. 남은 금액은 다시 못 써요.", "checked_by": "official", "cats": ["taxi"], "status": "ok"}, {"id": "baemin", "group": "daily", "kind": "delivery", "region": "kr", "name": "🍔 배달의민족 · 12월 배짱할인", "benefit": "3~5주차 반값 딜 (맥도날드·처갓집·노랑통닭 등)", "in_app": false, "target": "member", "checked": "2026-12-14", "ends": "2026-12-31", "cond": "기존·신규 모두 가능", "how": "배민 앱 › 배짱할인 탭", "cautions": ["선착순", "12.28~30 노브랜드버거 세트 2026원"], "link": "https://www.baemin.com/", "code": "", "rule": "**선착순이라 문 열자마자 소진될 수 있어요.** 12/14~31은 맥도날드 더블불고기버거·처갓집 반반치킨·노랑통닭·노모어피자 반값, 요일별 최대 30% 할인도 따로 있어요.", "checked_by": "news", "cats": ["delivery"], "status": "ok"}, {"id": "starbucks-npay", "group": "daily", "kind": "delivery", "region": "kr", "name": "☕ 스타벅스 × 네이버페이", "benefit": "제조음료 20% 할인 쿠폰 + 8천 원 이상 QR결제 20% 적립", "in_app": false, "target": "member", "checked": "2026-12-14", "ends": "2026-12-31", "cond": "기존·신규 모두 가능", "how": "네이버페이 앱 › 현장결제 쿠폰함", "cautions": ["매장 카운터 결제만", "키오스크·사이렌오더 제외", "적립 최대 2천 원·1인 1회"], "link": "https://mkt.naver.com/event/mo/starbucksevent", "code": "", "rule": "**네이버페이 앱 › 현장결제 쿠폰함에서 20% 쿠폰을 먼저 받으세요(한정 수량, 1인 1매).** 네이버페이 머니·포인트로 8천 원 이상 QR결제하면 20% 적립돼요. 등록 신용카드 결제는 적립 제외.", "checked_by": "news", "cats": ["delivery"], "status": "ok"}, {"id": "yogiyo", "group": "daily", "kind": "delivery", "region": "kr", "name": "🍔 요기요 · 요기패스 Plus", "benefit": "요기패스 Plus 첫 달 구독료 무료", "in_app": false, "target": "first", "checked": "2026-12-13", "ends": "2026-12-31", "cond": "최근 30일 미구독자", "how": "요기요 앱 › 요기패스", "cautions": ["12월 한 달", "무료배달 + 포장 5% 할인"], "link": "https://www.yogiyo.co.kr/", "code": "", "rule": "**최근 30일 안에 구독한 적 없으면** 첫 달이 무료예요. 토스로 요기패스를 쓰던 분은 Plus로 바꾸면 3개월 무료.", "checked_by": "news", "cats": ["delivery", "culture"], "status": "ok"}, {"id": "mega-shinhan", "group": "daily", "kind": "delivery", "region": "kr", "name": "☕ 메가커피 × 신한 SOL페이", "benefit": "1천 원 이상 결제 시 500 마이신한포인트 적립", "in_app": false, "target": "member", "checked": "2026-12-14", "ends": "2026-12-31", "cond": "신한 슈퍼SOL·SOL페이 회원 (1인 1회)", "how": "", "cautions": ["12.1~12.31", "포인트 1.13 지급", "메가오더·배달 제외"], "link": "https://www.shinhancard.com/pconts/html/benefit/event/2015002_2239.html", "code": "", "rule": "**신한 슈퍼SOL·SOL페이 앱의 '현장결제'(터치·바코드·QR)로만 적립**돼요. 실물카드 IC 결제, 삼성페이·카카오페이 같은 간편결제는 빠져요. 마트·공항 안 매장은 안 될 수 있어요.", "checked_by": "official", "cats": ["delivery", "conv"], "status": "ok"}, {"id": "musinsa-yearend", "group": "daily", "kind": "shop", "region": "kr", "name": "🛍️ 무신사 · 연말 결산 빅세일", "benefit": "2026 결산 빅세일 (브랜드위크 + 앙코르 특가)", "in_app": false, "target": "member", "checked": "2026-12-13", "ends": "2026-12-17", "cond": "기존·신규 모두 가능", "how": "", "cautions": ["12.7~12.17 11시", "브랜드위크 3차례"], "link": "https://www.musinsa.com/content/1577596708240677129", "code": "", "rule": "블랙프라이데이 때 시그니처특가를 **12/17(목) 오전 11시까지 앙코르**로 다시 열어요. 할인율은 상품마다 달라요.", "checked_by": "official", "cats": ["shop"], "status": "ok"}, {"id": "29cm-first", "group": "daily", "kind": "shop", "region": "kr", "name": "🛍️ 29CM 첫 구매", "benefit": "첫 구매 15% 쿠폰 + 뷰티 첫 구매 30% 쿠폰", "in_app": false, "target": "first", "checked": "2026-12-14", "ends": "", "cond": "29CM 구매 이력 없는 회원", "how": "29CM › MY › 쿠폰", "cautions": ["가입 후 1,000일 사용", "생애 한 번"], "link": "https://www.musinsa.com/content/1579788233189939346", "code": "", "rule": "무신사 계정으로 바로 로그인되지만 **29CM에서 처음 살 때 한 번만** 받아요.", "checked_by": "official", "cats": ["shop"], "status": "ok"}, {"id": "oliveyoung-dec", "group": "daily", "kind": "shop", "region": "kr", "name": "🛍️ 올리브영 · 12월 랜덤 쿠폰", "benefit": "최대 1만 원 랜덤 쿠폰 + 앱 첫 구매 최대 1만 원 쿠폰팩", "in_app": false, "target": "member", "checked": "2026-12-13", "ends": "2026-12-27", "cond": "기존·신규 모두 가능", "how": "", "cautions": ["랜덤 쿠폰 ~12.27", "첫 구매 쿠폰팩 ~12.31"], "link": "https://www.oliveyoung.co.kr/store/main/getEventList.do", "code": "", "rule": "결제 전 **올리브영 앱 › 이벤트에서 '홀리데이 기프트' 랜덤 쿠폰**을 먼저 받으세요. 앱에서 처음 사면 첫 구매 쿠폰팩도 따로 있어요.", "checked_by": "official", "cats": ["shop"], "status": "ok"}, {"id": "uplus-week", "group": "daily", "kind": "culture", "region": "kr", "name": "🎬 LG유플러스 · 유플투쁠 PLUS WEEK", "benefit": "배민 자담치킨 최대 9,500원 · 스벅 1+1 · 다이소 4천 원권 · 티빙 50%", "in_app": false, "target": "member", "checked": "2026-12-14", "ends": "2026-12-18", "cond": "U+ 멤버십 고객", "how": "U+one 앱 › 유플투쁠", "cautions": ["12.14~12.18", "제휴사별 1인 1회"], "link": "https://news.lguplus.com/23487", "code": "", "rule": "12/14부터 5일간 **U+one 앱 › 유플투쁠**에서 열려요. KFC 징거버거 50%, 배스킨라빈스 케이크 9천 원 할인, 서울랜드 55%도 같은 기간이에요.", "checked_by": "official", "cats": ["culture", "delivery"], "status": "ok"}, {"id": "kakaot-members", "group": "daily", "kind": "taxi", "region": "kr", "name": "🚕 카카오 T 멤버스 (이동 플러스)", "benefit": "블루·부스터 호출 이용료 100% 할인 쿠폰 (월 구독)", "in_app": true, "target": "member", "checked": "2026-12-14", "ends": "", "cond": "카카오 T 멤버스 이동 플러스 구독자", "how": "카카오 T 앱 › 멤버스", "cautions": ["월 구독 상품", "출시 기사로 확인(2025-08)"], "link": "https://www.kakaomobility.com/newsroom", "code": "", "rule": "**택시 운임이 아니라 호출 이용료를 빼 주는 쿠폰이에요.** 월 요금과 쿠폰 장수는 가입 전에 앱에서 확인하세요.", "checked_by": "news", "cats": ["taxi"], "status": "ok"}, {"id": "coupangeats-first", "group": "daily", "kind": "delivery", "region": "kr", "name": "🍔 쿠팡이츠 첫 주문", "benefit": "쿠팡이츠 첫 주문 쿠폰팩", "in_app": true, "target": "first", "checked": "2026-12-14", "ends": "", "cond": "쿠팡이츠로 주문한 적 없는 계정", "how": "쿠팡이츠 앱 › 할인쿠폰", "cautions": ["발급 후 약 7일", "쿠팡 공식 안내는 못 찾음"], "link": "https://apps.apple.com/KR/app/id1445504255", "code": "", "rule": "**쿠팡 쇼핑 계정이 있어도 쿠팡이츠 주문 이력이 없으면 대상이에요.** 금액은 앱 쿠폰함에서 확인하세요.", "checked_by": "news", "cats": ["delivery"], "status": "ok"}, {"id": "bc-mytag-cvs", "group": "daily", "kind": "conv", "region": "kr", "name": "🏪 비씨카드 마이태그 × 편의점", "benefit": "편의점 1만 원 이상 결제 시 1,000원 할인", "in_app": false, "target": "member", "checked": "2026-12-14", "ends": "2026-12-31", "cond": "BC 회원사 개인 신용·체크카드", "how": "페이북 앱 › 마이태그", "cautions": ["우리·하나·NH·IBK·KB국민·신한 등 BC 회원사", "기사로 확인(12.7)"], "link": "https://www.bccard.com/", "code": "", "rule": "**결제 전에 페이북 앱 마이태그에서 먼저 눌러야 적용돼요.** GS25·CU·세븐일레븐·이마트24.", "checked_by": "news", "cats": ["conv"], "status": "ok"}, {"id": "nh-cvs-dec", "group": "daily", "kind": "conv", "region": "kr", "name": "🏪 NH농협카드 × 12월 편의점", "benefit": "CU 냉장안주 40% · 세븐일레븐 와인 최대 30% · GS25 미니케이크 1+1", "in_app": false, "target": "member", "checked": "2026-12-14", "ends": "2026-12-31", "cond": "NH농협 개인카드(BC 제외)", "how": "실물카드·NH페이로 결제", "cautions": ["CU 냉장안주 40%는 기간 내 5회", "CU 쟁여위크 20%는 12.15부터"], "link": "https://card.nonghyup.com/servlet/IpCb2002R.act?EVT_CRT_SQNO=6634", "code": "", "rule": "**카카오페이·페이코 같은 간편결제는 할인에서 빠져요(이마트24는 예외).** CU 할인은 포켓CU 멤버십 QR을 같이 찍어야 해요.", "checked_by": "official", "cats": ["conv"], "status": "ok"}, {"id": "tada", "group": "travel", "kind": "taxi", "region": "kr", "name": "🚕 타다 (TADA) · 인천공항", "benefit": "인천공항 도착 시 5,000 크레딧 페이백", "in_app": false, "target": "first", "checked": "2026-12-14", "ends": "2026-12-31", "cond": "생애 처음 타다로 인천공항 도착", "how": "타다 앱 › 공항 예약", "cautions": ["적립 후 14일 사용", "김포공항·맞춤 예약 제외"], "link": "https://www.tadatada.com/events/airport-coupon", "code": "", "rule": "**처음 타는 타다로 인천공항에 도착해야** 5천 크레딧이 들어와요. 서울 출발 공항 넥스트 예약은 100% 확정이라 새벽 출국에 편해요.", "checked_by": "official", "cats": ["taxi"], "status": "ok"}, {"id": "uber-jp-first", "group": "travel", "kind": "taxi", "region": "jp", "name": "🚕 Uber Taxi (일본)", "benefit": "Uber Taxi 첫 탑승 할인 (금액·코드는 공식 안내 확인)", "in_app": false, "target": "first", "checked": "2026-12-14", "ends": "2026-12-31", "cond": "일본 Uber 첫 탑승 계정", "how": "앱 › 계정 › 결제 수단 › 프로모션", "cautions": ["12.31 23:55까지", "1인 1회", "WeChat 미니프로그램 제외"], "link": "https://www.uber.com/jp/ja/blog/jpuber26/", "code": "", "rule": "**Uber Taxi를 한 번이라도 탄 적 있으면 대상이 아니에요.** 앱 › 계정 › 결제 수단 › 프로모션에서 코드를 추가하세요. 할인 금액과 코드는 공식 안내 이미지에만 있어 글로 옮기지 않았어요.", "checked_by": "official", "cats": ["taxi"], "status": "ok"}, {"id": "grab-kb", "group": "travel", "kind": "taxi", "region": "sea", "name": "🚕 Grab 트래블패스 (동남아 7국)", "benefit": "Grab 트래블패스 무료 (차량·배달·외식 쿠폰 최대 30종)", "in_app": false, "target": "member", "checked": "2026-12-14", "ends": "2026-12-31", "cond": "KB국민 마스터 개인 신용·체크 (기업·비씨·마에스트로 제외)", "how": "Grab 앱 › 구독", "cautions": ["발급 후 4주", "나라마다 1회"], "link": "https://card.kbcard.com/BON/DVIEW/HBBMCXCRVNEC0001?eventNum=1001993&mainCC=a", "code": "KBMASTER", "rule": "Grab 앱 › 계정 › 구독 › **나라 고른 뒤 코드 입력과 대상 카드 등록**까지 해야 해요. 쿠폰은 자동 적용이 아니라 결제 때 골라야 해요. 현지 거주자·장기 체류자는 안 돼요.", "checked_by": "official", "cats": ["taxi"], "status": "ok"}, {"id": "donki", "group": "travel", "kind": "shop", "region": "jp", "name": "🐧 돈키호테 (일본 전역)", "benefit": "최대 7% 추가 할인 + 세금 환급", "in_app": false, "target": "member", "checked": "2026-12-13", "ends": "", "cond": "기존·신규 모두 가능", "how": "실시간 바코드 화면", "cautions": ["세금 포함 1.1만 엔↑ 5%", "3.3만 엔↑ 7%", "캡처 화면 불가"], "link": "https://livejapan.com/public/operation/coupon/donki/ko.html", "code": "", "rule": "**2026.11.1부터 면세가 '출국 때 세관 확인 후 환급'으로 바뀌었어요.** 계산 전에 실시간 바코드와 여권(또는 Visit Japan Web QR)을 보여주세요. 앱 설치·가입은 필요 없어요.", "checked_by": "official", "cats": ["shop", "sim"], "status": "ok"}, {"id": "shinhan-donki", "group": "travel", "kind": "shop", "region": "jp", "name": "💳 신한카드 × 돈키호테", "benefit": "면세 구매 시 세금 빼고 1만 엔↑ 5% / 3만 엔↑ 7%", "in_app": false, "target": "member", "checked": "2026-12-13", "ends": "2026-12-31", "cond": "신한 개인 신용·체크", "how": "", "cautions": ["1회", "캡처 불가", "술·담배 제외"], "link": "https://www.shinhancard.com/pconts/html/benefit/event/1233083_2239.html", "code": "", "rule": "**다른 할인·돈키호테 바코드 쿠폰과 같이 못 써요.** 결제 전에 쿠폰을 보여줘야 하고, 세금 뺀 금액 기준이에요.", "checked_by": "official", "cats": ["shop", "conv"], "status": "ok"}]};
+  var RELAY = "https://script.google.com/macros/s/AKfycbwY6ZZ6DudlbVZPjegatFCwNIx5cuHuqzb9409d5-bMTa8M2OjYQd7SGwA59H-F-2I/exec";
+  var COUPONS = D.coupons;
+  // 들어온 입구: 상단 메뉴(nav) · 홈 띠(home_strip) · 옆 메뉴(side). 그 밖은 direct.
+  var FROM = (function () {
+    var m = /[?&]from=([a-z_]+)/.exec(location.search);
+    var v = m ? m[1] : '';
+    return /^(nav|home_strip|side)$/.test(v) ? v : 'direct';
+  })();
+  var G0 = (/[?&]g=([a-z]+)/.exec(location.search) || [])[1] || 'all';
+  var state = { group: G0, kind: 'all', target: 'all', q: '' };
+  if (state.group !== 'all' && !D.groups.some(function (g) { return g[0] === state.group; })) state.group = 'all';
+  var $ = function (id) { return document.getElementById(id); };
+  var LABEL = {};
+  [].concat(D.groups, D.kinds, D.regions).forEach(function (x) { LABEL[x[0]] = x[1]; });
+  var USED = 'hp_coupon_used_';
+
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  // rule의 **굵게**만 살린다(나머지는 모두 글자 그대로).
+  function rich(s) { return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>'); }
+  function hay(c) { return [c.name, c.benefit, c.rule, c.code, c.how, c.cond].concat(c.cautions).join(' ').toLowerCase(); }
+  function pass(c, skip) {
+    var q = state.q.trim().toLowerCase();
+    return (skip === 'group' || state.group === 'all' || c.group === state.group)
+      && (skip === 'kind' || state.kind === 'all' || c.cats.indexOf(state.kind) >= 0)
+      && (skip === 'target' || state.target === 'all' || c.target === state.target)
+      && (!q || hay(c).indexOf(q) >= 0);
+  }
+  function used(id) { try { return localStorage.getItem(USED + id) === '1'; } catch (e) { return false; } }
+
+  /* GA4 이벤트(베타는 GA 태그가 없어 실제로는 안 보낸다. 주소에 ?gadebug를 붙이면 콘솔에 찍힌다).
+       coupon_click  — 공식 안내 열기 (link_type: official)
+       coupon_copy   — 코드 복사
+       coupon_report — '막힘 제보' (reason)
+       coupon_filter — 큰 탭·상황·대상·검색 바꿈
+     모든 이벤트에 from(들어온 입구)을 같이 넣는다. */
+  function track(name, params) {
+    params = params || {};
+    params.from = FROM;
+    if (typeof window.gtag === 'function') window.gtag('event', name, params);
+    if (window.console && /[?&]gadebug/.test(location.search)) console.log('[GA4]', name, JSON.stringify(params));
+  }
+  function toast(text) {
+    var t = $('cp-toast');
+    t.textContent = text; t.classList.add('show');
+    clearTimeout(t._h); t._h = setTimeout(function () { t.classList.remove('show'); }, 2200);
+  }
+  function md(iso) { var p = String(iso || '').split('-'); return p.length === 3 ? (+p[1]) + '.' + (+p[2]) : iso; }
+  function renderTabs() {
+    $('cp-tabs').innerHTML = [['all', '전체']].concat(D.groups).map(function (x) {
+      return '<button type="button" data-k="group" data-v="' + x[0] + '" aria-pressed="' + (state.group === x[0]) + '">' + esc(x[1]) + '</button>';
+    }).join('');
+  }
+  function renderChips() {
+    $('cp-kinds').innerHTML = [['all', '상황 전체']].concat(D.kinds).map(function (x) {
+      var n = COUPONS.filter(function (c) { return pass(c, 'kind') && (x[0] === 'all' || c.cats.indexOf(x[0]) >= 0); }).length;
+      if (x[0] !== 'all' && !n && state.kind !== x[0]) return '';
+      return '<button type="button" class="cp-chip" data-k="kind" data-v="' + x[0] + '" aria-pressed="' + (state.kind === x[0]) + '">'
+        + esc(x[1]) + (x[0] === 'all' ? '' : '<span class="n">' + n + '</span>') + '</button>';
+    }).join('');
+    [].forEach.call($('cp-elig').querySelectorAll('[data-k]'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-v') === state.target)); });
+  }
+  function card(c) {
+    var isUsed = used(c.id);
+    // 공식 페이지에서 본 것(official)과 보도로만 본 것(news)을 나눠 적는다.
+    var by = c.checked_by === 'news' ? ' 보도 확인' : c.checked_by === 'official' ? ' 공식 확인' : ' 확인';
+    var check = c.status === 'ok' ? '<span class="cp-check">' + esc(md(c.checked)) + by + '</span>'
+      : c.status === 'stale' ? '<span class="cp-check stale">다시 확인 필요</span>'
+      : '<span class="cp-check need">확인 필요</span>';
+    var tags = c.target === 'first' ? '<span class="cp-tag first">🆕 첫 이용 전용</span>'
+      : c.target === 'member' ? '<span class="cp-tag member">🙋 기존 회원 가능</span>'
+      : '<span class="cp-tag">대상 확인 필요</span>';
+    if (c.cond && c.cond.indexOf('모두 가능') < 0) tags += '<span class="cp-tag">' + esc(c.cond) + '</span>';
+    if (c.ends) tags += '<span class="cp-tag ends">~' + esc(md(c.ends)) + '</span>';
+    if (c.region && c.region !== 'kr') tags += '<span class="cp-tag">' + esc(LABEL[c.region] || '') + '</span>';
+    tags += c.cautions.map(function (x) { return '<span class="cp-tag">' + esc(x) + '</span>'; }).join('');
+    var action = c.code
+      ? '<div class="cp-code"><div class="cp-box">' + esc(c.code) + '</div><button type="button" class="cp-btn" data-act="copy">코드 복사</button></div>'
+      : c.how ? '<div class="cp-code"><div class="cp-box how">' + esc(c.how) + '</div></div>' : '';
+    return '<li class="cp-card' + (isUsed ? ' used' : '') + '" data-id="' + esc(c.id) + '">'
+      + '<div class="cp-top"><span class="cp-svc">' + esc(c.name) + '</span>' + check + '</div>'
+      + '<h2>' + (c.in_app ? '📱 ' : '') + esc(c.benefit) + '</h2>'
+      + '<div class="cp-tags">' + tags + '</div>'
+      + (c.rule ? '<p class="cp-rule">' + rich(c.rule) + '</p>' : '')
+      + (action ? '<div class="cp-div"></div>' + action : '')
+      + '<div class="cp-foot"><div class="cp-mini">'
+      + '<button type="button" data-act="used" class="' + (isUsed ? 'on' : '') + '">' + (isUsed ? '✓ 챙김 완료' : '챙김 표시') + '</button>'
+      + '<button type="button" data-act="report">막힘 제보</button></div>'
+      + (c.link ? '<a class="cp-src" data-act="official" href="' + esc(c.link) + '" target="_blank" rel="noopener noreferrer">공식 안내 ↗</a>' : '')
+      + '</div></li>';
+  }
+  function render() {
+    renderTabs();
+    renderChips();
+    var shown = COUPONS.filter(function (c) { return pass(c); });
+    // 챙긴 쿠폰은 뒤로 보낸다(안 챙긴 것 먼저).
+    shown.sort(function (a, b) { return (used(a.id) ? 1 : 0) - (used(b.id) ? 1 : 0); });
+    $('cp-list').innerHTML = shown.map(card).join('');
+    $('cp-count').textContent = shown.length + '건';
+    $('cp-empty').style.display = shown.length ? 'none' : 'block';
+  }
+  function onPick(e) {
+    var b = e.target.closest('[data-k]'); if (!b) return;
+    var k = b.getAttribute('data-k'), v = b.getAttribute('data-v');
+    state[k] = v;
+    if (k === 'group') state.kind = 'all';
+    render();
+    track('coupon_filter', { filter_type: k, value: v });
+  }
+  ['cp-tabs', 'cp-kinds', 'cp-elig'].forEach(function (id) { $(id).addEventListener('click', onPick); });
+  var qTimer;
+  $('cp-q').addEventListener('input', function (e) {
+    state.q = e.target.value; render();
+    clearTimeout(qTimer); qTimer = setTimeout(function () { if (state.q.trim()) track('coupon_filter', { filter_type: 'search', value: state.q.trim().slice(0, 30) }); }, 1200);
+  });
+
+  function copyCode(text, boxEl) {
+    function fallback() {
+      try {
+        var r = document.createRange(); r.selectNodeContents(boxEl);
+        var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+        toast('코드를 골라 뒀어요 · 길게 눌러 복사하세요');
+      } catch (e) { toast(text); }
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () { toast('복사했어요: ' + text); }, fallback);
+    } else fallback();
+  }
+
+  // '막힘 제보' → 구독 웹앱 '제보' 탭(이벤트 제보와 같은 곳) → report_relay.py가 텔레그램 운영자 방으로.
+  // 이벤트와 섞이지 않게 id 앞에 'coupon:'을 붙인다. 개인정보는 보내지 않는다.
+  var REASONS = ['쿠폰이 안 보여요', '코드가 안 돼요', '혜택·조건이 달라요', '링크가 안 열려요'];
+  function sendReport(c, reason) {
+    try {
+      fetch(RELAY, {
+        method: 'POST', mode: 'no-cors', cache: 'no-store', keepalive: true,
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({ action: 'report', id: 'coupon:' + c.id, title: '[쿠폰] ' + c.name, reason: reason, key: '', page: location.pathname })
+      }).then(function () { toast('제보 고마워요! 확인해 볼게요'); }, function () { toast('지금은 보내지 못했어요. 잠시 뒤 다시 눌러 주세요'); });
+    } catch (e) { toast('지금은 보내지 못했어요'); }
+  }
+  $('cp-list').addEventListener('click', function (e) {
+    var el = e.target.closest('[data-act],[data-reason]'); if (!el) return;
+    var cardEl = el.closest('.cp-card');
+    var id = cardEl.getAttribute('data-id');
+    var c = COUPONS.filter(function (x) { return x.id === id; })[0] || {};
+    if (el.hasAttribute('data-reason')) {
+      var reason = el.getAttribute('data-reason');
+      track('coupon_report', { coupon_id: id, reason: reason });
+      sendReport(c, reason);
+      el.parentNode.remove();
+      return;
+    }
+    var act = el.getAttribute('data-act');
+    if (act === 'official') {
+      track('coupon_click', { coupon_id: id, link_type: 'official', group: state.group, kind: state.kind });
+    } else if (act === 'copy') {
+      copyCode(c.code, cardEl.querySelector('.cp-box'));
+      track('coupon_copy', { coupon_id: id });
+    } else if (act === 'used') {
+      try { localStorage.setItem(USED + id, used(id) ? '0' : '1'); } catch (err) { /* 저장 못 해도 화면만 */ }
+      render();
+    } else if (act === 'report') {
+      if (cardEl.querySelector('.cp-reasons')) return;
+      var box = document.createElement('div');
+      box.className = 'cp-reasons';
+      box.innerHTML = REASONS.map(function (r) { return '<button type="button" data-reason="' + esc(r) + '">' + esc(r) + '</button>'; }).join('');
+      cardEl.appendChild(box);
+    }
+  });
+  render();
+})();
+</script>
+</body>
+</html>
