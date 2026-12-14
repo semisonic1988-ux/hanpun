@@ -6,13 +6,24 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:14:25 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:28:04 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>안정식당 토스트 굽기 즉당</title>
+      <link>https://tossminiapp.com/s/nOiGJN3g</link>
+      <guid isPermaLink="false">hanpun:dcc5b2d7d5</guid>
+      <pubDate>Tue, 15 Dec 2026 07:13:07 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 꽝 없는 랜덤 경품 (즉시 당첨)
+참여: 댓글·공유
+마감: 상시
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[Mercedes-Benz Owner Vlog] - EP.4 노승희 프로</title>
       <link>https://www.youtube.com/watch?v=aNkwURG6Cvo</link>
@@ -39,7 +50,7 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>[이벤트] 올해 당신의 알짜 콘텐츠는? 2026 서울문화재단 블로그 올해....</title>
+      <title>올해 당신의 알짜 콘텐츠는? 2026 서울문화재단 블로그 올해....</title>
       <link>https://blog.naver.com/i_sfac/224512619722</link>
       <guid isPermaLink="false">hanpun:5f31fba62b</guid>
       <pubDate>Tue, 15 Dec 2026 07:06:55 +0900</pubDate>
@@ -51,7 +62,7 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>[이벤트] KIEP 2027년 세계경제 전망 퀴즈 이벤트 (~12/18)</title>
+      <title>KIEP 2027년 세계경제 전망 퀴즈 이벤트 (~12/18)</title>
       <link>https://blog.naver.com/kiepblog/224512371728</link>
       <guid isPermaLink="false">hanpun:d9351a529c</guid>
       <pubDate>Tue, 15 Dec 2026 07:06:55 +0900</pubDate>
@@ -123,7 +134,7 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>[EVENT] &lt;조달오락실 Round.17&gt; 퀴즈</title>
+      <title>&lt;조달오락실 Round.17&gt; 퀴즈</title>
       <link>https://blog.naver.com/ppspr/224511391344</link>
       <guid isPermaLink="false">hanpun:099dedb3cc</guid>
       <pubDate>Tue, 15 Dec 2026 06:41:01 +0900</pubDate>
@@ -135,7 +146,7 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>[EVENT] ❄️에어로와 함께하는대기환경 QUIZ EVENT</title>
+      <title>에어로와 함께하는대기환경 QUIZ EVENT</title>
       <link>https://blog.naver.com/airgokr1219/224515280147</link>
       <guid isPermaLink="false">hanpun:f735340d62</guid>
       <pubDate>Tue, 15 Dec 2026 06:41:01 +0900</pubDate>
@@ -143,18 +154,6 @@
       <description>경품: 편의점 기프티콘 5,000원권 (15명)
 참여: 네이버 블로그 퀴즈 정답
 주최: 국가미세먼지정보센터
-마감: 2026-12-18
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[KOVO] 내가 고른 7명이 올스타 코트에 선다? V리그 팬 투표하고 한돈 세트·키링 추첨 ~12/18 14시</title>
-      <link>https://blog.naver.com/cbsnation/224514759511</link>
-      <guid isPermaLink="false">hanpun:655c3af05d</guid>
-      <pubDate>Tue, 15 Dec 2026 06:41:01 +0900</pubDate>
-      <category>투표</category>
-      <description>경품: 추첨 선물 (7명)
-참여: 네이버 블로그 투표
-주최: 아아파파
 마감: 2026-12-18
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -183,18 +182,6 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>500명한테 투썸 1만원권? 유튜브 댓글 한 줄로 응모하는 법 | 12/18 마감 추첨</title>
-      <link>https://www.youtube.com/watch?v=s_rHhaYM54w</link>
-      <guid isPermaLink="false">hanpun:49d8cf80cf</guid>
-      <pubDate>Tue, 15 Dec 2026 06:41:01 +0900</pubDate>
-      <category>댓글</category>
-      <description>경품: 투썸플레이스 모바일 금액권 1만원권 (1장), 10,000원 상당 (500명)
-참여: 유튜브 댓글
-주최: 오늘도 쌀먹
-마감: 2026-12-18
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
       <title>EVENT | 내 최애 국산밀을 골라줘</title>
       <link>https://www.instagram.com/p/Dgwn2A4vVpO/</link>
       <guid isPermaLink="false">hanpun:6b61697168</guid>
@@ -207,7 +194,7 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>[EVENT]'KICTERVIEW'시즌2 5탄 - 유튜브 퀴즈</title>
+      <title>'KICTERVIEW'시즌2 5탄 - 유튜브 퀴즈</title>
       <link>https://blog.naver.com/feel_kict/224512658959</link>
       <guid isPermaLink="false">hanpun:005859609c</guid>
       <pubDate>Tue, 15 Dec 2026 06:41:01 +0900</pubDate>
@@ -219,7 +206,7 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>[EVENT] 신용보증기금 유튜브 댓글 이벤트 - 레티널</title>
+      <title>신용보증기금 유튜브 댓글 이벤트 - 레티널</title>
       <link>https://blog.naver.com/hopekodit/224510898591</link>
       <guid isPermaLink="false">hanpun:9847ef7879</guid>
       <pubDate>Tue, 15 Dec 2026 06:41:01 +0900</pubDate>
@@ -231,7 +218,7 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>[#EVENT] 득 보는 경제이야기 감상평 이벤트</title>
+      <title>득 보는 경제이야기 감상평 이벤트</title>
       <link>https://www.youtube.com/post/UgkxfELvLQbAfDgzdfnSAm9tei9xGc9CK9Ze</link>
       <guid isPermaLink="false">hanpun:fa5cc913c1</guid>
       <pubDate>Tue, 15 Dec 2026 06:41:01 +0900</pubDate>
@@ -612,6 +599,18 @@
       <description>경품: 치킨+콜라 기프티콘 (5명)
 참여: 유튜브에서 참여
 주최: 생보사 : 생명을 보듬는 사람들
+마감: 2026-12-17
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[소소마켓] [설문 이벤트] AI 작품 저작권, 어떻게 생각하세요?</title>
+      <link>https://blog.naver.com/naverschool/224504211926</link>
+      <guid isPermaLink="false">hanpun:4763fa9d8d</guid>
+      <pubDate>Tue, 15 Dec 2026 04:37:19 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 네이버페이 포인트 충전권 2,000원 (20명)
+참여: 네이버 블로그 설문 응답
+주최: 스쿨잼
 마감: 2026-12-17
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
