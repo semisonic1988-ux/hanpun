@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:15:09 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:38:19 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -14,16 +14,29 @@
       <link>https://hanpun.xyz/</link>
     </image>
     <item>
-      <title>오늘 티데이 아몰 쿠폰 일반쿠폰이어도 계정에 심으세요 멤플쿠폰증정</title>
-      <link>https://m.sktmembership.co.kr/l/CN9HQr</link>
-      <guid isPermaLink="false">hanpun:5f8a10c930</guid>
-      <pubDate>Mon, 14 Dec 2026 10:08:53 +0900</pubDate>
-      <category>기타</category>
-      <description>오늘 티데이 일반쿠폰이어도 계정에 심으세요 멤플쿠폰
-경품: 아몰 쿠폰
-참여: 링크에서 참여
-주최: 오늘 티데이 아몰
-마감: 2026-12-31
+      <title>브랜드 광고 응원 댓글로 배민상품권 받자</title>
+      <link>https://www.instagram.com/p/DgqzPScKUw5/</link>
+      <guid isPermaLink="false">hanpun:eventhouse:sheet-b8c84c0932</guid>
+      <pubDate>Mon, 14 Dec 2026 10:37:01 +0900</pubDate>
+      <category>댓글</category>
+      <description>브랜드 광고 응원 댓글로 배민상품권
+경품: 배달의민족 모바일 상품권 5만원 · 투썸플레이스 화이트 스초생 (41명)
+참여: 인스타그램 댓글
+주최: 르그랑코리아
+마감: 2026-12-14
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>보카패스 명소 퀴즈 풀고 케이크 받자</title>
+      <link>https://blog.naver.com/touryongin/224507127016</link>
+      <guid isPermaLink="false">hanpun:eventhouse:sheet-a2c678737f</guid>
+      <pubDate>Mon, 14 Dec 2026 10:36:59 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>보카패스 명소 퀴즈 풀고 케이크
+경품: 투썸플레이스 베초생 R-3명, BHC 후라이드+콜라 125L-5명, 보카투어패스 2매-20명
+참여: 네이버 블로그 퀴즈 정답
+주최: 용인관광
+마감: 2026-12-14
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
@@ -32,7 +45,7 @@
       <guid isPermaLink="false">hanpun:eventhouse:sheet-460003e5a5</guid>
       <pubDate>Mon, 14 Dec 2026 09:58:45 +0900</pubDate>
       <category>SNS</category>
-      <description>경품: 커피쿠폰 (40명)
+      <description>경품: 커피쿠폰 (20명)
 참여: 네이버 블로그에서 참여
 주최: 직접판매공제조합
 마감: 2026-12-14
@@ -141,19 +154,6 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>밍글링 투어 사전알림받고 케이크 받자</title>
-      <link>https://blog.naver.com/hanatourkr/224506902581</link>
-      <guid isPermaLink="false">hanpun:eventhouse:sheet-327293db91</guid>
-      <pubDate>Mon, 14 Dec 2026 09:58:12 +0900</pubDate>
-      <category>SNS</category>
-      <description>밍글링 투어 사전알림받고 케이크
-경품: 홀케이크-5명, 조각 케이크-50명
-참여: 네이버 블로그에서 참여
-주최: 하나투어
-마감: 2026-12-14
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
       <title>맛보고 싶은 원두 적고 맥심 원두 1kg 받자</title>
       <link>https://www.instagram.com/p/DgrhlcYqZn_/</link>
       <guid isPermaLink="false">hanpun:eventhouse:sheet-f9cd63c55a</guid>
@@ -200,19 +200,6 @@
       <description>경품: 뚜레쥬르 케이크속에순우유-3명, 던킨 페이머스 글레이즈드 도넛 2개-15명
 참여: 인스타그램 퀴즈 정답
 주최: 인천광역시 도시재생지원센터
-마감: 2026-12-14
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>대한민국 명장 응원하고 상품권 받자</title>
-      <link>https://www.youtube.com/watch?v=TzE06g7aLio</link>
-      <guid isPermaLink="false">hanpun:eventhouse:sheet-5bf4c75011</guid>
-      <pubDate>Mon, 14 Dec 2026 09:58:00 +0900</pubDate>
-      <category>댓글</category>
-      <description>대한민국 명장 응원하고 상품권
-경품: GS25 1만원권 (10명)
-참여: 유튜브 댓글
-주최: 잡플러스TV
 마감: 2026-12-14
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -622,6 +609,18 @@
 참여: 퀴즈 정답
 주최: 서울시
 마감: 2026-12-15
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>경기도 온라인 여론조사 패널 8만 명 돌파…연말 신규 패널 가입 이벤트 진행</title>
+      <link>https://survey.gg.go.kr</link>
+      <guid isPermaLink="false">hanpun:pubsearch:202612111310547297C048s_codeC400</guid>
+      <pubDate>Sat, 12 Dec 2026 00:21:01 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 모바일 상품권 (1,000명)
+참여: 링크에서 참여
+주최: 경기도
+마감: 2026-12-20
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
