@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:25:18 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:31:00 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>모니모 연말 간식 뽑기</title>
+      <link>https://static.monimo.com/fcm/resource/etc/monimo/benefit/random/share-random.html?evnId=MM26115192_001_0001</link>
+      <guid isPermaLink="false">hanpun:3ddc2a3ee8</guid>
+      <pubDate>Mon, 14 Dec 2026 17:29:27 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 랜덤 포인트 또는 기프티콘 (전원 증정)
+참여: 링크에서 참여
+주최: 모니모
+마감: 2026-12-21
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>강해영 누리집 회원가입 이벤트 2차 (미리 크리스마스)</title>
       <link>https://www.instagram.com/p/Dg6UPEVkjvX/</link>
@@ -607,17 +619,6 @@
       <category>퀴즈</category>
       <description>경품: 경품 네이버페이 상품권 1만 원권 (60명)
 참여: 퀴즈 정답
-마감: 2026-12-20
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2026 대한체육회TV 채널 만족도 조사(~20일)</title>
-      <link>https://www.youtube.com/@KSOCTV/posts</link>
-      <guid isPermaLink="false">hanpun:aeb5910e07</guid>
-      <pubDate>Sat, 12 Dec 2026 21:03:04 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 치킨 쿠폰 (5명)
-참여: 유튜브 설문 응답
 마감: 2026-12-20
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
