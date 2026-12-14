@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:17:26 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:18:06 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -14,38 +14,26 @@
       <link>https://hanpun.xyz/</link>
     </image>
     <item>
+      <title>[학생성장지원센터] (☆★ 기프티콘 지급★☆) 2026학년도 Hi-STORY 만족도 조사 실시 안내(~12/18)</title>
+      <link>https://www.hannam.ac.kr/kor/community/community_01_1.html?pPostNo=203830&amp;isGongjiPostList=N</link>
+      <guid isPermaLink="false">hanpun:pubsearch:mlpPostNo203830isGongjiPostListN</guid>
+      <pubDate>Mon, 14 Dec 2026 12:38:02 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 학생성장지원센터 기프티콘 (200명)
+참여: 설문 응답
+주최: 학생성장지원센터
+마감: 2026-12-18
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
       <title>공공장소&amp;서비스 불편 경험 설문조사-5천편상150명,5만올영10명</title>
       <link>https://docs.google.com/forms/d/e/1FAIpQLScYElu26Ul6edLGlHMtM34BigwtiXm6VQPHvNdOB5JoGN6fDQ/viewform</link>
       <guid isPermaLink="false">hanpun:0c026c73d2</guid>
       <pubDate>Mon, 14 Dec 2026 12:05:38 +0900</pubDate>
       <category>설문</category>
-      <description>경품: 편의점 모바일 금액권 5,000원 (150명) · 올리브영 모바일 금액권 50,000원(우수 사례) (10명)
+      <description>경품: 편의점 모바일 금액권 5천원 (150명) · 올리브영 금액권 5만원 (우수 의견 10명)
 참여: 설문 응답
 마감: 2026-12-20
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>외국어 영상·실시간 방송 번역 자막, 라이브브릿지 VIP 3일 무료</title>
-      <link>https://play.google.com/store/apps/details?id=local.livebridge.free</link>
-      <guid isPermaLink="false">hanpun:myevent:29994407</guid>
-      <pubDate>Mon, 14 Dec 2026 12:05:35 +0900</pubDate>
-      <category>공모전</category>
-      <description>경품: 설정 쿠폰
-참여: 작품 응모
-주최: 라이브브릿지
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>배움한칸 초등 수학 3주 무료 베타 참가 가족 모집</title>
-      <link>https://go.baeumbridge.com/ls-myevent-beta-1212</link>
-      <guid isPermaLink="false">hanpun:myevent:32909747</guid>
-      <pubDate>Mon, 14 Dec 2026 12:05:31 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 추첨 선물
-참여: 링크에서 참여
-주최: 배움브릿지
-마감: 2026-12-26
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
@@ -54,7 +42,7 @@
       <guid isPermaLink="false">hanpun:c53b110bb7</guid>
       <pubDate>Mon, 14 Dec 2026 12:05:27 +0900</pubDate>
       <category>SNS</category>
-      <description>경품: 네이버 페이 5천원 (500명)
+      <description>경품: 네이버페이 포인트 5천원 (500명)
 참여: 인스타그램 팔로우·좋아요·댓글
 마감: 2026-12-21
 출처: 한푼줍줍 https://hanpun.xyz/</description>
@@ -77,7 +65,7 @@
       <guid isPermaLink="false">hanpun:myevent:705180</guid>
       <pubDate>Mon, 14 Dec 2026 11:34:30 +0900</pubDate>
       <category>기타</category>
-      <description>경품: 민족 상품권 (50명)
+      <description>경품: 배달의민족 쿠폰 1만원권 (50명)
 참여: 설문 응답
 주최: KNCAP
 마감: 2026-12-22
@@ -89,7 +77,7 @@
       <guid isPermaLink="false">hanpun:myevent:97376395</guid>
       <pubDate>Mon, 14 Dec 2026 11:34:25 +0900</pubDate>
       <category>설문</category>
-      <description>경품: 링크에서 확인
+      <description>경품: CU 5천원권 (3명)
 참여: 설문 응답
 주최: 먹고사니
 마감: 2026-12-20
@@ -112,7 +100,7 @@
       <guid isPermaLink="false">hanpun:myevent:72197594</guid>
       <pubDate>Mon, 14 Dec 2026 11:34:18 +0900</pubDate>
       <category>퀴즈</category>
-      <description>경품: ① 명미당 제주쑥떡 2종세트(50개): 정답자 중 10명 추첨
+      <description>경품: 명미당 제주쑥떡 2종세트 (10명) · 파파루니 완숙토마토 5kg (10명)
 참여: 퀴즈 정답
 주최: 민심마켓
 마감: 2026-12-19
@@ -136,21 +124,10 @@
       <guid isPermaLink="false">hanpun:84a1fdd566</guid>
       <pubDate>Mon, 14 Dec 2026 10:47:27 +0900</pubDate>
       <category>설문</category>
-      <description>경품: 조사 투썸커피 (100명)
+      <description>경품: 투썸 커피 &amp; 디저트 세트 (100명)
 참여: 설문 응답
 주최: 인천항만공사
 마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>프리랜서 SOS 카톡 친추-100명 1만 커피 깁티(추첨)</title>
-      <link>http://pf.kakao.com/_JcVIX</link>
-      <guid isPermaLink="false">hanpun:d6afeb0769</guid>
-      <pubDate>Mon, 14 Dec 2026 10:47:23 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 커피 (100명)
-참여: 링크에서 참여
-마감: 2026-12-16
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
@@ -239,19 +216,6 @@
 경품: 네이버페이 포인트 5000원권 (1,000명)
 참여: 인스타그램에서 참여
 주최: 한국쌀산업연합회
-마감: 2026-12-14
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>순수365 응원 댓글로 배민상품권 노리자</title>
-      <link>https://blog.naver.com/soonsoo_365/224494364033</link>
-      <guid isPermaLink="false">hanpun:eventhouse:sheet-807577856c</guid>
-      <pubDate>Mon, 14 Dec 2026 09:58:33 +0900</pubDate>
-      <category>댓글</category>
-      <description>순수365 응원 댓글로 배민상품권
-경품: 배달의민족 모바일상품권 1만원 (5명)
-참여: 네이버 블로그 댓글
-주최: 순수365
 마감: 2026-12-14
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -622,6 +586,39 @@
 참여: 설문 응답
 주최: 소식
 마감: 2026-12-14
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>C-투어버스 노선은? 퀴즈 이벤트 안내</title>
+      <link>https://tour.chungbuk.go.kr/www/selectBbsNttView.do?key=93&amp;bbsNo=6&amp;nttNo=23945</link>
+      <guid isPermaLink="false">hanpun:pubsearch:bsNttViewdokey93bbsNo6nttNo23945</guid>
+      <pubDate>Sun, 13 Dec 2026 02:17:51 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 경품 네이버페이 상품권 1만 원권 (60명)
+참여: 퀴즈 정답
+마감: 2026-12-20
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>2026 대한체육회TV 채널 만족도 조사(~20일)</title>
+      <link>https://www.youtube.com/@KSOCTV/posts</link>
+      <guid isPermaLink="false">hanpun:aeb5910e07</guid>
+      <pubDate>Sat, 12 Dec 2026 21:03:04 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 치킨 쿠폰 (5명)
+참여: 유튜브 설문 응답
+마감: 2026-12-20
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>CU 생초코딸기모찌 댓글</title>
+      <link>https://www.instagram.com/p/DguRam2B0n1/</link>
+      <guid isPermaLink="false">hanpun:7b4d6c2b1d</guid>
+      <pubDate>Sat, 12 Dec 2026 18:03:05 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: CU 모바일상품권 5,000원 (10명)
+참여: 인스타그램 댓글
+마감: 2026-12-16
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
