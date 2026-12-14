@@ -6,25 +6,13 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:09:40 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:12:45 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
-    <item>
-      <title>[#EVENT] #</title>
-      <link>https://www.instagram.com/reel/DghGn0YzuN3/</link>
-      <guid isPermaLink="false">hanpun:9ca5356a89</guid>
-      <pubDate>Tue, 15 Dec 2026 00:08:18 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 네이버 페이 5000원 [5명]
-참여: 인스타그램에서 참여
-주최: moev_global
-마감: 2026-12-16
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
     <item>
       <title>[EVENT] 2027년, 과기정통부는 어떤 미래를 준비하고 있을까요?</title>
       <link>https://blog.naver.com/with_msip/224510235709</link>
@@ -50,18 +38,6 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>MERRY 쓱7클럽</title>
-      <link>https://event.ssg.com/eventDetail.ssg?nevntId=1000000024815&amp;domainSiteNo=7018</link>
-      <guid isPermaLink="false">hanpun:87d858c216</guid>
-      <pubDate>Tue, 15 Dec 2026 00:08:18 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 스타벅스 아메리카노
-참여: 링크에서 참여
-주최: 이마트몰
-마감: 2026-12-16
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
       <title>&lt;2026-7호&gt; 미래형 교수학습 동향 브리프 발간 안내 (+독자 후기 이벤....)</title>
       <link>https://blog.naver.com/keyrdream/224508742695</link>
       <guid isPermaLink="false">hanpun:7a84853ef9</guid>
@@ -82,18 +58,6 @@
       <description>경품: 네이버페이 포인트 5,000원 권 (60명)
 참여: 네이버 블로그 구독
 주최: 한국건설기술연구원
-마감: 2026-12-16
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>12월 10일 오늘 마감 무료 이벤트 7건 | 다이슨 에어랩·카카오 5만원, ....</title>
-      <link>https://blog.naver.com/hansol1909/224510664568</link>
-      <guid isPermaLink="false">hanpun:f187b60584</guid>
-      <pubDate>Tue, 15 Dec 2026 00:08:17 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 다이슨 에어랩 버건디우드 70만원 상당 + 네이버페이 1만원권 100명, 101명 · 카카오톡 선물하기 5만원권 + GS25 모바일 상품권 5천원권 20명, 25명
-참여: 네이버 블로그에서 참여
-주최: 현실카뚜
 마감: 2026-12-16
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -599,6 +563,42 @@
 참여: 유튜브 댓글
 주최: 기본사회위원회
 마감: 2026-12-21
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>찾아가는 양조장 유튜브 구독</title>
+      <link>https://www.youtube.com/post/UgkxYXoawdwJTS-TPPwPfIiezoi-yIbVaa7B</link>
+      <guid isPermaLink="false">hanpun:myevent:1992984</guid>
+      <pubDate>Fri, 11 Dec 2026 20:33:08 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 올리브영 기프트카드 30,000원 (70명)
+참여: 유튜브 구독
+주최: 찾아가는 양조장
+마감: 2026-12-18
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[배송형체험모집] 브랜드 누적 판매 3만 건 이상! 노바요가 면 스판 긴팔 요가복 체험단 모집합니다.</title>
+      <link>https://forms.gle/pDXA2mYBFgygbQSy8</link>
+      <guid isPermaLink="false">hanpun:myevent:7392060</guid>
+      <pubDate>Fri, 11 Dec 2026 20:03:04 +0900</pubDate>
+      <category>체험단</category>
+      <description>경품: 링크에서 확인
+참여: 온라인 폼 신청
+주최: NOVA YOGA
+마감: 2026-12-18
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[민심마켓] 오라운트 커피 샘플러 10명 무료 퀴즈 (~12/17)</title>
+      <link>https://minsim.io/sponsored-quizzes/cmw4un8me007b4a014wo6q6cn</link>
+      <guid isPermaLink="false">hanpun:myevent:584231</guid>
+      <pubDate>Fri, 11 Dec 2026 20:03:00 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 오라운트 커피 샘플러 (10명)
+참여: 퀴즈 정답
+주최: 민심마켓
+마감: 2026-12-17
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>

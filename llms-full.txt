@@ -6,15 +6,15 @@
 
 - 언어: 한국어 · 비용: 무료(광고 게재) · 운영: 개인 운영
 - 문의: contact@hanpun.xyz
-- 이 문서 생성: 2026-12-15 00:08 · 목록 기준일: 2026-12-15
+- 이 문서 생성: 2026-12-15 00:11 · 목록 기준일: 2026-12-15
 - 문서 지도: [https://hanpun.xyz/llms.txt](https://hanpun.xyz/llms.txt)(짧은 요약) · [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)(AI 에이전트 지침) · [https://hanpun.xyz/agent.html](https://hanpun.xyz/agent.html)(사람이 읽는 같은 안내)
 
 ## 현재 상태
 
-- 진행 중 이벤트: 284건
-- 오늘 새로 올라온 이벤트: 10건
-- 마감일이 확인된 이벤트(캘린더 수록): 223건
-- 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 204건
+- 진행 중 이벤트: 281건
+- 오늘 새로 올라온 이벤트: 7건
+- 마감일이 확인된 이벤트(캘린더 수록): 220건
+- 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 201건
 
 ## 주요 랜딩 페이지 (조건별 모음)
 
@@ -24,16 +24,16 @@
 - [유형 · 퀴즈](https://hanpun.xyz/c/quiz.html): 퀴즈 이벤트 36건
 - [유형 · 설문](https://hanpun.xyz/c/survey.html): 설문 이벤트 59건
 - [유형 · 투표](https://hanpun.xyz/c/vote.html): 투표 이벤트 8건
-- [유형 · 댓글·SNS](https://hanpun.xyz/c/comment.html): 댓글·SNS 이벤트 75건
+- [유형 · 댓글·SNS](https://hanpun.xyz/c/comment.html): 댓글·SNS 이벤트 73건
 - [유형 · 선착순·즉석당첨](https://hanpun.xyz/c/instant.html): 선착순·100% 당첨 이벤트 36건
 - [유형 · 1분 컷](https://hanpun.xyz/c/quick.html): 1분 컷 이벤트 32건
-- [경품 · 커피·음료](https://hanpun.xyz/p/coffee.html): 커피·음료 경품 이벤트 89건
-- [경품 · 네이버페이](https://hanpun.xyz/p/naverpay.html): 네이버페이·포인트 지급 이벤트 46건
+- [경품 · 커피·음료](https://hanpun.xyz/p/coffee.html): 커피·음료 경품 이벤트 88건
+- [경품 · 네이버페이](https://hanpun.xyz/p/naverpay.html): 네이버페이·포인트 지급 이벤트 45건
 - [경품 · 치킨·피자·간식](https://hanpun.xyz/p/chicken.html): 치킨·피자·간식 경품 이벤트 20건
-- [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 96건
+- [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 95건
 - [경품 · 뷰티·생활](https://hanpun.xyz/p/beauty.html): 뷰티·생활용품 경품 이벤트 5건
 - [경품 · 디지털·가전](https://hanpun.xyz/p/tech.html): 디지털·가전 경품 이벤트 7건
-- [지역 · 전국](https://hanpun.xyz/r/nationwide.html): 지역 제한 없이 전국에서 참여 가능한 이벤트 204건
+- [지역 · 전국](https://hanpun.xyz/r/nationwide.html): 지역 제한 없이 전국에서 참여 가능한 이벤트 201건
 - [지역 · 서울](https://hanpun.xyz/r/seoul.html): 서울특별시 지역 이벤트 19건 (+ 전국 이벤트)
 - [지역 · 부산](https://hanpun.xyz/r/busan.html): 부산광역시 지역 이벤트 9건 (+ 전국 이벤트)
 - [지역 · 대구](https://hanpun.xyz/r/daegu.html): 대구광역시 지역 이벤트 3건 (+ 전국 이벤트)
@@ -59,7 +59,7 @@
 
 ### 오늘 마감되는 무료 커피 이벤트 찾고 있어요
 
-커피·음료 경품만 모은 https://hanpun.xyz/p/coffee.html 이 마감 임박 순입니다(현재 89건). 선착순·100% 당첨만 보려면 https://hanpun.xyz/c/instant.html(36건)을 함께 보세요.
+커피·음료 경품만 모은 https://hanpun.xyz/p/coffee.html 이 마감 임박 순입니다(현재 88건). 선착순·100% 당첨만 보려면 https://hanpun.xyz/c/instant.html(36건)을 함께 보세요.
 
 ### 본인인증 없는 초간단 30초 컷 설문
 
@@ -67,7 +67,7 @@
 
 ### 경쟁률 낮은 인스타 댓글 이벤트
 
-댓글·SNS 이벤트는 https://hanpun.xyz/c/comment.html(75건)에 모아 두었습니다. 카드마다 확인된 댓글 수·응모자 수가 표시되니 숫자가 적은 건부터 고르면 됩니다.
+댓글·SNS 이벤트는 https://hanpun.xyz/c/comment.html(73건)에 모아 두었습니다. 카드마다 확인된 댓글 수·응모자 수가 표시되니 숫자가 적은 건부터 고르면 됩니다.
 
 ### 직장인·대학생·주부가 할 만한 앱테크·설문
 
@@ -75,7 +75,7 @@
 
 ### 네이버페이·포인트 주는 이벤트
 
-https://hanpun.xyz/p/naverpay.html (46건)
+https://hanpun.xyz/p/naverpay.html (45건)
 
 ### 치킨·피자·간식 기프티콘
 
@@ -83,7 +83,7 @@ https://hanpun.xyz/p/chicken.html (20건)
 
 ### 상품권·기프티콘 경품
 
-https://hanpun.xyz/p/giftcard.html (96건)
+https://hanpun.xyz/p/giftcard.html (95건)
 
 ### 화장품·생활용품 체험 이벤트
 
@@ -107,7 +107,7 @@ https://hanpun.xyz/c/instant.html (36건). 선착순은 인원이 차면 조기 
 
 ### 지역 상관없이 전국에서 참여할 수 있는 이벤트
 
-https://hanpun.xyz/r/nationwide.html (204건)
+https://hanpun.xyz/r/nationwide.html (201건)
 
 ### 서울에서 참여할 이벤트
 
@@ -193,14 +193,14 @@ RSS https://hanpun.xyz/rss.xml · 텔레그램 https://t.me/eventhanpun · 카�
 - [부산광역시 북구] 희망북구 만족도 설문하고 상품권 받자 — 부산광역시 북구 · 모바일 상품권 5천원권 (200명) · 마감 2026-12-15 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321463.html
 - [TIME 액티브 ETF] 연금 고민 설문하고 투썸커피 받자 — TIME 액티브 ETF · 투썸플레이스 따뜻한 아메리카노R (200명) · 마감 2026-12-15 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321374.html
 - [시흥시] 평생학습 수요조사 참여하고 메가커피 받자 — 시흥시 · 전산 무작위 (200명) · 마감 2026-12-15 (오늘 마감) · https://hanpun.xyz/e/eventhouse-321362.html
-- [#EVENT] # — moev_global · 네이버 페이 5000원 [5명] · 마감 2026-12-16 (D-1) · https://hanpun.xyz/e/9ca5356a89.html
 - [EVENT] 2027년, 과기정통부는 어떤 미래를 준비하고 있을까요? — 과학기술정보통신부 · 네이버페이 포인트 5천 원 (10명) · 마감 2026-12-16 (D-1) · https://hanpun.xyz/e/9cf5b1f745.html
 - [크리스마스 이벤트] 산타가 딱 하나 준대요! 어떤 선물을 받고 싶으세요? — 서울시복지재단 · 네이버페이 상품권 1만 원권 (10명) · 마감 2026-12-16 (D-1) · https://hanpun.xyz/e/00803bd509.html
-- MERRY 쓱7클럽 — 이마트몰 · 스타벅스 아메리카노 · 마감 2026-12-16 (D-1) · https://hanpun.xyz/e/87d858c216.html
 - <2026-7호> 미래형 교수학습 동향 브리프 발간 안내 (+독자 후기 이벤....) — KIRD · 기프티콘 (5명) · 마감 2026-12-16 (D-1) · https://hanpun.xyz/e/7a84853ef9.html
 - [EVENT] 구독자가 뽑은 올해의 영상 — 한국건설기술연구원 · 네이버페이 포인트 5,000원 권 (60명) · 마감 2026-12-16 (D-1) · https://hanpun.xyz/e/822bfc7017.html
-- 12월 10일 오늘 마감 무료 이벤트 7건 | 다이슨 에어랩·카카오 5만원, .... — 현실카뚜 · 다이슨 에어랩 버건디우드 70만원 상당 + 네이버페이 1만원권 100명, 101명 · 카카오톡 선물하기 5… · 마감 2026-12-16 (D-1) · https://hanpun.xyz/e/f187b60584.html
 - #EVENT [장어가 맺어준 사이] 장어와 외교가 무슨 사이? 우리 식탁을 지킨 협상 뒷이야기 (외교부 X 해양수산부) — 외교부 Ministry of Foreign Affairs, Korea · 네이버페이 포인트 1만원 기프티콘 (10명) · 마감 2026-12-16 (D-1) · https://hanpun.xyz/e/541a328647.html
+- *사연모집* [댓글 이벤트🎁] [NH지갑참견] 유니폼만 30벌? 청첩장 모임은 오마카세? 이 맛에 버는 사람들 💸ᅵ2편 — NH농협상호금융 · 투썸플레이스 아메리카노 (R) (100명) · 마감 2026-12-16 (D-1) · https://hanpun.xyz/e/83345a2825.html
+- 인더스토리 이달의 PICK 미피 — 기타 · 저스트더치 미피 키링 (1명) · 편의점 상품권 5천원 (10명) · 마감 2026-12-16 (D-1) · https://hanpun.xyz/e/ca8398a5dc.html
+- 강해영 누리집 회원가입 이벤트 2차 (미리 크리스마스) — 강해영(강진·해남·영암) · 네이버페이 3만원 상품권 (10명) · 네이버페이 1만원 상품권 (100명) · 마감 2026-12-16 (D-1) · https://hanpun.xyz/e/d446522a6c.html
 
 ## AI 에이전트 이용 가이드
 
