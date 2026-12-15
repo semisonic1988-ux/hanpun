@@ -46,6 +46,11 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://hanpun.xyz/advertise.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://hanpun.xyz/weekly.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
@@ -324,6 +329,11 @@
     <loc>https://hanpun.xyz/agent.md</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/e/boards-x-echungnam-2132385110209233033.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://hanpun.xyz/e/pubsearch-mediahubseoulgokrarchives2020372.html</loc>
