@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:38:27 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:11:02 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>[한국전기안전공사] 팔로우 댓글 이벤트-네페5천~2만 총115명</title>
+      <link>https://www.instagram.com/p/Dg8zGBtouni/</link>
+      <guid isPermaLink="false">hanpun:413000d19b</guid>
+      <pubDate>Tue, 15 Dec 2026 11:04:25 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: 네이버페이 2만원권 모바일 쿠폰 (20명) · 네이버페이 1만원권 모바일 쿠폰 (45명) · 네이버페이 5천원권 모바일 쿠폰 (50명)
+참여: 인스타그램 팔로우·댓글
+주최: 한국전기안전공사
+마감: 2026-12-21
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>안정식당 토스트 굽기 즉당</title>
       <link>https://tossminiapp.com/s/nOiGJN3g</link>
@@ -599,18 +611,6 @@
       <description>경품: 치킨+콜라 기프티콘 (5명)
 참여: 유튜브에서 참여
 주최: 생보사 : 생명을 보듬는 사람들
-마감: 2026-12-17
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[소소마켓] [설문 이벤트] AI 작품 저작권, 어떻게 생각하세요?</title>
-      <link>https://blog.naver.com/naverschool/224504211926</link>
-      <guid isPermaLink="false">hanpun:4763fa9d8d</guid>
-      <pubDate>Tue, 15 Dec 2026 04:37:19 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 네이버페이 포인트 충전권 2,000원 (20명)
-참여: 네이버 블로그 설문 응답
-주최: 스쿨잼
 마감: 2026-12-17
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
