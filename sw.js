@@ -50,11 +50,17 @@ self.addEventListener('push', function (event) {
   if (data.closing && typeof data.closing === 'object') {
     event.waitUntil(
       caches.open('hanpun-state')
-        .then(function (cache) { return cache.match('/__hanpun_favs'); })
-        .then(function (res) { return res ? res.json() : []; })
-        .catch(function () { return []; })
-        .then(function (favs) {
-          favs = Array.isArray(favs) ? favs : [];
+        .then(function (cache) {
+          // 찜 중에서 이미 참여완료로 표시한 이벤트는 빼고 센다(2026-12-15)
+          return Promise.all([cache.match('/__hanpun_favs'), cache.match('/__hanpun_done')]);
+        })
+        .then(function (res) {
+          return Promise.all(res.map(function (r) { return r ? r.json().catch(function () { return []; }) : []; }));
+        })
+        .catch(function () { return [[], []]; })
+        .then(function (lists) {
+          var done = Array.isArray(lists[1]) ? lists[1] : [];
+          var favs = (Array.isArray(lists[0]) ? lists[0] : []).filter(function (id) { return done.indexOf(id) < 0; });
           var days = ['오늘', '내일'];
           for (var d = 0; d < days.length; d++) {
             var ids = data.closing[days[d]] || [];
