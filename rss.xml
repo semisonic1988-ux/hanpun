@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:40:21 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:13:32 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>'26년 기획예산처 정책 MVP 심사</title>
+      <link>https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&amp;qustnr_id=bea089b01d2447d7b4cc816e2798c4d0</link>
+      <guid isPermaLink="false">hanpun:sotong:bea089b01d2447d7b4cc816e2798c4d0</guid>
+      <pubDate>Tue, 15 Dec 2026 15:04:56 +0900</pubDate>
+      <category>투표</category>
+      <description>경품: 커피쿠폰 20,000원 (100명)
+참여: 투표
+주최: 기획예산처 기획조정실 정책기획관 혁신행정담당관
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>한국산업인력공단 기관명에 대한 인식 조사</title>
       <link>https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&amp;qustnr_id=4f1e55a8c4804967b5ebf30e62c13374</link>
@@ -597,18 +609,6 @@
       <description>경품: 편의점 모바일 상품권 3,000원 (300명)
 참여: 네이버 블로그 설문 응답
 주최: 한국주택금융공사
-마감: 2026-12-17
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2026 파주시 SNS 만족도조사</title>
-      <link>https://blog.naver.com/paju_si/224510879793</link>
-      <guid isPermaLink="false">hanpun:811f79b5f2</guid>
-      <pubDate>Tue, 15 Dec 2026 04:06:46 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: [다이소] 모바일 1만원 쿠폰, 파랑이 굿즈(인형키링, 얼굴키링) (70명)
-참여: 네이버 블로그 설문 응답
-주최: 파주시청
 마감: 2026-12-17
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
