@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:47:57 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:56:50 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -32,7 +32,7 @@
       <pubDate>Tue, 15 Dec 2026 07:13:07 +0900</pubDate>
       <category>기타</category>
       <description>경품: 꽝 없는 랜덤 경품 (즉시 당첨)
-참여: 댓글·공유
+참여: 링크에서 참여
 마감: 상시
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
