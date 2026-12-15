@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:14:03 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:47:57 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -26,7 +26,7 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>안정식당 토스트 굽기 즉당</title>
+      <title>토스 안정식당 토스트 굽기</title>
       <link>https://tossminiapp.com/s/nOiGJN3g</link>
       <guid isPermaLink="false">hanpun:dcc5b2d7d5</guid>
       <pubDate>Tue, 15 Dec 2026 07:13:07 +0900</pubDate>
@@ -417,7 +417,7 @@
       <description>경품: 커피 쿠폰 (15명)
 참여: 네이버 블로그 퀴즈 정답
 주최: 대구시마을공동체만들기지원센터
-마감: 2026-12-17
+마감: 2026-12-16
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
