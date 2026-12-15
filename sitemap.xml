@@ -131,6 +131,21 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://hanpun.xyz/guide-announce.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/guide-firstcome.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/guide-youtube.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://hanpun.xyz/rss.xml</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
@@ -329,6 +344,11 @@
     <loc>https://hanpun.xyz/agent.md</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://hanpun.xyz/e/myevent-996783.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://hanpun.xyz/e/boards-x-echungnam-2132385110209233033.html</loc>
@@ -671,11 +691,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://hanpun.xyz/e/b50eb6088e.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://hanpun.xyz/e/11cc26240c.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
@@ -901,11 +916,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://hanpun.xyz/e/boards-1365articleoffset0articlelimit10.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://hanpun.xyz/e/9c56071e75.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
@@ -1062,11 +1072,6 @@
   </url>
   <url>
     <loc>https://hanpun.xyz/e/pubsearch-obbscttsn2612100003key2210200045.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hanpun.xyz/e/pubsearch-202612111310547297c048s-codec400.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
@@ -1322,11 +1327,6 @@
   </url>
   <url>
     <loc>https://hanpun.xyz/e/boards-183nttno363844key1472nttshowpd36.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hanpun.xyz/e/eventskr-314.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
@@ -1756,11 +1756,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://hanpun.xyz/e/3240a2ed3d.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://hanpun.xyz/e/28a20f75ab.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
@@ -1897,11 +1892,6 @@
   </url>
   <url>
     <loc>https://hanpun.xyz/e/eventhouse-321810.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hanpun.xyz/e/myevent-52629469.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
@@ -2227,11 +2217,6 @@
   </url>
   <url>
     <loc>https://hanpun.xyz/e/myevent-370438.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hanpun.xyz/e/rewardrank-ev-20261108-24.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>

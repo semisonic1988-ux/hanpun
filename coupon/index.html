@@ -100,6 +100,18 @@ a{color:var(--brand)}
 .header-search .search-clear:hover{background:#e2e5ee; color:var(--ink)}
 .header-search .search-clear:not([hidden]){display:grid}
 .header-search .search-clear:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:1px}
+/* 최근 검색어(2026-12-15) */
+.q-recent{position:absolute; left:0; right:0; top:calc(100% + 6px); z-index:60; padding:8px 6px 6px; border:1px solid var(--line); border-radius:14px; background:var(--surface); box-shadow:0 10px 28px rgba(17,24,39,.14); text-align:left}
+.q-recent[hidden]{display:none}
+.q-recent-head{display:flex; align-items:center; justify-content:space-between; padding:0 8px 6px; color:var(--muted); font-size:12px; font-weight:700}
+.q-recent-all{border:0; background:none; color:var(--muted); font:inherit; font-size:12px; cursor:pointer; padding:2px 4px}
+.q-recent ul{list-style:none; margin:0; padding:0}
+.q-recent li{display:flex; align-items:center}
+.q-recent-word{flex:1 1 auto; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; border:0; background:none; color:var(--ink); font:inherit; font-size:14px; text-align:left; padding:9px 8px; border-radius:9px; cursor:pointer}
+.q-recent-word::before{content:"🕘"; margin-right:8px; font-size:12px; opacity:.6}
+.q-recent-word:hover{background:var(--surface-2, #f4f5f9)}
+.q-recent-del{flex:0 0 auto; width:30px; height:30px; border:0; border-radius:50%; background:none; color:#9aa0ad; font:inherit; font-size:16px; cursor:pointer}
+.q-recent-del:hover{background:#eef0f6; color:var(--ink)}
 .header-actions{flex-shrink:0; display:flex; align-items:center; gap:8px}
 .header-nav{position:relative; display:flex; align-items:center; gap:2px; padding:0 2px; margin-left:2px}
 .header-nav .nav-item{appearance:none; border:0; background:none; font:inherit; font-size:13px; font-weight:600; letter-spacing:-0.02em; color:var(--ink-2); padding:8px 10px 10px; border-radius:8px; cursor:pointer; white-space:nowrap; text-decoration:none; transition:color .15s ease, background .15s ease}
@@ -238,7 +250,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       <a class="nav-item" href="/index.html#mine" data-nav="mine">⭐ 내 활동<span class="nav-badge" id="nav-mine-n" hidden></span></a>
       <span class="nav-ink" id="nav-ink" aria-hidden="true"></span>
     </nav>
-    <span class="header-count">진행 중 <b>384</b></span>
+    <span class="header-count">진행 중 <b>378</b></span>
     <form class="header-search" action="/index.html" method="get" role="search">
       <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg></span>
       <label class="sr-only" for="q">이벤트 검색</label>
@@ -322,7 +334,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       <p class="foot-channels">알림 채널 · <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램 채널 @eventhanpun</a><span aria-hidden="true"> · </span><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a></p>
       <strong>한푼줍줍</strong><br>
       정확한 참여 조건은 주최 측 원문을 확인해 주세요.<br>
-      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · <a href="/advertise.html">이벤트 등록·광고 안내</a> · 최종 업데이트 2026-12-15 22:14
+      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · <a href="/advertise.html">이벤트 등록·광고 안내</a> · 최종 업데이트 2026-12-15 23:25
       <p class="foot-notice">※ 이 사이트가 정리한 이벤트 목록·요약 데이터의 <b>무단 복제·재배포 및 유사 서비스·미러 사이트 구축은 금지</b>합니다. 개인 알림(메모·RSS·캘린더)과 AI 검색·요약에서 출처를 밝혀 참조하는 경우 외의 사용은 제한됩니다. 자세한 내용은 <a href="/about.html#copyright">저작권과 이용 조건</a>을 보세요.</p>
       <div class="foot-extra">AI 비서·에이전트용: <a href="/agent.html">에이전트 안내</a> · <a href="/llms.txt">llms.txt</a> · <a href="/llms-full.txt">llms-full.txt</a> · <a href="/agent.md">agent.md</a></div>
       <div class="foot-extra">한푼줍줍 소개 글: <a href="https://dreamboat.kr/discover/hanpun-prize-event-public-survey-quiz-collection" target="_blank" rel="noopener">드림보트(Dreamboat) 앱·서비스 소개</a></div>
@@ -485,6 +497,91 @@ footer{border-top:1px solid var(--line); background:#fff}
     }
   });
   sync();
+})();
+
+/* 🕘 최근 검색어(2026-12-15) — 검색창을 누르고 비어 있으면 최근 검색어 8개를 보여 준다.
+   이 브라우저(localStorage)에만 남고, 하나씩 또는 전체를 지울 수 있다. */
+(function () {
+  var input = document.getElementById('q');
+  if (!input || !input.parentNode) return;
+  var KEY = 'hanpun_recent_q';
+  var MAX = 8;
+  var wrap = input.parentNode;
+  var form = wrap.tagName === 'FORM' ? wrap : null;
+  var box = document.createElement('div');
+  box.className = 'q-recent';
+  box.hidden = true;
+  wrap.appendChild(box);
+
+  function load() {
+    try {
+      var list = JSON.parse(localStorage.getItem(KEY) || '[]');
+      return Array.isArray(list) ? list.filter(function (w) { return typeof w === 'string' && w; }) : [];
+    } catch (e) { return []; }
+  }
+  function store(list) {
+    try { localStorage.setItem(KEY, JSON.stringify(list.slice(0, MAX))); } catch (e) {}
+  }
+  function remember(word) {
+    word = (word || '').replace(/\s+/g, ' ').trim();
+    if (word.length < 2 || word.length > 30) return;
+    var list = load().filter(function (w) { return w !== word; });
+    list.unshift(word);
+    store(list);
+  }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
+  function hide() { box.hidden = true; }
+  function show() {
+    var list = load();
+    if (input.value || !list.length) { hide(); return; }
+    var html = '<div class="q-recent-head"><span>최근 검색어</span><button type="button" class="q-recent-all">전체 삭제</button></div><ul>';
+    for (var i = 0; i < list.length; i += 1) {
+      html += '<li><button type="button" class="q-recent-word" data-w="' + esc(list[i]) + '">' + esc(list[i]) + '</button>'
+        + '<button type="button" class="q-recent-del" data-w="' + esc(list[i]) + '" aria-label="' + esc(list[i]) + ' 지우기">×</button></li>';
+    }
+    box.innerHTML = html + '</ul>';
+    box.hidden = false;
+  }
+  function run(word) {
+    input.value = word;
+    remember(word);
+    hide();
+    if (form) { form.submit(); return; }
+    var evt;
+    try { evt = new Event('input', { bubbles: true }); } catch (e) { evt = document.createEvent('Event'); evt.initEvent('input', true, true); }
+    input.dispatchEvent(evt);
+    try { input.blur(); } catch (e) {}
+  }
+
+  // 누른 직후 검색창이 포커스를 잃어 목록이 닫히지 않게 mousedown을 막는다
+  box.addEventListener('mousedown', function (ev) { ev.preventDefault(); });
+  box.addEventListener('click', function (ev) {
+    var t = ev.target;
+    if (!t || !t.classList) return;
+    if (t.classList.contains('q-recent-word')) run(t.getAttribute('data-w') || '');
+    else if (t.classList.contains('q-recent-del')) {
+      var w = t.getAttribute('data-w');
+      store(load().filter(function (x) { return x !== w; }));
+      show();
+    } else if (t.classList.contains('q-recent-all')) {
+      store([]);
+      hide();
+    }
+  });
+  input.addEventListener('focus', show);
+  input.addEventListener('blur', function () { setTimeout(hide, 120); });
+  var idle = null;
+  input.addEventListener('input', function () {
+    if (input.value) hide(); else if (document.activeElement === input) show();
+    // 입력을 멈추고 1.5초 지나면 검색어로 남긴다(목록 화면은 따로 '검색' 버튼이 없다)
+    if (idle) clearTimeout(idle);
+    idle = setTimeout(function () { remember(input.value); }, 1500);
+  });
+  input.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Enter') { remember(input.value); hide(); }
+    if (ev.key === 'Escape') hide();
+  });
+  if (form) form.addEventListener('submit', function () { remember(input.value); });
 })();
 
 /* 📱 휴대폰 메뉴(2026-12-10) — 검색 펼치기 · 전체 메뉴 판 · 아래 고정 메뉴 */
