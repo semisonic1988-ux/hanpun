@@ -6,13 +6,73 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 01:45:48 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:17:09 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>2026 인천문화예술회관 공연 톺아보기</title>
+      <link>https://blog.naver.com/artspr/224518805634</link>
+      <guid isPermaLink="false">hanpun:6e6a21ad07</guid>
+      <pubDate>Thu, 17 Dec 2026 02:09:38 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 크리스피 크림 도넛 오리지널, 글레이즈드 하프더즌 (10명)
+참여: 네이버 블로그에서 참여
+주최: 인천문화예술회관
+마감: 2026-12-20
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>대전광역시 동구 SNS 채널 만족도조사</title>
+      <link>https://blog.naver.com/djdonggu/224507426604</link>
+      <guid isPermaLink="false">hanpun:586131afad</guid>
+      <pubDate>Thu, 17 Dec 2026 02:09:38 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 네이버페이 기프티콘 5천 원권 (90명)
+참여: 네이버 블로그 설문 응답
+주최: 대전 동구청
+마감: 2026-12-20
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[2026년 12월 이벤트] 우주로 넓어지는 대한민국의 외교!</title>
+      <link>https://blog.naver.com/mofakr/224491255603</link>
+      <guid isPermaLink="false">hanpun:63b002d33f</guid>
+      <pubDate>Thu, 17 Dec 2026 02:09:38 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 이디야커피 HOT화이트초콜릿(L) 모바일쿠폰 (20명)
+참여: 네이버 블로그에서 참여
+주최: 외교부
+마감: 2026-12-20
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>Christmas Wish Event</title>
+      <link>https://www.instagram.com/p/DgomZh3k0_0/</link>
+      <guid isPermaLink="false">hanpun:8b81397955</guid>
+      <pubDate>Thu, 17 Dec 2026 02:09:37 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 2027 볼보 다이어리·캘린더 세트 (30명)
+참여: 인스타그램에서 참여
+주최: 볼보 코오롱오토모티브
+마감: 2026-12-20
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[11월 유튜브 이벤트] 성수로운 닥터 '리뉴비온 3총사' 좋아요</title>
+      <link>https://blog.naver.com/bbclinic5423100/224491542482</link>
+      <guid isPermaLink="false">hanpun:3387c87d88</guid>
+      <pubDate>Thu, 17 Dec 2026 02:09:37 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 아메리카노 기프티콘, 총 10명 · 1인 1매
+참여: 네이버 블로그 좋아요
+주최: 봉봉성형외과의원
+마감: 2026-12-20
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>2026 한국의료기기안전정보원 SNS 만족도 조사</title>
       <link>https://blog.naver.com/nids_md/224515966117</link>
@@ -550,66 +610,6 @@
       <description>경품: 올리브영 기프트카드 5,000원권 (111명)
 참여: 인스타그램 설문 응답
 주최: 서울문화재단
-마감: 2026-12-18
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>우리밀당지도 최애 국산밀 댓글</title>
-      <link>https://www.instagram.com/p/Dgwn2A4vVpO/</link>
-      <guid isPermaLink="false">hanpun:6b61697168</guid>
-      <pubDate>Tue, 15 Dec 2026 06:41:01 +0900</pubDate>
-      <category>댓글</category>
-      <description>경품: 네이버페이 5,000원권 (60명)
-참여: 인스타그램 댓글
-주최: 우리밀당지도
-마감: 2026-12-18
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>'KICTERVIEW'시즌2 5탄 - 유튜브 퀴즈</title>
-      <link>https://blog.naver.com/feel_kict/224512658959</link>
-      <guid isPermaLink="false">hanpun:005859609c</guid>
-      <pubDate>Tue, 15 Dec 2026 06:41:01 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 베이커리 상품권 1만원권 (10명)
-참여: 네이버 블로그 퀴즈 정답
-주최: 한국건설기술연구원
-마감: 2026-12-18
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>신용보증기금 유튜브 댓글 이벤트 - 레티널</title>
-      <link>https://blog.naver.com/hopekodit/224510898591</link>
-      <guid isPermaLink="false">hanpun:9847ef7879</guid>
-      <pubDate>Tue, 15 Dec 2026 06:41:01 +0900</pubDate>
-      <category>댓글</category>
-      <description>경품: 네이버페이 5,000원 포인트 쿠폰 (40명)
-참여: 네이버 블로그 댓글
-주최: 신용보증기금
-마감: 2026-12-18
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>득 보는 경제이야기 감상평 이벤트</title>
-      <link>https://www.youtube.com/post/UgkxfELvLQbAfDgzdfnSAm9tei9xGc9CK9Ze</link>
-      <guid isPermaLink="false">hanpun:fa5cc913c1</guid>
-      <pubDate>Tue, 15 Dec 2026 06:41:01 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 네이버페이 5,000원 쿠폰 (100명)
-참여: 유튜브 댓글
-주최: 문화비 소득공제
-마감: 2026-12-18
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2026 전북 생태관광 · 삼천리길, 연말 감사</title>
-      <link>https://blog.naver.com/jeonbukecotour2/224494192919</link>
-      <guid isPermaLink="false">hanpun:5cb57ed2c2</guid>
-      <pubDate>Tue, 15 Dec 2026 06:41:01 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 올리브영 모바일상품권 5,000원권 (16명)
-참여: 네이버 블로그에서 참여
-주최: 전북 생태관광 천리길
 마감: 2026-12-18
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
