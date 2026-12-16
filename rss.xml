@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 14:15:27 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:39:10 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -21,19 +21,7 @@
       <category>퀴즈</category>
       <description>경품: 네이버페이 5천원 상품권 (50명)
 참여: 유튜브 퀴즈 정답
-주최: 플랜비
-마감: 2026-12-18
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>전주 연말 회식 장소 추천 | 효자동 자연정가 양평해장국 효자직영점 연말 회식 지원 이벤트 (현수막 제작)</title>
-      <link>https://blog.naver.com/jayeon_jeongga/224511430129</link>
-      <guid isPermaLink="false">hanpun:03f189cfe2</guid>
-      <pubDate>Wed, 16 Dec 2026 13:51:53 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 4인 이상 모인 분 모두에게 숙취해소제 1인 1개, 12인 이상 모임 이름 넣은 맞춤 현수막 제작 &amp; 게시 (숙취해소제는 성인 대상, 수량 소진 시 종료 · 현수막은 18시 이후 예약, 하루 2팀)
-참여: 네이버 블로그에서 참여
-주최: 자연정가
+주최: 대외경제정책연구원(KIEP)
 마감: 2026-12-18
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -43,7 +31,7 @@
       <guid isPermaLink="false">hanpun:0eb74dc711</guid>
       <pubDate>Wed, 16 Dec 2026 13:51:53 +0900</pubDate>
       <category>댓글</category>
-      <description>경품: 모바일 문화상품권 (20명)
+      <description>경품: 모바일 문화상품권 5,000원 (20명)
 참여: 인스타그램 댓글
 주최: 천안시도서관본부
 마감: 2026-12-18
@@ -609,6 +597,18 @@
       <description>경품: 네이버페이 1만원 권 (15명)
 참여: 유튜브 설문 응답
 주최: HSAD
+마감: 2026-12-17
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>정읍시의회 연말 응원 댓글</title>
+      <link>https://blog.naver.com/jeongeupcouncil/224512157610</link>
+      <guid isPermaLink="false">hanpun:17343bb6af</guid>
+      <pubDate>Tue, 15 Dec 2026 05:36:51 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: 네이버페이 금액권 2만원 (25명)
+참여: 네이버 블로그 댓글
+주최: 정읍시의회
 마감: 2026-12-17
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
