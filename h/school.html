@@ -195,13 +195,30 @@ footer{border-top:1px solid var(--line); background:#fff}
 .menu-sheet[hidden]{display:none}
 .menu-panel{width:100%; max-width:560px; background:#fff; border-radius:20px 20px 0 0; padding:8px 16px calc(18px + env(safe-area-inset-bottom)); animation:hp-sheet-up .26s cubic-bezier(.22,.9,.24,1)}
 .menu-handle{width:38px; height:4px; border-radius:4px; background:#d9dce6; margin:4px auto 12px}
-.menu-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:0; padding:0; list-style:none}
-.menu-grid a{display:flex; align-items:center; min-height:46px; padding:0 14px; border:1px solid var(--line); border-radius:12px; color:var(--ink); font-size:14px; font-weight:700; text-decoration:none; background:var(--surface-2)}
+.menu-panel{max-height:88vh; overflow-y:auto; overscroll-behavior:contain}
+.menu-grid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px; margin:0; padding:0; list-style:none}
+.menu-grid a{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:7px; min-height:78px; padding:10px 4px; border-radius:14px; color:var(--ink); font-size:12.5px; font-weight:700; text-decoration:none; text-align:center; line-height:1.25; letter-spacing:-.02em; transition:background .15s}
+.menu-grid a:hover{background:var(--surface-2)}
 .menu-grid a:active{background:#eef0f7}
-.menu-sub{margin:14px 2px 0; font-size:12px; color:var(--muted)}
-.menu-group{grid-column:1 / -1; margin:8px 2px 0; font-size:12px; font-weight:800; color:var(--muted); letter-spacing:-.01em}
-.menu-group span{margin-left:4px; font-size:10.5px; color:#fff; background:#4f46e5; border-radius:999px; padding:1px 6px; vertical-align:1px}
-.menu-sub a{color:var(--ink-2); font-weight:700; margin-right:12px}
+.menu-grid .mi{display:flex; align-items:center; justify-content:center; width:40px; height:40px; border-radius:12px}
+.menu-grid .mi svg{display:block}
+.menu-grid .ml{display:block; word-break:keep-all}
+.tone-indigo .mi{background:#eef0ff; color:#4f46e5}
+.tone-rose .mi{background:#fff0f1; color:#e11d48}
+.tone-teal .mi{background:#e8f8f5; color:#0f9f8a}
+.tone-amber .mi{background:#fff6e5; color:#d97706}
+.tone-slate .mi{background:#f1f3f7; color:#5b6478}
+.m-beta{display:inline-block; margin-left:2px; padding:1px 5px; border-radius:999px; background:#4f46e5; color:#fff; font-size:9.5px; font-weight:800; line-height:1.4; vertical-align:2px; letter-spacing:0}
+.menu-group{margin:14px 4px 6px; font-size:12px; font-weight:800; color:var(--muted); letter-spacing:-.01em}
+.menu-group:first-of-type{margin-top:2px}
+.menu-list{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:8px; margin:0; padding:6px 4px; list-style:none; background:var(--surface-2); border-radius:14px}
+.menu-list a{display:flex; align-items:center; justify-content:space-between; min-height:40px; padding:0 10px; border-radius:10px; color:var(--ink-2); font-size:13.5px; font-weight:600; text-decoration:none}
+.menu-list a::after{content:""; width:6px; height:6px; border-right:1.6px solid #b6bccb; border-top:1.6px solid #b6bccb; transform:rotate(45deg); margin-left:6px; flex:none}
+.menu-list a:active{background:#e9ecf3}
+.menu-sub{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:14px 4px 0; font-size:12px; color:var(--muted)}
+.menu-sub span{margin-right:2px; font-weight:700}
+.menu-sub a{padding:6px 11px; border:1px solid var(--line); border-radius:999px; color:var(--ink-2); font-weight:700; text-decoration:none; background:#fff}
+@media(max-width:340px){.menu-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @keyframes hp-sheet-up{from{transform:translateY(100%)}to{transform:none}}
 @media (max-width:720px){
   .header-inner{padding:10px 14px; flex-wrap:nowrap}
@@ -345,7 +362,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       <a class="nav-item" href="/index.html#mine" data-nav="mine">⭐ 내 활동<span class="nav-badge" id="nav-mine-n" hidden></span></a>
       <span class="nav-ink" id="nav-ink" aria-hidden="true"></span>
     </nav>
-    <span class="header-count">진행 중 <b>360</b></span>
+    <span class="header-count">진행 중 <b>367</b></span>
     <form class="header-search" action="/index.html" method="get" role="search">
       <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg></span>
       <label class="sr-only" for="q">이벤트 검색</label>
@@ -369,16 +386,19 @@ footer{border-top:1px solid var(--line); background:#fff}
 <div class="menu-sheet" id="menu-sheet" role="dialog" aria-modal="true" aria-label="전체 메뉴" hidden>
   <div class="menu-panel">
     <div class="menu-handle" aria-hidden="true"></div>
+    <p class="menu-group">바로가기</p>
     <ul class="menu-grid">
-      <li><a href="/index.html#events">이벤트 전체</a></li>
-      <li><a href="/index.html#closed">마감·발표</a></li>
-      <li><a href="/apptech.html">앱테크·설문</a></li>
-      <li><a href="/index.html#hot">인기 TOP</a></li>
-      <li><a href="/archive.html">지난 이벤트</a></li>
-      <li><a href="/index.html#mine">⭐ 내 활동</a></li>
-      <li><a href="/weekly.html">이번 주 추천</a></li>
-      <li><a href="/coupon/?from=menu">쿠폰 <small>베타</small></a></li>
-      <li class="menu-group">가이드</li>
+      <li><a href="/index.html#events" class="tone-indigo"><span class="mi" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="ml">이벤트 전체</span></a></li>
+      <li><a href="/index.html#closed" class="tone-rose"><span class="mi" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></span><span class="ml">마감·발표</span></a></li>
+      <li><a href="/apptech.html" class="tone-teal"><span class="mi" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span><span class="ml">앱테크·설문</span></a></li>
+      <li><a href="/index.html#hot" class="tone-amber"><span class="mi" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4 0 7-2.7 7-6.8 0-3.5-2.4-5.6-4-7.7-.6 2-1.6 3-3 3.5.3-3-1-6.3-3.5-9C8 5 5 8.4 5 15.2 5 19.3 8 22 12 22z"/></svg></span><span class="ml">인기 TOP</span></a></li>
+      <li><a href="/archive.html" class="tone-slate"><span class="mi" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v10a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19V9M10 13h4"/></svg></span><span class="ml">지난 이벤트</span></a></li>
+      <li><a href="/index.html#mine" class="tone-amber"><span class="mi" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><span class="ml">내 활동</span></a></li>
+      <li><a href="/weekly.html" class="tone-indigo"><span class="mi" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span class="ml">이번 주 추천</span></a></li>
+      <li><a href="/coupon/?from=menu" class="tone-teal"><span class="mi" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M10 6v12" stroke-dasharray="2 2.5"/></svg></span><span class="ml">쿠폰 <b class="m-beta">베타</b></span></a></li>
+    </ul>
+    <p class="menu-group">가이드 · 안내</p>
+    <ul class="menu-list">
       <li><a href="/guides.html">이벤트 가이드</a></li>
       <li><a href="/guide.html#tips">이용 팁</a></li>
       <li><a href="/guide.html#faq">자주 묻는 질문</a></li>
@@ -388,7 +408,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       <li><a href="/terms.html">이용약관</a></li>
       <li><a href="/privacy.html">개인정보처리방침</a></li>
     </ul>
-    <p class="menu-sub">알림 채널 · <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램</a><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅</a><a href="/rss.xml">RSS</a></p>
+    <p class="menu-sub"><span>알림 받기</span><a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램</a><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡</a><a href="/rss.xml">RSS</a></p>
   </div>
 </div>
 <main class="seo-wrap" id="top">
@@ -579,7 +599,7 @@ footer{border-top:1px solid var(--line); background:#fff}
       <p class="foot-channels">알림 채널 · <a href="https://t.me/eventhanpun" target="_blank" rel="noopener">텔레그램 채널 @eventhanpun</a><span aria-hidden="true"> · </span><a href="https://open.kakao.com/o/g2ZpnGYi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a></p>
       <strong>한푼줍줍</strong><br>
       정확한 참여 조건은 주최 측 원문을 확인해 주세요.<br>
-      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · <a href="/advertise.html">이벤트 등록·광고 안내</a> · 최종 업데이트 2026-12-16 12:54
+      광고·제휴 문의: <a href="mailto:contact@hanpun.xyz">contact@hanpun.xyz</a> · <a href="/advertise.html">이벤트 등록·광고 안내</a> · 최종 업데이트 2026-12-16 13:28
       <p class="foot-notice">※ 이 사이트가 정리한 이벤트 목록·요약 데이터의 <b>무단 복제·재배포 및 유사 서비스·미러 사이트 구축은 금지</b>합니다. 개인 알림(메모·RSS·캘린더)과 AI 검색·요약에서 출처를 밝혀 참조하는 경우 외의 사용은 제한됩니다. 자세한 내용은 <a href="/about.html#copyright">저작권과 이용 조건</a>을 보세요.</p>
       <div class="foot-extra">AI 비서·에이전트용: <a href="/agent.html">에이전트 안내</a> · <a href="/llms.txt">llms.txt</a> · <a href="/llms-full.txt">llms-full.txt</a> · <a href="/agent.md">agent.md</a></div>
       <div class="foot-extra">한푼줍줍 소개 글: <a href="https://dreamboat.kr/discover/hanpun-prize-event-public-survey-quiz-collection" target="_blank" rel="noopener">드림보트(Dreamboat) 앱·서비스 소개</a></div>
