@@ -6,13 +6,61 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:49:28 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:29:25 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>2026 당진시 SNS 만족도조사 이벤트 안내</title>
+      <link>https://blog.naver.com/dangjin2030/224515779111</link>
+      <guid isPermaLink="false">hanpun:c1dfc57d95</guid>
+      <pubDate>Thu, 17 Dec 2026 13:15:43 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 투썸플레이스 스초생케이크, BBQ 황올반 양념반 세트, 메가커피 달콤한 하루 세트 (50명)
+참여: 네이버 블로그 설문 응답
+주최: 당찬당진
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>보다 BODA X 수도권대기환경청영상 시청 퀴즈</title>
+      <link>https://blog.naver.com/blueskymamo/224510905986</link>
+      <guid isPermaLink="false">hanpun:ee035605f2</guid>
+      <pubDate>Thu, 17 Dec 2026 13:15:43 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 통새우 와퍼세트 (20명)
+참여: 네이버 블로그 퀴즈 정답
+주최: 수도권대기환경청
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>2026 조아용TV 유튜브 만족도 조사 이벤트!</title>
+      <link>https://www.youtube.com/watch?v=VmqOQ45cItM</link>
+      <guid isPermaLink="false">hanpun:206e99510b</guid>
+      <pubDate>Thu, 17 Dec 2026 13:15:43 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: GS25 상품권 (30,000원 상당) (20명)
+참여: 유튜브 설문 응답
+주최: 용인시 조아용TV
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[소상공인시장진흥공단] 소상공인 디지털 수준진단 서비스 및 참여 이벤트 안내 (~1/15(금))</title>
+      <link>https://gurosen.or.kr/bbs/board.php?bo_table=B31&amp;wr_id=4527</link>
+      <guid isPermaLink="false">hanpun:boards:rbbsboardphpbo_tableB31wr_id4527</guid>
+      <pubDate>Thu, 17 Dec 2026 12:31:28 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 상품 : 온누리상품권 3만원권(50명), 1만원권(100명)
+참여: 링크에서 참여
+주최: 소상공인시장진흥공단
+마감: 2027-01-15
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>한국장애인고용공단 유튜브 팔로우</title>
       <link>https://blog.naver.com/kead1/224519897184</link>
@@ -563,54 +611,6 @@
       <description>경품: 본죽 모바일 금액권 1만원권 (10명)
 참여: 유튜브 퀴즈 정답
 주최: 세종사이버대학교
-마감: 2026-12-20
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>선물 고민 끝! 쇼핑퀸 고소영이 직접 써보고 엄선한 연말 선물 10종 싹다공개 (광고X, 내돈내산)</title>
-      <link>https://www.youtube.com/watch?v=mqsvr0jCR-g</link>
-      <guid isPermaLink="false">hanpun:8a9d406505</guid>
-      <pubDate>Thu, 17 Dec 2026 05:12:56 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 고소영 종합선물세트 (5명)
-참여: 유튜브에서 참여
-주최: 고소영
-마감: 2026-12-20
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>미세먼지 저감 실천 인증</title>
-      <link>https://blog.naver.com/sacheoncity/224508777050</link>
-      <guid isPermaLink="false">hanpun:6b12c57659</guid>
-      <pubDate>Thu, 17 Dec 2026 05:12:56 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 다이소 모바일 상품권 1만 원 상당, 이마트 모바일 상품권 2만 원 상당 (30명)
-참여: 네이버 블로그에서 참여
-주최: 사천시청
-마감: 2026-12-20
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[이게모냥]정부는 무주택 근로자 등의 주거비 부담을 덜기 위해 2027년부터 연말정산 때 월세에 대한 혜택의 연간 공제대상 금액 한도를 확대합니다. 이 혜택은 무엇일까요?</title>
-      <link>https://blog.naver.com/mofe_korea/224515515499</link>
-      <guid isPermaLink="false">hanpun:24023f7c50</guid>
-      <pubDate>Thu, 17 Dec 2026 04:11:53 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 커피 쿠폰 (10명)
-참여: 네이버 블로그 설문 응답
-주최: 재정경제부
-마감: 2026-12-20
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>새만금개발공사 홈페이지 만족도 조사 이벤트 (~12/20)</title>
-      <link>https://blog.naver.com/sdco123/224512098527</link>
-      <guid isPermaLink="false">hanpun:a81c15dcc3</guid>
-      <pubDate>Thu, 17 Dec 2026 04:11:53 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 이디야커피 아이스 아메리카노 모바일 상품권 (60명)
-참여: 네이버 블로그 설문 응답
-주최: 새만금개발공사
 마감: 2026-12-20
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
