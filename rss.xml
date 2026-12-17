@@ -6,13 +6,37 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:43:28 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:05:07 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>서천여행 사행시 챌린지</title>
+      <link>https://www.instagram.com/p/Dgouf-ZDzdG/</link>
+      <guid isPermaLink="false">hanpun:ce71e47b7a</guid>
+      <pubDate>Fri, 18 Dec 2026 02:03:23 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 배스킨라빈스 상품권 5,000원권 (40명)
+참여: 인스타그램 퀴즈 정답
+주최: 서천여행
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>연말 기념 크리스마스 + 겨울 인스타 스토리 꾸미기 스티커 모음.zip (+피자 무료 쿠폰 EVENT)</title>
+      <link>https://blog.naver.com/papa_mania/224502863597</link>
+      <guid isPermaLink="false">hanpun:47e5c60e38</guid>
+      <pubDate>Fri, 18 Dec 2026 02:03:23 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 파파존스 피자 쿠폰(L) (3명)
+참여: 네이버 블로그에서 참여
+주최: 파파존스
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>산타 냥이의 크리스마스 선물 왔다냥! SNS 팔로우</title>
       <link>https://www.instagram.com/p/DgoMy3qExoA/</link>
@@ -120,6 +144,54 @@
 참여: 네이버 블로그 팔로우
 주최: NH Amundi자산운용
 마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[코지마] 연말 선물 초이스 댓글</title>
+      <link>https://www.instagram.com/p/DhCsyCNEowr/</link>
+      <guid isPermaLink="false">hanpun:cb4b01785a</guid>
+      <pubDate>Fri, 18 Dec 2026 01:56:36 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: 코지스툴 부클레 에디션 (1명) · 신세계백화점 상품권 10만원권 (3명) · 홀리데이 투썸 케이크 기프티콘 (5명)
+참여: 인스타그램 댓글
+주최: 코지마
+마감: 2026-12-25
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[해아래몰] 논산딸기 [딸기] 2행시 댓글 이벤트 4탄</title>
+      <link>https://www.youtube.com/watch?v=eZ5SuKRT9Z8</link>
+      <guid isPermaLink="false">hanpun:17e3dd326d</guid>
+      <pubDate>Fri, 18 Dec 2026 01:41:32 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 논산 설향딸기 1박스
+참여: 유튜브 댓글·퀴즈 정답
+주최: 해아래몰
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[크리넥스] 더 마스터 키친타월 체험 댓글</title>
+      <link>https://www.instagram.com/p/DhCKXqtSjOc/</link>
+      <guid isPermaLink="false">hanpun:a3f5a2b3fb</guid>
+      <pubDate>Fri, 18 Dec 2026 01:41:31 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: 크리넥스 더 마스터 키친타월 (100명)
+참여: 인스타그램 댓글
+주최: 크리넥스
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[세븐일레븐] 글로벌 디저트 행사 댓글</title>
+      <link>https://www.instagram.com/p/Dg9pdCut1IU/</link>
+      <guid isPermaLink="false">hanpun:e9fae93882</guid>
+      <pubDate>Fri, 18 Dec 2026 01:41:31 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: 세븐일레븐 모바일 상품권 10,000원권 (5명)
+참여: 인스타그램 댓글
+주최: 세븐일레븐
+마감: 2026-12-22
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
@@ -541,78 +613,6 @@
 참여: 유튜브에서 참여
 주최: 광명시
 마감: 2026-12-25
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>행복을 선물하는 12월, 연말맞이 인천신용보증재단 이웃추가 댓글</title>
-      <link>https://blog.naver.com/sbsc19/224503945637</link>
-      <guid isPermaLink="false">hanpun:faccb0fa31</guid>
-      <pubDate>Thu, 17 Dec 2026 15:41:55 +0900</pubDate>
-      <category>댓글</category>
-      <description>경품: [투썸플레이스] 1만원권 모바일쿠폰 (9명)
-참여: 네이버 블로그 댓글
-주최: 인천신용보증재단
-마감: 2026-12-25
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>객관식 퀴즈! 동학농민혁명기념재단 소식지 12월 퀴즈</title>
-      <link>https://www.youtube.com/watch?v=grJU2XH5m-M</link>
-      <guid isPermaLink="false">hanpun:70c8c416fc</guid>
-      <pubDate>Thu, 17 Dec 2026 15:41:55 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 네이버페이 1만원 상품권
-참여: 유튜브 퀴즈 정답
-주최: 동학농민혁명기념재단
-마감: 2026-12-25
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>대전교통공사 홈페이지 챗봇 시범운영 및 커피쿠폰 이벤트 안내</title>
-      <link>https://blog.naver.com/djetblog/224520165707</link>
-      <guid isPermaLink="false">hanpun:c8381a704b</guid>
-      <pubDate>Thu, 17 Dec 2026 15:16:33 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 커피쿠폰 (50명)
-참여: 네이버 블로그에서 참여
-주최: 대전교통공사
-마감: 2026-12-23
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2026 CICA 크리스마스</title>
-      <link>https://blog.naver.com/pknu_cica/224510108232</link>
-      <guid isPermaLink="false">hanpun:6e9d91d12e</guid>
-      <pubDate>Thu, 17 Dec 2026 15:16:33 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 스타벅스 1만 원권 (5명)
-참여: 네이버 블로그에서 참여
-주최: PKNU CICA
-마감: 2026-12-25
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>메리 매직, 잡월드! 크리스마스 마술쇼&amp;산타의 선물 찾기</title>
-      <link>https://blog.naver.com/kjobworld/224519059181</link>
-      <guid isPermaLink="false">hanpun:0a0ad480ff</guid>
-      <pubDate>Thu, 17 Dec 2026 14:11:49 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 한국잡월드 캐릭터 양치컵 세트 선착순 (30명)
-참여: 네이버 블로그에서 참여
-주최: 한국잡월드
-마감: 2026-12-24
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[부산영상위원회] 크리스마스 어드벤트 캘린더 퀴즈</title>
-      <link>https://www.instagram.com/busan_film_commission/p/Dg9GoMaj-E2/</link>
-      <guid isPermaLink="false">hanpun:bb1ec100a8</guid>
-      <pubDate>Thu, 17 Dec 2026 13:21:40 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: CJ기프트카드 10,000원 (25명)
-참여: 인스타그램 퀴즈 정답
-주최: 부산영상위원회
-마감: 2026-12-21
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
