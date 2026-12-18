@@ -6,13 +6,36 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:22:45 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:23:27 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>보카플 레벨테스트 인증하면 기프티콘 증정! (~12/28)</title>
+      <link>https://www.youtube.com/watch?v=YB2KwdnPNzY</link>
+      <guid isPermaLink="false">hanpun:fd39fd204f</guid>
+      <pubDate>Fri, 18 Dec 2026 14:09:29 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 5천 원 기프티콘 (30명)
+참여: 유튜브 퀴즈 정답
+마감: 2026-12-28
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>신입사원 윤수빈 1편 댓글</title>
+      <link>https://blog.naver.com/koreg480/224521594542</link>
+      <guid isPermaLink="false">hanpun:3c9940e156</guid>
+      <pubDate>Fri, 18 Dec 2026 14:09:25 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: 커피 기프티콘 (20명)
+참여: 네이버 블로그 댓글
+주최: 신용보증재단중앙회
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[자담치킨] 산타 할아버지는 있다 vs 없다 댓글</title>
       <link>https://www.instagram.com/p/DhEuX3Fodl3/</link>
@@ -586,30 +609,6 @@
 참여: 작품 응모
 주최: 재정경제부 경제구조개혁국 경제구조분석과
 마감: 2027-01-01
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[충남평생교육진흥원] 고객·민원서비스 만족도 조사</title>
-      <link>https://www.instagram.com/p/Dgo771Cjz-S/</link>
-      <guid isPermaLink="false">hanpun:b4986c0042</guid>
-      <pubDate>Fri, 18 Dec 2026 08:27:07 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 컴포즈커피 아메리카노 (60명)
-참여: 인스타그램 설문 응답
-주최: 충남평생교육진흥원
-마감: 2026-12-20
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[청정원] 30주년 올해의 키워드 스토리</title>
-      <link>https://www.instagram.com/p/DgJ1ni3E1_t/</link>
-      <guid isPermaLink="false">hanpun:8087951d66</guid>
-      <pubDate>Fri, 18 Dec 2026 08:27:06 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 청정원 5년 숙성 간장 시간의 가치 &amp; 휘닉스파크 숙박권 1매 (1명) · 청정원 참기름 Roasting Selection (2명) · 청정원 럭키백 &amp; 포토카드 (10명)
-참여: 인스타그램에서 참여
-주최: 청정원
-마감: 2026-12-20
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
