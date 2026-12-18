@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:23:08 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:44:47 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -93,7 +93,7 @@
       <category>댓글</category>
       <description>경품: 예스24 10,000원 상품권 (5명)
 참여: 인스타그램 댓글
-주최: 빙그레
+주최: 빙그레소프트랩
 마감: 2026-12-25
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -103,7 +103,7 @@
       <guid isPermaLink="false">hanpun:21a3d21df0</guid>
       <pubDate>Fri, 18 Dec 2026 23:12:03 +0900</pubDate>
       <category>댓글</category>
-      <description>경품: 10CM 친필 사인 &lt;5명&gt;
+      <description>경품: 10CM 친필 사인 (5명)
 참여: 인스타그램 댓글
 주최: IBK기업은행
 마감: 2026-12-27
