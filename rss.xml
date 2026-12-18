@@ -6,13 +6,49 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:04:42 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:23:08 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>[넥센타이어] 이상적 토크 3화 댓글</title>
+      <link>https://www.youtube.com/watch?v=Oj02jEs6In4</link>
+      <guid isPermaLink="false">hanpun:179dd1252b</guid>
+      <pubDate>Sat, 19 Dec 2026 00:11:33 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: 배달의민족 모바일 상품권 1만 원 권 (20명)
+참여: 유튜브 댓글
+주최: 넥센타이어
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[삐끗골프] 벙커탈출 대결 댓글</title>
+      <link>https://www.youtube.com/watch?v=KGRqEVRQ24o</link>
+      <guid isPermaLink="false">hanpun:a2b8b6c223</guid>
+      <pubDate>Sat, 19 Dec 2026 00:11:32 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: 메가커피 2잔 세트 (3명)
+참여: 유튜브 댓글
+주최: 송파쌤의 삐끗골프
+마감: 2027-01-01
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[카카오 이모티콘] 팔로우 댓글</title>
+      <link>https://www.instagram.com/p/DhFN_F-Tat_/</link>
+      <guid isPermaLink="false">hanpun:b32e7b765f</guid>
+      <pubDate>Sat, 19 Dec 2026 00:11:31 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: 이모티콘 플러스 1개월 이용권 (10명)
+참여: 인스타그램 팔로우·댓글
+주최: 카카오 이모티콘
+마감: 2027-01-06
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[한국수자원공사] 집중력 되찾는 방법 댓글</title>
       <link>https://www.instagram.com/p/DhFqLvWn72h/</link>
@@ -575,42 +611,6 @@
 참여: 인스타그램 설문 응답
 주최: 해양수산과학기술진흥원
 마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[CJ] 라이프사피엔스 6화 나만의 오프라인 공간 댓글</title>
-      <link>https://www.youtube.com/watch?v=Kx-f_MXocJQ</link>
-      <guid isPermaLink="false">hanpun:ce755c9a4a</guid>
-      <pubDate>Fri, 18 Dec 2026 18:58:52 +0900</pubDate>
-      <category>댓글</category>
-      <description>경품: 갤럭시 버즈 온 (1명) / CJ 기프트카드 3만원 권 (3명) / 투썸플레이스 카페라떼 R (5명)
-참여: 유튜브 댓글
-주최: CJ
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[참소스] 참트리 크리스마스 소원 댓글</title>
-      <link>https://www.instagram.com/p/DhEd4hdSEz4/</link>
-      <guid isPermaLink="false">hanpun:6b951c3ec1</guid>
-      <pubDate>Fri, 18 Dec 2026 17:41:59 +0900</pubDate>
-      <category>댓글</category>
-      <description>경품: 참소스 선물세트 (10명)
-참여: 인스타그램 댓글
-주최: 참소스
-마감: 2026-12-21
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[한국세라믹기술원] 인스타그램 만족도 조사</title>
-      <link>https://www.instagram.com/p/DhE59svzRhY/</link>
-      <guid isPermaLink="false">hanpun:3149efbf91</guid>
-      <pubDate>Fri, 18 Dec 2026 17:41:58 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 투썸플레이스 떠먹는 티라미수 + 아메리카노 R (20명)
-참여: 인스타그램 설문 응답
-주최: 한국세라믹기술원
-마감: 2026-12-22
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
