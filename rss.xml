@@ -6,13 +6,77 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:40:09 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:11:43 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>병아리산타 그리기 EVENT</title>
+      <link>https://www.instagram.com/p/DgJ1oqcocwn/</link>
+      <guid isPermaLink="false">hanpun:525e02f64a</guid>
+      <pubDate>Sun, 20 Dec 2026 01:05:45 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 산타 영상상 (1명)
+참여: 인스타그램에서 참여
+주최: 병아리김밥
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>솔솥 연말 SNS 이벤트</title>
+      <link>https://www.instagram.com/p/DgMktNPP0bN/</link>
+      <guid isPermaLink="false">hanpun:5b3df73959</guid>
+      <pubDate>Sun, 20 Dec 2026 01:05:45 +0900</pubDate>
+      <category>SNS</category>
+      <description>솔솥 연말 SNS
+경품: SSG 상품권 50만 원 · 스타우드 냄비 30만 원 상당 (29명)
+참여: 인스타그램에서 참여
+주최: 프리미엄
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>꿈꾸던 페스티벌을 보았나요? 이벤트</title>
+      <link>https://www.instagram.com/p/Dgy70G0zATP/</link>
+      <guid isPermaLink="false">hanpun:fb2dd83967</guid>
+      <pubDate>Sun, 20 Dec 2026 01:05:45 +0900</pubDate>
+      <category>설문</category>
+      <description>꿈꾸던 페스티벌을 보았나요?
+경품: BBQ 황금올리브치킨 + 콜라 1.25L · 투썸플레이스 떠먹는 티라미수 + 아이스 아메리카노 R 2잔 (100명)
+참여: 인스타그램 공유·설문 응답
+주최: 서울시
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>연말 모임, 지호에서 뭐 먹지? 이벤트</title>
+      <link>https://www.instagram.com/p/Dgy7X1DPzi1/</link>
+      <guid isPermaLink="false">hanpun:f74a505b12</guid>
+      <pubDate>Sun, 20 Dec 2026 01:05:45 +0900</pubDate>
+      <category>설문</category>
+      <description>연말 모임, 지호에서 뭐 먹지?
+경품: 지호한방삼계탕 2만 원권 (20명)
+참여: 인스타그램 설문 응답
+주최: 지호한방삼계탕
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>제대혈&amp;제대조직, 의사 아빠들의 생각은? 이벤트</title>
+      <link>https://www.instagram.com/p/Dbcmv15meen/</link>
+      <guid isPermaLink="false">hanpun:4b623e1ee8</guid>
+      <pubDate>Sun, 20 Dec 2026 01:05:45 +0900</pubDate>
+      <category>설문</category>
+      <description>제대혈&amp;제대조직, 의사 아빠들의 생각은?
+경품: 저칼로리, 저당 이온음료 '이온워터' 1박스 (26명)
+참여: 인스타그램 설문 응답
+주최: 셀트리 제대혈은행
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>2027년, 여러분의 다짐을 알려주세요! 이벤트</title>
       <link>https://www.instagram.com/p/DhE88zkAfu1/</link>
@@ -584,71 +648,6 @@
 참여: 유튜브에서 참여
 주최: KITECH
 마감: 2026-12-23
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[베베드빈] 윈터 워머 체험단 이벤트</title>
-      <link>https://www.instagram.com/p/Dg88uHSk_eP/</link>
-      <guid isPermaLink="false">hanpun:39046cd01a</guid>
-      <pubDate>Sat, 19 Dec 2026 01:42:14 +0900</pubDate>
-      <category>체험단</category>
-      <description>윈터 워머 체험단
-경품: 베베드빈 아기띠 &amp; 유모차 워머 (5명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 베베드빈
-마감: 2026-12-20
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[오뚜기] 한강라면 사진전 공모 이벤트</title>
-      <link>https://www.instagram.com/p/DhFEOsgk4fM/</link>
-      <guid isPermaLink="false">hanpun:9221bf2bd4</guid>
-      <pubDate>Sat, 19 Dec 2026 01:42:13 +0900</pubDate>
-      <category>공모전</category>
-      <description>한강라면 사진전 공모
-경품: 라면조리기 &amp; 용기 300개 + 한강라면 TOP5 (트랙별 1명) · 한강라면 1Box + 인스탁스 미니 13 (트랙별 5명) · 한강라면 1Box + 오뚜기몰 포인트 5만 원권 (트랙별 10명)
-참여: 인스타그램 작품 응모
-주최: 오뚜기
-마감: 2027-01-13
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[롯데웰푸드] 12월 푸드찬스 치즈스틱 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhFDzeEwrIz/</link>
-      <guid isPermaLink="false">hanpun:f408e421cd</guid>
-      <pubDate>Sat, 19 Dec 2026 01:41:52 +0900</pubDate>
-      <category>댓글</category>
-      <description>12월 푸드찬스 치즈스틱 댓글
-경품: 쉐푸드 모짜렐라 치즈스틱 (50명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 롯데웰푸드
-마감: 2026-12-25
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[CJ웰케어] 2026 연말 감사 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhFTQVbOKyA/</link>
-      <guid isPermaLink="false">hanpun:074f8d096c</guid>
-      <pubDate>Sat, 19 Dec 2026 01:41:50 +0900</pubDate>
-      <category>댓글</category>
-      <description>2026 연말 감사 댓글
-경품: 맥플랜 쉐이크 1box(5개입) (10명)
-참여: 인스타그램 팔로우·댓글
-주최: CJ웰케어
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[국립농업박물관] 곤충체험전 나비효과 리포스트 이벤트</title>
-      <link>https://www.instagram.com/p/DhFfRcloA7S/</link>
-      <guid isPermaLink="false">hanpun:1ff4a05b38</guid>
-      <pubDate>Sat, 19 Dec 2026 01:41:49 +0900</pubDate>
-      <category>SNS</category>
-      <description>곤충체험전 나비효과 리포스트
-경품: 네이버페이 포인트 쿠폰 1만원권 (20명)
-참여: 인스타그램 팔로우
-주최: 국립농업박물관
-마감: 2026-12-27
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
