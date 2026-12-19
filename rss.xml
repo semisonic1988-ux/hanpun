@@ -6,13 +6,75 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 20 Dec 2026 04:12:32 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:42:31 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>[금천하모니축제 설문조사 안내] 이벤트</title>
+      <link>https://www.instagram.com/p/DhCp7o1TpJI/</link>
+      <guid isPermaLink="false">hanpun:45e2930715</guid>
+      <pubDate>Sun, 20 Dec 2026 05:36:38 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 5천원 상당의 커피쿠폰(참여자 중 100명 추첨)
+참여: 인스타그램 설문 응답
+주최: 금천하모니축제
+마감: 2026-12-28
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>BBQ NEW 간장치킨, 쏘이뿜 후기 대공개! 이벤트</title>
+      <link>https://www.instagram.com/p/DgtZOf7kqIB/</link>
+      <guid isPermaLink="false">hanpun:551bb557c5</guid>
+      <pubDate>Sun, 20 Dec 2026 05:36:38 +0900</pubDate>
+      <category>SNS</category>
+      <description>BBQ NEW 간장치킨, 쏘이뿜 후기 대공개
+경품: 황금올리브 기프티콘 (10명)
+참여: 인스타그램 팔로우
+주최: 비비큐
+마감: 2026-12-28
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>소노아임레디 크리스마스 멤버십 위시리스트 이벤트</title>
+      <link>https://www.instagram.com/p/DgrkmPukcLY/</link>
+      <guid isPermaLink="false">hanpun:153a0765cc</guid>
+      <pubDate>Sun, 20 Dec 2026 05:36:38 +0900</pubDate>
+      <category>SNS</category>
+      <description>소노아임레디 크리스마스 멤버십 위시리스트
+경품: 네이버페이 포인트 1만 원 (20명)
+참여: 인스타그램에서 참여
+주최: 소노아임레디
+마감: 2026-12-28
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>산타 초롱이에게 소원을 말해봐!</title>
+      <link>https://www.youtube.com/post/Ugkx_lT45eM_1kRkNn5BD_h_4mRDcpsV3nfu</link>
+      <guid isPermaLink="false">hanpun:8845529c43</guid>
+      <pubDate>Sun, 20 Dec 2026 05:36:38 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 투썸플레이스 1만원권 모바일쿠폰 (30명)
+참여: 유튜브 팔로우·댓글
+주최: 한국농어촌공사
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>인천교통공사 채널추가 이벤트</title>
+      <link>https://pf.kakao.com/_xexaiQj/115592197</link>
+      <guid isPermaLink="false">hanpun:918c461d5b</guid>
+      <pubDate>Sun, 20 Dec 2026 05:36:38 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: BHC 치킨세트(2만원 상당) (50명)
+참여: 링크에서 참여
+주최: 카카오톡채널
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[12월 EVENT] 충남청년농부 채널 만족도 조사하고 네이버페이 포인트 받자!</title>
       <link>https://pf.kakao.com/_Xxixban/115417799</link>
@@ -582,71 +644,6 @@
 참여: 인스타그램에서 참여
 주최: 브로트아트
 마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2027 디어데이 초대 명사 추천 이벤트</title>
-      <link>https://www.instagram.com/p/DgglKtxiTAt/</link>
-      <guid isPermaLink="false">hanpun:3424e13eb4</guid>
-      <pubDate>Sat, 19 Dec 2026 22:12:13 +0900</pubDate>
-      <category>SNS</category>
-      <description>2027 디어데이 초대 명사 추천
-경품: 배달의민족 10,000원권 (3명)
-참여: 인스타그램에서 참여
-주최: 디어데이클래스
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>대만관광청 대만 러닝 코스 캡쳐 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/Dgwyp7SKXO7/</link>
-      <guid isPermaLink="false">hanpun:55f9fe419d</guid>
-      <pubDate>Sat, 19 Dec 2026 22:12:13 +0900</pubDate>
-      <category>댓글</category>
-      <description>대만관광청 대만 러닝 코스 캡쳐 댓글
-경품: 여기어때 숙박권 20만원 (1명), 여기어때 숙박권 10만원 (3명), 여기어때 숙박권 5만원 (5명)
-참여: 인스타그램 댓글
-주최: 대만관광청
-마감: 2026-12-30
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>한솥 12월 인기 치킨메뉴 캡쳐 이벤트</title>
-      <link>https://www.instagram.com/p/Dg6VK3HBd5O/</link>
-      <guid isPermaLink="false">hanpun:b7e51c4f44</guid>
-      <pubDate>Sat, 19 Dec 2026 22:12:13 +0900</pubDate>
-      <category>SNS</category>
-      <description>한솥 12월 인기 치킨메뉴 캡쳐
-경품: 한솥 20,000원 쿠폰 (3명)
-참여: 인스타그램에서 참여
-주최: 한솥
-마감: 2026-12-30
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>켄델라 GLX 검색 인증 이벤트</title>
-      <link>https://www.instagram.com/p/DgtsdHCpxRs/</link>
-      <guid isPermaLink="false">hanpun:d6c216b2f6</guid>
-      <pubDate>Sat, 19 Dec 2026 22:12:13 +0900</pubDate>
-      <category>SNS</category>
-      <description>켄델라 GLX 검색 인증
-경품: 올리브영 5천 원권 (50명)
-참여: 인스타그램에서 참여
-주최: 켄델라 코리아
-마감: 2026-12-29
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>알뜨레노띠 팔로우 &amp; 리그램 이벤트</title>
-      <link>https://www.instagram.com/p/Df0wma0gffG/</link>
-      <guid isPermaLink="false">hanpun:9dc3703e32</guid>
-      <pubDate>Sat, 19 Dec 2026 22:12:13 +0900</pubDate>
-      <category>SNS</category>
-      <description>알뜨레노띠 팔로우 &amp; 리그램
-경품: 알뜨레노띠 브랜드 구스 베개 (2명)
-참여: 인스타그램 팔로우
-주최: 알뜨레노띠
-마감: 2026-12-29
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
