@@ -6,13 +6,77 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 20 Dec 2026 03:43:05 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:12:32 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>[12월 EVENT] 충남청년농부 채널 만족도 조사하고 네이버페이 포인트 받자!</title>
+      <link>https://pf.kakao.com/_Xxixban/115417799</link>
+      <guid isPermaLink="false">hanpun:2219bab219</guid>
+      <pubDate>Sun, 20 Dec 2026 04:07:23 +0900</pubDate>
+      <category>설문</category>
+      <description>충남청년농부 채널 만족도 조사하고 네이버페이 포인트
+경품: 네이버페이 포인트 5,000원 (50명)
+참여: 설문 응답
+주최: 카카오톡채널
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>현대엔지니어링 이벤트</title>
+      <link>https://www.instagram.com/p/DhCtR1Sk8Bh/</link>
+      <guid isPermaLink="false">hanpun:91cc0b1f36</guid>
+      <pubDate>Sun, 20 Dec 2026 04:07:23 +0900</pubDate>
+      <category>SNS</category>
+      <description>현대엔지니어링
+경품: | 투썸플레이스 스초생(R) · | BHC 후라이드 + 콜라1.25L (6명)
+참여: 인스타그램 팔로우·댓글·공유
+주최: 현대엔지니어링
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>제14차 아세안 연계성 포럼 유튜브 댓글 이벤트 OPEN!</title>
+      <link>https://www.instagram.com/p/DhCrdL0hRPO/</link>
+      <guid isPermaLink="false">hanpun:4d6ca4b0ca</guid>
+      <pubDate>Sun, 20 Dec 2026 04:07:23 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: 투썸플레이스 커피 + 케이크 쿠폰 (30명)
+참여: 인스타그램 댓글
+주최: ASEAN Centre
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>한참 놀아준 것 같은데 이벤트</title>
+      <link>https://www.instagram.com/p/DhB8rRZmxMz/</link>
+      <guid isPermaLink="false">hanpun:9c3a648162</guid>
+      <pubDate>Sun, 20 Dec 2026 04:07:23 +0900</pubDate>
+      <category>SNS</category>
+      <description>한참 놀아준 것 같은데
+경품: 그레이트북스 베베랑마마랑 (정가 659,000원) · 그레이트 전면책장 (25명)
+참여: 인스타그램 팔로우·댓글
+주최: 연수
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>하이얼 12월 퀴즈 이벤트! 퀴즈 풀고 선물받자</title>
+      <link>https://www.instagram.com/p/Dgev3FKhX2n/</link>
+      <guid isPermaLink="false">hanpun:7241a82b11</guid>
+      <pubDate>Sun, 20 Dec 2026 04:07:23 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>하이얼 12월 퀴즈 이벤트! 퀴즈 풀고 선물
+경품: 치킨 기프티콘 (3명) · 피자 기프티콘 (3명) · 케이크 기프티콘 (3명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: Haierkorea
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>송정맛길 윈터빌리지 EVENT</title>
       <link>https://www.instagram.com/p/DhCKaf4MFs_/</link>
@@ -582,70 +646,6 @@
 경품: 알뜨레노띠 브랜드 구스 베개 (2명)
 참여: 인스타그램 팔로우
 주최: 알뜨레노띠
-마감: 2026-12-29
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>크리에이터 스튜디오 영도 12월 스튜디오 찾기 이벤트</title>
-      <link>https://www.instagram.com/p/DghPy10E7aD/</link>
-      <guid isPermaLink="false">hanpun:75a498f3dd</guid>
-      <pubDate>Sat, 19 Dec 2026 22:12:13 +0900</pubDate>
-      <category>SNS</category>
-      <description>크리에이터 스튜디오 영도 12월 스튜디오 찾기
-경품: 피자헛 치즈 러버 오리지널M + 콜라 1.25L (3명)
-참여: 인스타그램에서 참여
-주최: 크리에이터 스튜디오 영도
-마감: 2026-12-29
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>제10회 겨울공주 군밤축제 날짜 맞히기 이벤트</title>
-      <link>https://www.instagram.com/p/DgwbqAKxU02/</link>
-      <guid isPermaLink="false">hanpun:fdc13dba2c</guid>
-      <pubDate>Sat, 19 Dec 2026 22:12:13 +0900</pubDate>
-      <category>SNS</category>
-      <description>제10회 겨울공주 군밤축제 날짜 맞히기
-경품: 배달의민족 1만원권 (30명)
-참여: 인스타그램에서 참여
-주최: 겨울공주 군밤축제
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>경상일보 미리 메리 크리스마스 팔로우 이벤트</title>
-      <link>https://www.instagram.com/p/Df9DyRwktBY/</link>
-      <guid isPermaLink="false">hanpun:61da683960</guid>
-      <pubDate>Sat, 19 Dec 2026 22:12:13 +0900</pubDate>
-      <category>SNS</category>
-      <description>경상일보 미리 메리 크리스마스 팔로우
-경품: 추첨 선물
-참여: 인스타그램 팔로우
-주최: 경상일보
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>오송첨단의료산업진흥재단 새해 소원 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/Dgy_bZ8PVKw/</link>
-      <guid isPermaLink="false">hanpun:2d1e0fc0d7</guid>
-      <pubDate>Sat, 19 Dec 2026 22:12:13 +0900</pubDate>
-      <category>댓글</category>
-      <description>오송첨단의료산업진흥재단 새해 소원 댓글
-경품: 메가MGC커피 더블 아아 세트 모바일쿠폰 (50명)
-참여: 인스타그램 댓글
-주최: 오송첨단의료산업진흥재단
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>상금 200만원 명칭 공모부터 총상금 600만원 AI 아이디어까지 — 12월 마감 4선</title>
-      <link>https://blog.naver.com/macroinsight/224511460657</link>
-      <guid isPermaLink="false">hanpun:f1e62e3148</guid>
-      <pubDate>Sat, 19 Dec 2026 22:06:39 +0900</pubDate>
-      <category>공모전</category>
-      <description>경품: 최우수 200만원 + 커피 (100명)
-참여: 작품 응모
-주최: 혜택 매니저
 마감: 2026-12-29
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
