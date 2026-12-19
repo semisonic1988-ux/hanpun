@@ -101,13 +101,30 @@ footer{border-top:1px solid var(--line); background:#fff}
 .menu-sheet[hidden]{display:none}
 .menu-panel{width:100%; max-width:560px; background:#fff; border-radius:20px 20px 0 0; padding:8px 16px calc(18px + env(safe-area-inset-bottom)); animation:hp-sheet-up .26s cubic-bezier(.22,.9,.24,1)}
 .menu-handle{width:38px; height:4px; border-radius:4px; background:#d9dce6; margin:4px auto 12px}
-.menu-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:0; padding:0; list-style:none}
-.menu-grid a{display:flex; align-items:center; min-height:46px; padding:0 14px; border:1px solid var(--line); border-radius:12px; color:var(--ink); font-size:14px; font-weight:700; text-decoration:none; background:var(--surface-2)}
+.menu-panel{max-height:88vh; overflow-y:auto; overscroll-behavior:contain}
+.menu-grid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px; margin:0; padding:0; list-style:none}
+.menu-grid a{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:7px; min-height:78px; padding:10px 4px; border-radius:14px; color:var(--ink); font-size:12.5px; font-weight:700; text-decoration:none; text-align:center; line-height:1.25; letter-spacing:-.02em; transition:background .15s}
+.menu-grid a:hover{background:var(--surface-2)}
 .menu-grid a:active{background:#eef0f7}
-.menu-sub{margin:14px 2px 0; font-size:12px; color:var(--muted)}
-.menu-group{grid-column:1 / -1; margin:8px 2px 0; font-size:12px; font-weight:800; color:var(--muted); letter-spacing:-.01em}
-.menu-group span{margin-left:4px; font-size:10.5px; color:#fff; background:#4f46e5; border-radius:999px; padding:1px 6px; vertical-align:1px}
-.menu-sub a{color:var(--ink-2); font-weight:700; margin-right:12px}
+.menu-grid .mi{display:flex; align-items:center; justify-content:center; width:40px; height:40px; border-radius:12px}
+.menu-grid .mi svg{display:block}
+.menu-grid .ml{display:block; word-break:keep-all}
+.tone-indigo .mi{background:#eef0ff; color:#4f46e5}
+.tone-rose .mi{background:#fff0f1; color:#e11d48}
+.tone-teal .mi{background:#e8f8f5; color:#0f9f8a}
+.tone-amber .mi{background:#fff6e5; color:#d97706}
+.tone-slate .mi{background:#f1f3f7; color:#5b6478}
+.m-beta{display:inline-block; margin-left:2px; padding:1px 5px; border-radius:999px; background:#4f46e5; color:#fff; font-size:9.5px; font-weight:800; line-height:1.4; vertical-align:2px; letter-spacing:0}
+.menu-group{margin:14px 4px 6px; font-size:12px; font-weight:800; color:var(--muted); letter-spacing:-.01em}
+.menu-group:first-of-type{margin-top:2px}
+.menu-list{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:8px; margin:0; padding:6px 4px; list-style:none; background:var(--surface-2); border-radius:14px}
+.menu-list a{display:flex; align-items:center; justify-content:space-between; min-height:40px; padding:0 10px; border-radius:10px; color:var(--ink-2); font-size:13.5px; font-weight:600; text-decoration:none}
+.menu-list a::after{content:""; width:6px; height:6px; border-right:1.6px solid #b6bccb; border-top:1.6px solid #b6bccb; transform:rotate(45deg); margin-left:6px; flex:none}
+.menu-list a:active{background:#e9ecf3}
+.menu-sub{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:14px 4px 0; font-size:12px; color:var(--muted)}
+.menu-sub span{margin-right:2px; font-weight:700}
+.menu-sub a{padding:6px 11px; border:1px solid var(--line); border-radius:999px; color:var(--ink-2); font-weight:700; text-decoration:none; background:#fff}
+@media(max-width:340px){.menu-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @keyframes hp-sheet-up{from{transform:translateY(100%)}to{transform:none}}
 @media (max-width:720px){
   .header-inner{padding:10px 14px; flex-wrap:nowrap}
@@ -184,6 +201,19 @@ footer{border-top:1px solid var(--line); background:#fff}
   background-image:linear-gradient(#eef0fb 1px,transparent 1px),linear-gradient(90deg,#eef0fb 1px,transparent 1px); background-size:22px 22px; color:var(--ink)}
 .hero-box::after{content:""; position:absolute; inset:0; background:radial-gradient(70% 90% at 100% 0%,rgba(99,91,255,.14),transparent 60%); pointer-events:none}
 .hero-box > *{position:relative; z-index:1}
+/* 첫 화면 오른쪽 '곧 마감' 3건(2026-12-19) — 넓은 화면에서만 */
+.hero-box > .hero-side{position:absolute; top:22px; right:24px; width:min(380px,36%); z-index:2; padding:12px; border:1px solid #e3e4f3; border-radius:16px; background:rgba(255,255,255,.92); box-shadow:0 10px 26px -18px rgba(49,46,129,.45)}
+.hs-head{margin:2px 4px 8px; font-size:12.5px; font-weight:800; color:#312e81}
+.hs-list{list-style:none; margin:0; padding:0; display:grid; gap:6px}
+.hs-item{display:flex; align-items:center; gap:10px; padding:9px 10px; border-radius:11px; background:#f7f7fd; color:var(--ink); text-decoration:none; transition:background .15s}
+.hs-item:hover{background:#eef0ff; text-decoration:none}
+.hs-text{flex:1 1 auto; min-width:0}
+.hs-name,.hs-prize{display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.hs-name{font-size:13px; font-weight:800}
+.hs-prize{margin-top:2px; font-size:11.5px; font-weight:600; color:var(--brand)}
+.hs-dday{flex:0 0 auto; font-size:11px; font-weight:800; padding:3px 7px; border-radius:7px; color:var(--soon); background:var(--soon-soft)}
+.hs-dday.urgent{color:var(--urgent); background:var(--urgent-soft)}
+@media (max-width:980px){ .hero-box > .hero-side{display:none} }
 .hero-kicker{display:inline-flex; align-items:center; gap:7px; font-size:12.5px; font-weight:600; color:#6b7280}
 .hero-live{width:7px; height:7px; border-radius:50%; background:#22c55e; box-shadow:0 0 0 0 rgba(34,197,94,.55); animation:heroPulse 2s infinite}
 @keyframes heroPulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.55)}70%{box-shadow:0 0 0 7px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
@@ -395,11 +425,45 @@ body.mine-view .info-block{display:none}
 .result-line b{color:var(--ink); font-weight:700}
 .result-line > span{white-space:nowrap}
 
+
+/* ---------- 🎛 상세 필터(2026-12-19) ---------- */
+.adv{margin:10px 0 4px; border:1px solid var(--line); border-radius:14px; background:var(--surface)}
+.adv.is-on{border-color:#c9c6f5; box-shadow:0 0 0 3px rgba(79,70,229,.07)}
+.adv>summary{display:flex; align-items:center; gap:8px; padding:10px 14px; cursor:pointer; list-style:none; font-size:13px; font-weight:800; color:var(--ink)}
+.adv>summary::-webkit-details-marker{display:none}
+.adv>summary::after{content:"▾"; margin-left:auto; color:var(--muted); font-size:11px}
+.adv[open]>summary::after{content:"▴"}
+.adv-n{padding:2px 8px; border-radius:999px; background:#4f46e5; color:#fff; font-size:11px; font-weight:800}
+.adv-n[hidden]{display:none}
+.adv-hint{color:var(--muted); font-size:12px; font-weight:600}
+.adv-body{padding:2px 14px 14px; border-top:1px solid var(--line)}
+.adv-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-top:12px}
+.adv-f{display:flex; flex-direction:column; gap:4px; min-width:0}
+.adv-f>span{font-size:11.5px; font-weight:700; color:var(--muted)}
+.adv-f select,.adv-f input{width:100%; min-width:0; padding:8px 10px; border:1px solid var(--line-strong); border-radius:10px; background:#fff; font:inherit; font-size:13.5px; color:var(--ink)}
+.adv-avoid{margin:12px 0 0; padding:10px 12px; border:1px dashed var(--line-strong); border-radius:12px; display:flex; flex-wrap:wrap; gap:6px 14px}
+.adv-avoid legend{padding:0 4px; font-size:11.5px; font-weight:800; color:var(--muted)}
+.adv-chk{display:inline-flex; align-items:center; gap:5px; font-size:13px; font-weight:600; color:var(--ink-2); cursor:pointer}
+.adv-chk .n{color:var(--muted); font-size:11.5px; font-weight:700}
+.adv-row{display:flex; flex-wrap:wrap; align-items:flex-end; gap:8px; margin-top:12px}
+.adv-x{flex:1 1 220px}
+.adv-saved{display:flex; flex-wrap:wrap; gap:6px}
+.adv-preset{display:inline-flex; border:1px solid #c9c6f5; border-radius:999px; overflow:hidden; background:#f5f5ff}
+.adv-preset button{border:0; background:none; font:inherit; font-size:12px; font-weight:700; color:#4338ca; padding:6px 10px; cursor:pointer}
+.adv-preset .adv-del{padding:6px 8px 6px 2px; color:#8b8fd6}
+.adv-save,.adv-clear{border:1px solid var(--line-strong); border-radius:10px; background:#fff; font:inherit; font-size:12.5px; font-weight:700; color:var(--ink-2); padding:8px 12px; cursor:pointer}
+.adv-save:hover,.adv-clear:hover{border-color:var(--brand); color:var(--brand)}
+@media (max-width:720px){
+  .adv-grid{grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px}
+  .adv-hint{display:none}
+  .adv-f select,.adv-f input{font-size:16px}
+}
 /* ---------- 카드 ---------- */
 .cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(264px,1fr)); gap:14px}
 .card{position:relative; display:flex; flex-direction:column; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:16px 16px 14px; box-shadow:var(--shadow); transition:transform .16s ease, box-shadow .16s ease, border-color .16s ease}
 .card:hover{transform:translateY(-2px); border-color:#cfd3e2; box-shadow:0 2px 4px rgba(18,20,29,.05), 0 16px 30px -18px rgba(18,20,29,.3)}
 .card.is-hidden,.adslot.is-hidden{display:none}
+.cards > .card{content-visibility:auto; contain-intrinsic-size:auto 340px}  /* 2026-12-19: 화면 밖 카드는 그리기 미룸 */
 /* 검색 미리보기(2026-12-15) */
 .q-peek{position:absolute; left:0; right:0; top:calc(100% + 6px); z-index:61; max-height:min(62vh,440px); overflow:auto; padding:6px; border:1px solid var(--line); border-radius:14px; background:var(--surface); box-shadow:0 12px 30px rgba(17,24,39,.16); text-align:left}
 .q-peek[hidden]{display:none}
@@ -417,7 +481,8 @@ body.mine-view .info-block{display:none}
 .more-btn:hover{border-color:var(--brand); color:var(--brand); transform:translateY(-1px)}
 .more-btn:focus-visible{outline:2px solid var(--brand); outline-offset:2px}
 .card-top{display:flex; align-items:center; gap:8px; margin-bottom:9px}
-.host{font-size:11.5px; font-weight:700; color:var(--brand); background:var(--brand-soft); padding:3px 9px; border-radius:7px; max-width:70%; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.host{font-size:11.5px; font-weight:700; color:var(--brand); background:var(--brand-soft); padding:3px 9px; border-radius:7px; flex:0 1 auto; max-width:none; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.card-top .fav-txt{display:none}  /* 2026-12-19: 주최 이름 자리 확보 — 찜은 별 아이콘만(aria-label 유지) */
 .dday{margin-left:auto; flex:0 0 auto; white-space:nowrap; font-size:11.5px; font-weight:800; padding:3px 8px; border-radius:7px; letter-spacing:-0.01em}
 .dday.urgent{color:var(--urgent); background:var(--urgent-soft)}
 .dday.soon{color:var(--soon); background:var(--soon-soft)}
@@ -613,7 +678,7 @@ body.mine-view .info-block{display:none}
 .odds-all{margin-left:auto; align-self:center; padding:5px 11px; border:1px solid #b7e3dc; border-radius:999px; background:#fff; color:var(--ok); font:inherit; font-size:11.5px; font-weight:800; white-space:nowrap; cursor:pointer; transition:background .15s, border-color .15s}
 .odds-all:hover{background:var(--ok-soft); border-color:#8fd6c8}
 .odds-all:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:2px}
-.odds-list{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:7px}
+.odds-list{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(var(--n,5),minmax(0,1fr)); gap:7px}
 .odds-card{display:flex; align-items:center; gap:8px; width:100%; height:100%; min-width:0; padding:10px 11px; border:1px solid #d5ece1; border-radius:11px; background:#fff; color:inherit; text-decoration:none; transition:border-color .15s, box-shadow .15s, transform .15s}
 .odds-card:hover{border-color:#9ed9c6; box-shadow:0 6px 16px -12px rgba(13,110,89,.6); transform:translateY(-1px)}
 .odds-card:focus-visible{outline:3px solid rgba(79,70,229,.45); outline-offset:2px}
@@ -873,8 +938,8 @@ body.ai-open{overflow:hidden}
 }
 @media (max-width:400px){
   /* AI 답안까지 붙으면 375px에서 넘친다 — 유형 칩은 글자를 빼고 아이콘만 남긴다 */
-  .card-foot .kind{font-size:0; gap:0; padding-left:7px; padding-right:7px}
-  .card-foot .kind .k-ico{font-size:12px}
+  /* 2026-12-19: 유형 칩 글자(설문·댓글…)는 살리고, 대신 AI 답안 버튼을 아이콘만 남긴다 */
+  .card-foot .ai-btn{font-size:0; gap:0; padding-left:7px; padding-right:7px}
 }
 @media (prefers-reduced-motion:reduce){
   *{transition:none !important; animation:none !important}
