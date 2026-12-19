@@ -6,13 +6,77 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 20 Dec 2026 03:17:35 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:43:05 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>송정맛길 윈터빌리지 EVENT</title>
+      <link>https://www.instagram.com/p/DhCKaf4MFs_/</link>
+      <guid isPermaLink="false">hanpun:484210e556</guid>
+      <pubDate>Sun, 20 Dec 2026 03:37:29 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 우수 댓글 | 메가커피 모바일 금액권 20,000원권 (30명) · 참여상 | 할리스 아메리카노(R) (80명)
+참여: 인스타그램 팔로우·댓글
+주최: 구미문화재단
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>셀렉스 WPI에 숨겨진 비밀, 알고 계셨나요? 이벤트</title>
+      <link>https://www.instagram.com/p/DhCumMWIxoF/</link>
+      <guid isPermaLink="false">hanpun:782101cb67</guid>
+      <pubDate>Sun, 20 Dec 2026 03:37:29 +0900</pubDate>
+      <category>설문</category>
+      <description>셀렉스 WPI에 숨겨진 비밀, 알고 계셨나요?
+경품: 셀렉스 프로핏 Sports WPI 드링크 초콜릿(330ml, 12개) (12명)
+참여: 인스타그램 설문 응답
+주최: 셀렉스
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>소토소토가 준비한 달콤한 크리스마스 선물 이벤트</title>
+      <link>https://www.instagram.com/p/DgYggiWhfvQ/</link>
+      <guid isPermaLink="false">hanpun:82de884186</guid>
+      <pubDate>Sun, 20 Dec 2026 03:37:29 +0900</pubDate>
+      <category>SNS</category>
+      <description>소토소토가 준비한 달콤한 크리스마스 선물
+경품: 달콤한 초콜릿 (25명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 독채 감성스테이
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>매일 약을 건네는 약사님, 오늘은 어떤 성장을 챙기셨나요? 이벤트</title>
+      <link>https://www.instagram.com/p/DhFOkrYFsRZ/</link>
+      <guid isPermaLink="false">hanpun:670cd8fa33</guid>
+      <pubDate>Sun, 20 Dec 2026 03:37:29 +0900</pubDate>
+      <category>출석</category>
+      <description>매일 약을 건네는 약사님, 오늘은 어떤 성장을 챙기셨나요?
+경품: 커피 기프티콘 10명
+참여: 인스타그램 팔로우·댓글·퀴즈 정답
+주최: 휴베이스
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>마루로 만든 2027년 탁상 캘린더, 어떠세요? 이벤트</title>
+      <link>https://www.instagram.com/p/Dg9oCmclImc/</link>
+      <guid isPermaLink="false">hanpun:1c4396cd6c</guid>
+      <pubDate>Sun, 20 Dec 2026 03:37:28 +0900</pubDate>
+      <category>설문</category>
+      <description>마루로 만든 2027년 탁상 캘린더, 어떠세요?
+경품: 구정마루 2027 원목마루 탁상 캘린더 (배송) (30명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 구정마루 ᅵ강마루ᅵ원목마루ᅵ대리석마루
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>당신의 재도전 이야기를 들려주세요!</title>
       <link>https://www.youtube.com/post/Ugkx6WdnY4iTUOqwkwpr0pmtFQfsnNZHcjVl</link>
@@ -583,70 +647,6 @@
 참여: 작품 응모
 주최: 혜택 매니저
 마감: 2026-12-29
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>우지커피 겨울 신메뉴 출시 기념 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/Dg9uC-kScx8/</link>
-      <guid isPermaLink="false">hanpun:63cf79a74a</guid>
-      <pubDate>Sat, 19 Dec 2026 22:06:37 +0900</pubDate>
-      <category>댓글</category>
-      <description>우지커피 겨울 신메뉴 출시 기념 댓글
-경품: 우지커피 (10명)
-참여: 인스타그램 팔로우·좋아요·댓글
-마감: 2026-12-22
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>언라이프 퓨어 폴리쉬 오일 댓글 이벤트</title>
-      <link>https://www.youtube.com/watch?v=PykyybooJJo</link>
-      <guid isPermaLink="false">hanpun:f6a404b95c</guid>
-      <pubDate>Sat, 19 Dec 2026 21:27:12 +0900</pubDate>
-      <category>댓글</category>
-      <description>언라이프 퓨어 폴리쉬 오일 댓글
-경품: 언라이프 엑스퍼트 퓨어 폴리쉬 오일 (3명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 제제 ZHZH
-마감: 2026-12-25
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>뮤지컬 이상한 변호사 우영우 '외뿔고래' 티저 리그램 이벤트</title>
-      <link>https://www.instagram.com/p/DhG_cwfSss5/</link>
-      <guid isPermaLink="false">hanpun:829da7c9ea</guid>
-      <pubDate>Sat, 19 Dec 2026 21:27:12 +0900</pubDate>
-      <category>SNS</category>
-      <description>뮤지컬 이상한 변호사 우영우 '외뿔고래' 티저 리그램
-경품: 뮤지컬 〈이상한 변호사 우영우〉 관람권, 총 3명(1인 2매)
-참여: 인스타그램 댓글
-주최: 라이브(뮤지컬 우영우 제작사)
-마감: 2026-12-21
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>신한금융그룹 존박 녹음실 방명록 댓글 이벤트</title>
-      <link>https://www.youtube.com/watch?v=Xp7FS94wXhI</link>
-      <guid isPermaLink="false">hanpun:91cfe02638</guid>
-      <pubDate>Sat, 19 Dec 2026 21:27:12 +0900</pubDate>
-      <category>댓글</category>
-      <description>신한금융그룹 존박 녹음실 방명록 댓글
-경품: 투썸플레이스 카페라떼 R 2잔 (5명)
-참여: 유튜브 댓글
-주최: 신한금융그룹
-마감: 2026-12-25
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>엑셀비프 20k 팔로워 달성 기념 이벤트</title>
-      <link>https://www.instagram.com/p/DhCf_TDR6cD/</link>
-      <guid isPermaLink="false">hanpun:bf68d4bbf6</guid>
-      <pubDate>Sat, 19 Dec 2026 21:27:12 +0900</pubDate>
-      <category>SNS</category>
-      <description>엑셀비프 20k 팔로워 달성 기념
-경품: 플랫아이언 2팩 (3명), 엑셀비프 바베큐 육포 2개 (3명)
-참여: 인스타그램에서 참여
-주최: 엑셀비프
-마감: 2026-12-26
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
