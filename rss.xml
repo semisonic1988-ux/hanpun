@@ -6,13 +6,167 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:08:57 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:09:44 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>HOLIDAY GIFT EVENT</title>
+      <link>https://www.instagram.com/p/DhFTj1_E7lu</link>
+      <guid isPermaLink="false">hanpun:3ec5090b7c</guid>
+      <pubDate>Mon, 21 Dec 2026 01:50:41 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 선택한 번호의 FW 제품 (3명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 런던다다
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[NINE] 도지오 작가 인터뷰 열람 댓글 이벤트</title>
+      <link>https://ridibooks.com/event/101266</link>
+      <guid isPermaLink="false">hanpun:e81517a8cc</guid>
+      <pubDate>Mon, 21 Dec 2026 01:50:41 +0900</pubDate>
+      <category>댓글</category>
+      <description>도지오 작가 인터뷰 열람 댓글
+경품: 리디포인트 300P (100명)
+참여: 댓글
+주최: 리디
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>공식 인스타그램 오픈 기념 팔로우 이벤트</title>
+      <link>https://www.instagram.com/p/Dg_evlrlnRT</link>
+      <guid isPermaLink="false">hanpun:fa57251cd9</guid>
+      <pubDate>Mon, 21 Dec 2026 01:50:41 +0900</pubDate>
+      <category>SNS</category>
+      <description>공식 인스타그램 오픈 기념 팔로우
+경품: 객실 이용권 1명, 아산스파비스 이용권 2매 10명, 파리바게뜨 2만원권 10명
+참여: 인스타그램 팔로우
+주최: 아산스파포레 더 빌라
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>미래재단 인스타그램 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhFMYK3JmZl</link>
+      <guid isPermaLink="false">hanpun:a5f512c09a</guid>
+      <pubDate>Mon, 21 Dec 2026 01:50:41 +0900</pubDate>
+      <category>댓글</category>
+      <description>미래재단 인스타그램 댓글
+경품: 공차 떠먹는 펄 케이크 (10명)
+참여: 인스타그램 댓글
+주최: BMW 코리아 미래재단
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>크리스마스 초성퀴즈 팔로워 감사 이벤트</title>
+      <link>https://www.instagram.com/p/Dgdk94kkoRB</link>
+      <guid isPermaLink="false">hanpun:db6aaf9865</guid>
+      <pubDate>Mon, 21 Dec 2026 01:50:40 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>크리스마스 초성퀴즈 팔로워 감사
+경품: 백화점 상품권 5만원(2명), 백화점 상품권 1만원(5명), 스타벅스 아메리카노(10명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 데일리홈케어
+마감: 2026-12-26
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>겨울 차박 루메나 온풍기 팔로워 초대 이벤트</title>
+      <link>https://www.instagram.com/p/DhCye0Kzybl</link>
+      <guid isPermaLink="false">hanpun:cc808a4157</guid>
+      <pubDate>Mon, 21 Dec 2026 01:11:38 +0900</pubDate>
+      <category>SNS</category>
+      <description>겨울 차박 루메나 온풍기 팔로워 초대
+경품: 추첨 선물
+참여: 인스타그램에서 참여
+주최: 엔카
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>그때 우리 집 산타는 엄마 아빠였어요 이벤트</title>
+      <link>https://www.instagram.com/p/DhEqNZTk5k9/</link>
+      <guid isPermaLink="false">hanpun:0907430a26</guid>
+      <pubDate>Mon, 21 Dec 2026 01:11:38 +0900</pubDate>
+      <category>SNS</category>
+      <description>그때 우리 집 산타는 엄마 아빠였어요
+경품: 유윤 벨크로 컴포트화 또는 유윤 스토퍼 컴포트화 (2명)
+참여: 인스타그램에서 참여
+주최: 풋마트
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>집에서 바지락 순두부 짬뽕 5분컷으로 만드는 법! 이벤트</title>
+      <link>https://www.instagram.com/p/DhJ41t9j9IO/</link>
+      <guid isPermaLink="false">hanpun:06fd0582ef</guid>
+      <pubDate>Mon, 21 Dec 2026 01:11:38 +0900</pubDate>
+      <category>SNS</category>
+      <description>집에서 바지락 순두부 짬뽕 5분컷으로 만드는 법
+경품: 팔도 바지락 짬뽕 기프트박스 (10명)
+참여: 인스타그램에서 참여
+주최: 팔도
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>메가MGC커피 지옥 알바생 모집 이벤트</title>
+      <link>https://www.instagram.com/p/DhJyB5woItw/</link>
+      <guid isPermaLink="false">hanpun:b987861be1</guid>
+      <pubDate>Mon, 21 Dec 2026 01:11:38 +0900</pubDate>
+      <category>SNS</category>
+      <description>메가MGC커피 지옥 알바생 모집
+경품: 라 크레페 인페르노 E-쿠폰 (10명)
+참여: 인스타그램 팔로우
+주최: 메가MGC커피
+마감: 2026-12-26
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>일 년에 단 하루, 크리스마스를 위한 당신의 스타일은? 이벤트</title>
+      <link>https://www.instagram.com/p/DhCG4cCCJ-N/</link>
+      <guid isPermaLink="false">hanpun:ad7cfced27</guid>
+      <pubDate>Mon, 21 Dec 2026 01:11:38 +0900</pubDate>
+      <category>설문</category>
+      <description>일 년에 단 하루, 크리스마스를 위한 당신의 스타일은?
+경품: 신세계 상품권 교환권 2만원 (3명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 조이너스
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>AI는 내 답을 어떻게 채점할까? · 모두의 AI 챌린지</title>
+      <link>https://www.cherrypot.net/ko-KR/ai-challenge/</link>
+      <guid isPermaLink="false">hanpun:ce8f02d40b</guid>
+      <pubDate>Mon, 21 Dec 2026 01:11:38 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 투썸플레이스 커피 교환권 (100명)
+참여: 설문 응답
+주최: 체리팟
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>하이모 겨울 스포츠 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhCE_1jEi32/</link>
+      <guid isPermaLink="false">hanpun:de4dd61e09</guid>
+      <pubDate>Mon, 21 Dec 2026 01:11:38 +0900</pubDate>
+      <category>댓글</category>
+      <description>하이모 겨울 스포츠 댓글
+경품: 편의점 기프티콘 1만원권 (2명)
+참여: 인스타그램 댓글
+주최: 하이모
+마감: 2026-12-23
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>20주년 한정판 아트북 증정</title>
       <link>https://www.instagram.com/p/DhE1zrCkViK</link>
@@ -493,158 +647,6 @@
 참여: 인스타그램에서 참여
 주최: 진천군
 마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>원오브뎀? 원하면뎀! 2027 새해 소원 이벤트</title>
-      <link>https://www.instagram.com/p/DhAMfQ4kggQ/</link>
-      <guid isPermaLink="false">hanpun:e3716a6664</guid>
-      <pubDate>Sun, 20 Dec 2026 23:47:31 +0900</pubDate>
-      <category>설문</category>
-      <description>원오브뎀? 원하면뎀! 2027 새해 소원
-경품: 원오브뎀 컬러 핏 립밤 더스크베리 (10명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 원오브뎀
-마감: 2026-12-30
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>유기농 레몬즙 이벤트</title>
-      <link>https://www.instagram.com/p/DhAILXuOxm2/</link>
-      <guid isPermaLink="false">hanpun:d9e2fdc6f6</guid>
-      <pubDate>Sun, 20 Dec 2026 23:47:31 +0900</pubDate>
-      <category>SNS</category>
-      <description>유기농 레몬즙
-경품: 델리오 유기농 레몬즙
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 바이퀸
-마감: 2026-12-30
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>한 해의 마지막을 보랏빛으로 채울 고객님을 찾습니다 현대아울렛에서 보낸 일상이 여행이 되는 순간들을 인스타그램에 기록하고 H.Point도 선물로 받아보세요 이벤트</title>
-      <link>https://www.instagram.com/p/DgYv9CNjH8A/</link>
-      <guid isPermaLink="false">hanpun:24d772bc3e</guid>
-      <pubDate>Sun, 20 Dec 2026 23:47:31 +0900</pubDate>
-      <category>SNS</category>
-      <description>한 해의 마지막을 보랏빛으로 채울 고객님을 찾습니다 현대아울렛에서 보낸 일상이 여행이 되는 순간들을 인스타그램에 기록하고 H.Point도 선물로 받아보세요
-경품: 현대백화점 H.Point 모바일 상품권 1만P (3명)
-참여: 인스타그램에서 참여
-주최: 현대프리미엄아울렛
-마감: 2026-12-30
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>한국자산관리공사 특별채무조정 프로그램 명칭 공모전</title>
-      <link>https://www.instagram.com/p/Dg6_DlYvg-I/</link>
-      <guid isPermaLink="false">hanpun:c644de3b9d</guid>
-      <pubDate>Sun, 20 Dec 2026 22:27:06 +0900</pubDate>
-      <category>공모전</category>
-      <description>경품: 총상금 260만 원, 커피 쿠폰 (100명)
-참여: 인스타그램 작품 응모
-주최: 한국자산관리공사
-마감: 2026-12-29
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>FLARE LITE PACK 증정 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhE-FOzHWFg</link>
-      <guid isPermaLink="false">hanpun:281721170f</guid>
-      <pubDate>Sun, 20 Dec 2026 22:26:54 +0900</pubDate>
-      <category>댓글</category>
-      <description>FLARE LITE PACK 증정 댓글
-경품: 플레어 라이트 팩 (10명)
-참여: 인스타그램 댓글
-주최: 노스페이스 화이트라벨
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>창립 80주년 기념 제품 출시 순서 퀴즈</title>
-      <link>https://www.instagram.com/p/DhFDzvqHw4Y</link>
-      <guid isPermaLink="false">hanpun:a0af2a0bda</guid>
-      <pubDate>Sun, 20 Dec 2026 22:26:54 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: MDR-3R 유선 헤드폰 (8명)
-참여: 인스타그램 퀴즈 정답
-주최: 소니코리아
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2027 럭키 캘린더 이벤트 (200명!!)</title>
-      <link>https://www.instagram.com/reel/DhAOzfHMwu-/</link>
-      <guid isPermaLink="false">hanpun:592c27f6a6</guid>
-      <pubDate>Sun, 20 Dec 2026 22:26:54 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 2027 Y아티스트 럭키 캘린더 벽걸이형 (200명)
-참여: 인스타그램 팔로우·댓글
-주최: KT Y
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>SPECIAL GIFT 두란노 겨울 선물 이벤트</title>
-      <link>https://www.instagram.com/p/Dg9jNSukl_J/</link>
-      <guid isPermaLink="false">hanpun:c06abf7839</guid>
-      <pubDate>Sun, 20 Dec 2026 22:26:54 +0900</pubDate>
-      <category>SNS</category>
-      <description>SPECIAL GIFT 두란노 겨울 선물
-경품: 윈터 에디션 《모두가 자신의 믿음 없음과 싸우고 있다》 + 오디오북 NFC 미니어처 북키링 SET (7명)
-참여: 인스타그램에서 참여
-주최: 두란노
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>중앙응급의료센터×브레드이발소 영상 시청 인증 이벤트</title>
-      <link>https://www.instagram.com/p/DhIAoIwhJ2n/</link>
-      <guid isPermaLink="false">hanpun:33ee68cf1a</guid>
-      <pubDate>Sun, 20 Dec 2026 22:26:54 +0900</pubDate>
-      <category>공모전</category>
-      <description>중앙응급의료센터×브레드이발소 영상 시청 인증
-경품: 네잎클로버 캐릭터 키링(100명)
-참여: 인스타그램 작품 응모
-주최: 중앙응급의료센터
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>빼빼로 크리스마스 트리 친구 태그 이벤트</title>
-      <link>https://www.instagram.com/p/DhE3Yl9OWTb/</link>
-      <guid isPermaLink="false">hanpun:2e7e4c250c</guid>
-      <pubDate>Sun, 20 Dec 2026 22:26:54 +0900</pubDate>
-      <category>SNS</category>
-      <description>빼빼로 크리스마스 트리 친구 태그
-경품: 빼빼로 기프티콘 1개 (11명)
-참여: 인스타그램 댓글·공유
-주최: 빼빼로
-마감: 2026-12-24
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>KREAM USED 론칭 기념 이벤트</title>
-      <link>https://www.instagram.com/p/DhKyN-XNodl/</link>
-      <guid isPermaLink="false">hanpun:6773f18505</guid>
-      <pubDate>Sun, 20 Dec 2026 22:26:54 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: KREAM 1만 포인트 (10명)
-참여: 인스타그램에서 참여
-주최: KREAM
-마감: 2026-12-23
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>생태관광 SNS 구독 이벤트</title>
-      <link>https://www.instagram.com/p/DhAUK6WTKqu</link>
-      <guid isPermaLink="false">hanpun:f8d6419045</guid>
-      <pubDate>Sun, 20 Dec 2026 22:21:31 +0900</pubDate>
-      <category>SNS</category>
-      <description>생태관광 SNS 구독
-경품: 네이버페이 5천원권 (100명)
-참여: 인스타그램 구독
-주최: 기후에너지환경부
-마감: 2026-12-30
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
