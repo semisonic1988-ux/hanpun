@@ -6,13 +6,91 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 04:01:12 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:02:29 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>통이TV 크리스마스 이벤트 맥시매틱 메구미 피규어 증정</title>
+      <link>https://www.youtube.com/watch?v=k3hJJvPV0ps</link>
+      <guid isPermaLink="false">hanpun:a31ece8618</guid>
+      <pubDate>Mon, 21 Dec 2026 04:46:02 +0900</pubDate>
+      <category>SNS</category>
+      <description>통이TV 크리스마스 이벤트 맥시매틱 메구미 피규어
+경품: 맥시매틱 메구미 피규어 (1명)
+참여: 유튜브에서 참여
+주최: 통이TV (유튜브)
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>2026 임실 산타축제 응원 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/Dg_aZafv09h</link>
+      <guid isPermaLink="false">hanpun:3a718bc151</guid>
+      <pubDate>Mon, 21 Dec 2026 04:46:02 +0900</pubDate>
+      <category>댓글</category>
+      <description>2026 임실 산타축제 응원 댓글
+경품: 네이버페이 포인트 10,000원권 (100명)
+참여: 인스타그램 팔로우·구독·댓글
+주최: 임실 산타축제
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>462번째 크리스마스 선물 이벤트</title>
+      <link>https://www.instagram.com/p/DhB448Jksq8</link>
+      <guid isPermaLink="false">hanpun:cfad272ba4</guid>
+      <pubDate>Mon, 21 Dec 2026 04:46:02 +0900</pubDate>
+      <category>SNS</category>
+      <description>462번째 크리스마스 선물
+경품: 산과들에 크리스마스 선물세트 (5명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 산과들에
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>크리스마스 팔로우 이벤트</title>
+      <link>https://www.instagram.com/p/DgtmiPNR8wR</link>
+      <guid isPermaLink="false">hanpun:257d1a025f</guid>
+      <pubDate>Mon, 21 Dec 2026 04:46:02 +0900</pubDate>
+      <category>SNS</category>
+      <description>크리스마스 팔로우
+경품: 스타벅스 5,000원 기프티콘 (10명)
+참여: 인스타그램 팔로우
+주최: PSAI
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>2026 아시아오픈마라톤 영상 시청 소감 댓글 이벤트</title>
+      <link>https://www.youtube.com/watch?v=8m-FPPKd8gg</link>
+      <guid isPermaLink="false">hanpun:22b92f2718</guid>
+      <pubDate>Mon, 21 Dec 2026 04:45:58 +0900</pubDate>
+      <category>댓글</category>
+      <description>2026 아시아오픈마라톤 영상 시청 소감 댓글
+경품: 스타벅스 아이스 아메리카노(R) (100명)
+참여: 유튜브에서 참여
+주최: NH농협카드
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>슬라임 세균전 게임 증정 구독 댓글 이벤트</title>
+      <link>https://www.youtube.com/watch?v=QNT5adYpiLs</link>
+      <guid isPermaLink="false">hanpun:0856eb54bd</guid>
+      <pubDate>Mon, 21 Dec 2026 03:59:16 +0900</pubDate>
+      <category>댓글</category>
+      <description>슬라임 세균전 게임 증정 구독 댓글
+경품: 슬라임 세균전 게임 (20명)
+참여: 유튜브 구독·댓글
+주최: 유정군
+마감: 2026-12-25
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>ITSAND CHRISTMAS EVENT</title>
       <link>https://www.instagram.com/p/DhFZUoCsk7E</link>
@@ -571,83 +649,6 @@
 참여: 인스타그램 댓글
 주최: 브라더 코리아
 마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2026 세계일류상품 선정 기념 축하 댓글 EVENT</title>
-      <link>https://www.instagram.com/p/Dg9EIoSlBpw</link>
-      <guid isPermaLink="false">hanpun:e7ba9b314f</guid>
-      <pubDate>Mon, 21 Dec 2026 00:35:22 +0900</pubDate>
-      <category>댓글</category>
-      <description>경품: 올리브영 기프트카드 3만원권 (10명)
-참여: 인스타그램 댓글
-주최: 디클래시
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>운주로운 크리스마스 두번째 이벤트</title>
-      <link>https://blog.naver.com/cleanhwasun/224508571046</link>
-      <guid isPermaLink="false">hanpun:455b1b1dbd</guid>
-      <pubDate>Mon, 21 Dec 2026 00:35:22 +0900</pubDate>
-      <category>SNS</category>
-      <description>운주로운 크리스마스 두번째
-경품: 크리스마스 LED 키캡 키링 (100명)
-참여: 링크에서 참여
-주최: 화순군알림이
-마감: 2026-12-25
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2027 새로운 다짐을 할 분들께, 아침이 시작되고 있다 이벤트</title>
-      <link>https://www.instagram.com/p/DhCwW4RknNL/</link>
-      <guid isPermaLink="false">hanpun:5fd0ee5916</guid>
-      <pubDate>Mon, 21 Dec 2026 00:35:22 +0900</pubDate>
-      <category>SNS</category>
-      <description>2027 새로운 다짐을 할 분들께, 아침이 시작되고 있다
-경품: 10분께 ‘투썸플레이스 커피 쿠폰 1매’ (10명)
-참여: 인스타그램에서 참여
-주최: 교보아트스페이스
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>씨네21 영화 예매권 증정 기대평 이벤트</title>
-      <link>https://cine21.com/event/view/?event_no=8759</link>
-      <guid isPermaLink="false">hanpun:0aebd3df66</guid>
-      <pubDate>Mon, 21 Dec 2026 00:11:36 +0900</pubDate>
-      <category>기타</category>
-      <description>씨네21 영화 예매권 증정 기대평
-경품: 영화 예매권 (25명)
-참여: 링크에서 참여
-주최: 씨네21
-마감: 2026-12-22
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>양주 별산 선셋파티 영상 감상평 이벤트</title>
-      <link>https://www.youtube.com/watch?v=Np2ySupOz2M</link>
-      <guid isPermaLink="false">hanpun:a0925f535d</guid>
-      <pubDate>Mon, 21 Dec 2026 00:11:36 +0900</pubDate>
-      <category>공모전</category>
-      <description>양주 별산 선셋파티 영상 감상평
-경품: 투썸플레이스 떠먹는 아박+아메리카노 (10명)
-참여: 유튜브 댓글·작품 응모
-주최: 양주 별산
-마감: 2026-12-22
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>BYD, BETTER TOGETHER 이벤트</title>
-      <link>https://www.instagram.com/p/DhFZlEBkV-q/</link>
-      <guid isPermaLink="false">hanpun:809efb78cc</guid>
-      <pubDate>Mon, 21 Dec 2026 00:11:36 +0900</pubDate>
-      <category>SNS</category>
-      <description>BYD, BETTER TOGETHER
-경품: 여기어때 숙박 상품권 10만원권 (1명), 5만원권 (1명), 3만원권 (1명)
-참여: 인스타그램에서 참여
-주최: BYD DT네트웍스
-마감: 2026-12-27
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
