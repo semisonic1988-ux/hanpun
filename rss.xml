@@ -6,13 +6,38 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:10:30 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:44:52 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>테라스북 론칭 이벤트</title>
+      <link>https://blog.naver.com/terracebook/224509898843</link>
+      <guid isPermaLink="false">hanpun:a2607d164f</guid>
+      <pubDate>Mon, 21 Dec 2026 08:34:54 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 컴포즈커피 딸기라떼(OnlyIce)(TAKE-OUT)
+참여: 좋아요·댓글
+주최: 테라스북 고양이
+마감: 2026-12-24
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>더 감로 성수점 오픈 기념 무료 숙박권 이벤트</title>
+      <link>https://www.youtube.com/watch?v=T4TqVNJmXpc</link>
+      <guid isPermaLink="false">hanpun:4d571e485b</guid>
+      <pubDate>Mon, 21 Dec 2026 08:11:35 +0900</pubDate>
+      <category>SNS</category>
+      <description>더 감로 성수점 오픈 기념 무료 숙박권
+경품: 더 감로 성수점 객실 1실·1박 무료 숙박권 (3명)
+참여: 유튜브 구독·좋아요·댓글
+주최: 어디서든 잘 지냄
+마감: 2027-01-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>엘핀데아 론칭 이벤트</title>
       <link>https://blog.naver.com/terracebook/224518901041</link>
@@ -624,32 +649,6 @@
 참여: 인스타그램에서 참여
 주최: 엔카
 마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>그때 우리 집 산타는 엄마 아빠였어요 이벤트</title>
-      <link>https://www.instagram.com/p/DhEqNZTk5k9/</link>
-      <guid isPermaLink="false">hanpun:0907430a26</guid>
-      <pubDate>Mon, 21 Dec 2026 01:11:38 +0900</pubDate>
-      <category>SNS</category>
-      <description>그때 우리 집 산타는 엄마 아빠였어요
-경품: 유윤 벨크로 컴포트화 또는 유윤 스토퍼 컴포트화 (2명)
-참여: 인스타그램에서 참여
-주최: 풋마트
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>집에서 바지락 순두부 짬뽕 5분컷으로 만드는 법! 이벤트</title>
-      <link>https://www.instagram.com/p/DhJ41t9j9IO/</link>
-      <guid isPermaLink="false">hanpun:06fd0582ef</guid>
-      <pubDate>Mon, 21 Dec 2026 01:11:38 +0900</pubDate>
-      <category>SNS</category>
-      <description>집에서 바지락 순두부 짬뽕 5분컷으로 만드는 법
-경품: 팔도 바지락 짬뽕 기프트박스 (10명)
-참여: 인스타그램에서 참여
-주최: 팔도
-마감: 2026-12-27
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
