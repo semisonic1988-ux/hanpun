@@ -6,13 +6,26 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:44:52 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:40:42 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>김미경TV AI 비서 프롬프트 무료 선물 댓글 이벤트</title>
+      <link>https://www.youtube.com/watch?v=TjF9ypoiAkU</link>
+      <guid isPermaLink="false">hanpun:126c176687</guid>
+      <pubDate>Mon, 21 Dec 2026 08:42:01 +0900</pubDate>
+      <category>댓글</category>
+      <description>김미경TV AI 비서 프롬프트 무료 선물 댓글
+경품: AI 비서, 안전하고 재밌게 쓰는 프롬프트 (참여자 전원) (28명)
+참여: 유튜브에서 참여
+주최: 김미경TV
+마감: 2026-12-25
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>테라스북 론칭 이벤트</title>
       <link>https://blog.naver.com/terracebook/224509898843</link>
@@ -636,19 +649,6 @@
 참여: 인스타그램 팔로우·좋아요·댓글
 주최: 데일리홈케어
 마감: 2026-12-26
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>겨울 차박 루메나 온풍기 팔로워 초대 이벤트</title>
-      <link>https://www.instagram.com/p/DhCye0Kzybl</link>
-      <guid isPermaLink="false">hanpun:cc808a4157</guid>
-      <pubDate>Mon, 21 Dec 2026 01:11:38 +0900</pubDate>
-      <category>SNS</category>
-      <description>겨울 차박 루메나 온풍기 팔로워 초대
-경품: 추첨 선물
-참여: 인스타그램에서 참여
-주최: 엔카
-마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
