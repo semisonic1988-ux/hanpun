@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:46:11 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:08:30 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -47,7 +47,7 @@
       <category>SNS</category>
       <description>신규 에피소드 방영 기념
 경품: 일본여행 다이어리&gt; 스페셜 기프트 (출연자 친필 사인 포함)
-참여: 링크에서 참여
+참여: 온라인 폼 퀴즈 정답
 주최: 채널J
 마감: 2027-01-03
 출처: 한푼줍줍 https://hanpun.xyz/</description>
