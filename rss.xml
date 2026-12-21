@@ -6,13 +6,38 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:54:14 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:31:41 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>GS25 히든이벤트 - 후와후와 딸기크림쫀득빵 다음 플레이버 예측</title>
+      <link>https://www.instagram.com/p/Dgg5zg6hKQn</link>
+      <guid isPermaLink="false">hanpun:d5891ee519</guid>
+      <pubDate>Mon, 21 Dec 2026 21:27:54 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: GS25 모바일상품권 5천원권 (50명)
+참여: 인스타그램 댓글·공유
+주최: GS25
+마감: 2027-01-21
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>2027년 첫 여행 프래밀리 X 놈캐리어 응모 이벤트</title>
+      <link>https://www.instagram.com/p/Dg97LS3EzhY</link>
+      <guid isPermaLink="false">hanpun:60d194fce7</guid>
+      <pubDate>Mon, 21 Dec 2026 21:27:54 +0900</pubDate>
+      <category>SNS</category>
+      <description>2027년 첫 여행 프래밀리 X 놈캐리어 응모
+경품: 추첨 선물 (24명)
+참여: 인스타그램에서 참여
+주최: 거제 프래밀리 풀빌라 &amp; 호텔
+마감: 2027-01-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>KAIST 팟KAI스트 EP.11 댓글 이벤트</title>
       <link>https://www.youtube.com/watch?v=cuBYMeYVk6I</link>
@@ -202,8 +227,8 @@
       <pubDate>Mon, 21 Dec 2026 20:05:27 +0900</pubDate>
       <category>SNS</category>
       <description>🎁윌슬립 무료
-경품: 수면 웰니스 디바이스 윌슬립(WillSleep) 1대 (2명)
-참여: 유튜브에서 참여
+경품: 수면 웰니스 디바이스 윌슬립(WillSleep) 1대 + 윌슬립 라운지 수면 측정·맞춤 레시피 (1~2명)
+참여: 인스타그램 팔로우·댓글
 주최: 뉴로티엑스 NeuroTx
 마감: 2027-01-03
 출처: 한푼줍줍 https://hanpun.xyz/</description>
@@ -333,7 +358,7 @@
       <category>SNS</category>
       <description>타코벨 크리스마스 친구 태그
 경품: 크리스마스 스페셜팩 1개 (5명)
-참여: 인스타그램에서 참여
+참여: 인스타그램 팔로우·좋아요·댓글
 주최: 타코벨
 마감: 2026-12-27
 출처: 한푼줍줍 https://hanpun.xyz/</description>
@@ -359,7 +384,7 @@
       <category>댓글</category>
       <description>아르뫼김치 김장 댓글
 경품: 아르뫼 맛김치 300g (3명)
-참여: 유튜브 댓글
+참여: 유튜브 구독·좋아요·댓글
 주최: 아르뫼김치
 마감: 2026-12-28
 출처: 한푼줍줍 https://hanpun.xyz/</description>
@@ -372,7 +397,7 @@
       <category>댓글</category>
       <description>쿠쿠 12월 월간 쿠레이션 댓글
 경품: 요아정 생과일가득 그릭조합 (3명)
-참여: 댓글
+참여: 네이버 블로그 좋아요·댓글
 주최: 쿠쿠
 마감: 2026-12-27
 출처: 한푼줍줍 https://hanpun.xyz/</description>
@@ -624,32 +649,6 @@
       <description>경품: 고기본연 하루신선 돼지불백, 제육볶음 세트 (50명)
 참여: 인스타그램 퀴즈 정답
 주최: 고기본연
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>AR 40주년 기념 이모지 QUIZ EVENT 4탄! 이벤트</title>
-      <link>https://www.instagram.com/p/DgpDnhRk9m_/</link>
-      <guid isPermaLink="false">hanpun:9bd360d076</guid>
-      <pubDate>Mon, 21 Dec 2026 17:04:48 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>AR 40주년 기념 이모지 QUIZ EVENT 4탄
-경품: 스타벅스 커피 기프티콘 10명
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 르네상스러닝
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>스토리웨이와 함께한 추억! 통합 100일 축하 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DgY4-hxhzje/</link>
-      <guid isPermaLink="false">hanpun:eb8f5c0c01</guid>
-      <pubDate>Mon, 21 Dec 2026 17:04:48 +0900</pubDate>
-      <category>댓글</category>
-      <description>스토리웨이와 함께한 추억! 통합 100일 축하 댓글
-경품: 통합100일 최우수상 300,000P · 우수 경험상 100,000P (221명)
-참여: 인스타그램 팔로우·댓글
-주최: 코레일유통
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
