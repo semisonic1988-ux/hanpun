@@ -217,9 +217,169 @@
     return isFinite(v) && v > 0 ? v : 0;
   }
 
-  function matches(card, filter, term) {
+  /* ---------- 🎛 상세 필터(2026-12-19) — 채널·방식·경품·새로 올라온·마감·당첨 인원·피할 조건·제외 단어 ----------
+     고른 값은 주소(?ch=…)에 담겨 그대로 공유·즐겨찾기가 되고, '이 조건 저장'은 이 브라우저에만 남는다. */
+  var advBox = document.getElementById('adv');
+  var advN = document.getElementById('adv-n');
+  var ADV_KEYS = ['ch', 'how', 'pcat', 'new', 'due', 'win', 'x', 'avoid'];
+  var ADV_NAME = { ch: '참여 채널', how: '참여 방식', pcat: '경품 종류', 'new': '새로 올라온', due: '마감', win: '당첨 인원', x: '빼고 싶은 단어', avoid: '빼는 조건' };
+  var adv = { ch: '', how: '', pcat: '', 'new': '', due: '', win: '', x: '', avoid: [] };
+  var advEls = advBox ? Array.prototype.slice.call(advBox.querySelectorAll('[data-adv]')) : [];
+  var advAvoidEls = advBox ? Array.prototype.slice.call(advBox.querySelectorAll('[data-adv-avoid]')) : [];
+  var lastVisit = '';
+  try {
+    lastVisit = localStorage.getItem('hanpun_last_visit') || '';
+    var nowIso = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 19);
+    localStorage.setItem('hanpun_last_visit', nowIso);
+  } catch (e) {}
+  function hasTok(card, attr, v) { return (' ' + (card.getAttribute(attr) || '') + ' ').indexOf(' ' + v + ' ') !== -1; }
+  function advMatch(card, skip) {
+    if (adv.ch && skip !== 'ch' && card.getAttribute('data-ch') !== adv.ch) return false;
+    if (adv.how && skip !== 'how' && !hasTok(card, 'data-how', adv.how)) return false;
+    if (adv.pcat && skip !== 'pcat' && !hasTok(card, 'data-pcat', adv.pcat)) return false;
+    if (adv['new'] && skip !== 'new') {
+      var pub = card.getAttribute('data-published') || '';
+      var t = todayIso();
+      if (adv['new'] === 'today' && pub.slice(0, 10) !== t) return false;
+      if (adv['new'] === '2d') {
+        var dd = isoDays(t); var pd = isoDays(pub.slice(0, 10));
+        if (dd === null || pd === null || dd - pd > 1) return false;
+      }
+      if (adv['new'] === 'visit' && (!lastVisit || pub <= lastVisit)) return false;
+    }
+    if (adv.due && skip !== 'due') {
+      var dl = daysOf(card);
+      if (adv.due === 'far') { if (dl <= 31) return false; }
+      else if (dl > Number(adv.due)) return false;
+    }
+    if (adv.win && skip !== 'win') {
+      var w = Number(card.getAttribute('data-winners')) || 0;
+      var lo = Number(adv.win.split('-')[0]) || 0; var hiS = adv.win.split('-')[1]; var hi = hiS ? Number(hiS) : Infinity;
+      if (w < lo || w > hi) return false;
+    }
+    if (adv.avoid.length && skip !== 'avoid') {
+      for (var i = 0; i < adv.avoid.length; i += 1) if (hasTok(card, 'data-needs', adv.avoid[i])) return false;
+    }
+    if (adv.x && skip !== 'x') {
+      var words = adv.x.toLowerCase().split(/[,\s]+/);
+      var txt = (card.getAttribute('data-text') || '') + ' ' + (card.textContent || '').toLowerCase();
+      for (var j = 0; j < words.length; j += 1) if (words[j] && txt.indexOf(words[j]) !== -1) return false;
+    }
+    return true;
+  }
+  function advActive() {
+    var n = 0;
+    ADV_KEYS.forEach(function (k) { if (k === 'avoid' ? adv.avoid.length : adv[k]) n += 1; });
+    return n;
+  }
+  function advRead() {
+    advEls.forEach(function (el) { adv[el.getAttribute('data-adv')] = (el.value || '').trim(); });
+    adv.avoid = advAvoidEls.filter(function (c) { return c.checked; }).map(function (c) { return c.value; });
+  }
+  function advWrite() {
+    advEls.forEach(function (el) { el.value = adv[el.getAttribute('data-adv')] || ''; });
+    advAvoidEls.forEach(function (c) { c.checked = adv.avoid.indexOf(c.value) !== -1; });
+  }
+  function advSyncUi() {
+    var n = advActive();
+    if (advN) { advN.hidden = !n; advN.textContent = n ? n + '개 켜짐' : ''; }
+    if (advBox) advBox.classList.toggle('is-on', n > 0);
+    try {
+      var u = new URL(location.href);
+      ADV_KEYS.forEach(function (k) {
+        var v = k === 'avoid' ? adv.avoid.join(',') : adv[k];
+        if (v) u.searchParams.set(k === 'new' ? 'nw' : k, v); else u.searchParams.delete(k === 'new' ? 'nw' : k);
+      });
+      history.replaceState(history.state, '', u.pathname + (u.search || '') + u.hash);
+    } catch (e) {}
+  }
+  function advFromUrl() {
+    try {
+      var sp = new URLSearchParams(location.search);
+      ADV_KEYS.forEach(function (k) {
+        var v = sp.get(k === 'new' ? 'nw' : k) || '';
+        if (k === 'avoid') adv.avoid = v ? v.split(',') : []; else adv[k] = v;
+      });
+    } catch (e) {}
+    advWrite();
+    if (advActive() && advBox) advBox.open = true;
+  }
+  function advReset() {
+    adv = { ch: '', how: '', pcat: '', 'new': '', due: '', win: '', x: '', avoid: [] };
+    advWrite(); advSyncUi();
+  }
+  // 결과가 0건이면 '이 조건을 빼면 N건' 안내
+  function advZeroHint(filter, term) {
+    var best = null;
+    ADV_KEYS.forEach(function (k) {
+      if (!(k === 'avoid' ? adv.avoid.length : adv[k])) return;
+      var n = 0;
+      for (var i = 0; i < cards.length; i += 1) if (matches(cards[i], filter, term, k)) n += 1;
+      if (n && (!best || n > best.n)) best = { k: k, n: n };
+    });
+    return best ? '‘' + ADV_NAME[best.k] + '’ 조건을 빼면 ' + best.n + '건이 있어요.' : '';
+  }
+  var ADV_SAVE_KEY = 'hanpun_adv_saved';
+  function advSavedList() { try { return JSON.parse(localStorage.getItem(ADV_SAVE_KEY) || '[]') || []; } catch (e) { return []; } }
+  function advRenderSaved() {
+    var box = document.getElementById('adv-saved');
+    if (!box) return;
+    var list = advSavedList();
+    box.innerHTML = list.map(function (it, i) {
+      return '<span class="adv-preset"><button type="button" data-adv-load="' + i + '">' + String(it.name).replace(/[<>&"]/g, '') + '</button><button type="button" class="adv-del" data-adv-del="' + i + '" aria-label="지우기">×</button></span>';
+    }).join('');
+  }
+  function advLabel() {
+    var parts = [];
+    advEls.forEach(function (el) {
+      if (!el.value) return;
+      if (el.tagName === 'SELECT') parts.push((el.options[el.selectedIndex].text || '').replace(/\s*\(\d+\)$/, ''));
+      else parts.push('-' + el.value);
+    });
+    if (adv.avoid.length) parts.push('조건 ' + adv.avoid.length + '개 빼기');
+    return parts.join(' · ').slice(0, 30) || '내 필터';
+  }
+  if (advBox) {
+    advBox.addEventListener('change', function (e) {
+      if (!e.target || !(e.target.hasAttribute('data-adv') || e.target.hasAttribute('data-adv-avoid'))) return;
+      advRead(); advSyncUi(); resetPaging(); apply();
+    });
+    var advX = document.getElementById('adv-x');
+    if (advX) advX.addEventListener('input', function () { advRead(); advSyncUi(); resetPaging(); apply(); });
+    var advClear = document.getElementById('adv-clear');
+    if (advClear) advClear.addEventListener('click', function () { advReset(); resetPaging(); apply(); });
+    var advSave = document.getElementById('adv-save');
+    if (advSave) advSave.addEventListener('click', function () {
+      if (!advActive()) return;
+      var list = advSavedList();
+      list.unshift({ name: advLabel(), v: JSON.parse(JSON.stringify(adv)) });
+      try { localStorage.setItem(ADV_SAVE_KEY, JSON.stringify(list.slice(0, 3))); } catch (e) {}
+      advRenderSaved();
+    });
+    var savedBox = document.getElementById('adv-saved');
+    if (savedBox) savedBox.addEventListener('click', function (e) {
+      var t = e.target; if (!t || !t.getAttribute) return;
+      var list = advSavedList();
+      var li = t.getAttribute('data-adv-load'); var di = t.getAttribute('data-adv-del');
+      if (li !== null && list[li]) {
+        var v = list[li].v || {};
+        ADV_KEYS.forEach(function (k) { adv[k] = k === 'avoid' ? (v.avoid || []) : (v[k] || ''); });
+        advWrite(); advSyncUi(); resetPaging(); apply();
+      } else if (di !== null) {
+        list.splice(Number(di), 1);
+        try { localStorage.setItem(ADV_SAVE_KEY, JSON.stringify(list)); } catch (e) {}
+        advRenderSaved();
+      }
+    });
+    advRenderSaved();
+  }
+  advFromUrl();
+  advSyncUi();
+
+  function matches(card, filter, term, advSkip) {
     if (onlyUndone && isDone(card)) return false;
     if (!showHidden && isHiddenCard(card)) return false;
+    if (!advMatch(card, advSkip)) return false;
     // 빠른 필터: 정원 300명+ / 선착순·100%
     if (quickWide && (Number(card.getAttribute('data-winners')) || 0) < 300) return false;
     if (quickGuaranteed && card.getAttribute('data-guaranteed') !== '1') return false;
@@ -315,7 +475,7 @@
       if (matched === 0) {
         empty.textContent = onlyUndone
           ? '미참여 이벤트를 모두 확인했습니다. ‘미참여만 보기’를 끄면 완료한 이벤트도 볼 수 있어요.'
-          : emptyDefault;
+          : (advActive() ? (advZeroHint(activeFilter, term) || '고른 상세 필터에 맞는 이벤트가 없어요. 조건을 하나 빼 보세요.') : emptyDefault);
       }
     }
     syncMore(matched, shown);
@@ -363,6 +523,16 @@
       }
       if (mode === 'new') {
         return (b.getAttribute('data-published') || '').localeCompare(a.getAttribute('data-published') || '');
+      }
+      if (mode === 'winners') {
+        var wd = (Number(b.getAttribute('data-winners')) || 0) - (Number(a.getAttribute('data-winners')) || 0);
+        if (wd !== 0) return wd;
+        return daysOf(a) - daysOf(b);
+      }
+      if (mode === 'ann') {
+        var aa = a.getAttribute('data-ann') || '9999', ab = b.getAttribute('data-ann') || '9999';
+        if (aa !== ab) return aa < ab ? -1 : 1;
+        return daysOf(a) - daysOf(b);
       }
       if (mode === 'odds') {
         // 당첨 확률 높은 순 = 경쟁률 낮은 순. 경쟁률을 모르는 카드는 맨 뒤,
@@ -540,6 +710,12 @@
   input.addEventListener('focus', function () { if ((input.value || '').trim()) showPeek(); });
   input.addEventListener('blur', function () { setTimeout(hidePeek, 150); });
   sort.addEventListener('change', function () { sortCards(); resetPaging(); apply(); });
+  // 2026-12-19 유저 지적('최신순이 계속 그대로'): 휴대폰 브라우저가 새로고침·뒤로 가기 때 정렬 칸 값만
+  // 되살리고 카드는 기본(마감순) 그대로 두어, '최신 등록순'이라 적힌 채 마감순 목록이 보였다.
+  // 첫 화면과 되돌아온 화면(pageshow) 모두 칸 값대로 다시 정렬한다.
+  function syncSortFromSelect() { if (sort && sort.value !== 'due') { sortCards(); resetPaging(); apply(); } }
+  syncSortFromSelect();
+  window.addEventListener('pageshow', function (e) { if (e && e.persisted) syncSortFromSelect(); });
   if (regionSel) regionSel.addEventListener('change', function () {
     try { localStorage.setItem('hanpun_region', regionSel.value); } catch (e) {}
     resetPaging(); apply();
@@ -561,6 +737,7 @@
     if (calMode || calDate) return true;
     if (sort && sort.value !== 'due') return true;
     if (regionSel && regionSel.value) return true;
+    if (advActive()) return true;
     return false;
   }
 
@@ -594,6 +771,7 @@
     if (fAnnounced) fAnnounced.setAttribute('aria-pressed', 'false');
     if (sort) { sort.value = 'due'; sortCards(); }
     if (regionSel) { regionSel.value = ''; try { localStorage.removeItem('hanpun_region'); } catch (e) {} }
+    advReset();
     syncPrizeChips();
     resetPaging();
     apply();
@@ -1053,7 +1231,7 @@
   }
 
   /* ---------- 마감·발표 달력 뷰 (2026-12-07) ---------- */
-  var CAL_TODAY = "2026-12-18";
+  var CAL_TODAY = "2026-12-22";
   var calMode = false;
   var calMonth = CAL_TODAY.slice(0, 7);
   var calDate = '';
