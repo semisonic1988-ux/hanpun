@@ -6,13 +6,26 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:24:30 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:33:27 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>개똥배연구소 연말 치킨 나눔 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhLUKIRA2rr</link>
+      <guid isPermaLink="false">hanpun:53a7d64595</guid>
+      <pubDate>Tue, 22 Dec 2026 23:27:04 +0900</pubDate>
+      <category>댓글</category>
+      <description>개똥배연구소 연말 치킨 나눔 댓글
+경품: 치킨 5마리 (팔로워 1,000명 달성 시 5마리 추가)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 개똥배연구소
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>청정누리 겨울맞이 미리친구 이벤트</title>
       <link>https://www.instagram.com/p/DhPQBOgCcf3</link>
@@ -629,19 +642,6 @@
 경품: 듀댑 수분진정 시카티 모공비움 팩클렌저 (5명)
 참여: 인스타그램에서 참여
 주최: 듀댑
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>지원 오늘 뭐함? EP.6 칭찬 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhNGyzEhocn/</link>
-      <guid isPermaLink="false">hanpun:b6ba566f00</guid>
-      <pubDate>Tue, 22 Dec 2026 00:25:05 +0900</pubDate>
-      <category>댓글</category>
-      <description>지원 오늘 뭐함? EP.6 칭찬 댓글
-경품: 메가커피 아이스 아메리카노 (5명)
-참여: 인스타그램 댓글
-주최: IBK기업은행
 마감: 2026-12-27
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
