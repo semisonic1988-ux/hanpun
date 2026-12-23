@@ -6,13 +6,78 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:54:13 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:08:20 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>디어오늘 크리스마스 선물 이벤트</title>
+      <link>https://www.instagram.com/p/DhRkFzOMVfR</link>
+      <guid isPermaLink="false">hanpun:9100650e35</guid>
+      <pubDate>Thu, 24 Dec 2026 00:05:14 +0900</pubDate>
+      <category>SNS</category>
+      <description>디어오늘 크리스마스 선물
+경품: 1L 바디로션 (10명)
+참여: 인스타그램에서 참여
+주최: 디어오늘
+마감: 2026-12-28
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>포항 MICE 크리스마스 선물 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhSJje2SrzO</link>
+      <guid isPermaLink="false">hanpun:333836bebd</guid>
+      <pubDate>Thu, 24 Dec 2026 00:05:14 +0900</pubDate>
+      <category>댓글</category>
+      <description>포항 MICE 크리스마스 선물 댓글
+경품: 2027 포항 MICE 탁상달력 (20명)
+참여: 인스타그램 댓글
+주최: 포항 MICE
+마감: 2026-12-25
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>소원 명당 관악산에 새해 소원을 빌어요! 새해 소원 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhRdBSvEo71</link>
+      <guid isPermaLink="false">hanpun:099ffd3bba</guid>
+      <pubDate>Thu, 24 Dec 2026 00:05:14 +0900</pubDate>
+      <category>댓글</category>
+      <description>소원 명당 관악산에 새해 소원을 빌어요! 새해 소원 댓글
+경품: 모바일 커피 쿠폰 (30명)
+참여: 인스타그램 댓글
+주최: 관악구청
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[필루에르] 연말 탄생석 이벤트 💎 925실버 탄생석 반지·팔찌·목걸이 총 3명 선물 증정</title>
+      <link>https://www.instagram.com/p/DhK-Dh6k_Hs/</link>
+      <guid isPermaLink="false">hanpun:myevent:582920</guid>
+      <pubDate>Thu, 24 Dec 2026 00:05:13 +0900</pubDate>
+      <category>SNS</category>
+      <description>연말 탄생석 이벤트 💎 925실버 탄생석 반지·팔찌·목걸이 총 3명 선물
+경품: 탄생석 오픈링 반지 (1명) · 탄생석 체인 팔찌 (1명) · 탄생석 포인트 목걸이 (1명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 필루에르 (@jewelry.filleur)
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>애차기들 크리스마스 소원 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhSA-KPyh28</link>
+      <guid isPermaLink="false">hanpun:fc81b4c63e</guid>
+      <pubDate>Wed, 23 Dec 2026 23:56:47 +0900</pubDate>
+      <category>댓글</category>
+      <description>애차기들 크리스마스 소원 댓글
+경품: 투썸 크림탑 스초생 (1명), 배달의민족 2만원권 (3명), 스타벅스 아이스 아메리카노 (5명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 애차기들
+마감: 2026-12-29
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>크리스마스 여가 계획 댓글 이벤트</title>
       <link>https://www.instagram.com/p/DhMySS_k6Bz</link>
@@ -587,69 +652,6 @@
 참여: 온라인 폼 댓글·퀴즈 정답
 주최: 어식백세
 마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>모두투어 ㅂㅎ는 어디일까요? 퀴즈</title>
-      <link>https://blog.naver.com/modetourcom/224527500427</link>
-      <guid isPermaLink="false">hanpun:2872f17f9a</guid>
-      <pubDate>Wed, 23 Dec 2026 11:49:39 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 달바 톤업/수분 선크림 선물세트 (2명), 투썸플레이스 애플망고 말차라떼 (8명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 모두투어
-마감: 2026-12-24
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>모두투어 대한민국브랜드대상 수상 축하 댓글 이벤트</title>
-      <link>https://blog.naver.com/modetourcom/224527503817</link>
-      <guid isPermaLink="false">hanpun:e456c60d6f</guid>
-      <pubDate>Wed, 23 Dec 2026 11:49:39 +0900</pubDate>
-      <category>댓글</category>
-      <description>모두투어 대한민국브랜드대상 수상 축하 댓글
-경품: 고디바 다크 초콜릿 케이크 (2명), 맥도날드 슈비버거 세트 (8명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 모두투어
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>EVENT 2027 포르쉐 캘린더 증정 퀴즈</title>
-      <link>https://www.instagram.com/p/DhFLydukZZH/</link>
-      <guid isPermaLink="false">hanpun:31d5694d5e</guid>
-      <pubDate>Wed, 23 Dec 2026 11:49:39 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 2027 포르쉐 캘린더 (50명)
-참여: 인스타그램 팔로우·댓글·퀴즈 정답
-주최: 세영모빌리티(포르쉐)
-마감: 2026-12-25
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>클리어디어가 준비한 크리스마스 선물 이벤트</title>
-      <link>https://www.instagram.com/p/DhM1hLqxbAP/</link>
-      <guid isPermaLink="false">hanpun:ff59689f7b</guid>
-      <pubDate>Wed, 23 Dec 2026 11:49:39 +0900</pubDate>
-      <category>SNS</category>
-      <description>클리어디어가 준비한 크리스마스 선물
-경품: 히아줄렌 토너 &amp; 로션 세트 (5명)
-참여: 인스타그램 팔로우·댓글
-주최: 클리어디어
-마감: 2026-12-25
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>서동주의 또.도.동 도미나스 P-토닝 기미앰플 구독자 이벤트</title>
-      <link>https://www.youtube.com/watch?v=ScHaMyeCCv8</link>
-      <guid isPermaLink="false">hanpun:f9b9c0a739</guid>
-      <pubDate>Wed, 23 Dec 2026 11:35:03 +0900</pubDate>
-      <category>SNS</category>
-      <description>서동주의 또.도.동 도미나스 P-토닝 기미앰플 구독자
-경품: 도미나스 P-토닝 기미앰플 (10명)
-참여: 유튜브 구독
-주최: 서동주의 또.도.동
-마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
