@@ -6,13 +6,63 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:52:02 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:07:26 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>산타마을 숨은 G car 찾기 이벤트</title>
+      <link>https://www.instagram.com/p/DhQC1RxHb9f</link>
+      <guid isPermaLink="false">hanpun:588ebfdbb9</guid>
+      <pubDate>Thu, 24 Dec 2026 03:03:38 +0900</pubDate>
+      <category>SNS</category>
+      <description>산타마을 숨은 G car 찾기
+경품: 추첨 선물 (30명)
+참여: 인스타그램에서 참여
+주최: 롯데렌터카 G car
+마감: 2026-12-28
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>2026 최고의 한 장면 애장품 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhPrm9XmoOh</link>
+      <guid isPermaLink="false">hanpun:d163808574</guid>
+      <pubDate>Thu, 24 Dec 2026 03:03:38 +0900</pubDate>
+      <category>댓글</category>
+      <description>2026 최고의 한 장면 애장품 댓글
+경품: KLPGA 선수 애장품 (6명)
+참여: 인스타그램 팔로우·댓글
+주최: KLPGA
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>크리스마스 외출 준비 댓글 EVENT</title>
+      <link>https://www.instagram.com/p/DhPrqbNnzk6</link>
+      <guid isPermaLink="false">hanpun:64f49da4a1</guid>
+      <pubDate>Thu, 24 Dec 2026 03:03:38 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: [미닉] 미니멀 커버 로션 40ml 본품
+참여: 인스타그램 댓글
+주최: 비그룸
+마감: 2026-12-28
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>크리스마스 선물 퀴즈!</title>
+      <link>https://www.youtube.com/watch?v=OlRcIWmNLEc</link>
+      <guid isPermaLink="false">hanpun:cec90da6ca</guid>
+      <pubDate>Thu, 24 Dec 2026 03:03:38 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 리센느 브로마이드 &amp; L자 홀더, 메가커피 모바일 금액권 5천원 (10명)
+참여: 유튜브 퀴즈 정답
+주최: 엘리트 학생복 Ι 엘리FUN트
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>통일플러스센터 홈페이지 2026년도 만족도 설문조사</title>
       <link>https://www.unipluscenter.go.kr/web/main/bbs/commu_notice/2238</link>
@@ -600,57 +650,6 @@
 참여: 인스타그램 댓글
 주최: 금산문화관광축제재단
 마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>XOXO 산타 핫또를 찾아라! 퀴즈</title>
-      <link>https://www.instagram.com/p/DhPcIVcIPI5/</link>
-      <guid isPermaLink="false">hanpun:85b767a43e</guid>
-      <pubDate>Wed, 23 Dec 2026 14:14:25 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 네이버페이 포인트 5,000원 (50명)
-참여: 인스타그램 퀴즈 정답
-주최: XOXO핫도그앤커피
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>코오롱송 어울리는 가수 추천 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhPWK7oz0Uj/</link>
-      <guid isPermaLink="false">hanpun:f33211c2d4</guid>
-      <pubDate>Wed, 23 Dec 2026 14:14:25 +0900</pubDate>
-      <category>댓글</category>
-      <description>코오롱송 어울리는 가수 추천 댓글
-경품: 네이버페이 포인트 1만원권 (10명)
-참여: 인스타그램 댓글
-주최: 코오롱
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>포천시 카카오톡 채널 친구 추가 이벤트</title>
-      <link>https://www.instagram.com/p/DhO3K2IM8CH/</link>
-      <guid isPermaLink="false">hanpun:ba6db3ff91</guid>
-      <pubDate>Wed, 23 Dec 2026 14:14:25 +0900</pubDate>
-      <category>SNS</category>
-      <description>포천시 카카오톡 채널 친구 추가
-경품: 60계치킨 모바일 금액권 2만 원권 (40명), 메가MGC커피 아이스 아메리카노 (33명)
-참여: 인스타그램에서 참여
-주최: 포천시
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>동지 팥죽 호불호 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhPVTKNExUb</link>
-      <guid isPermaLink="false">hanpun:3e2451d811</guid>
-      <pubDate>Wed, 23 Dec 2026 13:58:52 +0900</pubDate>
-      <category>댓글</category>
-      <description>동지 팥죽 호불호 댓글
-경품: 메가커피 5천원권 (3명)
-참여: 인스타그램 댓글
-주최: 오로라월드
-마감: 2026-12-29
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
