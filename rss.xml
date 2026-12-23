@@ -6,13 +6,88 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:08:20 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:52:02 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>통일플러스센터 홈페이지 2026년도 만족도 설문조사</title>
+      <link>https://www.unipluscenter.go.kr/web/main/bbs/commu_notice/2238</link>
+      <guid isPermaLink="false">hanpun:pubsearch:ergokrwebmainbbscommu_notice2238</guid>
+      <pubDate>Thu, 24 Dec 2026 00:18:35 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 스타벅스 아메리카노(Tall) 모바일 상품권 1매 (50명)
+참여: 설문 응답
+주최: 통일플러스센터
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>외모지상주의 크리스마스 최애 인형 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhSXAKZTjdL</link>
+      <guid isPermaLink="false">hanpun:816157e55d</guid>
+      <pubDate>Thu, 24 Dec 2026 00:12:07 +0900</pubDate>
+      <category>댓글</category>
+      <description>외모지상주의 크리스마스 최애 인형 댓글
+경품: 크리스마스 인형키링(루돌프 준구, 산타 종건 중 랜덤) (2명)
+참여: 인스타그램 댓글
+주최: 아카이브피
+마감: 2026-12-25
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>엘리트학생복 크리스마스 선물 퀴즈</title>
+      <link>https://www.instagram.com/p/DhSJkXUhNU5/</link>
+      <guid isPermaLink="false">hanpun:45d84825b5</guid>
+      <pubDate>Thu, 24 Dec 2026 00:12:07 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 리센느 브로마이드 &amp; L자 홀더 (5명), 메가커피 모바일 금액권 5천원 (5명)
+참여: 인스타그램 팔로우·댓글·퀴즈 정답
+주최: 엘리트학생복
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>아누아 수지 산타 소원 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhSUCRCEdve/</link>
+      <guid isPermaLink="false">hanpun:bf5f7e8a42</guid>
+      <pubDate>Thu, 24 Dec 2026 00:12:07 +0900</pubDate>
+      <category>댓글</category>
+      <description>아누아 수지 산타 소원 댓글
+경품: 수지 산타 스페셜 키트 (5명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 아누아
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>해통소통 탐험대 시즌2 7회 퀴즈</title>
+      <link>https://www.youtube.com/watch?v=iD6v5qbOWEA</link>
+      <guid isPermaLink="false">hanpun:edd2b02245</guid>
+      <pubDate>Thu, 24 Dec 2026 00:12:07 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 올리브영 모바일 상품권 5천 원권 (10명)
+참여: 유튜브 구독·좋아요·댓글
+주최: 서울특별시의회
+마감: 2026-12-29
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>큐빅 AI-Ready Data 웨비나 참여 이벤트</title>
+      <link>https://blog.naver.com/cubig_/224528229324</link>
+      <guid isPermaLink="false">hanpun:02e219278d</guid>
+      <pubDate>Thu, 24 Dec 2026 00:12:07 +0900</pubDate>
+      <category>SNS</category>
+      <description>큐빅 AI-Ready Data 웨비나 참여
+경품: 네이버페이 5천 원 쿠폰 (4명), 메가MGC커피 3천 원 쿠폰 (20명)
+참여: 설문 응답
+주최: 큐빅
+마감: 2026-12-29
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>디어오늘 크리스마스 선물 이벤트</title>
       <link>https://www.instagram.com/p/DhRkFzOMVfR</link>
@@ -576,82 +651,6 @@
 참여: 인스타그램 댓글
 주최: 오로라월드
 마감: 2026-12-29
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>꺼내먹냥 크리스마스 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhPdHNmTcKU</link>
-      <guid isPermaLink="false">hanpun:e74b3b796c</guid>
-      <pubDate>Wed, 23 Dec 2026 13:58:52 +0900</pubDate>
-      <category>댓글</category>
-      <description>꺼내먹냥 크리스마스 댓글
-경품: 메가커피 5천원권 (10명)
-참여: 인스타그램 댓글
-주최: 노마진펫
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>예비 엄마를 위한 팔로워&amp;댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhP3z2Oz_FI</link>
-      <guid isPermaLink="false">hanpun:d071803c4a</guid>
-      <pubDate>Wed, 23 Dec 2026 13:58:52 +0900</pubDate>
-      <category>댓글</category>
-      <description>예비 엄마를 위한 팔로워&amp;댓글
-경품: (baby)어스프렌즈 바디수트 + 턱받이 세트 아이보리 (3명)
-참여: 인스타그램 댓글
-주최: 오끼뜨
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>경주월드 연말 덕담 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhRgT27zKIB</link>
-      <guid isPermaLink="false">hanpun:55080a3431</guid>
-      <pubDate>Wed, 23 Dec 2026 13:58:52 +0900</pubDate>
-      <category>댓글</category>
-      <description>경주월드 연말 덕담 댓글
-경품: 경주월드 파크이용권 (1인 2매) (3명)
-참여: 인스타그램 댓글
-주최: 경주월드
-마감: 2026-12-29
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[G20 부산 유치 응원 댓글 이벤트] 🌊 세계의 정상들을 부산에서!</title>
-      <link>https://www.youtube.com/watch?v=JBSQx_jvTMg</link>
-      <guid isPermaLink="false">hanpun:4b953d4892</guid>
-      <pubDate>Wed, 23 Dec 2026 13:58:52 +0900</pubDate>
-      <category>댓글</category>
-      <description>경품: 따뜻한 커피 (10명)
-참여: 유튜브에서 참여
-주최: 부산영어방송 Busan English Broadcasting
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>토스 크리스마스 선물 받기 이벤트</title>
-      <link>https://toss.onelink.me/3563614660?pid=referral&amp;c=conversion_christmas-gift_performance_core&amp;af_adset=christmas-gift&amp;af_ad=christmas-gift&amp;onelinkclid=4ef2c3c8-9de6-4e01-953d-53c2bd38e823&amp;is_retargeting=true&amp;af_web_dp=https%3A%2F%2Fservice.toss.im%2Fviral%2Fchristmas-gift%2Fpublic%2Fshare%3Freferrer%3Dext.growth_viral.kakao_sdk_share%26uuid%3D99c541fa-c460-45cd-af68-82d3bf7ccc03%26rc%3D39ee9A%26k%3D26c6a10973c635de680a6959698019a83da43c51caffbb0b507ea3affe88aedf%26locale%3Dko&amp;af_force_deeplink=true&amp;af_ios_url=https%3A%2F%2Fservice.toss.im%2Fviral%2Fchristmas-gift%2Fpublic%2Fshare%3Freferrer%3Dext.growth_viral.kakao_sdk_share%26uuid%3D99c541fa-c460-45cd-af68-82d3bf7ccc03%26rc%3D39ee9A%26k%3D26c6a10973c635de680a6959698019a83da43c51caffbb0b507ea3affe88aedf%26locale%3Dko&amp;af_android_url=https%3A%2F%2Fservice.toss.im%2Fviral%2Fchristmas-gift%2Fpublic%2Fshare%3Freferrer%3Dext.growth_viral.kakao_sdk_share%26uuid%3D99c541fa-c460-45cd-af68-82d3bf7ccc03%26rc%3D39ee9A%26k%3D26c6a10973c635de680a6959698019a83da43c51caffbb0b507ea3affe88aedf%26locale%3Dko&amp;af_dp=servicetoss%3A%2F%2Fviral%2Fchristmas-gift%2Fgateway%3Freferrer%3Dext.growth_viral.kakao_sdk_share%26uuid%3D99c541fa-c460-45cd-af68-82d3bf7ccc03%26rc%3D39ee9A%26k%3D26c6a10973c635de680a6959698019a83da43c51caffbb0b507ea3affe88aedf%26clickId%3D561782b7-9eda-4a5b-bd96-84cd72c60f8c&amp;deep_link_value=servicetoss%3A%2F%2Fviral%2Fchristmas-gift%2Fgateway%3Freferrer%3Dext.growth_viral.kakao_sdk_share%26uuid%3D99c541fa-c460-45cd-af68-82d3bf7ccc03%26rc%3D39ee9A%26k%3D26c6a10973c635de680a6959698019a83da43c51caffbb0b507ea3affe88aedf%26clickId%3D561782b7-9eda-4a5b-bd96-84cd72c60f8c</link>
-      <guid isPermaLink="false">hanpun:e89642caa5</guid>
-      <pubDate>Wed, 23 Dec 2026 13:58:50 +0900</pubDate>
-      <category>기타</category>
-      <description>토스 크리스마스 선물 받기
-경품: 랜덤 페이스 페이스 쿠폰 또는 포인트 등 (전원증정)
-참여: 링크에서 참여
-주최: 토스
-마감: 상시
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>어식백세 12월 이달의 수산물 돋보기 퀴즈</title>
-      <link>https://blog.naver.com/korfish01/224511363049</link>
-      <guid isPermaLink="false">hanpun:e6cbb0a4ed</guid>
-      <pubDate>Wed, 23 Dec 2026 11:49:39 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: CU 모바일상품권 1만 원권 (10명)
-참여: 온라인 폼 댓글·퀴즈 정답
-주최: 어식백세
-마감: 2026-12-27
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
