@@ -6,13 +6,102 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:36:50 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:36:23 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>크리스마스 소원 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhUIh2KsaP5</link>
+      <guid isPermaLink="false">hanpun:dbace2e760</guid>
+      <pubDate>Thu, 24 Dec 2026 12:32:29 +0900</pubDate>
+      <category>댓글</category>
+      <description>크리스마스 소원 댓글
+경품: 투썸플레이스 파베 초콜릿 케이크 쁘띠와 아메리카노 (7명)
+참여: 인스타그램 댓글
+주최: IBK기업은행
+마감: 2026-12-28
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>티즐 크리스마스 기대평 이벤트</title>
+      <link>https://www.instagram.com/p/DhUFGlmDn0H</link>
+      <guid isPermaLink="false">hanpun:34477b302e</guid>
+      <pubDate>Thu, 24 Dec 2026 12:32:29 +0900</pubDate>
+      <category>SNS</category>
+      <description>티즐 크리스마스 기대평
+경품: 티즐 제로 블렌딩티 (5명)
+참여: 인스타그램에서 참여
+주최: 웅진식품
+마감: 2026-12-28
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>크리스마스 트리 오너먼트 고르기 미니 EVENT</title>
+      <link>https://www.instagram.com/p/DhRYHzEmIKx</link>
+      <guid isPermaLink="false">hanpun:355652c1c2</guid>
+      <pubDate>Thu, 24 Dec 2026 12:32:29 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 투썸플레이스 떠먹는 스트로베리 초콜릿 생크림 (10명)
+참여: 인스타그램에서 참여
+주최: 대이동굴지대
+마감: 2026-12-28
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>센텔라 드레싱 파우더 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhPrkvmI_iT</link>
+      <guid isPermaLink="false">hanpun:e8d03b9692</guid>
+      <pubDate>Thu, 24 Dec 2026 12:32:29 +0900</pubDate>
+      <category>댓글</category>
+      <description>센텔라 드레싱 파우더 댓글
+경품: 얼라이브랩 센텔라 드레싱 파우더 본품 (3명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 온비비 x 얼라이브랩
+마감: 2026-12-28
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>프리미엄 스마트 꾸미 퀴즈</title>
+      <link>https://www.instagram.com/p/DhPd4hdCYkG</link>
+      <guid isPermaLink="false">hanpun:fc879b582e</guid>
+      <pubDate>Thu, 24 Dec 2026 12:32:28 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 프리미엄 스마트 꾸미 본품 (3명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 네추럴라이즈 키즈
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>씨스터앤 산타 크리스마스 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhSQGe6yjQB/</link>
+      <guid isPermaLink="false">hanpun:474cb29596</guid>
+      <pubDate>Thu, 24 Dec 2026 10:27:20 +0900</pubDate>
+      <category>댓글</category>
+      <description>씨스터앤 산타 크리스마스 댓글
+경품: 올리브영 기프트카드 1만원 (5명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 씨스터앤
+마감: 2026-12-25
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>소니 2027 일력 새해 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhSCsnwsejC/</link>
+      <guid isPermaLink="false">hanpun:0fe76c15cd</guid>
+      <pubDate>Thu, 24 Dec 2026 10:27:20 +0900</pubDate>
+      <category>댓글</category>
+      <description>소니 2027 일력 새해 댓글
+경품: 소니 2027 일력 (50명)
+참여: 인스타그램 팔로우·댓글·공유
+주최: 소니코리아
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>박문치쇼 X 29CM 연말선물상점 댓글 이벤트</title>
       <link>https://www.youtube.com/watch?v=iNYvGTJxkiw</link>
@@ -558,93 +647,6 @@
 경품: 투썸플레이스 음료 교환권 (5명)
 참여: 인스타그램 팔로우·댓글
 주최: 차앤박피부과
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>크리스마스 욕실 신상 제품 번호 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhPLRy6mFAB</link>
-      <guid isPermaLink="false">hanpun:bc604f9161</guid>
-      <pubDate>Wed, 23 Dec 2026 23:50:50 +0900</pubDate>
-      <category>댓글</category>
-      <description>크리스마스 욕실 신상 제품 번호 댓글
-경품: 그레이바스 신상 욕실 제품 (8명)
-참여: 인스타그램 댓글
-주최: 그레이바스
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>메리굿데이마스 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhRZb9CzKVR/</link>
-      <guid isPermaLink="false">hanpun:7bc0c82394</guid>
-      <pubDate>Wed, 23 Dec 2026 23:50:48 +0900</pubDate>
-      <category>댓글</category>
-      <description>메리굿데이마스 댓글
-경품: 배달의민족 1만원권 (15명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 굿데이트렌드
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>롯데캐슬 Deep Dive EP.2 영상 댓글 이벤트</title>
-      <link>https://www.youtube.com/watch?v=lx1wVfucYts</link>
-      <guid isPermaLink="false">hanpun:014211cf1b</guid>
-      <pubDate>Wed, 23 Dec 2026 21:16:51 +0900</pubDate>
-      <category>댓글</category>
-      <description>롯데캐슬 Deep Dive EP.2 영상 댓글
-경품: 롯데백화점 모바일교환권 1만원 (10명)
-참여: 온라인 폼 댓글
-주최: 롯데건설
-마감: 2026-12-29
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2026 SOOP 스트리머 대상 소문내기 이벤트</title>
-      <link>https://www.instagram.com/p/DhRuBSsAErg</link>
-      <guid isPermaLink="false">hanpun:f584eecdd7</guid>
-      <pubDate>Wed, 23 Dec 2026 21:06:52 +0900</pubDate>
-      <category>SNS</category>
-      <description>2026 SOOP 스트리머 대상 소문내기
-경품: 컬쳐랜드 상품권 2만원권 (10명)
-참여: 인스타그램 팔로우·댓글·공유
-주최: 컬쳐랜드
-마감: 2026-12-26
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>국악사전 인물편 공개 기념 이벤트 - 나와 초성이 같은 국악인은 누구?</title>
-      <link>https://www.gugak.go.kr/site/program/board/basicboard/view?boardid=49340&amp;boardtypeid=58&amp;lang=ko&amp;menuid=001005006001&amp;pagesize=10</link>
-      <guid isPermaLink="false">hanpun:b8d1535d39</guid>
-      <pubDate>Wed, 23 Dec 2026 21:06:52 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 커피 기프티콘 (50명)
-참여: 퀴즈 정답
-주최: 국립국악원
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2026 당신의 영주 축제 취향은? 투표</title>
-      <link>https://docs.google.com/forms/d/e/1FAIpQLSfFaB-C2s7vJQ04jhDgnQ0i5eHxaTVt_kPyiyuDzobDQScaEQ/viewform</link>
-      <guid isPermaLink="false">hanpun:d12486bece</guid>
-      <pubDate>Wed, 23 Dec 2026 21:06:50 +0900</pubDate>
-      <category>투표</category>
-      <description>경품: 투썸플레이스 커피 쿠폰 5,000원 (96명)
-참여: 투표
-마감: 2026-12-24
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2027 새해맞이 퀴즈</title>
-      <link>https://www.instagram.com/p/DhRSpEHh6gi</link>
-      <guid isPermaLink="false">hanpun:25e33fb2fb</guid>
-      <pubDate>Wed, 23 Dec 2026 17:13:14 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 커피 기프티콘 5,000원권 · 편의점 기프티콘 5,000원권 (15명)
-참여: 인스타그램 퀴즈 정답
-주최: DMZ 생생누리
 마감: 2026-12-27
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
