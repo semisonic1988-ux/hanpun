@@ -6,13 +6,65 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 04:36:46 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:06:13 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>크리스마스 다른그림찾기 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhNAocSBVm5</link>
+      <guid isPermaLink="false">hanpun:a753e047cb</guid>
+      <pubDate>Sat, 26 Dec 2026 05:04:20 +0900</pubDate>
+      <category>댓글</category>
+      <description>크리스마스 다른그림찾기 댓글
+경품: 종합과자선물세트 (10명)
+참여: 인스타그램 댓글
+주최: 쿠팡
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>서울마님 크리스마스 트리 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhR9xSDI310</link>
+      <guid isPermaLink="false">hanpun:44ba008672</guid>
+      <pubDate>Sat, 26 Dec 2026 05:04:20 +0900</pubDate>
+      <category>댓글</category>
+      <description>서울마님 크리스마스 트리 댓글
+경품: 서울마님 선물세트 (5명)
+참여: 인스타그램 댓글
+주최: 서울마님
+마감: 2026-12-30
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>에뜨와 크리스마스 계획 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhE60fpzr2e</link>
+      <guid isPermaLink="false">hanpun:ed5323b1ae</guid>
+      <pubDate>Sat, 26 Dec 2026 05:04:20 +0900</pubDate>
+      <category>댓글</category>
+      <description>에뜨와 크리스마스 계획 댓글
+경품: 메리해피바디수트 SET(GREEN) (10명)
+참여: 인스타그램 댓글
+주최: 에뜨와(ETTOI)
+마감: 2026-12-28
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>알라딘 말자할매 고민 상담소 댓글 이벤트</title>
+      <link>https://aladin.co.kr/events/wevent.aspx?EventId=319830</link>
+      <guid isPermaLink="false">hanpun:fed42c9d20</guid>
+      <pubDate>Sat, 26 Dec 2026 04:44:59 +0900</pubDate>
+      <category>댓글</category>
+      <description>알라딘 말자할매 고민 상담소 댓글
+경품: 김영희 작가의 손편지 (3명), 알라딘 1천원 적립금 (100명)
+참여: 댓글
+주최: 알라딘
+마감: 2026-12-30
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>해삐호진 구독자 6만명 기념 댓글 이벤트</title>
       <link>https://www.youtube.com/watch?v=pqqDYi2fncY</link>
@@ -597,55 +649,6 @@
 참여: 유튜브 댓글
 주최: 살롱드태윤
 마감: 2026-12-29
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>자주 크리스마스 캡처 이벤트</title>
-      <link>https://www.instagram.com/reel/DhPrme2t6-L</link>
-      <guid isPermaLink="false">hanpun:f74757fb04</guid>
-      <pubDate>Sat, 26 Dec 2026 01:04:25 +0900</pubDate>
-      <category>SNS</category>
-      <description>자주 크리스마스 캡처
-경품: 자주 밍크 플리스 파자마 + 퍼 지압슬리퍼 + 법랑 캐니스터 2종 선물세트 (5명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 자주
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>N의 망상 EP.2 댓글 이벤트 숨보명 추천</title>
-      <link>https://www.youtube.com/watch?v=Yi7gnA1KQV8</link>
-      <guid isPermaLink="false">hanpun:18e37b5a12</guid>
-      <pubDate>Sat, 26 Dec 2026 01:04:25 +0900</pubDate>
-      <category>댓글</category>
-      <description>경품: 네이버웹툰 쿠키 100개 (30명)
-참여: 유튜브 댓글
-주최: N의 망상 유튜브
-마감: 2026-12-30
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>트로이아르케 2026 LAST FOLLOW EVENT 스킨부스터 100명</title>
-      <link>https://www.instagram.com/p/DhC4tebPr9c</link>
-      <guid isPermaLink="false">hanpun:785f50f060</guid>
-      <pubDate>Sat, 26 Dec 2026 01:04:25 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 아쿠아포린 스킨부스터 8ml (100명)
-참여: 인스타그램에서 참여
-주최: 트로이아르케(TROIAREUKE)
-마감: 2026-12-29
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>국가유공자 소원 빈칸 퀴즈</title>
-      <link>https://www.instagram.com/p/DhMTSHJI5BX</link>
-      <guid isPermaLink="false">hanpun:b6ec214bd7</guid>
-      <pubDate>Sat, 26 Dec 2026 01:04:25 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 네이버페이 포인트 5,000원권 기프티콘 (100명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 뱅크잇
-마감: 2026-12-27
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
