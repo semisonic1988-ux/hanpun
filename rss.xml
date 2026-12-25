@@ -6,13 +6,64 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:36:21 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:05:39 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>디즈니+ '현혹' 시사회 초대 이벤트</title>
+      <link>https://www.instiz.net/notice/3060</link>
+      <guid isPermaLink="false">hanpun:5450488842</guid>
+      <pubDate>Fri, 25 Dec 2026 14:49:53 +0900</pubDate>
+      <category>기타</category>
+      <description>디즈니+ '현혹' 시사회 초대
+경품: 현혹 시사회 초대권 1인 2석 (25명)
+참여: 댓글
+주최: 인스티즈
+마감: 2026-12-28
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>영화 〈정가네〉 시사회 초대 이벤트</title>
+      <link>https://m.ppomppu.co.kr/new/bbs_view.php?id=event_ppomppu&amp;no=1088</link>
+      <guid isPermaLink="false">hanpun:f28d75cf99</guid>
+      <pubDate>Fri, 25 Dec 2026 14:49:53 +0900</pubDate>
+      <category>기타</category>
+      <description>영화 〈정가네〉 시사회 초대
+경품: 영화 〈정가네〉 시사회 초대권 1인 2석 (40명)
+참여: 댓글
+주최: 뽐뿌
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>제주 관광 데이터 한 판! 퀴즈 설문</title>
+      <link>https://form.naver.com/response/6HNYBNx9kx1</link>
+      <guid isPermaLink="false">hanpun:8afa9473f5</guid>
+      <pubDate>Fri, 25 Dec 2026 14:49:53 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 네이버페이 포인트 1만원 (50명)
+참여: 온라인 폼 퀴즈 정답
+주최: 제주관광공사
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>KREAM x 아마스빈 드로우 이벤트</title>
+      <link>https://www.instagram.com/p/DhU16gONSLi/</link>
+      <guid isPermaLink="false">hanpun:61c3ce628f</guid>
+      <pubDate>Fri, 25 Dec 2026 14:49:52 +0900</pubDate>
+      <category>SNS</category>
+      <description>KREAM x 아마스빈 드로우
+경품: 아마스빈 5만 원권 (100명)
+참여: 인스타그램에서 참여
+주최: KREAM
+마감: 2026-12-30
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>JMW 크리스마스 소원 댓글 이벤트</title>
       <link>https://www.instagram.com/p/DhWVUGQjQvn</link>
@@ -599,57 +650,6 @@
 참여: 설문 응답
 주최: 길벗스쿨
 마감: 2026-12-29
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>소상공인 지식배움터 AI 강의 첫 수료 이벤트</title>
-      <link>https://www.instagram.com/p/DgthxP6k1SH/</link>
-      <guid isPermaLink="false">hanpun:e662893bc6</guid>
-      <pubDate>Fri, 25 Dec 2026 11:14:38 +0900</pubDate>
-      <category>SNS</category>
-      <description>소상공인 지식배움터 AI 강의 첫 수료
-경품: LG 스탠바이미 2 (3명), 풀리오 마사지기 (6명), 치킨 모바일 쿠폰 (90명)
-참여: 온라인 폼에서 참여
-주최: 소상공인시장진흥공단
-마감: 2026-12-29
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>달쑤 산타의 연말 주접 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DgcL38YE88a/</link>
-      <guid isPermaLink="false">hanpun:e9148d567a</guid>
-      <pubDate>Fri, 25 Dec 2026 11:14:38 +0900</pubDate>
-      <category>댓글</category>
-      <description>달쑤 산타의 연말 주접 댓글
-경품: 커피 한 잔 (15명)
-참여: 인스타그램 팔로우·댓글
-주최: 달쑤
-마감: 2026-12-29
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>K-water 크리스마스 선물 댓글 이벤트</title>
-      <link>https://www.youtube.com/watch?v=YVXS7jLxJLA</link>
-      <guid isPermaLink="false">hanpun:ae7be2b568</guid>
-      <pubDate>Fri, 25 Dec 2026 11:14:38 +0900</pubDate>
-      <category>댓글</category>
-      <description>K-water 크리스마스 선물 댓글
-경품: 방울이 프렌즈 스티커 4종 세트 (20명)
-참여: 유튜브 구독·댓글
-주최: 한국수자원공사(K-water)
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>국가유산돌봄 블로그 짝꿍 찾기 퀴즈</title>
-      <link>https://www.instagram.com/p/DhUCIJWhSSJ/</link>
-      <guid isPermaLink="false">hanpun:2b487fe1a6</guid>
-      <pubDate>Fri, 25 Dec 2026 11:14:38 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: CU 모바일 상품권 5,000원권 (30명)
-참여: 네이버 블로그 좋아요·댓글·퀴즈 정답
-주최: 국가유산돌봄
-마감: 2026-12-28
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
