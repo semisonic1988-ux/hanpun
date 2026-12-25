@@ -6,13 +6,77 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:05:28 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:35:56 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>디벨라 크리스마스 어드벤트 퀴즈</title>
+      <link>https://www.instagram.com/p/DhUKRu6BQsr</link>
+      <guid isPermaLink="false">hanpun:ab6bc21c07</guid>
+      <pubDate>Fri, 25 Dec 2026 13:33:57 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 크리스마스 파스타 세트 (5명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 이태리푸드마켓
+마감: 2026-12-28
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>해를 핑계로 인증샷 이벤트</title>
+      <link>https://www.instagram.com/p/DhSCnsqE6wm</link>
+      <guid isPermaLink="false">hanpun:0fcd7f5e07</guid>
+      <pubDate>Fri, 25 Dec 2026 13:33:57 +0900</pubDate>
+      <category>SNS</category>
+      <description>해를 핑계로 인증샷
+경품: 터틀 프렌들리 선로션 미니, 쿨링팝 선쿠션 미니, 오션 프렌즈 파츠 8ea (10명)
+참여: 인스타그램에서 참여
+주최: 썬슈룹
+마감: 2026-12-29
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>삥아리 데뷔 기념 포스터를 맞혀라 댓글 이벤트</title>
+      <link>https://www.youtube.com/watch?v=kqzBd_NhyM8</link>
+      <guid isPermaLink="false">hanpun:eb80a54e24</guid>
+      <pubDate>Fri, 25 Dec 2026 13:16:31 +0900</pubDate>
+      <category>댓글</category>
+      <description>삥아리 데뷔 기념 포스터를 맞혀라 댓글
+경품: BHC 후라이드 세트 기프티콘 (2명)
+참여: 유튜브 댓글·퀴즈 정답
+주최: 한게임
+마감: 2026-12-29
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>씰리침대 크리스마스 나만의 침대 고르기 댓글 이벤트</title>
+      <link>https://blog.naver.com/sealyblog/224529431452</link>
+      <guid isPermaLink="false">hanpun:740530fd1e</guid>
+      <pubDate>Fri, 25 Dec 2026 13:16:31 +0900</pubDate>
+      <category>댓글</category>
+      <description>씰리침대 크리스마스 나만의 침대 고르기 댓글
+경품: 씰리 코튼 베개 2EA (3명)
+참여: 인스타그램 팔로우·댓글
+주최: 씰리침대
+마감: 2026-12-28
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>빙그레 녹차마루 크리스마스 친구 태그 이벤트</title>
+      <link>https://www.instagram.com/p/DhUgljiNT_r/</link>
+      <guid isPermaLink="false">hanpun:3cfac663e7</guid>
+      <pubDate>Fri, 25 Dec 2026 13:16:31 +0900</pubDate>
+      <category>SNS</category>
+      <description>빙그레 녹차마루 크리스마스 친구 태그
+경품: 녹차마루바 10개 + 녹차마루 카톤 3개 + 녹차마루 미니 4개 (4명)
+참여: 인스타그램 팔로우·댓글
+주최: 빙그레
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>퓌 크리스마스 댓글 이벤트</title>
       <link>https://www.instagram.com/p/DhVJ3fdRr3Z</link>
@@ -583,71 +647,6 @@
 참여: 인스타그램 팔로우·좋아요·댓글
 주최: 도서출판 한울림
 마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>피지오겔 홀리데이 댓글 태그 이벤트</title>
-      <link>https://www.instagram.com/p/DhUwx_KPfgf</link>
-      <guid isPermaLink="false">hanpun:ca361be92d</guid>
-      <pubDate>Fri, 25 Dec 2026 00:22:36 +0900</pubDate>
-      <category>댓글</category>
-      <description>피지오겔 홀리데이 댓글 태그
-경품: 피지오겔 데일리뮨 앰플 세럼 30ml 2개 (5명)
-참여: 인스타그램 댓글
-주최: 피지오겔
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>국립국악관현악단 2027 신년음악회 관람권 이벤트</title>
-      <link>https://www.instagram.com/p/DhPWs8tCU-G</link>
-      <guid isPermaLink="false">hanpun:b69d3ca95f</guid>
-      <pubDate>Fri, 25 Dec 2026 00:22:36 +0900</pubDate>
-      <category>SNS</category>
-      <description>국립국악관현악단 2027 신년음악회 관람권
-경품: 국립국악관현악단 2027 신년음악회 관람권 1인 2매 (5명)
-참여: 인스타그램 팔로우·댓글·공유
-주최: 빅이슈코리아
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>추억의 간식 눈치게임 릴레이 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhUAPUZmSLh</link>
-      <guid isPermaLink="false">hanpun:d7d9dd7db1</guid>
-      <pubDate>Fri, 25 Dec 2026 00:22:36 +0900</pubDate>
-      <category>댓글</category>
-      <description>추억의 간식 눈치게임 릴레이 댓글
-경품: 냉동생지 찹쌀도너츠 외 튀김 4종 세트 (5명)
-참여: 인스타그램 댓글
-주최: 카페노리
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>크리스마스 새해 소원 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhUSEkpyC5Z</link>
-      <guid isPermaLink="false">hanpun:a71bab2928</guid>
-      <pubDate>Fri, 25 Dec 2026 00:22:36 +0900</pubDate>
-      <category>댓글</category>
-      <description>크리스마스 새해 소원 댓글
-경품: 크리스마스 코알라 키링 (5명)
-참여: 인스타그램 댓글
-주최: 시드니면세점
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>Plastic Studio 구독자 1,200명 수익화 기념 연말 감사 댓글 이벤트</title>
-      <link>https://www.youtube.com/watch?v=WLi5eFwLb74</link>
-      <guid isPermaLink="false">hanpun:6a1c591b2e</guid>
-      <pubDate>Thu, 24 Dec 2026 21:07:49 +0900</pubDate>
-      <category>댓글</category>
-      <description>Plastic Studio 구독자 1,200명 수익화 기념 연말 감사 댓글
-경품: 추첨 선물 (5명)
-참여: 유튜브 댓글
-주최: Plastic Studio 유튜브
-마감: 2026-12-26
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
