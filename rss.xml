@@ -6,13 +6,87 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:35:37 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:06:18 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>자주 크리스마스 캡처 이벤트</title>
+      <link>https://www.instagram.com/reel/DhPrme2t6-L</link>
+      <guid isPermaLink="false">hanpun:f74757fb04</guid>
+      <pubDate>Sat, 26 Dec 2026 01:04:25 +0900</pubDate>
+      <category>SNS</category>
+      <description>자주 크리스마스 캡처
+경품: 자주 밍크 플리스 파자마 + 퍼 지압슬리퍼 + 법랑 캐니스터 2종 선물세트 (5명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 자주
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>N의 망상 EP.2 댓글 이벤트 숨보명 추천</title>
+      <link>https://www.youtube.com/watch?v=Yi7gnA1KQV8</link>
+      <guid isPermaLink="false">hanpun:18e37b5a12</guid>
+      <pubDate>Sat, 26 Dec 2026 01:04:25 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: 네이버웹툰 쿠키 100개 (30명)
+참여: 유튜브 댓글
+주최: N의 망상 유튜브
+마감: 2026-12-30
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>트로이아르케 2026 LAST FOLLOW EVENT 스킨부스터 100명</title>
+      <link>https://www.instagram.com/p/DhC4tebPr9c</link>
+      <guid isPermaLink="false">hanpun:785f50f060</guid>
+      <pubDate>Sat, 26 Dec 2026 01:04:25 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 아쿠아포린 스킨부스터 8ml (100명)
+참여: 인스타그램에서 참여
+주최: 트로이아르케(TROIAREUKE)
+마감: 2026-12-29
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>국가유공자 소원 빈칸 퀴즈</title>
+      <link>https://www.instagram.com/p/DhMTSHJI5BX</link>
+      <guid isPermaLink="false">hanpun:b6ec214bd7</guid>
+      <pubDate>Sat, 26 Dec 2026 01:04:25 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 네이버페이 포인트 5,000원권 기프티콘 (100명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 뱅크잇
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>커피 쿠폰 이벤트 3주차 LAST CHANCE</title>
+      <link>https://www.instagram.com/p/DhMmCYHk4WN</link>
+      <guid isPermaLink="false">hanpun:f4a7acefa4</guid>
+      <pubDate>Sat, 26 Dec 2026 01:04:25 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 스타벅스 커피 쿠폰(30명)
+참여: 인스타그램 팔로우·댓글
+주최: 건리단길 골목형 상점가
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>2027 카운트다운부산 시민 사연 이벤트</title>
+      <link>https://www.countdownbusan.co.kr</link>
+      <guid isPermaLink="false">hanpun:14e8feb69b</guid>
+      <pubDate>Sat, 26 Dec 2026 00:41:33 +0900</pubDate>
+      <category>기타</category>
+      <description>2027 카운트다운부산 시민 사연
+경품: 미라클호(오사카) 오션뷰 1인 왕복권 · 쓰시마링크호(대마도) 1인 왕복권
+참여: 링크에서 참여
+주최: KNN
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>홀리데이 기브어웨이 - R.E.C. 후디 증정</title>
       <link>https://www.instagram.com/p/DhM6GbszDQ-</link>
@@ -575,83 +649,6 @@
 경품: 메가커피 아이스 아메리카노 (5명)
 참여: 인스타그램 댓글
 주최: IBK기업은행
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>미미미누 X 엔퍼센트 5초세척 스텐가습기 구독자 댓글 이벤트</title>
-      <link>https://www.youtube.com/watch?v=s6XaM-fPPt4</link>
-      <guid isPermaLink="false">hanpun:1793e7fd1c</guid>
-      <pubDate>Fri, 25 Dec 2026 21:04:07 +0900</pubDate>
-      <category>댓글</category>
-      <description>미미미누 X 엔퍼센트 5초세척 스텐가습기 구독자 댓글
-경품: 엔퍼센트 5초세척 스텐가습기 1대 (10명)
-참여: 유튜브 댓글
-주최: 미미미누 X 엔퍼센트 (유튜브)
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>스시신조 오마카세 식사권 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhNXqAhTt0l</link>
-      <guid isPermaLink="false">hanpun:9f6294cb77</guid>
-      <pubDate>Fri, 25 Dec 2026 21:04:07 +0900</pubDate>
-      <category>댓글</category>
-      <description>스시신조 오마카세 식사권 댓글
-경품: 스시신조 4만원 식사 이용권 (2명)
-참여: 인스타그램 팔로우·댓글·공유
-주최: 한입광주
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>피자스쿨 까르보네 피자 로인햄 토핑 퀴즈</title>
-      <link>https://www.instagram.com/p/DhO8FY0T-86</link>
-      <guid isPermaLink="false">hanpun:b64d927870</guid>
-      <pubDate>Fri, 25 Dec 2026 21:04:07 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 피자스쿨 피자 시식권
-참여: 인스타그램 팔로우·댓글·퀴즈 정답
-주최: 피자스쿨
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>또벤져스 둠스데이 최애 히어로 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhO1cWnkjrl</link>
-      <guid isPermaLink="false">hanpun:28ce010eb4</guid>
-      <pubDate>Fri, 25 Dec 2026 21:04:07 +0900</pubDate>
-      <category>댓글</category>
-      <description>또벤져스 둠스데이 최애 히어로 댓글
-경품: 또봉이통닭 모바일 상품권
-참여: 인스타그램 팔로우·댓글
-주최: 또봉이통닭
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2026년 포키의 먹킷리스트 결산 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhMWvv7AqKt</link>
-      <guid isPermaLink="false">hanpun:323f483b89</guid>
-      <pubDate>Fri, 25 Dec 2026 20:34:14 +0900</pubDate>
-      <category>댓글</category>
-      <description>2026년 포키의 먹킷리스트 결산 댓글
-경품: 파리바게뜨 마이넘버원 케이크 (5명)
-참여: 인스타그램 댓글
-주최: 포크밸리
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>산타 밀리의 크리스마스 선물상자 찾기 이벤트</title>
-      <link>https://www.instagram.com/p/DhNAaIqkomZ</link>
-      <guid isPermaLink="false">hanpun:52131f43fa</guid>
-      <pubDate>Fri, 25 Dec 2026 20:34:14 +0900</pubDate>
-      <category>SNS</category>
-      <description>산타 밀리의 크리스마스 선물상자 찾기
-경품: 알파유산균 1통 30포 (5명)
-참여: 인스타그램에서 참여
-주최: 바른뉴트리펫
 마감: 2026-12-28
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
