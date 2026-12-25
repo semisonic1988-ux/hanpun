@@ -6,13 +6,52 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 06:20:40 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:36:32 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>크리스마스 에어프라이어 선물 이벤트</title>
+      <link>https://www.instagram.com/p/DhUFgc2hEjw</link>
+      <guid isPermaLink="false">hanpun:8f53deb451</guid>
+      <pubDate>Sat, 26 Dec 2026 06:34:15 +0900</pubDate>
+      <category>SNS</category>
+      <description>크리스마스 에어프라이어 선물
+경품: 자일렉 오븐형 에어프라이어 18L (3명)
+참여: 인스타그램에서 참여
+주최: 자일렉
+마감: 2026-12-30
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>크리스마스·새해 Giveaway 이벤트</title>
+      <link>https://www.instagram.com/p/DhRbv1vPqRI</link>
+      <guid isPermaLink="false">hanpun:188f821b03</guid>
+      <pubDate>Sat, 26 Dec 2026 06:34:15 +0900</pubDate>
+      <category>SNS</category>
+      <description>크리스마스·새해 Giveaway
+경품: EDIFIER MR4 MKII 스피커+단청 키보드, WH880NB 헤드폰+단청 키캡 키링 (3명)
+참여: 인스타그램에서 참여
+주최: EDIFIER×C.E.dot
+마감: 2026-12-30
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>자기관리 루틴 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhC6eXXE-5a</link>
+      <guid isPermaLink="false">hanpun:106639a3f4</guid>
+      <pubDate>Sat, 26 Dec 2026 06:34:15 +0900</pubDate>
+      <category>댓글</category>
+      <description>자기관리 루틴 댓글
+경품: 림데이 레몬맛 본품 1BOX + 림데이 보틀 (10명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 헬스무브×림데이
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>오리샤의 후예 새해 한 단어 댓글 이벤트</title>
       <link>https://www.instagram.com/p/DhT-PG5JQiS</link>
@@ -617,43 +656,6 @@
 참여: 유튜브 구독
 주최: 낭만육아 신다은 (유튜브)
 마감: 2026-12-30
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>재재 구독자 댓글 이벤트 - 2027년 월하소녀 신년운세 무료 쿠폰</title>
-      <link>https://www.youtube.com/watch?v=V5s1fLi3eCY</link>
-      <guid isPermaLink="false">hanpun:66bad307d6</guid>
-      <pubDate>Sat, 26 Dec 2026 02:06:50 +0900</pubDate>
-      <category>댓글</category>
-      <description>경품: 2027년 월하소녀 신년운세 무료 쿠폰 (10명)
-참여: 유튜브 구독·댓글
-주최: 재재
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>요거트월드 크리스마스 친구 태그 이벤트</title>
-      <link>https://www.instagram.com/p/DhMO6d6yhpl</link>
-      <guid isPermaLink="false">hanpun:a1b92bfa42</guid>
-      <pubDate>Sat, 26 Dec 2026 02:06:50 +0900</pubDate>
-      <category>SNS</category>
-      <description>요거트월드 크리스마스 친구 태그
-경품: 요거트월드 1만원권 (3명)
-참여: 인스타그램에서 참여
-주최: 요거트월드
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>피자스쿨 확대퀴즈</title>
-      <link>https://www.instagram.com/p/DhMXmzDTfAY</link>
-      <guid isPermaLink="false">hanpun:099604ac78</guid>
-      <pubDate>Sat, 26 Dec 2026 02:06:50 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 피자스쿨 피자 시식권
-참여: 인스타그램 퀴즈 정답
-주최: 피자스쿨
-마감: 2026-12-27
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
