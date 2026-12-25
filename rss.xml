@@ -6,13 +6,51 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:17:57 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:35:53 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>XBOX 연말 경품 증정</title>
+      <link>https://www.instagram.com/p/DhMjGr1jOxV</link>
+      <guid isPermaLink="false">hanpun:ec3bf3ae22</guid>
+      <pubDate>Fri, 25 Dec 2026 23:34:18 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>XBOX 연말 경품
+경품: XBOX Nano 컨트롤러 1개 + 가방 1개 (3명)
+참여: 인스타그램 퀴즈 정답
+주최: XBOX Korea
+마감: 2026-12-28
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>12월 미디어 퀴즈</title>
+      <link>https://www.instagram.com/p/DhNpHJmtkMU</link>
+      <guid isPermaLink="false">hanpun:35860d9d01</guid>
+      <pubDate>Fri, 25 Dec 2026 23:34:18 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 써브웨이 1만원권 (35명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 한국언론진흥재단
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>뚝딱어묵탕 와디즈 알림신청 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhMT1uNBDUk</link>
+      <guid isPermaLink="false">hanpun:79d506eb6e</guid>
+      <pubDate>Fri, 25 Dec 2026 23:34:18 +0900</pubDate>
+      <category>댓글</category>
+      <description>뚝딱어묵탕 와디즈 알림신청 댓글
+경품: 뚝딱어묵탕 5봉 (5명)
+참여: 인스타그램 팔로우·댓글
+주최: 곰살어묵
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>블리스텍스 연말 립 케어 댓글 이벤트</title>
       <link>https://www.instagram.com/p/DhNHBEmxBIV/</link>
@@ -614,43 +652,6 @@
 경품: 할리스 기프트카드 5천 원권 2매 (10명)
 참여: 인스타그램 댓글·공유
 주최: 할리스
-마감: 2026-12-29
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>블라인드 시사회 초대 이벤트 (1/6 CGV 용산아이파크몰)</title>
-      <link>https://www.instagram.com/p/DhPaWdhyJMf</link>
-      <guid isPermaLink="false">hanpun:0c75bebdd8</guid>
-      <pubDate>Fri, 25 Dec 2026 19:04:15 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 블라인드 시사회 초대 (2027-01-06 오후 7시 30분, CGV 용산아이파크몰) (30명)
-참여: 인스타그램에서 참여
-주최: 바이포엠스튜디오
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>수려한 크리스마스 이벤트 (카카오 채널 추가·스토리 공유)</title>
-      <link>https://www.instagram.com/p/DhPWA73TrP2</link>
-      <guid isPermaLink="false">hanpun:6ddd4c4e44</guid>
-      <pubDate>Fri, 25 Dec 2026 19:04:15 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 수려한 진생 퍼스트 에센스 (3명)
-참여: 인스타그램 공유
-주최: 수려한
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>크리스마스 Mellow Muffler 증정</title>
-      <link>https://www.instagram.com/p/DhP0iaaIwrW</link>
-      <guid isPermaLink="false">hanpun:26f9889c68</guid>
-      <pubDate>Fri, 25 Dec 2026 19:04:15 +0900</pubDate>
-      <category>SNS</category>
-      <description>크리스마스 Mellow Muffler
-경품: Mellow Muffler 밀키 블루 (2명)
-참여: 인스타그램에서 참여
-주최: 바이투 ByTwo
 마감: 2026-12-29
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
