@@ -6,13 +6,62 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 10:06:05 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:36:58 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>CANDY SHOP 크리스마스 홈 파티 초대장 이벤트</title>
+      <link>https://www.youtube.com/watch?v=zbbLN625W4A</link>
+      <guid isPermaLink="false">hanpun:67b26db164</guid>
+      <pubDate>Sat, 26 Dec 2026 10:34:29 +0900</pubDate>
+      <category>SNS</category>
+      <description>CANDY SHOP 크리스마스 홈 파티 초대장
+경품: 멤버 폴라로이드 + 손글씨 홈 파티 초대장 (4명)
+참여: 유튜브에서 참여
+주최: 캔디샵(CANDY SHOP)
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>KINS 유튜브 댓글 작성 이벤트</title>
+      <link>https://blog.naver.com/kins20/224526740525</link>
+      <guid isPermaLink="false">hanpun:372e5dd942</guid>
+      <pubDate>Sat, 26 Dec 2026 10:34:29 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: GS25 모바일 상품권 3천원권 (30명)
+참여: 유튜브 구독·댓글
+주최: 한국원자력안전기술원
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>AI 데이터센터의 '연결'을 책임지는 SOL 미국AI광통신TOP2플러스 신규 상장 기념 퀴즈</title>
+      <link>https://blog.naver.com/soletf/224509473002</link>
+      <guid isPermaLink="false">hanpun:4b94fc95c6</guid>
+      <pubDate>Sat, 26 Dec 2026 10:34:29 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 메가커피 아메리카노 기프티콘 (500명)
+참여: 퀴즈 정답
+주최: SOL ETF
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>알라딘 만권당 2027 북 카운트다운 퀴즈</title>
+      <link>https://aladin.co.kr/events/wevent.aspx?EventId=320283</link>
+      <guid isPermaLink="false">hanpun:a646271aac</guid>
+      <pubDate>Sat, 26 Dec 2026 10:12:35 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 알라딘 적립금 1,000원 (27명), 매일 적립금 100원 (퀴즈 정답자)
+참여: 퀴즈 정답
+주최: 알라딘 만권당
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>2026년 고객만족도 설문조사</title>
       <link>https://mariababy.com/post/10587</link>
@@ -600,58 +649,6 @@
 참여: 인스타그램 팔로우
 주최: 에듀코카
 마감: 2026-12-30
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>주의 은혜라 찬양 듣고 댓글 소감 남기기 구독자 이벤트</title>
-      <link>https://www.youtube.com/watch?v=7DcYbXztaI4</link>
-      <guid isPermaLink="false">hanpun:caeb8b2d5e</guid>
-      <pubDate>Sat, 26 Dec 2026 06:04:06 +0900</pubDate>
-      <category>댓글</category>
-      <description>주의 은혜라 찬양 듣고 댓글 소감 남기기 구독자
-경품: 치킨 기프티콘 (5명)
-참여: 유튜브 구독·댓글
-주최: 아이러브피아노&amp;프레이즈
-마감: 2026-12-30
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>제스프리 산타 골드 스토리 공유 이벤트</title>
-      <link>https://www.instagram.com/p/DhNG0UNiTDZ</link>
-      <guid isPermaLink="false">hanpun:c78b36cf34</guid>
-      <pubDate>Sat, 26 Dec 2026 06:04:06 +0900</pubDate>
-      <category>SNS</category>
-      <description>제스프리 산타 골드 스토리 공유
-경품: 제스프리 기프트 박스 (5명)
-참여: 인스타그램 팔로우·댓글·공유
-주최: 제스프리 코리아
-마감: 2026-12-30
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>웰스토리 2026 디저트 연말결산 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhFRipHCp7g</link>
-      <guid isPermaLink="false">hanpun:13eab43955</guid>
-      <pubDate>Sat, 26 Dec 2026 06:04:06 +0900</pubDate>
-      <category>댓글</category>
-      <description>웰스토리 2026 디저트 연말결산 댓글
-경품: 배달의민족 5천원 상품권 (10명)
-참여: 인스타그램 댓글
-주최: 삼성웰스토리
-마감: 2026-12-27
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>원투피니시 F1 2026 시즌 결산 연말 댓글 이벤트</title>
-      <link>https://www.youtube.com/watch?v=Qc5hMudbKX8</link>
-      <guid isPermaLink="false">hanpun:3d2b577876</guid>
-      <pubDate>Sat, 26 Dec 2026 06:04:06 +0900</pubDate>
-      <category>댓글</category>
-      <description>원투피니시 F1 2026 시즌 결산 연말 댓글
-경품: 『F1 에센셜』 도서 (5명)
-참여: 유튜브 댓글
-주최: 원투피니시
-마감: 2026-12-27
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
