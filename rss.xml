@@ -6,13 +6,39 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 17:07:53 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:18:52 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>카카오맵 내 주변 초정밀 버스·지하철을 찾아라 이벤트</title>
+      <link>https://kakaomap.tistory.com/473</link>
+      <guid isPermaLink="false">hanpun:3348384241</guid>
+      <pubDate>Sat, 26 Dec 2026 17:13:37 +0900</pubDate>
+      <category>기타</category>
+      <description>카카오맵 내 주변 초정밀 버스·지하철을 찾아라
+경품: 다이슨 헤어드라이어 · 노이즈캔슬링 헤드폰 (61명)
+참여: 인스타그램에서 참여
+주최: 카카오맵
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>아르볼 빵 이야기 리포스트 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhOsGxMyYF_/</link>
+      <guid isPermaLink="false">hanpun:7d9b2f660c</guid>
+      <pubDate>Sat, 26 Dec 2026 17:13:37 +0900</pubDate>
+      <category>댓글</category>
+      <description>아르볼 빵 이야기 리포스트 댓글
+경품: 바게트 장바구니 + 디저트 스티커 1개 세트 (5명)
+참여: 인스타그램 댓글
+주최: 아르볼
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>2026 비즈뿌리오 고객 설문</title>
       <link>https://blog.bizppurio.com/bizppurio-customer-survey-2026</link>
@@ -621,30 +647,6 @@
 경품: 투썸플레이스 소금 프레첼 베이글 + 아메리카노(R) 모바일 쿠폰 (119명)
 참여: 인스타그램에서 참여
 주최: 소방청
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[돈버는예측] 블루블루 에센셜 4종 세트, 구매 없이 퀴즈 응모</title>
-      <link>https://minsim.io/sponsored-quizzes/cmwpoagke004u5x01tdsdkovq</link>
-      <guid isPermaLink="false">hanpun:f279a14283</guid>
-      <pubDate>Sat, 26 Dec 2026 12:05:16 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 블루블루 에센셜 4종 세트 (10명)
-참여: 퀴즈 정답
-주최: 민심마켓
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[구독자 이벤트🎁] 찬바람만 불면 눈물이 줄줄 흐르는데... 병원에서 '안구건조증'이라 하는 충격적인 이유</title>
-      <link>https://www.youtube.com/watch?v=VKGgHPKBZ7c</link>
-      <guid isPermaLink="false">hanpun:d83848763a</guid>
-      <pubDate>Sat, 26 Dec 2026 12:05:16 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 164 루테인지아잔틴 알티지 오메가3 GR 1박스 (5명)
-참여: 유튜브 구독·좋아요·댓글
-주최: 아이슈타인 이재훈
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
