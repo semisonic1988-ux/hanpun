@@ -6,13 +6,88 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 18:07:20 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:36:40 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>[모두에이알] 12월 크리스마스 AR 퀴즈</title>
+      <link>https://www.instagram.com/p/DggftOukkgv</link>
+      <guid isPermaLink="false">hanpun:e76cda55dc</guid>
+      <pubDate>Sat, 26 Dec 2026 18:35:09 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 스타벅스 아메리카노(T) 기프티콘 (5명)
+참여: 인스타그램 퀴즈 정답
+주최: 모두에이알
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>나인트리 로카우스 호텔 Dear ROKAUS Santa 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/Dg6-sJhhu2x</link>
+      <guid isPermaLink="false">hanpun:ce23e1c4ff</guid>
+      <pubDate>Sat, 26 Dec 2026 18:35:09 +0900</pubDate>
+      <category>댓글</category>
+      <description>나인트리 로카우스 호텔 Dear ROKAUS Santa 댓글
+경품: 배달의민족 1만원권 (5명)
+참여: 인스타그램 댓글
+주최: 나인트리 로카우스 호텔
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>Tapo Mall 12월 포인트 사용 고객 특별 이벤트</title>
+      <link>https://kr.store.tapo.com/blogs/insight/tapo-points-2612</link>
+      <guid isPermaLink="false">hanpun:7d98358e02</guid>
+      <pubDate>Sat, 26 Dec 2026 18:35:09 +0900</pubDate>
+      <category>기타</category>
+      <description>Tapo Mall 12월 포인트 사용 고객 특별
+경품: Tapo C245D (3명)
+참여: 링크에서 참여
+주최: Tapo Mall (티피링크코리아)
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[비세이프] 12월 카시트 퀴즈</title>
+      <link>https://www.instagram.com/p/DgodekPow5e</link>
+      <guid isPermaLink="false">hanpun:726a24e384</guid>
+      <pubDate>Sat, 26 Dec 2026 18:35:09 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 네이버페이 포인트 3,000원 (3명)
+참여: 인스타그램 퀴즈 정답
+주최: 비세이프 코리아
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>인사혁신처 국민추천제 홍보 문구 공모</title>
+      <link>https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/?boardId=bbs_0000000000000020&amp;cntId=1931&amp;mode=view</link>
+      <guid isPermaLink="false">hanpun:1575fdc831</guid>
+      <pubDate>Sat, 26 Dec 2026 18:14:21 +0900</pubDate>
+      <category>공모전</category>
+      <description>경품: 1만원 상당 커피 쿠폰 (165명)
+참여: 온라인 폼 작품 응모
+주최: 인사혁신처
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[키친아트] 팔로우·새해 소망 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/Dg6apMqGCH_</link>
+      <guid isPermaLink="false">hanpun:8d5bff5d65</guid>
+      <pubDate>Sat, 26 Dec 2026 18:14:21 +0900</pubDate>
+      <category>댓글</category>
+      <description>팔로우·새해 소망 댓글
+경품: 올리브영 기프트 1만원권 (10명)
+참여: 인스타그램 팔로우·댓글
+주최: 키친아트
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>2026 아브 어워즈 댓글 이벤트</title>
       <link>https://www.instagram.com/p/Dg8wQrXSzeQ</link>
@@ -569,81 +644,6 @@
       <description>경품: 2027 NEW 나비 실링팬 + 무상 설치(3명), 커피 기프티콘(10명)
 참여: 인스타그램에서 참여
 주최: 팬앤코
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>국립생물자원관 구상나무 찾기 31일까지! 무료 입장·28일(월) 휴관</title>
-      <link>https://blog.naver.com/lavienne01/224529424144</link>
-      <guid isPermaLink="false">hanpun:dd93d20d33</guid>
-      <pubDate>Sat, 26 Dec 2026 14:04:35 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 구상나무 찾기 선물(한정 수량) (10명)
-참여: 링크에서 참여
-주최: 라달맘
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>국가 수준 AI 활용 실태조사 체계 구축 예비조사</title>
-      <link>https://www.skku.edu/skku/campus/skk_comm/notice01.do?articleNo=143084&amp;mode=view</link>
-      <guid isPermaLink="false">hanpun:951f5818f7</guid>
-      <pubDate>Sat, 26 Dec 2026 13:33:59 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 커피 기프티콘(설문 완료자)
-참여: 링크에서 참여
-주최: 성균관대학교 교육과미래연구소
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>고려아연 크리스마스 메시지 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhR1BRpsSoU</link>
-      <guid isPermaLink="false">hanpun:74e8a4c600</guid>
-      <pubDate>Sat, 26 Dec 2026 13:33:59 +0900</pubDate>
-      <category>댓글</category>
-      <description>고려아연 크리스마스 메시지 댓글
-경품: 투썸플레이스 HOT 아메리카노 R 2잔 (10명)
-참여: 인스타그램 댓글
-주최: 고려아연
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>광주백범기념관 이달의 나라사랑 퀴즈 (12월)</title>
-      <link>https://gjkimkoo.or.kr/bbs/board.php?bo_table=4sub1&amp;wr_id=363</link>
-      <guid isPermaLink="false">hanpun:b344fa0bbc</guid>
-      <pubDate>Sat, 26 Dec 2026 13:33:59 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 모바일 문화상품권 5,000원 (10명)
-참여: 퀴즈 정답
-주최: 광주백범기념관
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>구미전자정보기술원 SNS 소원을 말해봐 이벤트</title>
-      <link>https://blog.naver.com/geri_blog/224520552291</link>
-      <guid isPermaLink="false">hanpun:eed9f85e65</guid>
-      <pubDate>Sat, 26 Dec 2026 13:33:59 +0900</pubDate>
-      <category>SNS</category>
-      <description>구미전자정보기술원 SNS 소원을 말해봐
-경품: 스타벅스 커피 기프티콘 (10명)
-참여: 링크에서 참여
-주최: 구미전자정보기술원(GERI)
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>볼보그룹코리아 크리스마스 구독자 퀴즈 댓글 이벤트</title>
-      <link>https://www.youtube.com/watch?v=CBADzVRADsE</link>
-      <guid isPermaLink="false">hanpun:7b7f406d1a</guid>
-      <pubDate>Sat, 26 Dec 2026 13:13:44 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>볼보그룹코리아 크리스마스 구독자 퀴즈 댓글
-경품: 고구마 듀얼 손난로&amp;보조배터리 (5명), 메가커피 5천 원 기프티콘 (25명)
-참여: 유튜브 구독·좋아요·댓글
-주최: 볼보그룹코리아
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
