@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:35:45 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:05:32 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -14,14 +14,40 @@
       <link>https://hanpun.xyz/</link>
     </image>
     <item>
-      <title>방구석 치이카와 토벌 대작전✨💸 200만원어치 온라인 쿠지 도전! (+구독자 이벤트🎁)</title>
-      <link>https://www.youtube.com/watch?v=pjv4Ya_8_xk</link>
-      <guid isPermaLink="false">hanpun:c6cdc87309</guid>
-      <pubDate>Sat, 26 Dec 2026 15:34:14 +0900</pubDate>
+      <title>스타벅스 상품권 추가 추첨</title>
+      <link>https://www.instagram.com/p/DhRivngDDaO</link>
+      <guid isPermaLink="false">hanpun:d4eaa8dfdc</guid>
+      <pubDate>Sat, 26 Dec 2026 16:04:00 +0900</pubDate>
       <category>SNS</category>
-      <description>경품: 트리 우사기 마스코트
-참여: 유튜브 구독·댓글
-주최: 채소정
+      <description>경품: 스타벅스 상품권 2장
+참여: 인스타그램에서 참여
+주최: 이상한잡화점
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>투썸플레이스 2026 연말결산 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhZj8eLoYI7/</link>
+      <guid isPermaLink="false">hanpun:c1faadc617</guid>
+      <pubDate>Sat, 26 Dec 2026 15:41:50 +0900</pubDate>
+      <category>댓글</category>
+      <description>투썸플레이스 2026 연말결산 댓글
+경품: 두초생 미니 (3명)
+참여: 인스타그램 팔로우·댓글
+주최: 투썸플레이스
+마감: 2026-12-29
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>국가아동권리보장원 아동의 날 빈칸 퀴즈 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhPktQCHm1C/</link>
+      <guid isPermaLink="false">hanpun:c25ae82ed8</guid>
+      <pubDate>Sat, 26 Dec 2026 15:41:50 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>국가아동권리보장원 아동의 날 빈칸 퀴즈 댓글
+경품: [메가MGC커피] 카페라떼 + 소금빵 세트 (40명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 국가아동권리보장원
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -619,31 +645,6 @@
       <description>경품: 10만원 상품권 (20명)
 참여: 설문 응답
 주최: 마리아병원
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2027 새해 소원 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhMY0E1SHyB</link>
-      <guid isPermaLink="false">hanpun:8662973d92</guid>
-      <pubDate>Sat, 26 Dec 2026 10:04:30 +0900</pubDate>
-      <category>댓글</category>
-      <description>2027 새해 소원 댓글
-경품: 2027 FedEx 탁상 달력 + 노트패드 세트 (10명)
-참여: 인스타그램 댓글
-주최: FedEx Korea
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2028 수능 준비, 2027 수험생 선배들이 전하는 예비 고1·2·3&amp;N수 학년별 공부 조언! (후기 이벤트)</title>
-      <link>https://blog.naver.com/metivna/224526655720</link>
-      <guid isPermaLink="false">hanpun:c219df94ec</guid>
-      <pubDate>Sat, 26 Dec 2026 10:04:30 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 선물(미세명)
-참여: 링크에서 참여
-주최: 메가스터디
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
