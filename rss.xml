@@ -6,13 +6,87 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 16:34:55 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:07:53 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>2026 비즈뿌리오 고객 설문</title>
+      <link>https://blog.bizppurio.com/bizppurio-customer-survey-2026</link>
+      <guid isPermaLink="false">hanpun:99fd0d97cb</guid>
+      <pubDate>Sat, 26 Dec 2026 17:05:26 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 네이버페이 5천원(선착순 200명)
+참여: 설문 응답
+주최: 비즈뿌리오
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>맘스다이어리 맘스팩 12월 임신박스 이벤트</title>
+      <link>https://event.momsdiary.co.kr/com_event/momspack/2026/12m/index.html</link>
+      <guid isPermaLink="false">hanpun:86379ad296</guid>
+      <pubDate>Sat, 26 Dec 2026 17:05:26 +0900</pubDate>
+      <category>기타</category>
+      <description>맘스다이어리 맘스팩 12월 임신박스
+경품: 프리미엄 임신선물박스 맘스팩 (200명)
+참여: 링크에서 참여
+주최: 맘스다이어리
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>VelvetAir VA-2A 보컬 플러그인 무료 나눔 댓글 이벤트</title>
+      <link>https://www.youtube.com/watch?v=0lLJDB7AeLs</link>
+      <guid isPermaLink="false">hanpun:7cb9216bc7</guid>
+      <pubDate>Sat, 26 Dec 2026 17:05:26 +0900</pubDate>
+      <category>댓글</category>
+      <description>VelvetAir VA-2A 보컬 플러그인 무료 나눔 댓글
+경품: VelvetAir VA-2A (v3.6) 풀텍 EQ 기반 보컬 플러그인 설치 파일 + 매뉴얼
+참여: 유튜브 댓글
+주최: 자울 스튜디오 Zawool Studio
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>2026 노원문화재단 고객만족도 조사</title>
+      <link>https://www.instagram.com/p/Dgww1H7vupE</link>
+      <guid isPermaLink="false">hanpun:891fc68309</guid>
+      <pubDate>Sat, 26 Dec 2026 17:05:26 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 커피 기프티콘 (100명)
+참여: 인스타그램 설문 응답
+주최: 노원문화재단
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>2026 국가유산청 SNS 구독자 설문조사</title>
+      <link>https://www.instagram.com/p/Dg6OTjNBtsV</link>
+      <guid isPermaLink="false">hanpun:d164586fef</guid>
+      <pubDate>Sat, 26 Dec 2026 17:05:26 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 2027년 달력 (700명)
+참여: 인스타그램 구독·설문 응답
+주최: 국가유산청
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>2026년 한국콘텐츠진흥원 SNS 이용 만족도 및 정책사업 체감도 조사</title>
+      <link>https://form.naver.com/response/9y1ZKj5HJeS</link>
+      <guid isPermaLink="false">hanpun:d047d0eb89</guid>
+      <pubDate>Sat, 26 Dec 2026 16:42:55 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 네이버페이 포인트 1만원권 (250명)
+참여: 온라인 폼 설문 응답
+주최: 한국콘텐츠진흥원(KOCCA)
+마감: 2026-12-30
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>NC 다이노스 x NordVPN 노드 2행시 이벤트</title>
       <link>https://www.instagram.com/p/Dg9qA0jE3mU</link>
@@ -571,83 +645,6 @@
       <description>경품: 164 루테인지아잔틴 알티지 오메가3 GR 1박스 (5명)
 참여: 유튜브 구독·좋아요·댓글
 주최: 아이슈타인 이재훈
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>직스테크놀로지 MBN 설계의 한 수 퀴즈</title>
-      <link>https://www.instagram.com/p/DhPi8NjERtS</link>
-      <guid isPermaLink="false">hanpun:f9a4647ba6</guid>
-      <pubDate>Sat, 26 Dec 2026 11:41:29 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 네이버페이 포인트 3만 원권 · 배민 상품권 1만 원권 (100명)
-참여: 인스타그램 퀴즈 정답
-주최: 직스테크놀로지
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>지커 Zeekr Navigation 인스타그램 팔로우 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhO3pZSg3Lh/</link>
-      <guid isPermaLink="false">hanpun:db0afd6f26</guid>
-      <pubDate>Sat, 26 Dec 2026 11:41:29 +0900</pubDate>
-      <category>댓글</category>
-      <description>지커 Zeekr Navigation 인스타그램 팔로우 댓글
-경품: 스타벅스 기프트 카드 1만원 (20명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 지커(Zeekr)
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>하루틴 노사원 막차의 막차 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhO2UJJycU5/</link>
-      <guid isPermaLink="false">hanpun:3285c9410a</guid>
-      <pubDate>Sat, 26 Dec 2026 11:41:29 +0900</pubDate>
-      <category>댓글</category>
-      <description>하루틴 노사원 막차의 막차 댓글
-경품: 하루틴 리포좀 비타민C 스틱 10개입 × 3개 (10명)
-참여: 인스타그램 팔로우·댓글
-주최: 하루틴
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[D-12] AR 웨이브가이드, 어떤 기술로 검사할까? 이즈소프트 신제품 미리보기 /AR글래스/자동화검사설비/댓글 이벤트</title>
-      <link>https://blog.naver.com/issoft_optical/224518450531</link>
-      <guid isPermaLink="false">hanpun:a53f274308</guid>
-      <pubDate>Sat, 26 Dec 2026 11:33:54 +0900</pubDate>
-      <category>댓글</category>
-      <description>AR 웨이브가이드, 어떤 기술로 검사할까? 이즈소프트 신제품 미리보기 /AR글래스/자동화검사설비/댓글
-경품: 스타벅스 기프티콘
-참여: 댓글
-주최: 이즈소프트
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>짐보리플레이앤뮤직 GOOD BYE 2026 연말결산 이벤트</title>
-      <link>https://www.instagram.com/p/DhO0pXXBcyw/</link>
-      <guid isPermaLink="false">hanpun:ce8dfe294d</guid>
-      <pubDate>Sat, 26 Dec 2026 11:12:12 +0900</pubDate>
-      <category>댓글</category>
-      <description>짐보리플레이앤뮤직 GOOD BYE 2026 연말결산
-경품: 신세계상품권 5천 원권 (20명)
-참여: 인스타그램 팔로우·댓글
-주최: 짐보리플레이앤뮤직
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>도쿄바나나 LUCKY BANANA 스크래치 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhPktpjP_f-/</link>
-      <guid isPermaLink="false">hanpun:3305d1b261</guid>
-      <pubDate>Sat, 26 Dec 2026 11:12:12 +0900</pubDate>
-      <category>댓글</category>
-      <description>도쿄바나나 LUCKY BANANA 스크래치 댓글
-경품: 버터 스테이츠 쿠키 4종 (8개입) · 슈가버터샌드트리 베이크드 치즈케이크 풍 (7개입) (10명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 도쿄바나나
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
