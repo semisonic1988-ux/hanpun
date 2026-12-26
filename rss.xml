@@ -6,13 +6,65 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:05:20 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:36:48 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>연말 특별 팔로우 이벤트</title>
+      <link>https://www.instagram.com/p/DhFk9vbn_0u</link>
+      <guid isPermaLink="false">hanpun:1db8a2f8b4</guid>
+      <pubDate>Sat, 26 Dec 2026 21:34:17 +0900</pubDate>
+      <category>SNS</category>
+      <description>연말 특별 팔로우
+경품: 메가커피 아메리카노 (50명)
+참여: 인스타그램 팔로우
+주최: 오늘의산지
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>연말 기념 100만원 상품권 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhMpDxfGPRR</link>
+      <guid isPermaLink="false">hanpun:b59cb2f749</guid>
+      <pubDate>Sat, 26 Dec 2026 21:34:17 +0900</pubDate>
+      <category>댓글</category>
+      <description>연말 기념 100만원 상품권 댓글
+경품: 10만원 상품권 (10명)
+참여: 인스타그램 댓글
+주최: 주양
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>연말 감사 선물 이벤트</title>
+      <link>https://www.instagram.com/p/DhNh3JvSQmo</link>
+      <guid isPermaLink="false">hanpun:5b55ca7664</guid>
+      <pubDate>Sat, 26 Dec 2026 21:34:17 +0900</pubDate>
+      <category>SNS</category>
+      <description>연말 감사 선물
+경품: 파스텔 파우치 6종 세트(5명), 에스닉 양말 5종 세트(5명)
+참여: 인스타그램에서 참여
+주최: 공구반장
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>연말 감사 인사 이벤트</title>
+      <link>https://www.instagram.com/p/Dgv3a3-Io1H/</link>
+      <guid isPermaLink="false">hanpun:8dcfbadcb8</guid>
+      <pubDate>Sat, 26 Dec 2026 21:34:17 +0900</pubDate>
+      <category>SNS</category>
+      <description>연말 감사 인사
+경품: 배스킨라빈스 기프티콘 및 식음료 기프티콘
+참여: 인스타그램에서 참여
+주최: KCC건설 스위첸
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>여러분의 쇼트트랙 장갑 썰을 들려주세요! Arda 장갑 증정 구독자 이벤트</title>
       <link>https://www.youtube.com/watch?v=e5BKb3lvlpE</link>
@@ -592,56 +644,6 @@
 경품: 일본 전세기 항공권 2매 (1명), 장가계 패키지 2인 이용권 (1명), 아메리카노 쿠폰 (50명)
 참여: 인스타그램에서 참여
 주최: 한진트래블
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>에어코리아 고객 만족도조사 설문</title>
-      <link>https://www.instagram.com/p/DhSLGgWNyhd/</link>
-      <guid isPermaLink="false">hanpun:9ff067aa61</guid>
-      <pubDate>Sat, 26 Dec 2026 16:11:31 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: GS모바일 쿠폰(5천원권) (200명)
-참여: 인스타그램 설문 응답
-주최: 한국환경공단
-마감: 2026-12-29
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>시리어스펫 X 휘닉스 반려견 동반 객실 소문내기 이벤트</title>
-      <link>https://www.instagram.com/p/DhRnMb9lwgR</link>
-      <guid isPermaLink="false">hanpun:a2ee6e731d</guid>
-      <pubDate>Sat, 26 Dec 2026 16:11:31 +0900</pubDate>
-      <category>SNS</category>
-      <description>시리어스펫 X 휘닉스 반려견 동반 객실 소문내기
-경품: 파크 스카이 스탠다드 (5명), 아일랜드 로얄 객실 (3명), 아일랜드 로얄 스위트 객실 (2명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 시리어스펫·휘닉스호텔앤리조트
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>메가하우스 수원점 오픈 기념 댓글 퀴즈</title>
-      <link>https://www.instagram.com/p/DhIK4p8kgkf</link>
-      <guid isPermaLink="false">hanpun:64eee9c883</guid>
-      <pubDate>Sat, 26 Dec 2026 16:11:31 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 토가 히미코·고죠 사토루·페른 룩업 중 택 1개 (1명), 룩업 파우치 (2명)
-참여: 인스타그램 댓글·퀴즈 정답
-주최: 메가하우스
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>아임에코 홀리데이 2027 버킷리스트 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhPcLYak4XM/</link>
-      <guid isPermaLink="false">hanpun:31e995d599</guid>
-      <pubDate>Sat, 26 Dec 2026 16:11:31 +0900</pubDate>
-      <category>댓글</category>
-      <description>아임에코 홀리데이 2027 버킷리스트 댓글
-경품: 아임에코 유선 다이어리, 아임에코샘 500mL 1팩 (4명)
-참여: 인스타그램 팔로우·댓글
-주최: 아임에코
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
