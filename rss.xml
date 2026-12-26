@@ -6,13 +6,38 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 19:36:47 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:07:12 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>MY FIRST MAMA 친필 사인 폴라로이드 응모 이벤트</title>
+      <link>https://www.instagram.com/p/DhAVy9_lNJz</link>
+      <guid isPermaLink="false">hanpun:98053f5802</guid>
+      <pubDate>Sat, 26 Dec 2026 20:04:55 +0900</pubDate>
+      <category>SNS</category>
+      <description>MY FIRST MAMA 친필 사인 폴라로이드 응모
+경품: 멤버 친필 사인 폴라로이드(멤버별 1명)
+참여: 인스타그램에서 참여
+주최: Mnet Plus
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>베팡 베베박스 임신축하선물 신청</title>
+      <link>https://bebe-box.co.kr/bbs/write_box.php?bo_table=ms_box</link>
+      <guid isPermaLink="false">hanpun:b9a5cee802</guid>
+      <pubDate>Sat, 26 Dec 2026 20:04:55 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 임신축하선물 베베박스(생활용품 구성) (50명)
+참여: 링크에서 참여
+주최: 베팡
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>12월 이벤트 LG 코드제로 로봇청소기 댓글 이벤트</title>
       <link>https://www.youtube.com/watch?v=Rp9uj4UxhaY</link>
@@ -619,32 +644,6 @@
       <description>경품: 네이버페이 포인트 3,000원 (45,000명), OGQ 스티커 (참여자 전원)
 참여: 유튜브에서 참여
 주최: Hedcy
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>대전아쿠아리움 크리스마스 이벤트</title>
-      <link>https://blog.naver.com/djaquarium/224531184073</link>
-      <guid isPermaLink="false">hanpun:4480c70639</guid>
-      <pubDate>Sat, 26 Dec 2026 14:35:17 +0900</pubDate>
-      <category>SNS</category>
-      <description>대전아쿠아리움 크리스마스
-경품: 대전아쿠아리움 입장권
-참여: 링크에서 참여
-주최: 신라애니멀그룹대전
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>녹두마을 숨은 비플지기 찾기 이벤트</title>
-      <link>https://www.instagram.com/p/DguU6CJEgFr/</link>
-      <guid isPermaLink="false">hanpun:1329d71d51</guid>
-      <pubDate>Sat, 26 Dec 2026 14:35:17 +0900</pubDate>
-      <category>SNS</category>
-      <description>녹두마을 숨은 비플지기 찾기
-경품: 녹두 클렌징폼 80ml (5명)
-참여: 인스타그램 댓글
-주최: 비플레인
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
