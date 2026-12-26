@@ -6,13 +6,77 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:56:40 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:37:17 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>평양묵시록 서울 시사회 초대 이벤트</title>
+      <link>https://www.instagram.com/p/DhVn04VAY6o</link>
+      <guid isPermaLink="false">hanpun:bb42c5abbe</guid>
+      <pubDate>Sun, 27 Dec 2026 05:34:42 +0900</pubDate>
+      <category>SNS</category>
+      <description>평양묵시록 서울 시사회 초대
+경품: 평양묵시록 서울 시사회 초대권 1인 2매 (50명)
+참여: 인스타그램에서 참여
+주최: 꿈파소엔터
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>티처빌 2026 올해의 연수 투표</title>
+      <link>https://www.teacherville.co.kr/cs/eventpromotion/eventFullDetail.edu?eventSeq=1001303</link>
+      <guid isPermaLink="false">hanpun:a65613dc47</guid>
+      <pubDate>Sun, 27 Dec 2026 05:34:42 +0900</pubDate>
+      <category>투표</category>
+      <description>경품: 올리브영 모바일 상품권 5천원 (30명)
+참여: 투표
+주최: 티처빌
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>롯데웰푸드 파스퇴르 그릭 크리스마스 디저트 이벤트</title>
+      <link>https://www.instagram.com/p/DhUgkuWpzN2/</link>
+      <guid isPermaLink="false">hanpun:e8f6d0f0ef</guid>
+      <pubDate>Sun, 27 Dec 2026 05:00:20 +0900</pubDate>
+      <category>SNS</category>
+      <description>롯데웰푸드 파스퇴르 그릭 크리스마스 디저트
+경품: 파스퇴르 그릭 (30명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 롯데웰푸드
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>AGE20'S 크리스마스 빌리지 인증 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhMJBhRmEu5/</link>
+      <guid isPermaLink="false">hanpun:6bcab648e8</guid>
+      <pubDate>Sun, 27 Dec 2026 05:00:19 +0900</pubDate>
+      <category>댓글</category>
+      <description>AGE20'S 크리스마스 빌리지 인증 댓글
+경품: AGE20'S 기프트 박스 (3명)
+참여: 인스타그램 팔로우·댓글
+주최: AGE20'S
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>LG CNS 크리스마스 선물 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhPQIJXhzIW/</link>
+      <guid isPermaLink="false">hanpun:b84bf5eb2f</guid>
+      <pubDate>Sun, 27 Dec 2026 05:00:19 +0900</pubDate>
+      <category>댓글</category>
+      <description>LG CNS 크리스마스 선물 댓글
+경품: 뚜레쥬르 러블리 생크림 케이크 모바일 쿠폰 (15명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: LG CNS
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>투에이엔 연말 럭키박스 댓글 이벤트</title>
       <link>https://www.instagram.com/p/DhUq4ucha9m</link>
@@ -21,7 +85,7 @@
       <category>댓글</category>
       <description>투에이엔 연말 럭키박스 댓글
 경품: 투에이엔 럭키박스 (3명)
-참여: 인스타그램 댓글
+참여: 인스타그램 팔로우·좋아요·댓글
 주최: 투에이엔
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
@@ -33,7 +97,7 @@
       <pubDate>Sun, 27 Dec 2026 04:53:49 +0900</pubDate>
       <category>SNS</category>
       <description>경품: 투파인드피터 범계점 5만원 식사권 (10명)
-참여: 인스타그램에서 참여
+참여: 인스타그램 팔로우·좋아요·댓글
 주최: 투파인드피터 범계점
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
@@ -45,7 +109,7 @@
       <pubDate>Sun, 27 Dec 2026 04:53:49 +0900</pubDate>
       <category>SNS</category>
       <description>투니틴 12월 본방 QR 연말결산
-경품: 추첨 선물 (21명)
+경품: 2027 명탐정 코난 탁상 달력 · 명탐정 코난 메리크리스마스 담요
 참여: 유튜브에서 참여
 주최: 투니버스 Tooniverse
 마감: 2026-12-31
@@ -578,69 +642,6 @@
 참여: 인스타그램 팔로우·좋아요·댓글
 주최: 리뉴독
 마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[한국수산회] 어식백세 캠페인 SNS 팔로우 이벤트</title>
-      <link>https://www.instagram.com/p/DgzmfD9kq1d</link>
-      <guid isPermaLink="false">hanpun:44764b9a9e</guid>
-      <pubDate>Sun, 27 Dec 2026 00:04:35 +0900</pubDate>
-      <category>SNS</category>
-      <description>어식백세 캠페인 SNS 팔로우
-경품: 네이버페이 포인트 쿠폰 1만원권 (채널별 6명)
-참여: 인스타그램 팔로우
-주최: 한국수산회
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[백미당] 아이스크림 샌드 출시 기념 친구 태그 이벤트</title>
-      <link>https://www.instagram.com/p/Dg81Y5pj6ad</link>
-      <guid isPermaLink="false">hanpun:a0faf23225</guid>
-      <pubDate>Sun, 27 Dec 2026 00:04:35 +0900</pubDate>
-      <category>SNS</category>
-      <description>아이스크림 샌드 출시 기념 친구 태그
-경품: 백미당 모바일 금액권 1만원권 (10명)
-참여: 인스타그램 팔로우
-주최: 백미당
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>1인가구 생활 실태와 정책 수요 조사</title>
-      <link>https://blog.naver.com/wonju_city/224506793048</link>
-      <guid isPermaLink="false">hanpun:acc59fe2f2</guid>
-      <pubDate>Sun, 27 Dec 2026 00:04:35 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 기프티콘
-참여: 링크에서 참여
-주최: 원주시 @wonju_city
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>프롬제주 팔로우 이벤트</title>
-      <link>https://www.instagram.com/p/DhAPxp3PyIg</link>
-      <guid isPermaLink="false">hanpun:ba1b8d134b</guid>
-      <pubDate>Sat, 26 Dec 2026 23:34:35 +0900</pubDate>
-      <category>SNS</category>
-      <description>프롬제주 팔로우
-경품: 스타벅스 아메리카노(T) 1잔 (10명)
-참여: 인스타그램 팔로우
-주최: 프롬제주
-마감: 2026-12-29
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>퀴즈왔수 퀴즈</title>
-      <link>https://www.instagram.com/p/DhAND4CNDsd</link>
-      <guid isPermaLink="false">hanpun:364730b740</guid>
-      <pubDate>Sat, 26 Dec 2026 23:34:35 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 컴포즈커피 아이스 아메리카노 1잔 (3명)
-참여: 인스타그램 퀴즈 정답
-주최: BNK경남은행
-마감: 2026-12-29
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
