@@ -6,13 +6,50 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:37:17 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:07:10 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>한줄평 투썸 카페라떼 기프티콘 추첨</title>
+      <link>https://aladin.co.kr/events/wevent.aspx?EventId=319978</link>
+      <guid isPermaLink="false">hanpun:eb6add9c59</guid>
+      <pubDate>Sun, 27 Dec 2026 06:04:35 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 투썸 카페라떼 기프티콘 (20명)
+참여: 링크에서 참여
+주최: 알라딘
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>한국농어촌공사 웹진 독자마당 퀴즈</title>
+      <link>https://www.ekr.or.kr/Kkrpub/webzine/2026/11+12/event2.html</link>
+      <guid isPermaLink="false">hanpun:7512d82367</guid>
+      <pubDate>Sun, 27 Dec 2026 06:04:35 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 배달의민족 5만 원권(2명), 투썸플레이스 5천 원권(20명)
+참여: 퀴즈 정답
+주최: 한국농어촌공사
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>푸르지오 2026 연말결산 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhPU3a8GKsI/</link>
+      <guid isPermaLink="false">hanpun:a5593e4257</guid>
+      <pubDate>Sun, 27 Dec 2026 05:42:20 +0900</pubDate>
+      <category>댓글</category>
+      <description>푸르지오 2026 연말결산 댓글
+경품: 푸르지오 방짜유기 서빙 식기 · BAQA 에어백신 공기살균기 (50명)
+참여: 인스타그램 팔로우·좋아요·공유
+주최: 푸르지오
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>평양묵시록 서울 시사회 초대 이벤트</title>
       <link>https://www.instagram.com/p/DhVn04VAY6o</link>
@@ -604,43 +641,6 @@
 경품: 홀리데이 인 인천 송도 스위트룸 1박 숙박권 · 수라채 다이닝 주말 중식 뷔페 2인 이용권
 참여: 인스타그램 팔로우·좋아요·댓글
 주최: 홀리데이 인 인천 송도
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[프레데터 게이밍 한국] 크리스마스 선물 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/Dg6ZXvLCHH9</link>
-      <guid isPermaLink="false">hanpun:b217812d50</guid>
-      <pubDate>Sun, 27 Dec 2026 00:11:28 +0900</pubDate>
-      <category>댓글</category>
-      <description>크리스마스 선물 댓글
-경품: 스위프트 에어 14 노트북 · 니트로 XV272U W2 게이밍 모니터 (22명)
-참여: 인스타그램 팔로우·댓글
-주최: 프레데터 게이밍 한국
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2026 국립호남권생물자원관 SNS 만족도 조사 EVENT</title>
-      <link>https://www.instagram.com/p/Dg_u3D_jwBA</link>
-      <guid isPermaLink="false">hanpun:6f43b4faa2</guid>
-      <pubDate>Sun, 27 Dec 2026 00:04:35 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 메가커피 HOT 아메리카노 (50명)
-참여: 인스타그램 설문 응답
-주최: 국립호남권생물자원관
-마감: 2026-12-28
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>RENUDOG FOLLOW EVENT</title>
-      <link>https://www.instagram.com/p/Dg7KHd7N8f1</link>
-      <guid isPermaLink="false">hanpun:d28e50b966</guid>
-      <pubDate>Sun, 27 Dec 2026 00:04:35 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 리뉴독 에코백 + 풉백 굿즈 (10명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 리뉴독
 마감: 2026-12-28
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
