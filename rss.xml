@@ -6,13 +6,64 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 22:37:04 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:06:16 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>2026 연말 팔로우 이벤트</title>
+      <link>https://www.instagram.com/reel/Dg_6uFaSLXz</link>
+      <guid isPermaLink="false">hanpun:0afc00d38b</guid>
+      <pubDate>Sat, 26 Dec 2026 23:04:39 +0900</pubDate>
+      <category>SNS</category>
+      <description>2026 연말 팔로우
+경품: 치킨 기프티콘 1매 (3명)
+참여: 인스타그램 팔로우
+주최: 하이엔드모터스
+마감: 2026-12-30
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[듀얼소닉] 뮤즈 듀리 공식 계정 팔로우 이벤트</title>
+      <link>https://www.instagram.com/p/Dgww-8vOpyx</link>
+      <guid isPermaLink="false">hanpun:bf0498b7bd</guid>
+      <pubDate>Sat, 26 Dec 2026 23:04:39 +0900</pubDate>
+      <category>SNS</category>
+      <description>뮤즈 듀리 공식 계정 팔로우
+경품: 추첨 선물
+참여: 인스타그램 팔로우
+주최: 듀얼소닉AD
+마감: 2026-12-30
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>영화 모두의 행복을 위해 개봉 기념 팔로우 이벤트</title>
+      <link>https://www.instagram.com/p/DgwI4kASKz-</link>
+      <guid isPermaLink="false">hanpun:757a58446d</guid>
+      <pubDate>Sat, 26 Dec 2026 23:04:39 +0900</pubDate>
+      <category>SNS</category>
+      <description>영화 모두의 행복을 위해 개봉 기념 팔로우
+경품: 영화 관람권 2매 (10명)
+참여: 인스타그램 팔로우
+주최: 팝엔터테인먼트
+마감: 2026-12-29
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>[기프티콘 추첨] 2027년 부산연안활동 대상지 선정 투표</title>
+      <link>https://www.epeople.go.kr/api/thk/vote/selectVoteDetail.npaid?ideaRegNo=1AE-2612-0000438</link>
+      <guid isPermaLink="false">hanpun:d5fe88d29f</guid>
+      <pubDate>Sat, 26 Dec 2026 23:04:39 +0900</pubDate>
+      <category>투표</category>
+      <description>경품: 소정 기프티콘 (10명)
+참여: 투표
+주최: 해양수산부
+마감: 2026-12-29
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>케미프렌즈 크리스마스 팔로우 이벤트</title>
       <link>https://www.instagram.com/reel/DggtSAynZ2g</link>
@@ -91,27 +142,27 @@
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>연말 팔로우 &amp; 댓글 이벤트</title>
+      <title>커버앤커버 연말 팔로우 &amp; 댓글 이벤트</title>
       <link>https://www.instagram.com/p/DhR5C3YqZZZ</link>
       <guid isPermaLink="false">hanpun:0186a19c44</guid>
       <pubDate>Sat, 26 Dec 2026 22:04:27 +0900</pubDate>
       <category>댓글</category>
-      <description>연말 팔로우 &amp; 댓글
+      <description>커버앤커버 연말 팔로우 &amp; 댓글
 경품: 애플민트 히알루론산 PDRN 3분 패드 팩(파우치) 1BOX (10명)
-참여: 인스타그램 팔로우·댓글
+참여: 인스타그램 팔로우·좋아요·댓글
 주최: 커버앤커버
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
-      <title>연말 팔로우 이벤트</title>
+      <title>워너비홈케어 연말 팔로우 이벤트</title>
       <link>https://www.instagram.com/p/Dgr9mQutTLm/</link>
       <guid isPermaLink="false">hanpun:8697a6f5bb</guid>
       <pubDate>Sat, 26 Dec 2026 22:04:27 +0900</pubDate>
       <category>SNS</category>
-      <description>연말 팔로우
-경품: 신세계상품권 10만원 (2명), 올리브영 3만원 (5명), 메가커피 1만원 (10명)
-참여: 인스타그램 팔로우
+      <description>워너비홈케어 연말 팔로우
+경품: 신세계상품권 10만 원권 · 올리브영 상품권 3만 원권 (17명)
+참여: 인스타그램 팔로우·좋아요·댓글
 주최: 워너비홈케어
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
@@ -595,56 +646,6 @@
 경품: 바게트 장바구니 + 디저트 스티커 1개 세트 (5명)
 참여: 인스타그램 댓글
 주최: 아르볼
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2026 비즈뿌리오 고객 설문</title>
-      <link>https://blog.bizppurio.com/bizppurio-customer-survey-2026</link>
-      <guid isPermaLink="false">hanpun:99fd0d97cb</guid>
-      <pubDate>Sat, 26 Dec 2026 17:05:26 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 네이버페이 5천원(선착순 200명)
-참여: 설문 응답
-주최: 비즈뿌리오
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>맘스다이어리 맘스팩 12월 임신박스 이벤트</title>
-      <link>https://event.momsdiary.co.kr/com_event/momspack/2026/12m/index.html</link>
-      <guid isPermaLink="false">hanpun:86379ad296</guid>
-      <pubDate>Sat, 26 Dec 2026 17:05:26 +0900</pubDate>
-      <category>기타</category>
-      <description>맘스다이어리 맘스팩 12월 임신박스
-경품: 프리미엄 임신선물박스 맘스팩 (200명)
-참여: 링크에서 참여
-주최: 맘스다이어리
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>VelvetAir VA-2A 보컬 플러그인 무료 나눔 댓글 이벤트</title>
-      <link>https://www.youtube.com/watch?v=0lLJDB7AeLs</link>
-      <guid isPermaLink="false">hanpun:7cb9216bc7</guid>
-      <pubDate>Sat, 26 Dec 2026 17:05:26 +0900</pubDate>
-      <category>댓글</category>
-      <description>VelvetAir VA-2A 보컬 플러그인 무료 나눔 댓글
-경품: VelvetAir VA-2A (v3.6) 풀텍 EQ 기반 보컬 플러그인 설치 파일 + 매뉴얼
-참여: 유튜브 댓글
-주최: 자울 스튜디오 Zawool Studio
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>2026 노원문화재단 고객만족도 조사</title>
-      <link>https://www.instagram.com/p/Dgww1H7vupE</link>
-      <guid isPermaLink="false">hanpun:891fc68309</guid>
-      <pubDate>Sat, 26 Dec 2026 17:05:26 +0900</pubDate>
-      <category>설문</category>
-      <description>경품: 커피 기프티콘 (100명)
-참여: 인스타그램 설문 응답
-주최: 노원문화재단
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
