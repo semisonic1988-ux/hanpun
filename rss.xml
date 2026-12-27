@@ -6,13 +6,26 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 18:04:54 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:34:30 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>비보티비 은이세끼 '불로초 귤' 증정 댓글 이벤트</title>
+      <link>https://www.youtube.com/watch?v=F4SrOzTQkV8</link>
+      <guid isPermaLink="false">hanpun:f1b9dd8616</guid>
+      <pubDate>Sun, 27 Dec 2026 18:32:47 +0900</pubDate>
+      <category>댓글</category>
+      <description>비보티비 은이세끼 '불로초 귤' 증정 댓글
+경품: 은이세끼 '불로초귤' (3명)
+참여: 유튜브 댓글
+주최: 비보티비
+마감: 2026-12-30
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>기아 쏘렌토 하이브리드 연말 드라이브 코스 댓글 이벤트</title>
       <link>https://www.youtube.com/watch?v=tJ3Wf-DqKiM</link>
@@ -637,19 +650,6 @@
 경품: 추첨 선물 (20명)
 참여: 인스타그램 팔로우·좋아요·댓글
 주최: 엠디스픽
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>카드고릴라 새해 소원 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/Dg9qD2Wn931</link>
-      <guid isPermaLink="false">hanpun:5c6de7b156</guid>
-      <pubDate>Sun, 27 Dec 2026 04:04:06 +0900</pubDate>
-      <category>댓글</category>
-      <description>카드고릴라 새해 소원 댓글
-경품: 클로버 골드바 1돈 · 삼성 기프트카드 10만 원권 (79명)
-참여: 인스타그램 팔로우·댓글·공유
-주최: 카드고릴라
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
