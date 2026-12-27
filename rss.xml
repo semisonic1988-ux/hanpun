@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:05:23 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:34:02 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>광주인재평생교육진흥원 웹진 《무돌씨의 마르지 않는 샘》 2026년 만족도 조사</title>
+      <link>https://form.naver.com/response/KPHI7f3KADj</link>
+      <guid isPermaLink="false">hanpun:f109c446e4</guid>
+      <pubDate>Sun, 27 Dec 2026 09:13:35 +0900</pubDate>
+      <category>설문</category>
+      <description>경품: 배달의민족 5만원 상품권 (10명), 올리브영 1만원 상품권 (10명), 커피쿠폰 (200명)
+참여: 온라인 폼 설문 응답
+주최: 광주인재평생교육진흥원
+마감: 2027-01-05
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>연극 &lt;멜로에 차질&gt; 새해맞이 관람권 증정</title>
       <link>https://thinkyou.co.kr/event/7910</link>
@@ -21,7 +33,7 @@
       <category>기타</category>
       <description>연극 &lt;멜로에 차질&gt; 새해맞이 관람권
 경품: 연극 &lt;멜로에 차질&gt; 초대권 1인 2매 (회차별 5명)
-참여: 링크에서 참여
+참여: 댓글
 주최: 씽유
 마감: 2027-01-05
 출처: 한푼줍줍 https://hanpun.xyz/</description>
@@ -44,8 +56,8 @@
       <guid isPermaLink="false">hanpun:1331b30a7c</guid>
       <pubDate>Sun, 27 Dec 2026 09:03:36 +0900</pubDate>
       <category>공모전</category>
-      <description>경품: 네이버페이 상품권 (5명)
-참여: 작품 응모
+      <description>경품: 네이버페이 상품권 10만 원 · 네이버페이 상품권 각 5만 원 (10명)
+참여: 설문 응답·작품 응모
 주최: 레드피치스튜디오
 마감: 2027-01-05
 출처: 한푼줍줍 https://hanpun.xyz/</description>
@@ -637,18 +649,6 @@
 참여: 유튜브 댓글
 주최: 김호영 유튜브
 마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>샘물이네 분장실 EP.03 댓글 이벤트 - Y2K룩 메이크업 풀세트</title>
-      <link>https://www.youtube.com/watch?v=5sPYcBL9Lcc</link>
-      <guid isPermaLink="false">hanpun:694b74c6a0</guid>
-      <pubDate>Sun, 27 Dec 2026 02:34:40 +0900</pubDate>
-      <category>댓글</category>
-      <description>경품: Y2K룩 메이크업 풀세트 5종 (175,000원 상당) (5명)
-참여: 유튜브 구독·좋아요·댓글
-주최: 정샘물뷰티 (YouTube)
-마감: 2026-12-28
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
