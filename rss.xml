@@ -6,13 +6,26 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:04:17 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:34:51 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>2027년 띠별 운세 - 재물운 댓글 이벤트</title>
+      <link>https://m.fortunade.com/unse/bbs/view.php?b_id=1&amp;c_id=25&amp;seq=100401</link>
+      <guid isPermaLink="false">hanpun:df9884f8ea</guid>
+      <pubDate>Sun, 27 Dec 2026 22:33:03 +0900</pubDate>
+      <category>댓글</category>
+      <description>2027년 띠별 운세 - 재물운 댓글
+경품: 프리미엄 커피 1만원 쿠폰(선택형) (10명)
+참여: 댓글
+주최: 포춘에이드
+마감: 2027-01-02
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>솔페리노 파리 향수 시청자 댓글 이벤트</title>
       <link>https://www.youtube.com/watch?v=uTCLf71HTGI</link>
@@ -637,19 +650,6 @@
 경품: 2027 명탐정 코난 탁상 달력 · 명탐정 코난 메리크리스마스 담요
 참여: 유튜브에서 참여
 주최: 투니버스 Tooniverse
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>현대리바트 크리스마스 디저트 고르기 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhT_8R4CJPZ</link>
-      <guid isPermaLink="false">hanpun:1692011df5</guid>
-      <pubDate>Sun, 27 Dec 2026 04:04:06 +0900</pubDate>
-      <category>댓글</category>
-      <description>현대리바트 크리스마스 디저트 고르기 댓글
-경품: 투썸플레이스 스초생 홀케이크 (10명)
-참여: 인스타그램 댓글
-주최: 현대리바트
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
