@@ -6,13 +6,26 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 16:04:18 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:33:52 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>질병관리청 &lt;전지적 승관 시점&gt; 명장면 댓글 이벤트</title>
+      <link>https://www.youtube.com/watch?v=j-cEICYqE5M</link>
+      <guid isPermaLink="false">hanpun:54fb6c592e</guid>
+      <pubDate>Sun, 27 Dec 2026 16:32:19 +0900</pubDate>
+      <category>댓글</category>
+      <description>질병관리청 &lt;전지적 승관 시점&gt; 명장면 댓글
+경품: 투썸플레이스 떠먹는 화이트 스초생 (40명)
+참여: 유튜브 댓글
+주최: 질병관리청
+마감: 2027-01-10
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>진짜하늬 X U+ 글로벌 멤버십 댓글 이벤트</title>
       <link>https://www.youtube.com/watch?v=nR0fZmh12iM</link>
@@ -37,18 +50,6 @@
 참여: 온라인 폼에서 참여
 주최: 당진시
 마감: 2027-01-07
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>코레일, 관광열차 무료 이용권 쏜다... 100명에 2매씩 증정 [한국철도일보]</title>
-      <link>https://blog.naver.com/korearailroadnews/224528339102</link>
-      <guid isPermaLink="false">hanpun:fde27164d5</guid>
-      <pubDate>Sun, 27 Dec 2026 15:32:30 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 관광열차 무료 이용권(편도) 2매 (100명)
-참여: 링크에서 참여
-주최: 한국철도일보
-마감: 2027-01-05
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
