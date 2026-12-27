@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:33:33 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:05:02 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>기펠 2026 GIPFEL AWARDS 댓글 시상 이벤트</title>
+      <link>https://www.instagram.com/p/DhMUl1vGQdn/</link>
+      <guid isPermaLink="false">hanpun:2d7fea4d74</guid>
+      <pubDate>Sun, 27 Dec 2026 12:02:28 +0900</pubDate>
+      <category>댓글</category>
+      <description>기펠 2026 GIPFEL AWARDS 댓글 시상
+경품: 아이스 아메리카노 (20명)
+참여: 인스타그램 팔로우·좋아요·댓글
+마감: 2026-12-27
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>광주인재평생교육진흥원 웹진 《무돌씨의 마르지 않는 샘》 2026년 만족도 조사</title>
       <link>https://form.naver.com/response/KPHI7f3KADj</link>
@@ -635,19 +647,6 @@
 경품: 추첨 선물 (20명)
 참여: 네이버 블로그 댓글
 주최: 아소비
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>김호영 따뜻한 순간 댓글 이벤트 - 김하종 신부 자서전 증정</title>
-      <link>https://www.youtube.com/watch?v=UxN0SaKBVjg</link>
-      <guid isPermaLink="false">hanpun:e59343d1ae</guid>
-      <pubDate>Sun, 27 Dec 2026 02:34:40 +0900</pubDate>
-      <category>댓글</category>
-      <description>김호영 따뜻한 순간 댓글 이벤트 - 김하종 신부 자서전
-경품: 김하종 신부 자서전 '모든 순간을 사랑할 결심' 도서 (20명)
-참여: 유튜브 댓글
-주최: 김호영 유튜브
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
