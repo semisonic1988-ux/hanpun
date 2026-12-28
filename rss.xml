@@ -6,13 +6,26 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:34:40 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:04:39 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>웅진식품 2026 초록매실 덕후 정산서 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DheYSZuCRDv/</link>
+      <guid isPermaLink="false">hanpun:d4bd3058fa</guid>
+      <pubDate>Mon, 28 Dec 2026 12:41:54 +0900</pubDate>
+      <category>댓글</category>
+      <description>웅진식품 2026 초록매실 덕후 정산서 댓글
+경품: 초록매실 (5명)
+참여: 인스타그램 팔로우·댓글
+주최: 웅진식품
+마감: 2027-01-03
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>입문학 X 풀무원 4화 음식 조합 댓글 이벤트</title>
       <link>https://www.youtube.com/watch?v=BUPGqtvlkn0</link>
@@ -636,19 +649,6 @@
 경품: 뚜레쥬르 러블리 생크림 케이크 모바일 쿠폰 (15명)
 참여: 인스타그램 팔로우·좋아요·댓글
 주최: LG CNS
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>투에이엔 연말 럭키박스 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhUq4ucha9m</link>
-      <guid isPermaLink="false">hanpun:cbbe4a2b98</guid>
-      <pubDate>Sun, 27 Dec 2026 04:53:49 +0900</pubDate>
-      <category>댓글</category>
-      <description>투에이엔 연말 럭키박스 댓글
-경품: 투에이엔 럭키박스 (3명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 투에이엔
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
