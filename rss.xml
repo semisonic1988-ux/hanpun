@@ -6,13 +6,26 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:35:49 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:05:25 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>입문학 X 풀무원 4화 음식 조합 댓글 이벤트</title>
+      <link>https://www.youtube.com/watch?v=BUPGqtvlkn0</link>
+      <guid isPermaLink="false">hanpun:d9710fda72</guid>
+      <pubDate>Mon, 28 Dec 2026 09:41:50 +0900</pubDate>
+      <category>댓글</category>
+      <description>입문학 X 풀무원 4화 음식 조합 댓글
+경품: 커피 기프티콘 (20명)
+참여: 유튜브 댓글
+주최: 사피엔스 스튜디오
+마감: 2027-01-03
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>울릉 윈터문화여행 소문내기 이벤트! 친구에게 공유하고 스타벅스·롯데리아 받자 (~1/10)</title>
       <link>https://blog.naver.com/eventworld_official/224529316521</link>
@@ -636,18 +649,6 @@
 경품: 투에이엔 럭키박스 (3명)
 참여: 인스타그램 팔로우·좋아요·댓글
 주최: 투에이엔
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>투파인드피터 범계점 크리스마스 GIVEAWAY</title>
-      <link>https://www.instagram.com/p/DgmGxMXB9Y0</link>
-      <guid isPermaLink="false">hanpun:1848a7e7fc</guid>
-      <pubDate>Sun, 27 Dec 2026 04:53:49 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 투파인드피터 범계점 5만원 식사권 (10명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 투파인드피터 범계점
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
