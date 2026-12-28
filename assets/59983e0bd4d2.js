@@ -1286,7 +1286,7 @@
   }
 
   /* ---------- 마감·발표 달력 뷰 (2026-12-07) ---------- */
-  var CAL_TODAY = "2026-12-25";
+  var CAL_TODAY = "2026-12-29";
   var calMode = false;
   var calMonth = CAL_TODAY.slice(0, 7);
   var calDate = '';
