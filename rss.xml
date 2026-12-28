@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 16:03:40 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:34:51 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>삼성전자 세일 페스타 알림신청 이벤트</title>
+      <link>https://www.samsung.com/sec/event/2027-samsungsale/alarm/?eventNo=35878</link>
+      <guid isPermaLink="false">hanpun:deaf225e7f</guid>
+      <pubDate>Mon, 28 Dec 2026 16:32:59 +0900</pubDate>
+      <category>기타</category>
+      <description>삼성전자 세일 페스타 알림신청
+경품: 투썸플레이스 아메리카노 (1,000명)
+참여: 링크에서 참여
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>여러분의 댓글을 별로 접어 드려요!토야의 2027년 새해 소원별 모으기</title>
       <link>https://blog.naver.com/kocef1/224527779969</link>
@@ -635,19 +647,6 @@
 경품: 푸르지오 방짜유기 서빙 식기 · BAQA 에어백신 공기살균기 (50명)
 참여: 인스타그램 팔로우·좋아요·공유
 주최: 푸르지오
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>평양묵시록 서울 시사회 초대 이벤트</title>
-      <link>https://www.instagram.com/p/DhVn04VAY6o</link>
-      <guid isPermaLink="false">hanpun:bb42c5abbe</guid>
-      <pubDate>Sun, 27 Dec 2026 05:34:42 +0900</pubDate>
-      <category>SNS</category>
-      <description>평양묵시록 서울 시사회 초대
-경품: 평양묵시록 서울 시사회 초대권 1인 2매 (50명)
-참여: 인스타그램 댓글·공유
-주최: 꿈파소엔터
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
