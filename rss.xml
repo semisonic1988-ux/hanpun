@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:36:43 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:05:33 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -44,8 +44,8 @@
       <guid isPermaLink="false">hanpun:pubsearch:2A4ED8AB8EC9588EB82B4arcId102768</guid>
       <pubDate>Wed, 30 Dec 2026 00:18:37 +0900</pubDate>
       <category>기타</category>
-      <description>경품: 용산사랑상품권 1,000,000원 (30명)
-참여: 링크에서 참여
+      <description>경품: 용산사랑상품권 5만원권 (10명) · 3만원권 (10명) · 2만원권 (10명)
+참여: 온라인 폼에서 참여
 주최: 용산구시설관리공단
 마감: 2026-12-30
 출처: 한푼줍줍 https://hanpun.xyz/</description>
@@ -95,8 +95,8 @@
       <guid isPermaLink="false">hanpun:f5e76dbcbd</guid>
       <pubDate>Wed, 30 Dec 2026 00:03:24 +0900</pubDate>
       <category>퀴즈</category>
-      <description>경품: 스타벅스 (5명)
-참여: 유튜브 퀴즈 정답
+      <description>경품: 스타벅스 10,000원권 (3명) · 스타벅스 5,000원권 (2명)
+참여: 유튜브 구독·댓글·퀴즈 정답
 주최: 유리밤 사운드
 마감: 2027-01-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
@@ -108,8 +108,8 @@
       <pubDate>Wed, 30 Dec 2026 00:03:24 +0900</pubDate>
       <category>SNS</category>
       <description>강원한우 등심세트 무료응모 춘천 감자빵 연말 감사
-경품: 강원한우 등심 300그램 4팩 세트, 춘천 감자밭 두바이 쫀득 감자빵 5개입, 총 4명 선정
-참여: 링크에서 참여
+경품: 강원한우 등심 300g 4팩 세트 (1명) · 춘천 감자밭 두바이 쫀득 감자빵 5개입 (3명)
+참여: 댓글
 주최: 여러 정보 이야기
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
