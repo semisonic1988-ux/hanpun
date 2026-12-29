@@ -6,13 +6,26 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:15:22 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:35:40 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>영화 '이상 가족' 시사회 초대 이벤트</title>
+      <link>https://www.instiz.net/notice/3062</link>
+      <guid isPermaLink="false">hanpun:19afaaea57</guid>
+      <pubDate>Wed, 30 Dec 2026 08:33:08 +0900</pubDate>
+      <category>기타</category>
+      <description>영화 '이상 가족' 시사회 초대
+경품: 영화 '이상 가족' 시사회 초대권 1인 2석 (총 30석, CGV 용산아이파크몰) (15명)
+참여: 링크에서 참여
+주최: 인스티즈
+마감: 2027-01-10
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>DB생명 크리스마스 타이밍 챌린지 캡처 댓글 이벤트</title>
       <link>https://www.instagram.com/reel/DhUL_feyW4j/</link>
@@ -637,19 +650,6 @@
 참여: 유튜브 댓글
 주최: 미지의세계 MIJI
 마감: 2027-01-17
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>거누파파네 X 트리피언 구독자 댓글 이벤트</title>
-      <link>https://www.youtube.com/watch?v=RilCxPjYnSg</link>
-      <guid isPermaLink="false">hanpun:28464512f5</guid>
-      <pubDate>Sun, 27 Dec 2026 18:43:00 +0900</pubDate>
-      <category>댓글</category>
-      <description>거누파파네 X 트리피언 구독자 댓글
-경품: 트리피언 20인치 캐리어 (3명)
-참여: 유튜브 댓글
-주최: 거누파파네
-마감: 2027-01-08
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
