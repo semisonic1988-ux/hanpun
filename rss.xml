@@ -6,13 +6,26 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:04:43 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:34:07 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>시온 2026 연말 게임 굿즈 나눔 댓글 이벤트</title>
+      <link>https://www.youtube.com/watch?v=KiN2O6DdLIo</link>
+      <guid isPermaLink="false">hanpun:b66734523b</guid>
+      <pubDate>Tue, 29 Dec 2026 12:32:16 +0900</pubDate>
+      <category>댓글</category>
+      <description>시온 2026 연말 게임 굿즈 나눔 댓글
+경품: 게임 굿즈 28종 중 선택 경품 (31명)
+참여: 유튜브 댓글
+주최: 시온 유튜브
+마감: 2026-12-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>매일유업 우유안부 따뜻한 안부 댓글 이벤트</title>
       <link>https://www.instagram.com/reel/DhFdj-nybmX/</link>
@@ -638,19 +651,6 @@
 참여: 설문 응답·작품 응모
 주최: 레드피치스튜디오
 마감: 2027-01-05
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[별세계 상점] 인스타 계정 OPEN 기념 치이카와 굿즈 이벤트</title>
-      <link>https://www.instagram.com/p/Dgc-8wmowS-</link>
-      <guid isPermaLink="false">hanpun:3770abfc07</guid>
-      <pubDate>Sun, 27 Dec 2026 08:42:04 +0900</pubDate>
-      <category>SNS</category>
-      <description>인스타 계정 OPEN 기념 치이카와 굿즈
-경품: 미니소 한정 치이카와 크리스마스 시리즈·클리닉 시리즈 상품 중 1종 선택 (3명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 별세계 상점
-마감: 2027-01-03
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
