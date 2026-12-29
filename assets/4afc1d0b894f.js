@@ -1286,7 +1286,7 @@
   }
 
   /* ---------- 마감·발표 달력 뷰 (2026-12-07) ---------- */
-  var CAL_TODAY = "2026-12-26";
+  var CAL_TODAY = "2026-12-30";
   var calMode = false;
   var calMonth = CAL_TODAY.slice(0, 7);
   var calDate = '';
@@ -2063,7 +2063,7 @@
     if (e.e) meta.push('<span class="mrow-due">~' + mineEsc(mineMD(e.e)) + ' 마감</span>');
     else meta.push('<span class="mrow-due">상시</span>');
     if (opts.ann) meta.push(mineAnnChip(e));
-    if (opts.win) meta.push('<span class="m-chip win">🏆 당첨</span>');
+    if (opts.win) meta.push('<span class="m-chip win">당첨</span>');
     if (opts.done) meta.push('<span class="m-chip done">✓ 참여완료</span>');
 
     var favOn = !!favMap[id];
