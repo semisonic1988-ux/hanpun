@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:04:05 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:33:39 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -21,8 +21,8 @@
       <category>댓글</category>
       <description>시온 2026 연말 게임 굿즈 나눔 댓글
 경품: 게임 굿즈 28종 중 선택 경품 (31명)
-참여: 유튜브 댓글
-주최: 시온 유튜브
+참여: 유튜브 구독·댓글
+주최: 시온
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
