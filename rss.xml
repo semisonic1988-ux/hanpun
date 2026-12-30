@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:17:42 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:35:32 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>아이리스코리아 료쿠 녹차 2행시 이벤트</title>
+      <link>https://www.instagram.com/p/DhhGSbHvt42/</link>
+      <guid isPermaLink="false">hanpun:fe85bbcda1</guid>
+      <pubDate>Wed, 30 Dec 2026 20:32:28 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>아이리스코리아 료쿠 녹차 2행시
+경품: 추첨 선물 (100명)
+참여: 인스타그램 팔로우·댓글·퀴즈 정답
+마감: 2027-01-05
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>자코모 새해 인사 한 단어 댓글 이벤트</title>
       <link>https://www.instagram.com/p/Dhjhsjeitb5/</link>
@@ -637,19 +649,6 @@
 참여: 유튜브 댓글
 주최: 오늘의집
 마감: 2027-01-04
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>올리브영 새해 행운카드 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhfIXLlDpUf/</link>
-      <guid isPermaLink="false">hanpun:a69aaf0cb2</guid>
-      <pubDate>Mon, 28 Dec 2026 19:42:37 +0900</pubDate>
-      <category>댓글</category>
-      <description>올리브영 새해 행운카드 댓글
-경품: 올리브영 기프트카드 1만원 권 (10명)
-참여: 인스타그램 댓글
-주최: 올리브영
-마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
