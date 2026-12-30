@@ -586,7 +586,7 @@
     setTimeout(function () { if (bar.parentNode) bar.parentNode.removeChild(bar); }, 15000);
   }
   document.addEventListener('click', function (e) {
-    var btn = e.target && e.target.closest ? e.target.closest('.fav-toggle, .ev-fav, .done-toggle, [data-mact]') : null;
+    var btn = e.target && e.target.closest ? e.target.closest('.fav-toggle, .ev-fav, .ev-done, .done-toggle, [data-mact]') : null;
     if (!btn) return;
     setTimeout(function () {
       // 켜는 쪽으로 누른 경우만(해제할 때는 권하지 않는다)
