@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 02:04:08 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:35:28 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -32,8 +32,8 @@
       <guid isPermaLink="false">hanpun:ad6242ed8b</guid>
       <pubDate>Thu, 31 Dec 2026 01:03:34 +0900</pubDate>
       <category>SNS</category>
-      <description>경품: 철가방요리사 짬짜면 + 레몬 탕수육 (5명)
-참여: 유튜브에서 참여
+      <description>경품: 철가방요리사 짬짜면 + 레몬 탕수육 세트 (5명)
+참여: 유튜브 좋아요·댓글
 주최: 하찮집 hachanzip
 마감: 2027-01-04
 출처: 한푼줍줍 https://hanpun.xyz/</description>
@@ -44,7 +44,7 @@
       <guid isPermaLink="false">hanpun:2b29920f4e</guid>
       <pubDate>Thu, 31 Dec 2026 01:03:34 +0900</pubDate>
       <category>댓글</category>
-      <description>경품: 커피 쿠폰 2장 (2명)
+      <description>경품: 커피 쿠폰 (2명)
 참여: 유튜브 댓글
 주최: 붙어봄
 마감: 2027-01-02
