@@ -6,13 +6,24 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:34:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:04:11 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>2029 연천 세계 구석기 엑스포 퀴즈</title>
+      <link>https://www.instagram.com/p/DhjmEhKh9kg/</link>
+      <guid isPermaLink="false">hanpun:eaeeb82310</guid>
+      <pubDate>Wed, 30 Dec 2026 17:02:18 +0900</pubDate>
+      <category>퀴즈</category>
+      <description>경품: 네이버페이 10,000원 (70명)
+참여: 인스타그램 퀴즈 정답
+마감: 2027-01-03
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>책나무 700호점 돌파 기념 인스타그램 퀴즈 댓글 이벤트</title>
       <link>https://blog.naver.com/booktreewirye/224536651504</link>
@@ -638,19 +649,6 @@
 참여: 인스타그램 팔로우·댓글
 주최: 하림퍼스트키친
 마감: 2027-01-04
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>올리브영 앰퍼샌드원 1집 응원 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhefJ6zjh8q/</link>
-      <guid isPermaLink="false">hanpun:a27cce03f4</guid>
-      <pubDate>Mon, 28 Dec 2026 13:42:02 +0900</pubDate>
-      <category>댓글</category>
-      <description>올리브영 앰퍼샌드원 1집 응원 댓글
-경품: 아티스트 친필이 담긴 폴라로이드 (7명)
-참여: 인스타그램 댓글
-주최: 올리브영
-마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
