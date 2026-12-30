@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:03:42 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:35:37 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>보이지 않는 곳에서 국민의 평화로운 일상을 지킵니다.</title>
+      <link>https://blog.naver.com/mnd9090/224536683997</link>
+      <guid isPermaLink="false">hanpun:8afcffc634</guid>
+      <pubDate>Wed, 30 Dec 2026 15:32:47 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 네이버페이 포인트 2만 원권 (100명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 동고동락
+마감: 2027-01-15
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>2027 대원문화재단 신년음악회 초대 이벤트</title>
       <link>https://blog.naver.com/daewon_culture/224536345498</link>
@@ -638,19 +650,6 @@
 경품: 초록매실 (5명)
 참여: 인스타그램 팔로우·댓글
 주최: 웅진식품
-마감: 2027-01-03
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>입문학 X 풀무원 4화 음식 조합 댓글 이벤트</title>
-      <link>https://www.youtube.com/watch?v=BUPGqtvlkn0</link>
-      <guid isPermaLink="false">hanpun:d9710fda72</guid>
-      <pubDate>Mon, 28 Dec 2026 09:41:50 +0900</pubDate>
-      <category>댓글</category>
-      <description>입문학 X 풀무원 4화 음식 조합 댓글
-경품: 커피 기프티콘 (20명)
-참여: 유튜브 댓글
-주최: 사피엔스 스튜디오
 마감: 2027-01-03
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
