@@ -6,13 +6,26 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:04:08 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:34:18 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>잘해보자, 나 자신! 나의 새해 약속 댓글 남기고 N페이 받자!</title>
+      <link>https://blog.naver.com/dbins_promy/224538641939</link>
+      <guid isPermaLink="false">hanpun:a02b144fdd</guid>
+      <pubDate>Fri, 01 Jan 2027 05:32:20 +0900</pubDate>
+      <category>댓글</category>
+      <description>잘해보자, 나 자신! 나의 새해 약속 댓글 남기고 N페이
+경품: 네이버페이 포인트 쿠폰 1만원권 (10명)
+참여: 댓글
+주최: DB손해보험
+마감: 2027-01-20
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>매일유업 2027 새해 소원 댓글 이벤트</title>
       <link>https://www.instagram.com/p/Dhnf86jOQVy/</link>
@@ -640,19 +653,6 @@
 참여: 인스타그램 팔로우·좋아요·댓글
 주최: LS ELECTRIC
 마감: 2027-01-06
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>영화 '이상 가족' 시사회 초대 이벤트</title>
-      <link>https://www.instiz.net/notice/3062</link>
-      <guid isPermaLink="false">hanpun:19afaaea57</guid>
-      <pubDate>Wed, 30 Dec 2026 08:33:08 +0900</pubDate>
-      <category>기타</category>
-      <description>영화 '이상 가족' 시사회 초대
-경품: 영화 '이상 가족' 시사회 초대권 1인 2석 (총 30석, CGV 용산아이파크몰) (15명)
-참여: 댓글
-주최: 인스티즈
-마감: 2027-01-10
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
