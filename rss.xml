@@ -6,13 +6,26 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:35:12 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:04:32 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>그린 한젬마 2027 새해맞이 붉은 양 그림 덕담 댓글 이벤트</title>
+      <link>https://www.youtube.com/watch?v=_JsjkR6AjS8</link>
+      <guid isPermaLink="false">hanpun:adfafc4184</guid>
+      <pubDate>Thu, 31 Dec 2026 08:42:55 +0900</pubDate>
+      <category>댓글</category>
+      <description>그린 한젬마 2027 새해맞이 붉은 양 그림 덕담 댓글
+경품: 직접 만든 넥타이 또는 스카프 (6명)
+참여: 유튜브 댓글
+주최: 그린 한젬마
+마감: 2027-01-05
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>빙그레 새해 다짐 댓글 이벤트</title>
       <link>https://www.instagram.com/p/DhjeC7rvl7U/</link>
@@ -638,18 +651,6 @@
 참여: 링크에서 참여
 주최: 모사
 마감: 2027-02-01
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>3채널 오픈 기념 메가MGC커피 아이스 아메리카노 20명 추첨!</title>
-      <link>https://www.instagram.com/p/DhcwkgjBNzc/</link>
-      <guid isPermaLink="false">hanpun:myevent:63392523</guid>
-      <pubDate>Mon, 28 Dec 2026 23:03:18 +0900</pubDate>
-      <category>SNS</category>
-      <description>경품: 메가MGC커피 (20명)
-참여: 인스타그램 팔로우·구독·좋아요
-주최: 딴짓연구소 × 혜자스카우트(@perk_scout)
-마감: 2027-01-10
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
