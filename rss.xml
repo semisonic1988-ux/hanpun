@@ -6,13 +6,52 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 02:35:56 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:04:31 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>매일유업 2027 새해 소원 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/Dhnf86jOQVy/</link>
+      <guid isPermaLink="false">hanpun:026a3a7d3a</guid>
+      <pubDate>Fri, 01 Jan 2027 02:41:22 +0900</pubDate>
+      <category>댓글</category>
+      <description>매일유업 2027 새해 소원 댓글
+경품: 매일유업 제품 4종 중 랜덤 1박스 (14명)
+참여: 인스타그램 팔로우·댓글
+주최: 매일유업
+마감: 2027-01-08
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>GS25 정미년 새해 인사 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/Dhnf9LMqNME/</link>
+      <guid isPermaLink="false">hanpun:dad2ec709b</guid>
+      <pubDate>Fri, 01 Jan 2027 02:41:22 +0900</pubDate>
+      <category>댓글</category>
+      <description>GS25 정미년 새해 인사 댓글
+경품: GS25 모바일상품권 3천원권 (10명)
+참여: 인스타그램 팔로우·댓글
+주최: GS25
+마감: 2027-01-08
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>우리금융그룹 할 수 있어 응원 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhngF4QTdMe/</link>
+      <guid isPermaLink="false">hanpun:9f85009860</guid>
+      <pubDate>Fri, 01 Jan 2027 02:41:22 +0900</pubDate>
+      <category>댓글</category>
+      <description>우리금융그룹 할 수 있어 응원 댓글
+경품: 우리금융그룹 X 아이유 우리는 해! 스페셜 포토카드 (50명)
+참여: 인스타그램 팔로우·댓글
+주최: 우리금융그룹
+마감: 2027-01-08
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>젤리블리 2026 최고의 순간 댓글 이벤트</title>
       <link>https://www.instagram.com/p/Dhme4WguvTo/</link>
@@ -614,44 +653,6 @@
 참여: 댓글
 주최: 인스티즈
 마감: 2027-01-10
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>DB생명 크리스마스 타이밍 챌린지 캡처 댓글 이벤트</title>
-      <link>https://www.instagram.com/reel/DhUL_feyW4j/</link>
-      <guid isPermaLink="false">hanpun:cec7eaddad</guid>
-      <pubDate>Wed, 30 Dec 2026 03:11:52 +0900</pubDate>
-      <category>댓글</category>
-      <description>DB생명 크리스마스 타이밍 챌린지 캡처 댓글
-경품: 네이버페이 상품권 1만 원권 (30명)
-참여: 인스타그램 댓글
-주최: DB생명
-마감: 2027-01-01
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>양주 별산 교외선 겨울 MT 영상 댓글 이벤트</title>
-      <link>https://www.youtube.com/watch?v=cTpTENBabZY</link>
-      <guid isPermaLink="false">hanpun:5cef2f2c3a</guid>
-      <pubDate>Wed, 30 Dec 2026 00:12:13 +0900</pubDate>
-      <category>댓글</category>
-      <description>양주 별산 교외선 겨울 MT 영상 댓글
-경품: 투썸플레이스 떠먹는 아이스박스 + 아메리카노 2잔 세트 (2명)
-참여: 유튜브 댓글
-주최: 양주 별산
-마감: 2027-01-10
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>[유리밤 댓글 이벤트] ‘유·리·밤’ 3행시 쓰고 스타벅스 받아 가세요! (~2027.1.31)</title>
-      <link>https://www.youtube.com/watch?v=mgbXRBnLvrg</link>
-      <guid isPermaLink="false">hanpun:f5e76dbcbd</guid>
-      <pubDate>Wed, 30 Dec 2026 00:03:24 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 스타벅스 10,000원권 (3명) · 스타벅스 5,000원권 (2명)
-참여: 유튜브 구독·댓글·퀴즈 정답
-주최: 유리밤 사운드
-마감: 2027-01-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
