@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:04:18 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:34:34 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -34,7 +34,7 @@
       <category>댓글</category>
       <description>잘해보자, 나 자신! 나의 새해 약속 댓글 남기고 N페이
 경품: 네이버페이 포인트 쿠폰 1만원권 (10명)
-참여: 댓글
+참여: 댓글·공유
 주최: DB손해보험
 마감: 2027-01-20
 출처: 한푼줍줍 https://hanpun.xyz/</description>
