@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:34:03 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:04:03 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -21,7 +21,7 @@
       <category>기타</category>
       <description>영화 웨어울프 예고편 기대평 예매권
 경품: &lt;웨어울프&gt; 예매권 (25명)
-참여: 댓글
+참여: 온라인 폼 댓글
 주최: 무코
 마감: 2027-01-03
 출처: 한푼줍줍 https://hanpun.xyz/</description>
