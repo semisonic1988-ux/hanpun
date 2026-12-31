@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:04:34 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:34:38 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>2027년에는 다 이뤄질 거양!</title>
+      <link>https://blog.naver.com/asobieducation/224536413427</link>
+      <guid isPermaLink="false">hanpun:b8115528ee</guid>
+      <pubDate>Thu, 31 Dec 2026 10:32:29 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: [투썸플레이스] 5만원권 모바일쿠폰, 20명
+참여: 네이버 블로그 댓글
+주최: 아소비
+마감: 2027-01-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>인천광역치매센터 치매예방 GO!GO! 캠페인 겨울시즌 실천 인증 이벤트</title>
       <link>https://www.instagram.com/p/DhjiSIQn0PA/</link>
@@ -638,19 +650,6 @@
 경품: 딥블랙갈릭치킨+체다마요 감자튀김 세트 (20명)
 참여: 인스타그램 팔로우·좋아요·댓글
 주최: 호식이두마리치킨
-마감: 2026-12-31
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>사이버진로교육센터 새해 소망 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DheNO1HzDMC/</link>
-      <guid isPermaLink="false">hanpun:52eed8d32d</guid>
-      <pubDate>Tue, 29 Dec 2026 00:41:29 +0900</pubDate>
-      <category>댓글</category>
-      <description>사이버진로교육센터 새해 소망 댓글
-경품: 컴포즈커피 핫 아메리카노 (1,100명)
-참여: 인스타그램 팔로우·댓글
-주최: 사이버진로교육센터
 마감: 2026-12-31
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
