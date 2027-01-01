@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 19:04:02 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:35:03 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>우리 아이 얼굴 쏙! 종이스퀴시 포토 프레임 무료 도안 나눔 (+본품 무료 나눔 이벤트)</title>
+      <link>https://blog.naver.com/abeautifulsunnyday/224538966636</link>
+      <guid isPermaLink="false">hanpun:ace0c7e480</guid>
+      <pubDate>Fri, 01 Jan 2027 19:32:32 +0900</pubDate>
+      <category>SNS</category>
+      <description>경품: 구름곰 베이커리 20장 풀세트 PDF (컬러 10장 + 선도안 10장) (7명)
+참여: 좋아요·댓글
+주최: 맑은 날
+마감: 2027-01-22
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>[예고/댓글이벤트]KPGA, KLPGA 최고의 선수와 함께하는⭐크리스 더 매치</title>
       <link>https://www.youtube.com/watch?v=UHlJy84-m9s</link>
@@ -639,19 +651,6 @@
 경품: 료쿠 녹차 500ml 24병(1박스) (100명)
 참여: 인스타그램 팔로우·댓글·퀴즈 정답
 주최: 아이리스코리아
-마감: 2027-01-05
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>자코모 새해 인사 한 단어 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/Dhjhsjeitb5/</link>
-      <guid isPermaLink="false">hanpun:bfa6912d79</guid>
-      <pubDate>Wed, 30 Dec 2026 19:42:42 +0900</pubDate>
-      <category>댓글</category>
-      <description>자코모 새해 인사 한 단어 댓글
-경품: 투썸플레이스 떠먹는 화이트 스초생 1개 (10명)
-참여: 인스타그램 팔로우·댓글
-주최: 자코모
 마감: 2027-01-05
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
