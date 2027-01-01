@@ -6,7 +6,7 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:34:29 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:04:44 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
@@ -14,13 +14,15 @@
       <link>https://hanpun.xyz/</link>
     </image>
     <item>
-      <title>유튜브 퀴즈 댓글 이벤트 (CGV 3만원·메가커피)</title>
-      <link>https://forms.gle/wWKMgF4YE8AnfGRA8</link>
+      <title>인천광역시의회 유튜브 퀴즈 댓글 이벤트</title>
+      <link>https://www.youtube.com/watch?v=L8p1AcM6wzg</link>
       <guid isPermaLink="false">hanpun:d3e4d8052e</guid>
       <pubDate>Fri, 01 Jan 2027 17:02:59 +0900</pubDate>
       <category>퀴즈</category>
-      <description>경품: 메가커피 (3명)
-참여: 온라인 폼 구독·좋아요·댓글
+      <description>인천광역시의회 유튜브 퀴즈 댓글
+경품: CGV 기프트카드 3만원 모바일쿠폰 (3명) · 메가커피 아이스 아메리카노 기프티콘 (30명)
+참여: 유튜브 구독·좋아요·댓글
+주최: 인천광역시의회
 마감: 2027-01-13
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
@@ -427,7 +429,7 @@
     </item>
     <item>
       <title>네이버 AI 버드 친구 초대 이벤트 2차</title>
-      <link>https://bird.naver.com/invite/BIRD-SFI5FIZM</link>
+      <link>https://bird.naver.com/invite/BIRD-YLT33SEG</link>
       <guid isPermaLink="false">hanpun:mail:bird-invite-20261231</guid>
       <pubDate>Thu, 31 Dec 2026 10:52:15 +0900</pubDate>
       <category>기타</category>
