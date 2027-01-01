@@ -1286,11 +1286,13 @@
   }
 
   /* ---------- 마감·발표 달력 뷰 (2026-12-07) ---------- */
-  var CAL_TODAY = "2026-12-29";
+  var CAL_TODAY = "2027-01-02";
   var calMode = false;
   var calMonth = CAL_TODAY.slice(0, 7);
   var calDate = '';
   var calDays = {};
+  var calOpenOnly = false;   // '참여 가능만' — 마감된 카드는 달력 숫자·목록에서 뺀다(2027-01-01 제안)
+  var calOpenBtn = document.getElementById('cal-open');
   var calKind = 'ann';   // 달력에 보이는 날짜 종류 — 'ann'(발표일) | 'end'(마감일). 둘을 섞어 쓰면 헷갈린다(2026-12-15)
   var calKindBtns = Array.prototype.slice.call(document.querySelectorAll('.cal-kind-btn'));
   var calHelp = document.getElementById('cal-help');
@@ -1323,7 +1325,7 @@
   // 카드의 data-end(마감일)·data-ann(발표일)로 날짜별 건수를 센다.
   function calBucket(date) {
     var b = calDays[date];
-    if (!b) { b = { end: 0, ann: 0 }; calDays[date] = b; }
+    if (!b) { b = { end: 0, ann: 0, endOpen: 0, annOpen: 0 }; calDays[date] = b; }
     return b;
   }
   function calBuild() {
@@ -1331,13 +1333,18 @@
     for (var i = 0; i < cards.length; i += 1) {
       var e = cards[i].getAttribute('data-end') || '';
       var a = cards[i].getAttribute('data-ann') || '';
-      if (e) calBucket(e).end += 1;
-      if (a) calBucket(a).ann += 1;
+      var open = cards[i].getAttribute('data-closed') !== '1';
+      if (e) { calBucket(e).end += 1; if (open) calBucket(e).endOpen += 1; }
+      if (a) { calBucket(a).ann += 1; if (open) calBucket(a).annOpen += 1; }
     }
   }
   function calCount(date, kind) {
     var b = calDays[date];
     return b ? (b[kind] || 0) : 0;
+  }
+  function calOpenCount(date, kind) {
+    var b = calDays[date];
+    return b ? (b[kind + 'Open'] || 0) : 0;
   }
 
   function calRender() {
@@ -1356,23 +1363,24 @@
     for (i = 0; i < lead; i += 1) {
       html += '<span class="cal-cell is-blank" aria-hidden="true"></span>';
     }
-    var monthEnd = 0;
-    var monthAnn = 0;
+    var monthAll = 0;
+    var monthOpen = 0;
     for (var d = 1; d <= total; d += 1) {
       var ds = calMonth + '-' + calTwo(d);
-      var ne = calCount(ds, 'end');
-      var na = calCount(ds, 'ann');
-      monthEnd += ne;
-      monthAnn += na;
-      var nk = calKind === 'end' ? ne : na;
+      var nAll = calCount(ds, calKind);
+      var nOpen = calOpenCount(ds, calKind);
+      monthAll += nAll;
+      monthOpen += nOpen;
+      var nk = calOpenOnly ? nOpen : nAll;
       var has = nk > 0;
       var on = ds === calDate;
       var cls = 'cal-cell' + (on ? ' is-on' : '') + (ds === CAL_TODAY ? ' is-today' : '') + (has ? ' has' : '');
-      var label = m + '월 ' + d + '일' + (has ? (calKind === 'end' ? ' · 마감 ' : ' · 발표 ') + nk + '건' : ' · 일정 없음');
+      var label = m + '월 ' + d + '일' + (has ? (calKind === 'end' ? ' · 마감 ' : ' · 발표 ') + nk + '건' + (!calOpenOnly && nOpen < nAll ? '(참여 가능 ' + nOpen + ')' : '') : ' · 일정 없음');
       html += '<button class="' + cls + '" type="button" data-date="' + ds + '" aria-pressed="' + (on ? 'true' : 'false') + '" aria-label="' + label + '" title="' + label + '">'
         + '<span class="cal-d">' + d + '</span>'
         + '<span class="cal-c">'
         + (nk ? '<span class="' + (calKind === 'end' ? 'cal-e' : 'cal-a') + '">' + nk + '건</span>' : '')
+        + (nk && !calOpenOnly && nOpen < nAll ? '<span class="cal-o">가능 ' + nOpen + '</span>' : '')
         + '</span></button>';
     }
     var used = (lead + total) % 7;
@@ -1381,11 +1389,18 @@
     }
     calGrid.innerHTML = html;
     var word = calKind === 'end' ? '마감' : '당첨자 발표';
-    var text = m + '월 ' + word + ' ' + (calKind === 'end' ? monthEnd : monthAnn) + '건';
+    // 발표 숫자에는 이미 마감된 이벤트(결과 확인용)도 섞여 있어, 지금 응모할 수 있는 건수를 같이 적는다(2027-01-01 제안)
+    var split = function (all, open) {
+      if (calOpenOnly) return open + '건(참여 가능)';
+      return all + '건' + (open < all ? ' · 참여 가능 ' + open + ' / 마감 ' + (all - open) : '');
+    };
+    var text = m + '월 ' + word + ' ' + split(monthAll, monthOpen);
     if (calDate) {
       var dm = parseInt(calDate.slice(5, 7), 10);
       var dd = parseInt(calDate.slice(8, 10), 10);
-      text = dm + '월 ' + dd + '일 ' + word + ' ' + calCount(calDate, calKind) + '건';
+      var isToday = calDate === CAL_TODAY;
+      text = (isToday ? '오늘(' + dm + '/' + dd + ') ' : dm + '월 ' + dd + '일 ') + word + ' ' + split(calCount(calDate, calKind), calOpenCount(calDate, calKind));
+      if (calKind === 'ann' && !calOpenOnly && calOpenCount(calDate, calKind) < calCount(calDate, calKind)) text += ' — 마감된 건 결과 확인용이에요';
     }
     if (calHelp) {
       calHelp.textContent = calKind === 'end'
@@ -1405,6 +1420,7 @@
     var e = card.getAttribute('data-end') || '';
     var a = card.getAttribute('data-ann') || '';
     var v = calKind === 'end' ? e : a;
+    if (calOpenOnly && card.getAttribute('data-closed') === '1') return false;
     if (calDate) return v === calDate;
     if (!calMonth) return true;
     return !!v && v.slice(0, 7) === calMonth;
@@ -1499,6 +1515,29 @@
     resetPaging();
     apply();
   });
+  if (calOpenBtn) calOpenBtn.addEventListener('click', function () {
+    calOpenOnly = !calOpenOnly;
+    calOpenBtn.setAttribute('aria-pressed', calOpenOnly ? 'true' : 'false');
+    calRender();
+    resetPaging();
+    apply();
+  });
+  // 🧾 '오늘 발표 N' 알약: 달력을 열고 그 날짜(오늘)를 바로 골라 알약 숫자만큼만 보이게 한다(2027-01-01 제안)
+  window.HanpunCalPick = function (date, kind) {
+    if (!calMode) calSetMode(true);
+    calKind = kind === 'end' ? 'end' : 'ann';
+    calKindBtns.forEach(function (b) {
+      var on = b.getAttribute('data-kind') === calKind;
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (b.classList) b.classList.toggle('is-on', on);
+    });
+    calMonth = (date || CAL_TODAY).slice(0, 7);
+    calDate = date || CAL_TODAY;
+    calBuild();
+    calRender();
+    resetPaging();
+    apply();
+  };
   if (calClear) calClear.addEventListener('click', function () {
     calDate = '';
     calRender();
@@ -2063,7 +2102,7 @@
     if (e.e) meta.push('<span class="mrow-due">~' + mineEsc(mineMD(e.e)) + ' 마감</span>');
     else meta.push('<span class="mrow-due">상시</span>');
     if (opts.ann) meta.push(mineAnnChip(e));
-    if (opts.win) meta.push('<span class="m-chip win">🏆 당첨</span>');
+    if (opts.win) meta.push('<span class="m-chip win">당첨</span>');
     if (opts.done) meta.push('<span class="m-chip done">✓ 참여완료</span>');
 
     var favOn = !!favMap[id];
