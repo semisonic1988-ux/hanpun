@@ -6,13 +6,26 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 19:35:03 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:04:21 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>IBK기업은행 〈지원 오늘 뭐함?〉 EP.7 발리편 기대평 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/Dhpbh88BIyf/</link>
+      <guid isPermaLink="false">hanpun:2961274da4</guid>
+      <pubDate>Fri, 01 Jan 2027 19:43:22 +0900</pubDate>
+      <category>댓글</category>
+      <description>IBK기업은행 〈지원 오늘 뭐함?〉 EP.7 발리편 기대평 댓글
+경품: 투썸플레이스 소금 프레첼 베이글 + 아메리카노 R (5명)
+참여: 인스타그램 댓글
+주최: IBK기업은행
+마감: 2027-01-07
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>우리 아이 얼굴 쏙! 종이스퀴시 포토 프레임 무료 도안 나눔 (+본품 무료 나눔 이벤트)</title>
       <link>https://blog.naver.com/abeautifulsunnyday/224538966636</link>
@@ -639,19 +652,6 @@
 참여: 댓글
 주최: 씽유
 마감: 2027-01-12
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>아이리스코리아 료쿠 녹차 2행시 이벤트</title>
-      <link>https://www.instagram.com/p/DhhGSbHvt42/</link>
-      <guid isPermaLink="false">hanpun:fe85bbcda1</guid>
-      <pubDate>Wed, 30 Dec 2026 20:32:28 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>아이리스코리아 료쿠 녹차 2행시
-경품: 료쿠 녹차 500ml 24병(1박스) (100명)
-참여: 인스타그램 팔로우·댓글·퀴즈 정답
-주최: 아이리스코리아
-마감: 2027-01-05
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
