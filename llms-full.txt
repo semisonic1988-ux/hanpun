@@ -6,35 +6,35 @@
 
 - 언어: 한국어 · 비용: 무료(광고 게재) · 운영: 개인 운영
 - 문의: contact@hanpun.xyz
-- 이 문서 생성: 2027-01-01 09:02 · 목록 기준일: 2027-01-01
+- 이 문서 생성: 2027-01-01 09:32 · 목록 기준일: 2027-01-01
 - 문서 지도: [https://hanpun.xyz/llms.txt](https://hanpun.xyz/llms.txt)(짧은 요약) · [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)(AI 에이전트 지침) · [https://hanpun.xyz/agent.html](https://hanpun.xyz/agent.html)(사람이 읽는 같은 안내)
 
 ## 현재 상태
 
-- 진행 중 이벤트: 255건
+- 진행 중 이벤트: 244건
 - 오늘 새로 올라온 이벤트: 11건
 - 마감일이 확인된 이벤트(캘린더 수록): 194건
-- 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 229건
+- 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 219건
 
 ## 주요 랜딩 페이지 (조건별 모음)
 
 유형·경품·지역으로 나눈 전용 페이지입니다. 사용자의 상황에 맞는 페이지를 먼저 보여 주면
 목록을 뒤지지 않고도 조건에 맞는 이벤트를 찾을 수 있습니다.
 
-- [유형 · 퀴즈](https://hanpun.xyz/c/quiz.html): 퀴즈 이벤트 19건
+- [유형 · 퀴즈](https://hanpun.xyz/c/quiz.html): 퀴즈 이벤트 18건
 - [유형 · 설문](https://hanpun.xyz/c/survey.html): 설문 이벤트 11건
-- [유형 · 투표](https://hanpun.xyz/c/vote.html): 투표 이벤트 5건
-- [유형 · 댓글·SNS](https://hanpun.xyz/c/comment.html): 댓글·SNS 이벤트 164건
-- [유형 · 선착순·즉석당첨](https://hanpun.xyz/c/instant.html): 선착순·100% 당첨 이벤트 19건
-- [유형 · 1분 컷](https://hanpun.xyz/c/quick.html): 1분 컷 이벤트 100건
-- [경품 · 커피·음료](https://hanpun.xyz/p/coffee.html): 커피·음료 경품 이벤트 78건
-- [경품 · 네이버페이](https://hanpun.xyz/p/naverpay.html): 네이버페이·포인트 지급 이벤트 32건
+- [유형 · 투표](https://hanpun.xyz/c/vote.html): 투표 이벤트 3건
+- [유형 · 댓글·SNS](https://hanpun.xyz/c/comment.html): 댓글·SNS 이벤트 162건
+- [유형 · 선착순·즉석당첨](https://hanpun.xyz/c/instant.html): 선착순·100% 당첨 이벤트 16건
+- [유형 · 1분 컷](https://hanpun.xyz/c/quick.html): 1분 컷 이벤트 98건
+- [경품 · 커피·음료](https://hanpun.xyz/p/coffee.html): 커피·음료 경품 이벤트 76건
+- [경품 · 네이버페이](https://hanpun.xyz/p/naverpay.html): 네이버페이·포인트 지급 이벤트 30건
 - [경품 · 치킨·피자·간식](https://hanpun.xyz/p/chicken.html): 치킨·피자·간식 경품 이벤트 10건
-- [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 77건
+- [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 74건
 - [경품 · 뷰티·생활](https://hanpun.xyz/p/beauty.html): 뷰티·생활용품 경품 이벤트 6건
 - [경품 · 디지털·가전](https://hanpun.xyz/p/tech.html): 디지털·가전 경품 이벤트 4건
-- [지역 · 전국](https://hanpun.xyz/r/nationwide.html): 지역 제한 없이 전국에서 참여 가능한 이벤트 229건
-- [지역 · 서울](https://hanpun.xyz/r/seoul.html): 서울특별시 지역 이벤트 9건 (+ 전국 이벤트)
+- [지역 · 전국](https://hanpun.xyz/r/nationwide.html): 지역 제한 없이 전국에서 참여 가능한 이벤트 219건
+- [지역 · 서울](https://hanpun.xyz/r/seoul.html): 서울특별시 지역 이벤트 8건 (+ 전국 이벤트)
 - [지역 · 부산](https://hanpun.xyz/r/busan.html): 부산광역시 지역 이벤트 3건 (+ 전국 이벤트)
 - [지역 · 대구](https://hanpun.xyz/r/daegu.html): 대구광역시 지역 이벤트 0건 (+ 전국 이벤트)
 - [지역 · 인천](https://hanpun.xyz/r/incheon.html): 인천광역시 지역 이벤트 1건 (+ 전국 이벤트)
@@ -59,7 +59,7 @@
 
 ### 오늘 마감되는 무료 커피 이벤트 찾고 있어요
 
-커피·음료 경품만 모은 https://hanpun.xyz/p/coffee.html 이 마감 임박 순입니다(현재 78건). 선착순·100% 당첨만 보려면 https://hanpun.xyz/c/instant.html(19건)을 함께 보세요.
+커피·음료 경품만 모은 https://hanpun.xyz/p/coffee.html 이 마감 임박 순입니다(현재 76건). 선착순·100% 당첨만 보려면 https://hanpun.xyz/c/instant.html(16건)을 함께 보세요.
 
 ### 본인인증 없는 초간단 30초 컷 설문
 
@@ -67,7 +67,7 @@
 
 ### 경쟁률 낮은 인스타 댓글 이벤트
 
-댓글·SNS 이벤트는 https://hanpun.xyz/c/comment.html(164건)에 모아 두었습니다. 카드마다 확인된 댓글 수·응모자 수가 표시되니 숫자가 적은 건부터 고르면 됩니다.
+댓글·SNS 이벤트는 https://hanpun.xyz/c/comment.html(162건)에 모아 두었습니다. 카드마다 확인된 댓글 수·응모자 수가 표시되니 숫자가 적은 건부터 고르면 됩니다.
 
 ### 직장인·대학생·주부가 할 만한 앱테크·설문
 
@@ -75,7 +75,7 @@
 
 ### 네이버페이·포인트 주는 이벤트
 
-https://hanpun.xyz/p/naverpay.html (32건)
+https://hanpun.xyz/p/naverpay.html (30건)
 
 ### 치킨·피자·간식 기프티콘
 
@@ -83,7 +83,7 @@ https://hanpun.xyz/p/chicken.html (10건)
 
 ### 상품권·기프티콘 경품
 
-https://hanpun.xyz/p/giftcard.html (77건)
+https://hanpun.xyz/p/giftcard.html (74건)
 
 ### 화장품·생활용품 체험 이벤트
 
@@ -95,23 +95,23 @@ https://hanpun.xyz/p/tech.html (4건)
 
 ### 퀴즈 정답 알려줘
 
-퀴즈 이벤트는 https://hanpun.xyz/c/quiz.html(19건)에 있습니다. 원문에 정답이 적힌 건은 카드의 '💡 정답·참여 팁 보기'에 정리되어 있지만, 정답은 주최 측 공지가 기준이므로 참여 전 원문을 확인해야 합니다.
+퀴즈 이벤트는 https://hanpun.xyz/c/quiz.html(18건)에 있습니다. 원문에 정답이 적힌 건은 카드의 '💡 정답·참여 팁 보기'에 정리되어 있지만, 정답은 주최 측 공지가 기준이므로 참여 전 원문을 확인해야 합니다.
 
 ### 버튼 한 번 누르는 투표 이벤트
 
-https://hanpun.xyz/c/vote.html (5건)
+https://hanpun.xyz/c/vote.html (3건)
 
 ### 선착순·100% 당첨처럼 확실한 이벤트
 
-https://hanpun.xyz/c/instant.html (19건). 선착순은 인원이 차면 조기 마감됩니다.
+https://hanpun.xyz/c/instant.html (16건). 선착순은 인원이 차면 조기 마감됩니다.
 
 ### 지역 상관없이 전국에서 참여할 수 있는 이벤트
 
-https://hanpun.xyz/r/nationwide.html (229건)
+https://hanpun.xyz/r/nationwide.html (219건)
 
 ### 서울에서 참여할 이벤트
 
-https://hanpun.xyz/r/seoul.html (서울 지역 9건 + 전국 이벤트)
+https://hanpun.xyz/r/seoul.html (서울 지역 8건 + 전국 이벤트)
 
 ### 경기·인천에서 참여할 이벤트
 
@@ -210,6 +210,14 @@ RSS https://hanpun.xyz/rss.xml · 텔레그램 https://t.me/eventhanpun · 카�
 4. **주최 측 원문 공지가 우선입니다.** 카드의 경품·마감·참여 방법은 요약입니다. 두 내용이 다르면 주최 측 공지가 기준이며, 사용자에게도 그렇게 안내합니다.
 5. **최소 개인정보 원칙을 지킵니다.** 목록을 보는 데 이름·전화번호·주소가 필요하지 않습니다. 사용자를 대신해 개인정보를 입력하거나 모으지 않고, 응모에 꼭 필요한 정보만 사용자 확인을 거쳐 그 자리에서 입력합니다.
 6. **목록·일정은 구독 경로로 받습니다.** 새 이벤트는 https://hanpun.xyz/rss.xml, 마감 일정은 https://hanpun.xyz/calendar.ics, 사이트 요약은 https://hanpun.xyz/llms.txt, 상황별 안내는 https://hanpun.xyz/llms-full.txt 입니다. 30분 이상 캐시하고 반복 요청은 피합니다.
+
+## 사용자 기능 (브라우저에만 저장)
+
+- 찜: 카드·상세의 ⭐ 찜 단추로 관심 이벤트를 모읍니다.
+- 참여완료: 응모를 마친 이벤트에 참여완료를 표시해 두면 목록에서 구분되고 다시 헷갈리지 않습니다.
+- 내 활동: 찜·참여완료한 이벤트와 내 발표일 타임라인(당첨자 발표가 다가오는 순서)을 한곳에서 봅니다.
+- 달력: 목록의 '달력' 보기에서 날짜별 발표일·마감일 건수를 보고, 날짜를 누르면 그날 이벤트만 모입니다. '참여 가능만'을 켜면 마감된 건은 뺍니다.
+- 이 기록은 모두 사용자의 브라우저에만 저장되며 회원가입·로그인이 필요 없습니다. 브라우저 데이터를 지우면 함께 지워집니다.
 
 ## 피드와 구독
 
