@@ -6,13 +6,25 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:21:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:33:55 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>규장 1월 브랜드전 이벤트 + 베스킨라빈스 모바일 상품권/투썸플레이스 아메리카노 기프티콘 추첨</title>
+      <link>https://aladin.co.kr/events/wevent.aspx?EventId=320544</link>
+      <guid isPermaLink="false">hanpun:18a205bfee</guid>
+      <pubDate>Sat, 02 Jan 2027 06:32:00 +0900</pubDate>
+      <category>기타</category>
+      <description>경품: 베스킨라빈스 모바일 1만원 상품권 5명, 투썸플레이스 아메리카노 기프티콘 5명
+참여: 링크에서 참여
+주최: 알라딘
+마감: 2027-01-31
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>흙담 「너의 꿈을 응원해」 Smile Boy 뮤직비디오 댓글 이벤트</title>
       <link>https://www.youtube.com/watch?v=MXD_w1ptzHg</link>
@@ -640,18 +652,6 @@
 참여: 유튜브 좋아요·댓글
 주최: 하찮집 hachanzip
 마감: 2027-01-04
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>댓글 이벤트에 AI가 몇 마리나 올까? 함정을 파봤습니다</title>
-      <link>https://www.youtube.com/watch?v=nYDK1v-BojI</link>
-      <guid isPermaLink="false">hanpun:2b29920f4e</guid>
-      <pubDate>Thu, 31 Dec 2026 01:03:34 +0900</pubDate>
-      <category>댓글</category>
-      <description>경품: 커피 쿠폰 (2명)
-참여: 유튜브 댓글
-주최: 붙어봄
-마감: 2027-01-02
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
