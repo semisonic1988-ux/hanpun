@@ -6,13 +6,52 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 02 Jan 2027 13:06:26 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:36:39 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>오뮤 29CM 오픈 기념 스토리 공유 이벤트</title>
+      <link>https://www.instagram.com/p/DhrAkOLh52R/</link>
+      <guid isPermaLink="false">hanpun:51f8bffa13</guid>
+      <pubDate>Sat, 02 Jan 2027 13:13:16 +0900</pubDate>
+      <category>SNS</category>
+      <description>오뮤 29CM 오픈 기념 스토리 공유
+경품: 오브 플레이트 세트 (2분) (2명)
+참여: 인스타그램 팔로우·댓글·공유
+주최: 오뮤
+마감: 2027-01-07
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>온뉴 X 어뮤즈 해리포터 에디션 기대평 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/Dhotz2RHVM8/</link>
+      <guid isPermaLink="false">hanpun:1c844d576c</guid>
+      <pubDate>Sat, 02 Jan 2027 13:13:16 +0900</pubDate>
+      <category>댓글</category>
+      <description>온뉴 X 어뮤즈 해리포터 에디션 기대평 댓글
+경품: 퍼퓸 기획세트 1종 or 헤어 퍼퓸 기획세트 1종 택1 (3명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 온뉴
+마감: 2027-01-08
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>굿데이 새해 양으로 끝나는 인사 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhpbiNuwIXF/</link>
+      <guid isPermaLink="false">hanpun:54c5c7e8ac</guid>
+      <pubDate>Sat, 02 Jan 2027 13:13:16 +0900</pubDate>
+      <category>댓글</category>
+      <description>굿데이 새해 양으로 끝나는 인사 댓글
+경품: 배달의민족 2만원권 (7명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 굿데이
+마감: 2027-01-07
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>히써니데이 연말 하울 구독자 이벤트</title>
       <link>https://www.youtube.com/watch?v=rQSDMZo9PKo</link>
@@ -102,18 +141,6 @@
 참여: 인스타그램 팔로우·댓글
 주최: 넘버스 수학학원
 마감: 2027-01-08
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>춘천시 봄내소식지 432호(2027년 1월호) 독자 참여 삼행시 응모</title>
-      <link>https://bomnae.chuncheon.go.kr/contentView?contentNo=2950&amp;no=432</link>
-      <guid isPermaLink="false">hanpun:dec6dd5acd</guid>
-      <pubDate>Sat, 02 Jan 2027 12:06:35 +0900</pubDate>
-      <category>퀴즈</category>
-      <description>경품: 모바일 춘천사랑상품권 1만원 (100명)
-참여: 퀴즈 정답
-주최: 춘천시
-마감: 2027-01-10
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
     <item>
@@ -628,31 +655,6 @@
 참여: 인스타그램 팔로우·좋아요·댓글
 주최: 신라아이파크면세점
 마감: 2027-01-07
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>뚜레쥬르 새해 양 이모지 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/Dhokmk_BLmF/</link>
-      <guid isPermaLink="false">hanpun:c140fea003</guid>
-      <pubDate>Fri, 01 Jan 2027 11:13:21 +0900</pubDate>
-      <category>댓글</category>
-      <description>뚜레쥬르 새해 양 이모지 댓글
-경품: [뚜레쥬르] 잔액 관리 교환권 1만 원권 (10명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 뚜레쥬르
-마감: 2027-01-05
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>부산시보 2027년 1월호 이벤트- 숨은그림 찾기(부산, 2027년 다시 뛴다)</title>
-      <link>https://www.busan.go.kr/minwon/eventresult/EVTView?srchIdx=1838&amp;prgcode=EVT_00000000001&amp;event_gubun=SITE</link>
-      <guid isPermaLink="false">hanpun:busan:1838</guid>
-      <pubDate>Fri, 01 Jan 2027 09:02:42 +0900</pubDate>
-      <category>기타</category>
-      <description>경품: 모바일 문화상품권 10,000원 (30명)
-참여: 퀴즈 정답
-주최: 부산광역시
-마감: 2027-01-29
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
