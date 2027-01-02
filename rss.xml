@@ -6,13 +6,39 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:07:52 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:24:17 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>러블리3 GIFT 팔로우·댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhdZqy5hEbf/</link>
+      <guid isPermaLink="false">hanpun:42a716685f</guid>
+      <pubDate>Sat, 02 Jan 2027 11:14:40 +0900</pubDate>
+      <category>댓글</category>
+      <description>러블리3 GIFT 팔로우·댓글
+경품: 스타벅스 1만 원 쿠폰 (5명)
+참여: 인스타그램 팔로우·좋아요·댓글
+주최: 러블리3
+마감: 2027-01-10
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>올리브영 해리포터 NEW YEAR 친구 태그 댓글 이벤트</title>
+      <link>https://www.instagram.com/p/DhmGqXsjjW4/</link>
+      <guid isPermaLink="false">hanpun:3be09947f1</guid>
+      <pubDate>Sat, 02 Jan 2027 11:14:40 +0900</pubDate>
+      <category>댓글</category>
+      <description>올리브영 해리포터 NEW YEAR 친구 태그 댓글
+경품: 워너브라더스 스튜디오 투어 도쿄 입장권 1인 2매권 (1명) 외
+참여: 인스타그램 팔로우·댓글
+주최: 올리브영
+마감: 2027-01-04
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>CJ기프트카드 1만원권 증정 친구에게 감사 인사 남기기 이벤트</title>
       <link>https://blog.naver.com/allstories1/224539799529</link>
@@ -628,32 +654,6 @@
 참여: 인스타그램 댓글
 주최: 하나금융그룹
 마감: 2027-01-06
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>고메스퀘어 2027 NEW 마케팅 기대 댓글 팔로우 이벤트</title>
-      <link>https://www.instagram.com/p/DhnI5IhpH1h/</link>
-      <guid isPermaLink="false">hanpun:864ec0ad57</guid>
-      <pubDate>Thu, 31 Dec 2026 21:42:44 +0900</pubDate>
-      <category>댓글</category>
-      <description>고메스퀘어 2027 NEW 마케팅 기대 댓글 팔로우
-경품: 고메스퀘어 외식이용권 2매씩 (10명)
-참여: 인스타그램 팔로우·댓글
-주최: 고메스퀘어
-마감: 2027-01-06
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>CU 미미의 PICK TOP3 맞히기 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/Dhm9mNbBgsG/</link>
-      <guid isPermaLink="false">hanpun:a7c19d7933</guid>
-      <pubDate>Thu, 31 Dec 2026 20:13:08 +0900</pubDate>
-      <category>댓글</category>
-      <description>CU 미미의 PICK TOP3 맞히기 댓글
-경품: CU 모바일 상품권 5천원권 (27명)
-참여: 인스타그램 댓글
-주최: CU
-마감: 2027-01-10
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
