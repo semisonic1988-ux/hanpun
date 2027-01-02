@@ -6,14 +6,14 @@
 
 - 언어: 한국어 · 비용: 무료(광고 게재) · 운영: 개인 운영
 - 문의: contact@hanpun.xyz
-- 이 문서 생성: 2027-01-02 16:03 · 목록 기준일: 2027-01-02
+- 이 문서 생성: 2027-01-02 16:32 · 목록 기준일: 2027-01-02
 - 문서 지도: [https://hanpun.xyz/llms.txt](https://hanpun.xyz/llms.txt)(짧은 요약) · [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)(AI 에이전트 지침) · [https://hanpun.xyz/agent.html](https://hanpun.xyz/agent.html)(사람이 읽는 같은 안내)
 
 ## 현재 상태
 
-- 진행 중 이벤트: 300건
-- 오늘 새로 올라온 이벤트: 58건
-- 마감일이 확인된 이벤트(캘린더 수록): 251건
+- 진행 중 이벤트: 301건
+- 오늘 새로 올라온 이벤트: 59건
+- 마감일이 확인된 이벤트(캘린더 수록): 252건
 - 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 274건
 
 ## 주요 랜딩 페이지 (조건별 모음)
@@ -22,7 +22,7 @@
 목록을 뒤지지 않고도 조건에 맞는 이벤트를 찾을 수 있습니다.
 
 - [유형 · 퀴즈](https://hanpun.xyz/c/quiz.html): 퀴즈 이벤트 19건
-- [유형 · 설문](https://hanpun.xyz/c/survey.html): 설문 이벤트 12건
+- [유형 · 설문](https://hanpun.xyz/c/survey.html): 설문 이벤트 13건
 - [유형 · 투표](https://hanpun.xyz/c/vote.html): 투표 이벤트 6건
 - [유형 · 댓글·SNS](https://hanpun.xyz/c/comment.html): 댓글·SNS 이벤트 215건
 - [유형 · 선착순·즉석당첨](https://hanpun.xyz/c/instant.html): 선착순·100% 당첨 이벤트 16건
@@ -30,11 +30,11 @@
 - [경품 · 커피·음료](https://hanpun.xyz/p/coffee.html): 커피·음료 경품 이벤트 82건
 - [경품 · 네이버페이](https://hanpun.xyz/p/naverpay.html): 네이버페이·포인트 지급 이벤트 33건
 - [경품 · 치킨·피자·간식](https://hanpun.xyz/p/chicken.html): 치킨·피자·간식 경품 이벤트 16건
-- [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 88건
+- [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 89건
 - [경품 · 뷰티·생활](https://hanpun.xyz/p/beauty.html): 뷰티·생활용품 경품 이벤트 7건
 - [경품 · 디지털·가전](https://hanpun.xyz/p/tech.html): 디지털·가전 경품 이벤트 4건
 - [지역 · 전국](https://hanpun.xyz/r/nationwide.html): 지역 제한 없이 전국에서 참여 가능한 이벤트 274건
-- [지역 · 서울](https://hanpun.xyz/r/seoul.html): 서울특별시 지역 이벤트 7건 (+ 전국 이벤트)
+- [지역 · 서울](https://hanpun.xyz/r/seoul.html): 서울특별시 지역 이벤트 8건 (+ 전국 이벤트)
 - [지역 · 부산](https://hanpun.xyz/r/busan.html): 부산광역시 지역 이벤트 3건 (+ 전국 이벤트)
 - [지역 · 대구](https://hanpun.xyz/r/daegu.html): 대구광역시 지역 이벤트 0건 (+ 전국 이벤트)
 - [지역 · 인천](https://hanpun.xyz/r/incheon.html): 인천광역시 지역 이벤트 2건 (+ 전국 이벤트)
@@ -63,7 +63,7 @@
 
 ### 본인인증 없는 초간단 30초 컷 설문
 
-설문 이벤트는 https://hanpun.xyz/c/survey.html(12건)에 있습니다. 홈 목록(https://hanpun.xyz/index.html)에서 '가입·인증 없음'·'간편 참여' 필터를 켜면 회원가입·본인인증 없이 끝나는 건만 남습니다.
+설문 이벤트는 https://hanpun.xyz/c/survey.html(13건)에 있습니다. 홈 목록(https://hanpun.xyz/index.html)에서 '가입·인증 없음'·'간편 참여' 필터를 켜면 회원가입·본인인증 없이 끝나는 건만 남습니다.
 
 ### 경쟁률 낮은 인스타 댓글 이벤트
 
@@ -83,7 +83,7 @@ https://hanpun.xyz/p/chicken.html (16건)
 
 ### 상품권·기프티콘 경품
 
-https://hanpun.xyz/p/giftcard.html (88건)
+https://hanpun.xyz/p/giftcard.html (89건)
 
 ### 화장품·생활용품 체험 이벤트
 
@@ -111,7 +111,7 @@ https://hanpun.xyz/r/nationwide.html (274건)
 
 ### 서울에서 참여할 이벤트
 
-https://hanpun.xyz/r/seoul.html (서울 지역 7건 + 전국 이벤트)
+https://hanpun.xyz/r/seoul.html (서울 지역 8건 + 전국 이벤트)
 
 ### 경기·인천에서 참여할 이벤트
 
@@ -175,6 +175,7 @@ RSS https://hanpun.xyz/rss.xml · 텔레그램 https://t.me/eventhanpun · 카�
 - 2027년 띠별 운세 - 재물운 댓글 이벤트 — 포춘에이드 · 프리미엄 커피 1만원 쿠폰(선택형) (10명) · 마감 2027-01-02 (오늘 마감) · https://hanpun.xyz/e/df9884f8ea.html
 - 레일플러스 채널 개설 10주년 기념 구독자 이벤트 — 레일플러스 l Rail Plus · 신세계상품권 10만원 (1명) · BBQ 황금올리브 치킨+콜라 (2명) · 배달의민족 1만원권 (4명) ·… · 마감 2027-01-02 (오늘 마감) · https://hanpun.xyz/e/5a9cb26874.html
 - 댓글 이벤트 3만원 식사권 — 정희 동명점 · 3만원 식사권 (5명) · 마감 2027-01-02 (오늘 마감) · https://hanpun.xyz/e/729e664c17.html
+- [미운비둘기새끼 Ep.08] 재계약이 불투명해? 난 여기서 백조가 되는 선택을 해버려🦢 (이벤트🎁)#서울로봇인공지능과학관 #안데르센 #로봇과동화의만남 #서코노미 — 서울시경제실 · 서울사랑상품권 5만 원권 –, 서울사랑상품권 2만 원권 –, 다이소 상품권 5천 원권 – (68명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/227674ab5a.html
 - 한국재료연구원 꿈의 신소재 투표 댓글 이벤트 — 한국재료연구원 · 커피쿠폰 (5명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/f151bac86e.html
 - 청정원 우리 집 떡국 이야기 댓글 이벤트 — 대상 · 청정원 맛선생 사골 국물내기 한알 (3명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/7b3d279cc6.html
 - 히써니데이 연말 하울 구독자 이벤트 — 히써니데이 · 사인본 『나는 나를 육각형으로 디자인하기로 했다』 + 히써니 PICK 랜덤박스 (5명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/d7bea22b3d.html
@@ -200,7 +201,6 @@ RSS https://hanpun.xyz/rss.xml · 텔레그램 https://t.me/eventhanpun · 카�
 - 노스페이스 에디션 댓글 EVENT - 2027년에도 간직하고 싶은 소중한 물건 — 노스페이스 에디션 · 1등 노스페이스 경량 아우터(1명) · 2등 커피쿠폰 3만원권(5명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/923e48d6b6.html
 - [별세계 상점] 인스타 계정 OPEN 기념 치이카와 굿즈 이벤트 — 별세계 상점 · 미니소 한정 치이카와 크리스마스 시리즈·클리닉 시리즈 상품 중 1종 선택 (3명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/3770abfc07.html
 - 호텔 더 보타닉 개관 2주년 팔로우 댓글 이벤트 — 호텔 더 보타닉 세운 명동 · 슈페리어 더블 1박 숙박권 (2명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/08301622ce.html
-- 연말 이벤트 2탄 셀프 칭찬 댓글 이벤트 — 홍금보험 · SPC 상품권 3만원 (댓글 하트 TOP 2) (2명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/b30d6370bd.html
 
 ## AI 에이전트 이용 가이드
 
