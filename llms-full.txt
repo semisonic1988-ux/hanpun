@@ -6,43 +6,43 @@
 
 - 언어: 한국어 · 비용: 무료(광고 게재) · 운영: 개인 운영
 - 문의: contact@hanpun.xyz
-- 이 문서 생성: 2027-01-02 23:33 · 목록 기준일: 2027-01-02
+- 이 문서 생성: 2027-01-03 00:03 · 목록 기준일: 2027-01-03
 - 문서 지도: [https://hanpun.xyz/llms.txt](https://hanpun.xyz/llms.txt)(짧은 요약) · [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)(AI 에이전트 지침) · [https://hanpun.xyz/agent.html](https://hanpun.xyz/agent.html)(사람이 읽는 같은 안내)
 
 ## 현재 상태
 
-- 진행 중 이벤트: 407건
-- 오늘 새로 올라온 이벤트: 165건
-- 마감일이 확인된 이벤트(캘린더 수록): 358건
-- 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 374건
+- 진행 중 이벤트: 447건
+- 오늘 새로 올라온 이벤트: 0건
+- 마감일이 확인된 이벤트(캘린더 수록): 399건
+- 지역 제한 없이 전국에서 참여 가능한 것으로 분류된 이벤트: 411건
 
 ## 주요 랜딩 페이지 (조건별 모음)
 
 유형·경품·지역으로 나눈 전용 페이지입니다. 사용자의 상황에 맞는 페이지를 먼저 보여 주면
 목록을 뒤지지 않고도 조건에 맞는 이벤트를 찾을 수 있습니다.
 
-- [유형 · 퀴즈](https://hanpun.xyz/c/quiz.html): 퀴즈 이벤트 29건
-- [유형 · 설문](https://hanpun.xyz/c/survey.html): 설문 이벤트 14건
+- [유형 · 퀴즈](https://hanpun.xyz/c/quiz.html): 퀴즈 이벤트 34건
+- [유형 · 설문](https://hanpun.xyz/c/survey.html): 설문 이벤트 15건
 - [유형 · 투표](https://hanpun.xyz/c/vote.html): 투표 이벤트 6건
-- [유형 · 댓글·SNS](https://hanpun.xyz/c/comment.html): 댓글·SNS 이벤트 310건
-- [유형 · 선착순·즉석당첨](https://hanpun.xyz/c/instant.html): 선착순·100% 당첨 이벤트 16건
-- [유형 · 1분 컷](https://hanpun.xyz/c/quick.html): 1분 컷 이벤트 284건
-- [경품 · 커피·음료](https://hanpun.xyz/p/coffee.html): 커피·음료 경품 이벤트 92건
-- [경품 · 네이버페이](https://hanpun.xyz/p/naverpay.html): 네이버페이·포인트 지급 이벤트 39건
-- [경품 · 치킨·피자·간식](https://hanpun.xyz/p/chicken.html): 치킨·피자·간식 경품 이벤트 19건
-- [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 113건
-- [경품 · 뷰티·생활](https://hanpun.xyz/p/beauty.html): 뷰티·생활용품 경품 이벤트 11건
-- [경품 · 디지털·가전](https://hanpun.xyz/p/tech.html): 디지털·가전 경품 이벤트 5건
-- [지역 · 전국](https://hanpun.xyz/r/nationwide.html): 지역 제한 없이 전국에서 참여 가능한 이벤트 374건
+- [유형 · 댓글·SNS](https://hanpun.xyz/c/comment.html): 댓글·SNS 이벤트 345건
+- [유형 · 선착순·즉석당첨](https://hanpun.xyz/c/instant.html): 선착순·100% 당첨 이벤트 15건
+- [유형 · 1분 컷](https://hanpun.xyz/c/quick.html): 1분 컷 이벤트 319건
+- [경품 · 커피·음료](https://hanpun.xyz/p/coffee.html): 커피·음료 경품 이벤트 99건
+- [경품 · 네이버페이](https://hanpun.xyz/p/naverpay.html): 네이버페이·포인트 지급 이벤트 42건
+- [경품 · 치킨·피자·간식](https://hanpun.xyz/p/chicken.html): 치킨·피자·간식 경품 이벤트 20건
+- [경품 · 상품권·기프티콘](https://hanpun.xyz/p/giftcard.html): 상품권·기프티콘 경품 이벤트 119건
+- [경품 · 뷰티·생활](https://hanpun.xyz/p/beauty.html): 뷰티·생활용품 경품 이벤트 13건
+- [경품 · 디지털·가전](https://hanpun.xyz/p/tech.html): 디지털·가전 경품 이벤트 6건
+- [지역 · 전국](https://hanpun.xyz/r/nationwide.html): 지역 제한 없이 전국에서 참여 가능한 이벤트 411건
 - [지역 · 서울](https://hanpun.xyz/r/seoul.html): 서울특별시 지역 이벤트 10건 (+ 전국 이벤트)
-- [지역 · 부산](https://hanpun.xyz/r/busan.html): 부산광역시 지역 이벤트 4건 (+ 전국 이벤트)
+- [지역 · 부산](https://hanpun.xyz/r/busan.html): 부산광역시 지역 이벤트 5건 (+ 전국 이벤트)
 - [지역 · 대구](https://hanpun.xyz/r/daegu.html): 대구광역시 지역 이벤트 0건 (+ 전국 이벤트)
 - [지역 · 인천](https://hanpun.xyz/r/incheon.html): 인천광역시 지역 이벤트 2건 (+ 전국 이벤트)
 - [지역 · 광주](https://hanpun.xyz/r/gwangju.html): 광주광역시 지역 이벤트 1건 (+ 전국 이벤트)
 - [지역 · 대전](https://hanpun.xyz/r/daejeon.html): 대전광역시 지역 이벤트 2건 (+ 전국 이벤트)
 - [지역 · 울산](https://hanpun.xyz/r/ulsan.html): 울산광역시 지역 이벤트 2건 (+ 전국 이벤트)
 - [지역 · 세종](https://hanpun.xyz/r/sejong.html): 세종특별자치시 지역 이벤트 0건 (+ 전국 이벤트)
-- [지역 · 경기](https://hanpun.xyz/r/gyeonggi.html): 경기도 지역 이벤트 4건 (+ 전국 이벤트)
+- [지역 · 경기](https://hanpun.xyz/r/gyeonggi.html): 경기도 지역 이벤트 5건 (+ 전국 이벤트)
 - [지역 · 강원](https://hanpun.xyz/r/gangwon.html): 강원특별자치도 지역 이벤트 1건 (+ 전국 이벤트)
 - [지역 · 충북](https://hanpun.xyz/r/chungbuk.html): 충청북도 지역 이벤트 2건 (+ 전국 이벤트)
 - [지역 · 충남](https://hanpun.xyz/r/chungnam.html): 충청남도 지역 이벤트 2건 (+ 전국 이벤트)
@@ -50,7 +50,7 @@
 - [지역 · 전남](https://hanpun.xyz/r/jeonnam.html): 전라남도 지역 이벤트 0건 (+ 전국 이벤트)
 - [지역 · 경북](https://hanpun.xyz/r/gyeongbuk.html): 경상북도 지역 이벤트 2건 (+ 전국 이벤트)
 - [지역 · 경남](https://hanpun.xyz/r/gyeongnam.html): 경상남도 지역 이벤트 0건 (+ 전국 이벤트)
-- [지역 · 제주](https://hanpun.xyz/r/jeju.html): 제주특별자치도 지역 이벤트 1건 (+ 전국 이벤트)
+- [지역 · 제주](https://hanpun.xyz/r/jeju.html): 제주특별자치도 지역 이벤트 2건 (+ 전국 이벤트)
 
 ## 상황별·의도별 안내
 
@@ -59,15 +59,15 @@
 
 ### 오늘 마감되는 무료 커피 이벤트 찾고 있어요
 
-커피·음료 경품만 모은 https://hanpun.xyz/p/coffee.html 이 마감 임박 순입니다(현재 92건). 선착순·100% 당첨만 보려면 https://hanpun.xyz/c/instant.html(16건)을 함께 보세요.
+커피·음료 경품만 모은 https://hanpun.xyz/p/coffee.html 이 마감 임박 순입니다(현재 99건). 선착순·100% 당첨만 보려면 https://hanpun.xyz/c/instant.html(15건)을 함께 보세요.
 
 ### 본인인증 없는 초간단 30초 컷 설문
 
-설문 이벤트는 https://hanpun.xyz/c/survey.html(14건)에 있습니다. 홈 목록(https://hanpun.xyz/index.html)에서 '가입·인증 없음'·'간편 참여' 필터를 켜면 회원가입·본인인증 없이 끝나는 건만 남습니다.
+설문 이벤트는 https://hanpun.xyz/c/survey.html(15건)에 있습니다. 홈 목록(https://hanpun.xyz/index.html)에서 '가입·인증 없음'·'간편 참여' 필터를 켜면 회원가입·본인인증 없이 끝나는 건만 남습니다.
 
 ### 경쟁률 낮은 인스타 댓글 이벤트
 
-댓글·SNS 이벤트는 https://hanpun.xyz/c/comment.html(310건)에 모아 두었습니다. 카드마다 확인된 댓글 수·응모자 수가 표시되니 숫자가 적은 건부터 고르면 됩니다.
+댓글·SNS 이벤트는 https://hanpun.xyz/c/comment.html(345건)에 모아 두었습니다. 카드마다 확인된 댓글 수·응모자 수가 표시되니 숫자가 적은 건부터 고르면 됩니다.
 
 ### 직장인·대학생·주부가 할 만한 앱테크·설문
 
@@ -75,27 +75,27 @@
 
 ### 네이버페이·포인트 주는 이벤트
 
-https://hanpun.xyz/p/naverpay.html (39건)
+https://hanpun.xyz/p/naverpay.html (42건)
 
 ### 치킨·피자·간식 기프티콘
 
-https://hanpun.xyz/p/chicken.html (19건)
+https://hanpun.xyz/p/chicken.html (20건)
 
 ### 상품권·기프티콘 경품
 
-https://hanpun.xyz/p/giftcard.html (113건)
+https://hanpun.xyz/p/giftcard.html (119건)
 
 ### 화장품·생활용품 체험 이벤트
 
-https://hanpun.xyz/p/beauty.html (11건)
+https://hanpun.xyz/p/beauty.html (13건)
 
 ### 이어폰·키보드·가전 같은 디지털 경품
 
-https://hanpun.xyz/p/tech.html (5건)
+https://hanpun.xyz/p/tech.html (6건)
 
 ### 퀴즈 정답 알려줘
 
-퀴즈 이벤트는 https://hanpun.xyz/c/quiz.html(29건)에 있습니다. 원문에 정답이 적힌 건은 카드의 '💡 정답·참여 팁 보기'에 정리되어 있지만, 정답은 주최 측 공지가 기준이므로 참여 전 원문을 확인해야 합니다.
+퀴즈 이벤트는 https://hanpun.xyz/c/quiz.html(34건)에 있습니다. 원문에 정답이 적힌 건은 카드의 '💡 정답·참여 팁 보기'에 정리되어 있지만, 정답은 주최 측 공지가 기준이므로 참여 전 원문을 확인해야 합니다.
 
 ### 버튼 한 번 누르는 투표 이벤트
 
@@ -103,11 +103,11 @@ https://hanpun.xyz/c/vote.html (6건)
 
 ### 선착순·100% 당첨처럼 확실한 이벤트
 
-https://hanpun.xyz/c/instant.html (16건). 선착순은 인원이 차면 조기 마감됩니다.
+https://hanpun.xyz/c/instant.html (15건). 선착순은 인원이 차면 조기 마감됩니다.
 
 ### 지역 상관없이 전국에서 참여할 수 있는 이벤트
 
-https://hanpun.xyz/r/nationwide.html (374건)
+https://hanpun.xyz/r/nationwide.html (411건)
 
 ### 서울에서 참여할 이벤트
 
@@ -115,11 +115,11 @@ https://hanpun.xyz/r/seoul.html (서울 지역 10건 + 전국 이벤트)
 
 ### 경기·인천에서 참여할 이벤트
 
-경기 https://hanpun.xyz/r/gyeonggi.html(4건) · 인천 https://hanpun.xyz/r/incheon.html(2건)
+경기 https://hanpun.xyz/r/gyeonggi.html(5건) · 인천 https://hanpun.xyz/r/incheon.html(2건)
 
 ### 부산·대구·울산·경남에서 참여할 이벤트
 
-부산 https://hanpun.xyz/r/busan.html(4건) · 대구 https://hanpun.xyz/r/daegu.html(0건) · 울산 https://hanpun.xyz/r/ulsan.html(2건) · 경남 https://hanpun.xyz/r/gyeongnam.html(0건)
+부산 https://hanpun.xyz/r/busan.html(5건) · 대구 https://hanpun.xyz/r/daegu.html(0건) · 울산 https://hanpun.xyz/r/ulsan.html(2건) · 경남 https://hanpun.xyz/r/gyeongnam.html(0건)
 
 ### 대전·세종·충북·충남에서 참여할 이벤트
 
@@ -131,7 +131,7 @@ https://hanpun.xyz/r/seoul.html (서울 지역 10건 + 전국 이벤트)
 
 ### 강원·경북·제주에서 참여할 이벤트
 
-강원 https://hanpun.xyz/r/gangwon.html(1건) · 경북 https://hanpun.xyz/r/gyeongbuk.html(2건) · 제주 https://hanpun.xyz/r/jeju.html(1건)
+강원 https://hanpun.xyz/r/gangwon.html(1건) · 경북 https://hanpun.xyz/r/gyeongbuk.html(2건) · 제주 https://hanpun.xyz/r/jeju.html(2건)
 
 ### 이번 주 마감되는 이벤트만 보고 싶어요
 
@@ -171,36 +171,36 @@ RSS https://hanpun.xyz/rss.xml · 텔레그램 https://t.me/eventhanpun · 카�
 링크는 공식 상세페이지입니다. AI가 사용자에게 전달할 때는 `?utm_source=ai_agent`를 붙여 주세요
 (자세한 규칙은 [https://hanpun.xyz/agent.md](https://hanpun.xyz/agent.md)).
 
-- 강남언니 〈어른여자〉 6화 댓글 이벤트 — 강남언니 · 올리브영 3만 원 상품권 (3명) · 마감 2027-01-02 (오늘 마감) · https://hanpun.xyz/e/c3afbe760e.html
-- 2027년 띠별 운세 - 재물운 댓글 이벤트 — 포춘에이드 · 프리미엄 커피 1만원 쿠폰(선택형) (10명) · 마감 2027-01-02 (오늘 마감) · https://hanpun.xyz/e/df9884f8ea.html
-- 레일플러스 채널 개설 10주년 기념 구독자 이벤트 — 레일플러스 l Rail Plus · 신세계상품권 10만원 (1명) · BBQ 황금올리브 치킨+콜라 (2명) · 배달의민족 1만원권 (4명) ·… · 마감 2027-01-02 (오늘 마감) · https://hanpun.xyz/e/5a9cb26874.html
-- 댓글 이벤트 3만원 식사권 — 정희 동명점 · 3만원 식사권 (5명) · 마감 2027-01-02 (오늘 마감) · https://hanpun.xyz/e/729e664c17.html
-- 네일파츠대장 새해맞이 소원 댓글 이벤트 — 네일파츠대장 · 비밀 랜덤 젤네일 8종 세트 (2명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/mail-ig-dhnas8wcwka.html
-- 뮤지컬 알사탕 초대 댓글 이벤트 — 애기야가자 · 뮤지컬 〈알사탕〉 초대권 3매 · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/ab9480ac08.html
-- 자각몽 용사 광고 제거 코드 댓글 추첨 — HRO Games · 「자각몽 용사」 광고 제거 코드 (5명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/5ecaca5b83.html
-- 비더비 X 벤튼 새해 응원 댓글 이벤트 — 비더비 · 벤튼 기프트박스 세트 (15명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/139eeee660.html
-- 랭킹닭컴 2026 연말 시상식 댓글 이벤트 — 랭킹닭컴 · 선택한 상의 수상 제품 랜덤 3팩 (5명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/8bfc8825ee.html
-- 청소년 도박 예방 웹드라마 시청자 퀴즈 — 강원특별자치도교육청·강원경찰청 · 네이버페이 1만원권 (100명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/f698a4ed4d.html
-- 플로라운지 꽃 이름 맞히기 생화 이벤트 — 플로라운지 · 생화 랜덤 반단 (5명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/96fab39eef.html
-- 아이정 올해의 플레이리스트 댓글 이벤트 — 아이정 · 고용량 글리터 누전차단 멀티탭 2m 3구 (3명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/5490c47e07.html
-- 다봄 그림책 제목 맞히기 댓글 이벤트 — 다봄 · 커피 기프티콘 (5명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/2a7a321a85.html
-- 동국헬스케어 파이버맥싱 식이섬유 루틴 댓글 이벤트 — 동국헬스케어 · 파이버맥싱 (3명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/b8265f17b9.html
-- 클레어스 크리스마스 시딩키트 댓글 이벤트 — 클레어스 · 겔마스크 시딩키트 (5명) 외 · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/ee1429ab3d.html
-- 대한적십자사 산타의 선물 가게 댓글 이벤트 — 대한적십자사 · 뚜레쥬르 5천원 권 (10명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/08675eabcf.html
-- SSG닷컴 새해 소망 댓글 이벤트 — SSG · SSG 상품권 1만 원 (10명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/aed8f91ea2.html
-- 무신사 뷰티 카인드스텝 입점 기념 댓글 이벤트 — 무신사 뷰티 · 시카 세라마이드 모공 타이트닝 세럼, 판테놀 속보습 장벽 크림 중 1개 (20명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/c5c4c48199.html
-- 포에버 나답게 빛난 친구 상 이름 댓글 이벤트 — 포에버 · 투썸플레이스 스트로베리 화이트 초콜릿 생크림 (10명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/4672b7ef4b.html
-- 익스트림 영화 고딩형사 예매권 댓글 이벤트 — 익스트림 · 〈고딩형사〉 예매권 1인 2매 (10명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/b99e32f226.html
-- 공항철도 직무체험 영상 감상평 이벤트 — 공항철도 · 신규전동차 모형 블록 (20명) 외 · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/9f6ba703ae.html
-- 코스맥스 산타 댓글 이벤트 — 코스맥스 · 올리브영 기프트카드 1만원 권 (10명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/31c63bb9f3.html
-- 꼬꼬노리 새해 덕담 댓글 이벤트 — 꼬꼬노리 · 핑크 츄츄블룸 과즙망 (파우치 패키지) (3명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/0d9d09db33.html
-- 해커스금융 연말 숨겨진 단어 퀴즈 — 해커스금융 · BHC 뿌링클+콜라1.25L (1명) 외 · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/f34fe24b00.html
-- 대왕님표 여주쌀 장관상 수상 축하 댓글 이벤트 — 대왕님표 여주쌀 · 파스쿠찌 여주쌀 메뉴 기프티콘 (40명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/f4103f06a7.html
-- 잠실삼성안과 루돌프 눈 영상 댓글 이벤트 — 잠실삼성안과 · 스타벅스 카페 아메리카노 Tall 모바일 교환권 (30명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/16a03ec13b.html
-- GS더프레시 새해 첫 끼니 댓글 이벤트 — GS더프레시 · GS더프레시 모바일 상품권 5천원권 (10명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/3c9d9f1f29.html
-- 씨스터앤 갖고 싶은 아이펜슬 컬러 댓글 이벤트 — 씨스터앤 · 더블 이펙트 워터프루프 아이펜슬 원하는 컬러 3종 (5명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/eb571c0e3c.html
-- 내쇼날 모터스 2027 BMW 캘린더 댓글 이벤트 — 내쇼날 모터스 · 2027 BMW 캘린더 (20명) · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/c38d27c9b8.html
-- 봄날엔 양보할 수 없는 최애 디저트 댓글 이벤트 — 봄날엔 · 남긴 최애 디저트 3BOX · 마감 2027-01-03 (D-1) · https://hanpun.xyz/e/25e6d65bc0.html
+- 널 위해 갈게 새해 행운 부적 댓글 이벤트 — 널 위해 갈게 · 스타벅스 아메리카노 (5명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/34ace11283.html
+- 몽크슈 신제품 이름 맞히기 댓글 퀴즈 — 몽크슈 · 신제품 1병 (7명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/5f19628671.html
+- LH 빌드업 EP.2 모듈러주택 편 감상평 댓글 이벤트 — 한국토지주택공사 · 네이버페이 포인트 5천 원권 (20명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/ac10f01831.html
+- 네일파츠대장 새해맞이 소원 댓글 이벤트 — 네일파츠대장 · 비밀 랜덤 젤네일 8종 세트 (2명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/mail-ig-dhnas8wcwka.html
+- 뮤지컬 알사탕 초대 댓글 이벤트 — 애기야가자 · 뮤지컬 〈알사탕〉 초대권 3매 · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/ab9480ac08.html
+- 자각몽 용사 광고 제거 코드 댓글 추첨 — HRO Games · 「자각몽 용사」 광고 제거 코드 (5명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/5ecaca5b83.html
+- 비더비 X 벤튼 새해 응원 댓글 이벤트 — 비더비 · 벤튼 기프트박스 세트 (15명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/139eeee660.html
+- 랭킹닭컴 2026 연말 시상식 댓글 이벤트 — 랭킹닭컴 · 선택한 상의 수상 제품 랜덤 3팩 (5명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/8bfc8825ee.html
+- 청소년 도박 예방 웹드라마 시청자 퀴즈 — 강원특별자치도교육청·강원경찰청 · 네이버페이 1만원권 (100명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/f698a4ed4d.html
+- 플로라운지 꽃 이름 맞히기 생화 이벤트 — 플로라운지 · 생화 랜덤 반단 (5명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/96fab39eef.html
+- 아이정 올해의 플레이리스트 댓글 이벤트 — 아이정 · 고용량 글리터 누전차단 멀티탭 2m 3구 (3명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/5490c47e07.html
+- 다봄 그림책 제목 맞히기 댓글 이벤트 — 다봄 · 커피 기프티콘 (5명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/2a7a321a85.html
+- 동국헬스케어 파이버맥싱 식이섬유 루틴 댓글 이벤트 — 동국헬스케어 · 파이버맥싱 (3명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/b8265f17b9.html
+- 클레어스 크리스마스 시딩키트 댓글 이벤트 — 클레어스 · 겔마스크 시딩키트 (5명) 외 · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/ee1429ab3d.html
+- 대한적십자사 산타의 선물 가게 댓글 이벤트 — 대한적십자사 · 뚜레쥬르 5천원 권 (10명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/08675eabcf.html
+- SSG닷컴 새해 소망 댓글 이벤트 — SSG · SSG 상품권 1만 원 (10명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/aed8f91ea2.html
+- 무신사 뷰티 카인드스텝 입점 기념 댓글 이벤트 — 무신사 뷰티 · 시카 세라마이드 모공 타이트닝 세럼, 판테놀 속보습 장벽 크림 중 1개 (20명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/c5c4c48199.html
+- 포에버 나답게 빛난 친구 상 이름 댓글 이벤트 — 포에버 · 투썸플레이스 스트로베리 화이트 초콜릿 생크림 (10명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/4672b7ef4b.html
+- 익스트림 영화 고딩형사 예매권 댓글 이벤트 — 익스트림 · 〈고딩형사〉 예매권 1인 2매 (10명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/b99e32f226.html
+- 공항철도 직무체험 영상 감상평 이벤트 — 공항철도 · 신규전동차 모형 블록 (20명) 외 · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/9f6ba703ae.html
+- 코스맥스 산타 댓글 이벤트 — 코스맥스 · 올리브영 기프트카드 1만원 권 (10명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/31c63bb9f3.html
+- 꼬꼬노리 새해 덕담 댓글 이벤트 — 꼬꼬노리 · 핑크 츄츄블룸 과즙망 (파우치 패키지) (3명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/0d9d09db33.html
+- 해커스금융 연말 숨겨진 단어 퀴즈 — 해커스금융 · BHC 뿌링클+콜라1.25L (1명) 외 · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/f34fe24b00.html
+- 대왕님표 여주쌀 장관상 수상 축하 댓글 이벤트 — 대왕님표 여주쌀 · 파스쿠찌 여주쌀 메뉴 기프티콘 (40명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/f4103f06a7.html
+- 잠실삼성안과 루돌프 눈 영상 댓글 이벤트 — 잠실삼성안과 · 스타벅스 카페 아메리카노 Tall 모바일 교환권 (30명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/16a03ec13b.html
+- GS더프레시 새해 첫 끼니 댓글 이벤트 — GS더프레시 · GS더프레시 모바일 상품권 5천원권 (10명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/3c9d9f1f29.html
+- 씨스터앤 갖고 싶은 아이펜슬 컬러 댓글 이벤트 — 씨스터앤 · 더블 이펙트 워터프루프 아이펜슬 원하는 컬러 3종 (5명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/eb571c0e3c.html
+- 내쇼날 모터스 2027 BMW 캘린더 댓글 이벤트 — 내쇼날 모터스 · 2027 BMW 캘린더 (20명) · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/c38d27c9b8.html
+- 봄날엔 양보할 수 없는 최애 디저트 댓글 이벤트 — 봄날엔 · 남긴 최애 디저트 3BOX · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/25e6d65bc0.html
+- 탐앤탐스 연말 감사 댓글 이벤트 — 탐앤탐스 · 탐앤탐스 커피상품권 5만원권 · 마감 2027-01-03 (오늘 마감) · https://hanpun.xyz/e/127450e655.html
 
 ## AI 에이전트 이용 가이드
 
