@@ -6,13 +6,38 @@
     <atom:link href="https://hanpun.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <description>오늘 참여할 수 있는 경품·설문·퀴즈 이벤트를 마감이 가까운 순서로 모아 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 02 Jan 2027 13:36:39 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:06:57 +0900</lastBuildDate>
     <generator>hanpun build_site.py</generator>
     <image>
       <url>https://hanpun.xyz/og-image.png</url>
       <title>한푼줍줍</title>
       <link>https://hanpun.xyz/</link>
     </image>
+    <item>
+      <title>[댓글 이벤트] 칫솔 회사가 ‘양의 해’에 한 글자를 더하면?</title>
+      <link>https://www.youtube.com/watch?v=_PIPL6RbPb0</link>
+      <guid isPermaLink="false">hanpun:e13b076071</guid>
+      <pubDate>Sat, 02 Jan 2027 14:04:54 +0900</pubDate>
+      <category>댓글</category>
+      <description>경품: 엠바스 칫솔 12개입 블리스터 1팩 (5명)
+참여: 유튜브 구독·좋아요·댓글
+주최: 엠바스mbass
+마감: 2027-01-07
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
+    <item>
+      <title>경주시 새해맞이 구독 이벤트</title>
+      <link>https://blog.naver.com/gyeongju_e/224539404837</link>
+      <guid isPermaLink="false">hanpun:e7b6f4346f</guid>
+      <pubDate>Sat, 02 Jan 2027 13:43:48 +0900</pubDate>
+      <category>SNS</category>
+      <description>경주시 새해맞이 구독
+경품: 교촌치킨 허니콤보 웨지감자 세트(15명) 외
+참여: 유튜브 구독·댓글
+주최: 경주시
+마감: 2027-01-05
+출처: 한푼줍줍 https://hanpun.xyz/</description>
+    </item>
     <item>
       <title>오뮤 29CM 오픈 기념 스토리 공유 이벤트</title>
       <link>https://www.instagram.com/p/DhrAkOLh52R/</link>
@@ -629,32 +654,6 @@
 참여: 인스타그램 댓글
 주최: 요기요
 마감: 2027-01-08
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>스크라이크 올해의 운동 다짐 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhokmbPnSDb/</link>
-      <guid isPermaLink="false">hanpun:eb1794b3f3</guid>
-      <pubDate>Fri, 01 Jan 2027 11:13:21 +0900</pubDate>
-      <category>댓글</category>
-      <description>스크라이크 올해의 운동 다짐 댓글
-경품: 네이버페이 포인트 3만원 (5명)
-참여: 인스타그램 팔로우·댓글
-주최: 스크라이크
-마감: 2027-01-07
-출처: 한푼줍줍 https://hanpun.xyz/</description>
-    </item>
-    <item>
-      <title>신라아이파크면세점 새해 소망 댓글 이벤트</title>
-      <link>https://www.instagram.com/p/DhoknmPQGzE/</link>
-      <guid isPermaLink="false">hanpun:e88eeb427c</guid>
-      <pubDate>Fri, 01 Jan 2027 11:13:21 +0900</pubDate>
-      <category>댓글</category>
-      <description>신라아이파크면세점 새해 소망 댓글
-경품: 할리스 '오늘도 파이팅' (5명)
-참여: 인스타그램 팔로우·좋아요·댓글
-주최: 신라아이파크면세점
-마감: 2027-01-07
 출처: 한푼줍줍 https://hanpun.xyz/</description>
     </item>
   </channel>
